@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>קריאה – בבהירות</title>
+<style>
+:root{--navy:#0f1f3d;--gold:#c9a227;--bg:#f4f1ea;--ink:#1d1d1d;--muted:#6b6b6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Assistant","Segoe UI",Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+header a{color:#fff;text-decoration:none}
+.back{font-size:15px;opacity:.85}
+.back:hover{opacity:1}
+h1{margin:0;font-size:19px;font-weight:700;flex:1;min-width:200px}
+h1 small{display:block;font-size:14px;font-weight:400;color:#d9c98f}
+.dl{background:var(--gold);color:var(--navy)!important;font-weight:700;padding:8px 16px;border-radius:8px;white-space:nowrap}
+.zoom{display:flex;gap:6px;align-items:center}
+.zoom button{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:6px;width:34px;height:32px;font-size:18px;cursor:pointer}
+.zoom span{font-size:14px;min-width:44px;text-align:center}
+#view{display:block;width:100%;height:calc(100vh - 56px);border:0;background:#525659}
+#msg{text-align:center;padding:40px 16px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="./">→ לכל הספרים</a>
+  <h1 id="title">טוען…<small id="sub"></small></h1>
+  <a class="dl" id="dl" href="#" download>הורדה כ-PDF</a>
+</header>
+<iframe id="view" title="קריאת הספר"></iframe>
+<script>
+(function(){
+  var f=new URLSearchParams(location.search).get('f')||'';
+  if(!/^[a-z0-9-]+$/.test(f)){document.getElementById('title').firstChild.nodeValue='הספר לא נמצא';return;}
+  var url='pdf/'+f+'.pdf', dl=document.getElementById('dl');
+  dl.href=url; document.getElementById('view').src=url+'#view=FitH';
+  fetch('./').then(function(r){return r.text()}).then(function(t){
+    var d=new DOMParser().parseFromString(t,'text/html');
+    var a=d.querySelector('a[href="read.html?f='+f+'"]'); if(!a)return;
+    var card=a.closest('article'); var book=card?card.querySelector('h3').textContent.trim():'';
+    var name=a.querySelector('span').textContent.trim();
+    document.getElementById('title').firstChild.nodeValue=book||name;
+    document.getElementById('sub').textContent=book?name:'';
+    document.title=(book?book+' – ':'')+name;
+    dl.setAttribute('download',(book?book+' - ':'')+name+'.pdf');
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
