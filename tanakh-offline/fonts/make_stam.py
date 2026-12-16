@@ -22,7 +22,9 @@ culmus, outdir = Path(sys.argv[1]), Path(sys.argv[2])
 MARKS = [c for c in range(0x591, 0x5C8) if c not in (0x5BE, 0x5C0, 0x5C3, 0x5C6)]
 LETTERS = range(0x5D0, 0x5EB)
 MS = 1.3                                              # the marks are drawn this much bigger than in Keter, to suit the large Stam letters
-KETER_TOP, KETER_BOTTOM, KETER_MID = 1140 * MS, -60 * MS, 520 * MS   # where Keter's marks expect the letter's top / bottom / middle
+# Where Keter's marks sit in their own coordinates (they are drawn for a letter whose top is ~1140, bottom ~ -60 and middle ~520):
+ABOVE_REF, BELOW_REF, MID_REF = 1222 * MS, -169 * MS, 520 * MS   # lowest point of an above mark / highest point of a below mark / middle of the dagesh
+GAP_ABOVE, GAP_BELOW = 90, 100                                   # wanted clear space between a letter and its mark (font units, 2048 per em)
 
 def make(src_name, out_name):
     kt = TTFont(culmus / "KeterYG-Medium.ttf"); kgs = kt.getGlyphSet(); kcm = kt.getBestCmap()
@@ -58,19 +60,19 @@ def make(src_name, out_name):
         fea.append(f"lookup M_{side} {{")
         for n, (x0, y0, x1, y1) in letters:
             cx = round((x0 + x1) / 2)
-            if side == "above": y = max(0, round(y1 - KETER_TOP))
-            elif side == "below": y = min(0, round(y0 - KETER_BOTTOM))
-            else: y = round((min(y1, KETER_TOP) + max(y0, 0)) / 2 - KETER_MID)
+            if side == "above": y = round(y1 + GAP_ABOVE - ABOVE_REF)      # hug the top of this very letter (low letters like yud too)
+            elif side == "below": y = round(y0 - GAP_BELOW - BELOW_REF)    # hug the bottom of this very letter
+            else: y = round((min(y1, 1150) + max(y0, 0)) / 2 - MID_REF)
             fea.append(f"  pos base {n} <anchor {cx} {y}> mark @{side.upper()};")
         fea.append(f"}} M_{side};")
     fea.append("feature mark { lookup M_above; lookup M_below; lookup M_mid; } mark;")
     # marks that share a side stack on each other
     fea.append("lookup K_above {")
     for n, (s, b) in cls.items():
-        if s == "above": fea.append(f"  pos mark {n} <anchor 0 {max(0, round(b[3] - KETER_TOP - 20))}> mark @ABOVE;")
+        if s == "above": fea.append(f"  pos mark {n} <anchor 0 {round(b[3] + 50 - ABOVE_REF)}> mark @ABOVE;")
     fea.append("} K_above;\nlookup K_below {")
     for n, (s, b) in cls.items():
-        if s == "below": fea.append(f"  pos mark {n} <anchor 0 {min(0, round(b[1] + 110))}> mark @BELOW;")
+        if s == "below": fea.append(f"  pos mark {n} <anchor 0 {round(b[1] - 50 - BELOW_REF)}> mark @BELOW;")
     fea.append("} K_below;\nfeature mkmk { lookup K_above; lookup K_below; } mkmk;")
     marks_all = " ".join(cls)
     base_all = " ".join(g for g in st.getGlyphOrder() if g not in cls and g != ".notdef")
