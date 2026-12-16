@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>תנ״ך עם ניקוד וטעמים – חיפוש לפי מילה ושורש</title>
+<meta name="claude:search" content="A reader for the whole Hebrew Bible (Tanakh) with vowels and cantillation marks. Pick a book and chapter, click any word, and see every verse that contains that exact word or any word from the same root. Looks like a calm parchment-style reading page.">
 <style>
 @font-face{font-family:"TanakhFont";src:url(data:font/woff2;base64,/*FONT64*/) format("woff2");font-weight:400}
 :root{--bg:#faf7f0;--paper:#fffdf8;--ink:#201a12;--muted:#7a6f5d;--line:#e3dac6;--accent:#7a3b12;--accent2:#a85a1f;--hl:#ffe08a;--hl2:#bfe3ff;--fs:26px}
@@ -176,7 +177,7 @@ function render(scrollV){
   selBook.value=cur.b; if(selCh.options.length!==bk.c.length) fillChapters(); selCh.value=cur.c;
   const first=cur.b===0&&cur.c===0, last=cur.b===BOOKS.length-1&&cur.c===bk.c.length-1;
   ['prev','prev2'].forEach(i=>$(i).disabled=first); ['next','next2'].forEach(i=>$(i).disabled=last);
-  history.replaceState(null,'','#'+cur.b+'.'+(cur.c+1));
+  try{ history.replaceState(null,'','#'+cur.b+'.'+(cur.c+1)); }catch(e){}
   if(scrollV!=null){
     const el=$('v'+scrollV); if(el){ el.scrollIntoView({block:'center'}); el.classList.add('flash'); }
   } else window.scrollTo(0,0);
