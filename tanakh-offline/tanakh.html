@@ -131,6 +131,13 @@ body.locked{overflow:hidden}
 /* settings */
 #set{position:fixed;top:56px;inset-inline-start:12px;z-index:45;width:min(430px,calc(100% - 24px));max-height:calc(100% - 70px);overflow:auto;background:var(--card);border:1px solid var(--accent2);border-radius:14px;box-shadow:0 10px 36px #00000045;padding:14px 16px 16px;display:none}
 #set.on{display:block}
+#setBack{position:fixed;inset:0;z-index:44;background:#0006;display:none}
+#setBack.on{display:block}
+#set .sethead{position:sticky;top:-14px;z-index:3;margin:-14px -16px 10px;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;border-radius:14px 14px 0 0}
+#set .sethead b{font-size:18px;color:var(--accent)}
+#set .sethead button{padding:8px 16px;font-size:16px}
+#set .done{position:sticky;bottom:-16px;width:100%;margin-top:14px;padding:13px;font-size:18px;z-index:3}
+#set .ver{margin-top:8px;text-align:center;font-size:12px;color:var(--muted)}
 #set h3{margin:14px 0 6px;font-size:14px;color:var(--accent);letter-spacing:.02em}
 #set h3:first-child{margin-top:0}
 #set .row{display:flex;gap:6px;flex-wrap:wrap}
@@ -150,7 +157,7 @@ body.locked{overflow:hidden}
 #set .chk{margin:4px 14px 0 0}
 #set .reset{margin-top:14px;width:100%}
 @media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}#text.L-torah{padding:16px 14px}header h1{display:none}#set{top:auto;bottom:8px;max-height:75%}}
-@media print{#splash,header,#pop,#panel,#set,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
+@media print{#splash,header,#pop,#panel,#set,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
 </style>
 </head>
 <body class="locked">
@@ -175,7 +182,9 @@ body.locked{overflow:hidden}
   <button id="bSet" class="primary">⚙ עיצוב</button>
 </header>
 
+<div id="setBack"></div>
 <div id="set" role="dialog" aria-label="עיצוב">
+  <div class="sethead"><b>עיצוב</b><button id="setX">✕ סגור</button></div>
   <h3>סוג תצוגה</h3>
   <div class="row" id="optLayout"></div>
   <h3>גופן</h3>
@@ -188,6 +197,8 @@ body.locked{overflow:hidden}
   <label class="chk"><input type="checkbox" id="cNum"> מספרי פסוקים</label>
   <label class="chk"><input type="checkbox" id="cMarks"> סימני פ / ס</label>
   <button class="reset" id="bReset">איפוס כל ההגדרות</button>
+  <button class="primary done" id="setDone">סיום – חזרה לקריאה</button>
+  <div class="ver">גרסה: 16.12.2026 07:49</div>
 </div>
 
 <main id="main">
@@ -422,9 +433,9 @@ function setLayout(l){
   }
   opts.layout=l; changed();
 }
-$('bSet').onclick=e=>{ e.stopPropagation(); $('set').classList.toggle('on'); };
-$('set').addEventListener('click',e=>e.stopPropagation());
-document.addEventListener('click',()=>$('set').classList.remove('on'));
+function setOpen(on){ $('set').classList.toggle('on',on); $('setBack').classList.toggle('on',on); if(on) $('set').scrollTop=0; }
+$('bSet').onclick=e=>{ e.stopPropagation(); setOpen(!$('set').classList.contains('on')); };
+['setX','setDone','setBack'].forEach(i=>$(i).onclick=()=>setOpen(false));
 $('rSize').oninput=e=>{ opts.fs=+e.target.value; saveOpts(); applyLook(); };
 $('rLh').oninput=e=>{ opts.lh=+e.target.value; saveOpts(); applyLook(); };
 $('cNum').onchange=e=>{ opts.nums=e.target.checked; changed(); };
@@ -534,7 +545,7 @@ $('tWord').onclick=()=>{ mode='word'; renderResults(true); };
 $('tRoot').onclick=()=>{ mode='root'; renderResults(true); };
 function closePanel(){ panelOn=false; $('panel').classList.remove('on'); }
 $('phClose').onclick=closePanel;
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').classList.contains('on')) $('set').classList.remove('on'); else if(panelOn) closePanel(); else closePop(); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').classList.contains('on')) setOpen(false); else if(panelOn) closePanel(); else closePop(); } });
 
 /* ---------- start ---------- */
 (function(){
