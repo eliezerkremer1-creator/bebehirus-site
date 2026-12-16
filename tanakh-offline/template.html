@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תנ״ך עם ניקוד וטעמים – חיפוש לפי מילה ושורש</title>
+<style>
+@font-face{font-family:"TanakhFont";src:url(data:font/woff2;base64,/*FONT64*/) format("woff2");font-weight:400}
+:root{--bg:#faf7f0;--paper:#fffdf8;--ink:#201a12;--muted:#7a6f5d;--line:#e3dac6;--accent:#7a3b12;--accent2:#a85a1f;--hl:#ffe08a;--hl2:#bfe3ff;--fs:26px}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.heb{font-family:"TanakhFont","SBL Hebrew","Ezra SIL","Times New Roman",serif}
+header{position:sticky;top:0;z-index:20;background:#fffaf0ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+header h1{font-size:18px;margin:0 0 0 12px;color:var(--accent);font-weight:700}
+select,button{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+button:hover,select:hover{border-color:var(--accent2)}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button.primary:hover{background:var(--accent2)}
+button:disabled{opacity:.4;cursor:default}
+label.chk{display:inline-flex;gap:5px;align-items:center;font-size:14px;color:var(--muted);cursor:pointer;user-select:none}
+.sp{flex:1}
+main{max-width:860px;margin:0 auto;padding:18px 18px 140px}
+#title{font-size:30px;text-align:center;color:var(--accent);margin:8px 0 18px;font-weight:700}
+#text{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px 26px;font-size:var(--fs);line-height:2.05;text-align:justify;box-shadow:0 1px 8px #0000000d}
+.v{display:inline}
+.vn{font-family:"Segoe UI",system-ui,sans-serif;font-size:.5em;color:var(--accent2);font-weight:700;margin-inline-end:.35em;margin-inline-start:.25em;vertical-align:.45em;cursor:default}
+.w{cursor:pointer;border-radius:5px;padding:0 1px;transition:background .12s}
+.w:hover{background:#ffeab8}
+.w.sel{background:var(--hl)}
+.v.flash{animation:fl 2.4s ease}
+@keyframes fl{0%,60%{background:#ffe9a8}100%{background:transparent}}
+.nav{display:flex;justify-content:space-between;margin-top:16px}
+/* popup */
+#pop{position:fixed;inset-inline:0;bottom:0;z-index:40;display:none;justify-content:center;padding:10px;pointer-events:none}
+#pop.on{display:flex}
+#pop .card{pointer-events:auto;background:#fff;border:1px solid var(--accent2);border-radius:14px;box-shadow:0 8px 30px #00000040;padding:14px 18px;width:min(560px,100%)}
+#pop .top{display:flex;align-items:center;gap:12px}
+#pop .big{font-size:38px;line-height:1.5;flex:1}
+#pop .x{border:none;background:none;font-size:22px;color:var(--muted);padding:2px 8px}
+#pop .info{color:var(--muted);font-size:14px;margin:2px 0 10px;line-height:1.6}
+#pop .info b{color:var(--ink);font-size:20px}
+#pop .btns{display:flex;gap:10px;flex-wrap:wrap}
+#pop .btns button{flex:1;min-width:150px;padding:10px 12px;font-size:16px}
+/* results panel */
+#panel{position:fixed;top:0;bottom:0;left:0;width:min(560px,100%);z-index:50;background:var(--bg);border-right:1px solid var(--accent2);box-shadow:8px 0 30px #00000030;transform:translateX(-102%);transition:transform .22s;display:flex;flex-direction:column}
+#panel.on{transform:none}
+#ph{padding:12px 16px;border-bottom:1px solid var(--line);background:#fffaf0}
+#ph .row{display:flex;align-items:center;gap:8px}
+#ph h2{margin:0;font-size:19px;flex:1;color:var(--accent)}
+#ph .sub{color:var(--muted);font-size:14px;margin-top:4px}
+#tabs{display:flex;gap:6px;margin-top:8px}
+#tabs button{flex:1;padding:6px}
+#tabs button.act{background:var(--accent);color:#fff;border-color:var(--accent)}
+#list{overflow:auto;padding:6px 14px 40px;flex:1}
+.bk{margin:18px 0 6px;font-weight:700;color:var(--accent);border-bottom:2px solid var(--line);padding-bottom:3px;font-size:17px}
+.res{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 14px 10px;margin:8px 0}
+.res .ref{font-size:14px;font-weight:700;color:var(--accent2);cursor:pointer;display:inline-block;margin-bottom:2px;text-decoration:underline dotted}
+.res .ref:hover{color:var(--accent)}
+.res .tx{font-size:calc(var(--fs) - 3px);line-height:1.95}
+.w.m1{background:var(--hl)}
+.w.m2{background:var(--hl2)}
+#more{display:block;margin:14px auto}
+#busy{position:fixed;inset:0;background:#fffaf0cc;display:none;align-items:center;justify-content:center;z-index:80;font-size:20px;color:var(--accent)}
+#busy.on{display:flex}
+.hint{color:var(--muted);text-align:center;margin:10px 0 0;font-size:14px}
+@media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}header h1{display:none}}
+@media print{header,#pop,#panel,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>תנ״ך</h1>
+  <select id="selBook" aria-label="ספר"></select>
+  <select id="selCh" aria-label="פרק"></select>
+  <button id="prev" title="הפרק הקודם">→ קודם</button>
+  <button id="next" title="הפרק הבא">הבא ←</button>
+  <span class="sp"></span>
+  <label class="chk"><input type="checkbox" id="cNik" checked> ניקוד</label>
+  <label class="chk"><input type="checkbox" id="cTaam" checked> טעמים</label>
+  <button id="fMinus" title="הקטן">א−</button>
+  <button id="fPlus" title="הגדל">א+</button>
+</header>
+<main>
+  <div id="title" class="heb"></div>
+  <div id="text" class="heb"></div>
+  <div class="nav"><button id="prev2">→ הפרק הקודם</button><button id="next2">הפרק הבא ←</button></div>
+  <p class="hint">לחצו על כל מילה כדי לחפש אותה, או את השורש שלה, בכל התנ״ך.</p>
+</main>
+
+<div id="pop"><div class="card">
+  <div class="top"><div class="big heb" id="pWord"></div><button class="x" id="pClose" aria-label="סגור">✕</button></div>
+  <div class="info" id="pInfo"></div>
+  <div class="btns">
+    <button class="primary" id="bWord"></button>
+    <button class="primary" id="bRoot"></button>
+  </div>
+</div></div>
+
+<aside id="panel">
+  <div id="ph">
+    <div class="row"><h2 id="phTitle"></h2><button id="phClose">סגור ✕</button></div>
+    <div class="sub" id="phSub"></div>
+    <div id="tabs"><button id="tWord">המילה עצמה</button><button id="tRoot">כל השורש</button></div>
+  </div>
+  <div id="list"></div>
+</aside>
+<div id="busy">מכין את האינדקס… (פעם אחת בלבד)</div>
+
+<script>
+const D = /*DATA*/;
+const BOOKS = D.b, ROOTS = D.r, LEMS = D.l;
+
+/* ---------- helpers ---------- */
+const TAAM = /[֑-ֽ֯]/g;                       // טעמים + מתג
+const NIK  = /[ְ-ׇּֿׁׂׅׄ]/g; // ניקוד
+const NOISE = /[־׀׃\s]/g;                     // מקף, פסק, סוף פסוק
+function heb(n){
+  if(n===15) return 'ט״ו'; if(n===16) return 'ט״ז';
+  const t=[[400,'ת'],[300,'ש'],[200,'ר'],[100,'ק'],[90,'צ'],[80,'פ'],[70,'ע'],[60,'ס'],[50,'נ'],[40,'מ'],[30,'ל'],[20,'כ'],[10,'י'],[9,'ט'],[8,'ח'],[7,'ז'],[6,'ו'],[5,'ה'],[4,'ד'],[3,'ג'],[2,'ב'],[1,'א']];
+  let s='', x=n;
+  for(const [v,c] of t){ while(x>=v){ s+=c; x-=v; } }
+  if(s.length===1) return s+'׳';
+  return s.slice(0,-1)+'״'+s.slice(-1);
+}
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const opts = { nik:true, taam:true, fs:26 };
+try{ Object.assign(opts, JSON.parse(localStorage.getItem('tanakhOpts')||'{}')); }catch(e){}
+const saveOpts = () => { try{ localStorage.setItem('tanakhOpts', JSON.stringify(opts)); }catch(e){} };
+
+function parseWord(tok){            // "בְּ/רֵאשִׁ֖ית|3f|1"
+  const a = tok.split('|');
+  return { raw:a[0], root:parseInt(a[1],16), si:+a[2], lem:parseInt(a[3],16) };
+}
+function display(raw){
+  let t = raw.replace(/\//g,'');
+  if(!opts.taam) t = t.replace(TAAM,'');
+  if(!opts.nik)  t = t.replace(NIK,'');
+  return t;
+}
+const keyCache = new Map();
+function exactKey(raw, si){         // המילה בלי אותיות השימוש (ו/ה/ב/כ/ל/מ/ש) – כולל כינוי הקניין
+  const ck = raw+'|'+si; let k = keyCache.get(ck);
+  if(k===undefined){
+    k = raw.split('/').slice(si).join('').replace(TAAM,'').replace(NOISE,'');
+    keyCache.set(ck,k);
+  }
+  return k;
+}
+function refText(b,c,v){ return BOOKS[b].n+' '+heb(c+1)+':'+heb(v+1); }
+
+/* ---------- reader ---------- */
+let cur = {b:0,c:0}, sel = null;
+const selBook=$('selBook'), selCh=$('selCh');
+BOOKS.forEach((bk,i)=>{
+  if(D.s[i]){ const g=document.createElement('optgroup'); g.label=D.s[i]; g.dataset.g=1; selBook.appendChild(g); }
+  const o=document.createElement('option'); o.value=i; o.textContent=bk.n;
+  selBook.lastElementChild.appendChild(o);
+});
+function fillChapters(){
+  selCh.innerHTML='';
+  BOOKS[cur.b].c.forEach((_,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=heb(i+1); selCh.appendChild(o); });
+}
+function wordsHtml(verse, b, c, v, pred){
+  return verse.split(' ').map((tok,wi)=>{
+    const w = parseWord(tok);
+    let cls='w'; if(pred){ const m=pred(w); if(m) cls+=' m'+m; }
+    return `<span class="${cls}" data-b="${b}" data-c="${c}" data-v="${v}" data-w="${wi}">${esc(display(w.raw))}</span>`;
+  }).join(' ');
+}
+function render(scrollV){
+  const bk=BOOKS[cur.b], ch=bk.c[cur.c];
+  $('title').textContent = bk.n+' – פרק '+heb(cur.c+1);
+  $('text').innerHTML = ch.map((vs,v)=>`<span class="v" id="v${v}"><span class="vn">${heb(v+1)}</span>${wordsHtml(vs,cur.b,cur.c,v)}</span> `).join('');
+  selBook.value=cur.b; if(selCh.options.length!==bk.c.length) fillChapters(); selCh.value=cur.c;
+  const first=cur.b===0&&cur.c===0, last=cur.b===BOOKS.length-1&&cur.c===bk.c.length-1;
+  ['prev','prev2'].forEach(i=>$(i).disabled=first); ['next','next2'].forEach(i=>$(i).disabled=last);
+  history.replaceState(null,'','#'+cur.b+'.'+(cur.c+1));
+  if(scrollV!=null){
+    const el=$('v'+scrollV); if(el){ el.scrollIntoView({block:'center'}); el.classList.add('flash'); }
+  } else window.scrollTo(0,0);
+}
+function go(b,c,v){ cur.b=b; cur.c=c; if(selCh.options.length!==BOOKS[b].c.length) fillChapters(); render(v); }
+function step(d){
+  let {b,c}=cur; c+=d;
+  if(c<0){ if(b===0) return; b--; c=BOOKS[b].c.length-1; }
+  else if(c>=BOOKS[b].c.length){ if(b===BOOKS.length-1) return; b++; c=0; }
+  go(b,c);
+}
+selBook.onchange=()=>{ cur.b=+selBook.value; cur.c=0; fillChapters(); render(); };
+selCh.onchange=()=>{ cur.c=+selCh.value; render(); };
+['prev','prev2'].forEach(i=>$(i).onclick=()=>step(-1));
+['next','next2'].forEach(i=>$(i).onclick=()=>step(1));
+
+/* ---------- display options ---------- */
+function applyOpts(){
+  document.documentElement.style.setProperty('--fs', opts.fs+'px');
+  $('cNik').checked=opts.nik; $('cTaam').checked=opts.taam;
+}
+$('cNik').onchange=e=>{ opts.nik=e.target.checked; saveOpts(); refreshAll(); };
+$('cTaam').onchange=e=>{ opts.taam=e.target.checked; saveOpts(); refreshAll(); };
+$('fPlus').onclick=()=>{ opts.fs=Math.min(60,opts.fs+2); saveOpts(); applyOpts(); };
+$('fMinus').onclick=()=>{ opts.fs=Math.max(16,opts.fs-2); saveOpts(); applyOpts(); };
+function refreshAll(){ applyOpts(); render(); if(panelOn) renderResults(true); if(selW) showPop(selW); }
+
+/* ---------- index (built once, on first click) ---------- */
+let IDX=null;
+function buildIndex(){
+  const vb=[],vc=[],vv=[],vs=[]; const byRoot=new Map(), byKey=new Map();
+  BOOKS.forEach((bk,b)=>bk.c.forEach((ch,c)=>ch.forEach((verse,v)=>{
+    const id=vs.length; vb.push(b); vc.push(c); vv.push(v); vs.push(verse);
+    for(const tok of verse.split(' ')){
+      const w=parseWord(tok);
+      let a=byRoot.get(w.root); if(!a) byRoot.set(w.root,a=[]); if(a[a.length-1]!==id) a.push(id);
+      const k=exactKey(w.raw,w.si);
+      a=byKey.get(k); if(!a) byKey.set(k,a=[]); if(a[a.length-1]!==id) a.push(id);
+    }
+  })));
+  IDX={vb,vc,vv,vs,byRoot,byKey};
+}
+function withIndex(fn){
+  if(IDX) return fn();
+  $('busy').classList.add('on');
+  setTimeout(()=>{ buildIndex(); $('busy').classList.remove('on'); fn(); }, 40);
+}
+
+/* ---------- popup ---------- */
+let selW=null, mode='root';
+function wordAt(el){
+  const b=+el.dataset.b,c=+el.dataset.c,v=+el.dataset.v,wi=+el.dataset.w;
+  const w=parseWord(BOOKS[b].c[c][v].split(' ')[wi]);
+  w.b=b;w.c=c;w.v=v;w.wi=wi; w.key=exactKey(w.raw,w.si); return w;
+}
+function showPop(w){
+  selW=w;
+  const r=ROOTS[w.root];
+  $('pWord').textContent=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'') || display(w.raw);
+  const L=LEMS[w.lem];
+  $('pInfo').innerHTML=`שורש: <b class="heb">${r[0]}</b>`+(L[0]?` &nbsp;·&nbsp; צורת המילון: <span class="heb">${esc(L[0])}</span>`:'')+(L[1]?` &nbsp;·&nbsp; <span dir="ltr">${esc(L[1])}</span>`:'')+`<br>${refText(w.b,w.c,w.v)}`;
+  $('bWord').textContent='המילה עצמה בכל התנ״ך';
+  $('bRoot').textContent='כל הפסוקים עם השורש '+r[0];
+  $('pop').classList.add('on');
+}
+function closePop(){ $('pop').classList.remove('on'); document.querySelectorAll('.w.sel').forEach(e=>e.classList.remove('sel')); selW=null; }
+$('pClose').onclick=closePop;
+$('bWord').onclick=()=>openPanel('word');
+$('bRoot').onclick=()=>openPanel('root');
+document.addEventListener('click',e=>{
+  const el=e.target.closest('.w'); if(!el) return;
+  document.querySelectorAll('.w.sel').forEach(x=>x.classList.remove('sel')); el.classList.add('sel');
+  showPop(wordAt(el));
+});
+
+/* ---------- results panel ---------- */
+let panelOn=false, shown=0; const PAGE=100; let hits=[];
+function openPanel(m){
+  mode=m; if(!selW) return;
+  withIndex(()=>{ panelOn=true; $('panel').classList.add('on'); renderResults(true); });
+}
+function renderResults(reset){
+  if(!selW||!IDX) return;
+  const w=selW, r=ROOTS[w.root];
+  const isRoot=mode==='root';
+  hits=(isRoot?IDX.byRoot.get(w.root):IDX.byKey.get(w.key))||[];
+  $('tRoot').classList.toggle('act',isRoot); $('tWord').classList.toggle('act',!isRoot);
+  const shownWord=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'');
+  $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`;
+  const nWords = countOcc(hits, isRoot, w);
+  $('phSub').textContent = `${hits.length.toLocaleString('he')} פסוקים · ${nWords.toLocaleString('he')} מופעים`;
+  if(reset){ $('list').innerHTML=''; shown=0; $('list').scrollTop=0; }
+  appendMore();
+}
+function countOcc(ids,isRoot,w){
+  let n=0; for(const id of ids){
+    for(const tok of IDX.vs[id].split(' ')){ const x=parseWord(tok); if(isRoot? x.root===w.root : exactKey(x.raw,x.si)===w.key) n++; }
+  } return n;
+}
+function appendMore(){
+  const isRoot=mode==='root', w=selW, list=$('list');
+  const old=$('more'); if(old) old.remove();
+  const end=Math.min(hits.length,shown+PAGE); let html='', lastB=-1;
+  if(shown>0){ const prev=IDX.vb[hits[shown-1]]; lastB=prev; }
+  for(let i=shown;i<end;i++){
+    const id=hits[i], b=IDX.vb[id], c=IDX.vc[id], v=IDX.vv[id];
+    if(b!==lastB){ html+=`<div class="bk">${BOOKS[b].n}</div>`; lastB=b; }
+    const pred = isRoot ? (x=>x.root===w.root?1:0) : (x=>exactKey(x.raw,x.si)===w.key?2:0);
+    html+=`<div class="res"><span class="ref" data-go="${b}.${c}.${v}">${refText(b,c,v)}</span><div class="tx heb">${wordsHtml(IDX.vs[id],b,c,v,pred)}</div></div>`;
+  }
+  list.insertAdjacentHTML('beforeend',html); shown=end;
+  if(shown<hits.length){
+    const bt=document.createElement('button'); bt.id='more'; bt.textContent=`הצג עוד (${(hits.length-shown).toLocaleString('he')} נוספים)`;
+    bt.onclick=appendMore; list.appendChild(bt);
+  }
+  if(!hits.length) list.innerHTML='<p class="hint">לא נמצאו פסוקים.</p>';
+}
+$('list').addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]'); if(!g) return;
+  const [b,c,v]=g.dataset.go.split('.').map(Number);
+  closePanel();
+  closePop(); go(b,c,v);
+});
+$('tWord').onclick=()=>{ mode='word'; renderResults(true); };
+$('tRoot').onclick=()=>{ mode='root'; renderResults(true); };
+function closePanel(){ panelOn=false; $('panel').classList.remove('on'); }
+$('phClose').onclick=closePanel;
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(panelOn) closePanel(); else closePop(); } });
+
+/* ---------- start ---------- */
+applyOpts();
+(function(){
+  const m=location.hash.match(/^#(\d+)\.(\d+)$/);
+  if(m && BOOKS[+m[1]] && BOOKS[+m[1]].c[+m[2]-1]){ cur.b=+m[1]; cur.c=+m[2]-1; }
+  fillChapters(); render();
+})();
+</script>
+</body>
+</html>

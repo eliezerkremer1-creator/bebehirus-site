@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Builds tanakh.html (a single offline file) from OSHB (WLC text + morphology) and the OSHB Hebrew lexicon.
+
+Usage: python3 build.py <morphhb-dir> <HebrewLexicon-dir> <font.woff2> <out.html>
+"""
+import sys, re, json, base64, xml.etree.ElementTree as ET
+from pathlib import Path
+
+morph, lexd, fontp, out = map(Path, sys.argv[1:5])
+HERE = Path(__file__).parent
+
+# ---------- books in Tanakh order: (file, hebrew name) ----------
+BOOKS = [
+ ("Gen","בראשית"),("Exod","שמות"),("Lev","ויקרא"),("Num","במדבר"),("Deut","דברים"),
+ ("Josh","יהושע"),("Judg","שופטים"),("1Sam","שמואל א"),("2Sam","שמואל ב"),("1Kgs","מלכים א"),("2Kgs","מלכים ב"),
+ ("Isa","ישעיהו"),("Jer","ירמיהו"),("Ezek","יחזקאל"),("Hos","הושע"),("Joel","יואל"),("Amos","עמוס"),("Obad","עובדיה"),
+ ("Jonah","יונה"),("Mic","מיכה"),("Nah","נחום"),("Hab","חבקוק"),("Zeph","צפניה"),("Hag","חגי"),("Zech","זכריה"),("Mal","מלאכי"),
+ ("Ps","תהלים"),("Prov","משלי"),("Job","איוב"),("Song","שיר השירים"),("Ruth","רות"),("Lam","איכה"),("Eccl","קהלת"),
+ ("Esth","אסתר"),("Dan","דניאל"),("Ezra","עזרא"),("Neh","נחמיה"),("1Chr","דברי הימים א"),("2Chr","דברי הימים ב"),
+]
+SECTIONS = {0:"תורה",5:"נביאים",26:"כתובים"}
+
+LET = re.compile(r"[א-ת]")
+def consonants(s): return "".join(LET.findall(s))
+
+# ---------- lexicon: strong number -> (root letters, english gloss) ----------
+NS = {"n": "http://openscriptures.github.com/morphhb/namespace"}
+lex = ET.parse(lexd / "LexicalIndex.xml").getroot()
+entries = {}
+for e in lex.iter("{%s}entry" % NS["n"]):
+    w = e.find("n:w", NS); x = e.find("n:xref", NS); et = e.find("n:etym", NS)
+    entries[e.get("id")] = dict(
+        w=(w.text or "") if w is not None else "",
+        pos=(e.findtext("n:pos", "", NS)),
+        d=(e.findtext("n:def", "", NS)),
+        strong=(x.get("strong") if x is not None else None),
+        aug=(x.get("aug") if x is not None else None),
+        etype=et.get("type") if et is not None else None,
+        eroot=et.get("root") if et is not None else None,
+        eref=(et.text or "").split() if et is not None else [])
+
+def resolve(eid, depth=0):
+    e = entries.get(eid)
+    if not e or depth > 6: return None
+    if e["eroot"]: return consonants(e["eroot"])
+    if e["etype"] == "sub":
+        for r in e["eref"]:
+            v = resolve(r, depth + 1)
+            if v: return v
+    return None
+
+lex_by_key = {}   # (strong, aug letter or None) -> entry id
+lex_root = {}     # entry id -> root
+strong_map = {}   # kept for fallbacks
+root_gloss = {}   # root -> (gloss, isverb)
+for eid, e in entries.items():
+    r = resolve(eid) or consonants(e["w"])
+    if not r: continue
+    lex_root[eid] = r
+    if e["strong"] and e["strong"].isdigit():
+        n = int(e["strong"])
+        lex_by_key.setdefault((n, e["aug"]), eid)
+        lex_by_key.setdefault((n, None), eid)
+    if e["d"]:
+        isv = e["pos"].startswith("V")
+        cur = root_gloss.get(r)
+        if cur is None or (isv and not cur[1]):
+            root_gloss[r] = (e["d"], isv)
+
+# ---------- text ----------
+lemmas, lem_idx = [["", ""]], {}
+def find(num, letter):
+    return lex_by_key.get((num, letter)) or lex_by_key.get((num, None))
+def lid(eid):
+    if eid not in lem_idx:
+        e = entries.get(eid)
+        lem_idx[eid] = len(lemmas)
+        lemmas.append([e["w"], e["d"]] if e else ["", ""])
+    return lem_idx[eid]
+roots, root_idx = [], {}
+def rid(r):
+    if r not in root_idx:
+        root_idx[r] = len(roots); roots.append(r)
+    return root_idx[r]
+
+SOF = "׃"
+books_out = []; nwords = 0; nmiss = 0
+oshb = "{http://www.bibletechnologies.net/2003/OSIS/namespace}"
+for fn, name in BOOKS:
+    tree = ET.parse(morph / "wlc" / f"{fn}.xml").getroot()
+    chapters = []
+    for ch in tree.iter(oshb + "chapter"):
+        verses = []
+        for v in ch.iter(oshb + "verse"):
+            words = []
+            for el in v:
+                tag = el.tag.replace(oshb, "")
+                if tag == "w":
+                    text = el.text or ""
+                    lemma = el.get("lemma", "")
+                    parts = lemma.split("/")
+                    last = parts[-1]
+                    m = re.match(r"\d+", last)
+                    segs = text.split("/")
+                    li = 0
+                    eid = None
+                    if m:
+                        lt = re.search(r"\d+\s*([a-z])", last)
+                        eid = find(int(m.group()), lt.group(1) if lt else None)
+                        if eid: li = lid(eid)
+                        sidx = min(len(parts) - 1, len(segs) - 1)
+                        sm = (lex_root[eid],) if eid else None
+                    else:
+                        sidx = 0; sm = None
+                    if sm: r = sm[0]
+                    else:
+                        r = consonants(segs[min(sidx, len(segs)-1)]); nmiss += 1
+                    words.append([text, rid(r), sidx, li]); nwords += 1
+                elif tag == "seg" and words:
+                    t = el.text or ""
+                    if el.get("type") in ("x-maqqef", "x-sof-pasuq", "x-paseq"):
+                        words[-1][0] += t
+            verses.append(" ".join(f"{t}|{r:x}|{s}|{l:x}" for t, r, s, l in words))
+        chapters.append(verses)
+    books_out.append({"n": name, "c": chapters})
+
+root_list = []
+for r in roots:
+    g = root_gloss.get(r)
+    root_list.append([r, g[0] if g else ""])
+
+data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS}
+dj = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+font64 = base64.b64encode(fontp.read_bytes()).decode()
+tpl = (HERE / "template.html").read_text(encoding="utf8")
+html = tpl.replace("/*FONT64*/", font64).replace("/*DATA*/", dj)
+out.write_text(html, encoding="utf8")
+print(f"books={len(books_out)} verses={sum(len(c) for b in books_out for c in b['c'])} words={nwords} roots={len(roots)} lemmas={len(lemmas)} fallback_roots={nmiss} size={len(html)/1e6:.1f}MB")
