@@ -26,6 +26,8 @@ html,body{margin:0;height:100%}
 body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,Arial,sans-serif}
 .heb{font-family:var(--ff)}
 header{position:sticky;top:0;z-index:20;background:var(--head);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+header .shiv{font-family:"tf-stama","Times New Roman",serif;font-weight:400;font-size:30px;line-height:1.5;text-align:center;color:var(--accent);white-space:nowrap;overflow:hidden;padding-top:6px}
+@media(max-width:1180px){header .shiv{display:none}}
 header h1{font-size:18px;margin:0 0 0 12px;color:var(--accent);font-weight:700}
 select,button{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
 button:hover,select:hover{border-color:var(--accent2)}
@@ -205,7 +207,7 @@ body.locked{overflow:hidden}
   <button id="bParsha" title="בחירת פרשה">📜 פרשיות</button>
   <button id="prev" title="הפרק הקודם">→ קודם</button>
   <button id="next" title="הפרק הבא">הבא ←</button>
-  <span class="sp"></span>
+  <span class="sp shiv stam">שִׁוִּיתִי &#x5D9;&#x5B4;&#x5D4;&#x5B0;&#x5D5;&#x5B6;&#x5D4; לְנֶגְדִּי תָמִיד</span>
   <label class="chk"><input type="checkbox" id="cNik" checked> ניקוד</label>
   <label class="chk"><input type="checkbox" id="cTaam" checked> טעמים</label>
   <button id="fMinus" title="הקטן">א−</button>
