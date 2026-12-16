@@ -27,7 +27,8 @@ body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,Aria
 .heb{font-family:var(--ff)}
 header{position:sticky;top:0;z-index:20;background:var(--head);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 header .shiv{font-family:"tf-stama","Times New Roman",serif;font-weight:400;font-size:30px;line-height:1.5;text-align:center;color:var(--accent);white-space:nowrap;overflow:hidden;padding-top:6px}
-@media(max-width:1180px){header .shiv{display:none}}
+@media(max-width:1180px){header .shiv{order:-1;flex:0 0 100%;font-size:28px;line-height:1.4;padding:0}header h1{margin-inline-start:0}}
+@media(max-width:600px){header .shiv{display:none}}
 header h1{font-size:18px;margin:0 0 0 12px;color:var(--accent);font-weight:700}
 select,button{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
 button:hover,select:hover{border-color:var(--accent2)}
