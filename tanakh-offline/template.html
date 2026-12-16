@@ -4,38 +4,78 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>תנ״ך עם ניקוד וטעמים – חיפוש לפי מילה ושורש</title>
-<meta name="claude:search" content="A reader for the whole Hebrew Bible (Tanakh) with vowels and cantillation marks. Pick a book and chapter, click any word, and see every verse that contains that exact word or any word from the same root. Looks like a calm parchment-style reading page.">
+<meta name="claude:search" content="A reader for the whole Hebrew Bible (Tanakh) with vowels and cantillation marks. Pick a book and chapter, click any word, and see every verse that contains that exact word or any word from the same root. Choose a layout (continuous, a verse per line, by open and closed paragraphs, or Torah-scroll columns), a font including Stam scribal scripts, and a color theme.">
 <style>
-@font-face{font-family:"TanakhFont";src:url(data:font/woff2;base64,/*FONT64*/) format("woff2");font-weight:400}
-:root{--bg:#faf7f0;--paper:#fffdf8;--ink:#201a12;--muted:#7a6f5d;--line:#e3dac6;--accent:#7a3b12;--accent2:#a85a1f;--hl:#ffe08a;--hl2:#bfe3ff;--fs:26px}
+/*FONTS*/
+:root{
+  --bg:#faf7f0;--paper:#fffdf8;--paperimg:none;--ink:#201a12;--muted:#7a6f5d;--line:#e3dac6;
+  --accent:#7a3b12;--accent2:#a85a1f;--onacc:#fff;--hl:#ffe08a;--hl2:#bfe3ff;
+  --card:#fff;--head:#fffaf0ee;--head2:#fffaf0;--hover:#ffeab8;--flash:#ffe9a8;--shadow:#0000000d;--ruled:#3c280a40;
+  --fs:26px;--fscale:1;--lhv:2.05;--ff:"tf-noto","Times New Roman",serif;
+  --fsz:calc(var(--fs) * var(--fscale));
+}
+html[data-theme=white]{--bg:#eef0f3;--paper:#fff;--ink:#111;--muted:#6b7280;--line:#dcdfe5;--accent:#1d4ed8;--accent2:#2563eb;--hl:#fde68a;--hl2:#bfdbfe;--head:#ffffffee;--head2:#fff;--hover:#e6eefc;--flash:#fff3b0}
+html[data-theme=sepia]{--bg:#e6d6b2;--paper:#f3e6c6;--ink:#33230f;--muted:#7d6a48;--line:#d3bf93;--accent:#7a3b12;--accent2:#9a5622;--card:#fbf3df;--head:#ecdcb8ee;--head2:#ecdcb8;--hover:#f6dc9c;--flash:#f9de93;--hl:#f2c75c;--hl2:#a9d3e8}
+html[data-theme=night]{--bg:#12141a;--paper:#1b1f27;--ink:#ebe5d6;--muted:#9a9484;--line:#343a46;--accent:#e2ab6a;--accent2:#f0bd80;--onacc:#1b1209;--hl:#6d5810;--hl2:#1f5078;--card:#242a35;--head:#161920ee;--head2:#161920;--hover:#3a3320;--flash:#5a4a14;--shadow:#00000066;--ruled:#ffffff2e}
+html[data-theme=green]{--bg:#e4ece1;--paper:#f5faf2;--ink:#17261a;--muted:#5d7360;--line:#c9d9c4;--accent:#2f6b3a;--accent2:#3f8a4d;--card:#fcfffa;--head:#edf4eaee;--head2:#edf4ea;--hover:#d7ecd0;--flash:#d6efc4;--hl:#f2e08a;--hl2:#bde0f4}
+html[data-theme=blue]{--bg:#e2e9f4;--paper:#f6f9fe;--ink:#14213a;--muted:#5d6e8c;--line:#c6d3e8;--accent:#23527c;--accent2:#2f6aa0;--card:#fbfdff;--head:#ebf0f8ee;--head2:#ebf0f8;--hover:#d5e5f7;--flash:#d9e8fb;--hl:#ffe08a;--hl2:#b6dcf8}
+html[data-theme=scroll]{--bg:#c9b283;--paper:#ead7a3;--paperimg:radial-gradient(ellipse at 50% 0%,#f3e5b8 0%,#ead7a3 55%,#dcc387 100%);--ink:#1d130a;--muted:#6f5a35;--line:#c3a96d;--accent:#6b3410;--accent2:#8a4a1c;--card:#f6ecce;--head:#d9c28eee;--head2:#d9c28e;--hover:#f3d58a;--flash:#f6d27a;--hl:#f0bf4c;--hl2:#a4cde4;--shadow:#00000033}
+
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
 body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,Arial,sans-serif}
-.heb{font-family:"TanakhFont","SBL Hebrew","Ezra SIL","Times New Roman",serif}
-header{position:sticky;top:0;z-index:20;background:#fffaf0ee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.heb{font-family:var(--ff)}
+header{position:sticky;top:0;z-index:20;background:var(--head);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 header h1{font-size:18px;margin:0 0 0 12px;color:var(--accent);font-weight:700}
-select,button{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+select,button{font:inherit;font-size:15px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
 button:hover,select:hover{border-color:var(--accent2)}
-button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button.primary{background:var(--accent);color:var(--onacc);border-color:var(--accent)}
 button.primary:hover{background:var(--accent2)}
 button:disabled{opacity:.4;cursor:default}
 label.chk{display:inline-flex;gap:5px;align-items:center;font-size:14px;color:var(--muted);cursor:pointer;user-select:none}
 .sp{flex:1}
 main{max-width:860px;margin:0 auto;padding:18px 18px 140px}
+main.wide{max-width:1240px}
 #title{font-size:30px;text-align:center;color:var(--accent);margin:8px 0 18px;font-weight:700}
-#text{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px 26px;font-size:var(--fs);line-height:2.05;text-align:justify;box-shadow:0 1px 8px #0000000d}
+
+/* ----- the text, in its four layouts ----- */
+#text{background-color:var(--paper);background-image:var(--paperimg);border:1px solid var(--line);border-radius:12px;padding:22px 26px;font-size:var(--fsz);line-height:var(--lhv);text-align:justify;box-shadow:0 1px 8px var(--shadow)}
 .v{display:inline}
 .vn{font-family:"Segoe UI",system-ui,sans-serif;font-size:.5em;color:var(--accent2);font-weight:700;margin-inline-end:.35em;margin-inline-start:.25em;vertical-align:.45em;cursor:default}
+.nonum .vn{display:none}
+.mk{font-family:"Segoe UI",system-ui,sans-serif;font-size:.5em;color:var(--accent2);font-weight:700;margin-inline:.5em;white-space:nowrap}
 .w{cursor:pointer;border-radius:5px;padding:0 1px;transition:background .12s}
-.w:hover{background:#ffeab8}
+.w:hover{background:var(--hover)}
 .w.sel{background:var(--hl)}
 .v.flash{animation:fl 2.4s ease}
-@keyframes fl{0%,60%{background:#ffe9a8}100%{background:transparent}}
+@keyframes fl{0%,60%{background:var(--flash)}100%{background:transparent}}
+/* a verse on every line */
+#text.L-lines{text-align:start}
+.L-lines .v{display:block;padding:.1em 0;border-bottom:1px dotted var(--line)}
+.L-lines .v:last-child{border-bottom:none}
+.L-lines .vn{display:inline-block;min-width:1.9em;text-align:center;margin:0 0 0 .3em}
+.L-lines .v.ep{margin-bottom:.9em}
+.L-lines .v.es{margin-bottom:.45em}
+/* open and closed paragraphs: each parasha is its own paragraph */
+.pg{margin:0}
+.L-parsha .pg-P{margin-bottom:1.2em}
+.L-parsha .pg-S{margin-bottom:.6em}
+.L-parsha .pg:last-child{margin-bottom:0}
+/* Torah scroll: columns, ragged end of an open paragraph, a gap for a closed one */
+#text.L-torah{column-count:1;column-gap:3.2em;column-rule:1px solid var(--line);padding:26px 34px}
+@media(min-width:1000px){#text.L-torah{column-count:2}}
+.L-torah .pg{margin:0}
+.L-torah .pg.tp{text-align-last:start}
+.L-torah .gap{display:inline-block;width:2.4em}
+.L-torah .w{padding:0}
+#text.L-torah.ruled{background-image:linear-gradient(to bottom,var(--ruled) 1px,transparent 1px),var(--paperimg);background-size:100% calc(var(--fsz) * var(--lhv)),auto;background-origin:content-box,padding-box;background-clip:padding-box,padding-box}
 .nav{display:flex;justify-content:space-between;margin-top:16px}
-/* popup */
+.hint{color:var(--muted);text-align:center;margin:10px 0 0;font-size:14px}
+
+/* word popup */
 #pop{position:fixed;inset-inline:0;bottom:0;z-index:40;display:none;justify-content:center;padding:10px;pointer-events:none}
 #pop.on{display:flex}
-#pop .card{pointer-events:auto;background:#fff;border:1px solid var(--accent2);border-radius:14px;box-shadow:0 8px 30px #00000040;padding:14px 18px;width:min(560px,100%)}
+#pop .card{pointer-events:auto;background:var(--card);border:1px solid var(--accent2);border-radius:14px;box-shadow:0 8px 30px #00000040;padding:14px 18px;width:min(560px,100%)}
 #pop .top{display:flex;align-items:center;gap:12px}
 #pop .big{font-size:38px;line-height:1.5;flex:1}
 #pop .x{border:none;background:none;font-size:22px;color:var(--muted);padding:2px 8px}
@@ -43,30 +83,52 @@ main{max-width:860px;margin:0 auto;padding:18px 18px 140px}
 #pop .info b{color:var(--ink);font-size:20px}
 #pop .btns{display:flex;gap:10px;flex-wrap:wrap}
 #pop .btns button{flex:1;min-width:150px;padding:10px 12px;font-size:16px}
+
 /* results panel */
 #panel{position:fixed;top:0;bottom:0;left:0;width:min(560px,100%);z-index:50;background:var(--bg);border-right:1px solid var(--accent2);box-shadow:8px 0 30px #00000030;transform:translateX(-102%);transition:transform .22s;display:flex;flex-direction:column}
 #panel.on{transform:none}
-#ph{padding:12px 16px;border-bottom:1px solid var(--line);background:#fffaf0}
+#ph{padding:12px 16px;border-bottom:1px solid var(--line);background:var(--head2)}
 #ph .row{display:flex;align-items:center;gap:8px}
 #ph h2{margin:0;font-size:19px;flex:1;color:var(--accent)}
 #ph .sub{color:var(--muted);font-size:14px;margin-top:4px}
 #tabs{display:flex;gap:6px;margin-top:8px}
 #tabs button{flex:1;padding:6px}
-#tabs button.act{background:var(--accent);color:#fff;border-color:var(--accent)}
+#tabs button.act{background:var(--accent);color:var(--onacc);border-color:var(--accent)}
 #list{overflow:auto;padding:6px 14px 40px;flex:1}
 .bk{margin:18px 0 6px;font-weight:700;color:var(--accent);border-bottom:2px solid var(--line);padding-bottom:3px;font-size:17px}
-.res{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 14px 10px;margin:8px 0}
+.res{background-color:var(--paper);background-image:var(--paperimg);border:1px solid var(--line);border-radius:10px;padding:8px 14px 10px;margin:8px 0}
 .res .ref{font-size:14px;font-weight:700;color:var(--accent2);cursor:pointer;display:inline-block;margin-bottom:2px;text-decoration:underline dotted}
 .res .ref:hover{color:var(--accent)}
-.res .tx{font-size:calc(var(--fs) - 3px);line-height:1.95}
+.res .tx{font-size:calc(var(--fsz) * .88);line-height:1.95;text-align:start}
 .w.m1{background:var(--hl)}
 .w.m2{background:var(--hl2)}
 #more{display:block;margin:14px auto}
-#busy{position:fixed;inset:0;background:#fffaf0cc;display:none;align-items:center;justify-content:center;z-index:80;font-size:20px;color:var(--accent)}
+#busy{position:fixed;inset:0;background:var(--head);display:none;align-items:center;justify-content:center;z-index:80;font-size:20px;color:var(--accent)}
 #busy.on{display:flex}
-.hint{color:var(--muted);text-align:center;margin:10px 0 0;font-size:14px}
-@media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}header h1{display:none}}
-@media print{header,#pop,#panel,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
+
+/* settings */
+#set{position:fixed;top:56px;inset-inline-start:12px;z-index:45;width:min(430px,calc(100% - 24px));max-height:calc(100% - 70px);overflow:auto;background:var(--card);border:1px solid var(--accent2);border-radius:14px;box-shadow:0 10px 36px #00000045;padding:14px 16px 16px;display:none}
+#set.on{display:block}
+#set h3{margin:14px 0 6px;font-size:14px;color:var(--accent);letter-spacing:.02em}
+#set h3:first-child{margin-top:0}
+#set .row{display:flex;gap:6px;flex-wrap:wrap}
+.opt{flex:1 1 45%;text-align:start;padding:8px 10px;line-height:1.35}
+.opt small{display:block;color:var(--muted);font-size:12px;font-weight:400}
+.opt.act{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset;background:var(--hover)}
+.fonts{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.fnt{display:flex;flex-direction:column;align-items:center;gap:0;padding:6px 6px 5px}
+.fnt .smp{font-size:27px;line-height:1.5}
+.fnt small{font-size:12px;color:var(--muted)}
+.sw{width:40px;height:40px;border-radius:50%;padding:0;position:relative;border:2px solid var(--line)}
+.sw span{position:absolute;inset:9px;border-radius:50%}
+.sw.act{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.rng{display:flex;align-items:center;gap:10px;margin:6px 0;font-size:14px}
+.rng span{width:90px;color:var(--muted)}
+.rng input{flex:1}
+#set .chk{margin:4px 14px 0 0}
+#set .reset{margin-top:14px;width:100%}
+@media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}#text.L-torah{padding:16px 14px}header h1{display:none}#set{top:auto;bottom:8px;max-height:75%}}
+@media print{header,#pop,#panel,#set,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
 </style>
 </head>
 <body>
@@ -81,8 +143,25 @@ main{max-width:860px;margin:0 auto;padding:18px 18px 140px}
   <label class="chk"><input type="checkbox" id="cTaam" checked> טעמים</label>
   <button id="fMinus" title="הקטן">א−</button>
   <button id="fPlus" title="הגדל">א+</button>
+  <button id="bSet" class="primary">⚙ עיצוב</button>
 </header>
-<main>
+
+<div id="set" role="dialog" aria-label="עיצוב">
+  <h3>סוג תצוגה</h3>
+  <div class="row" id="optLayout"></div>
+  <h3>גופן</h3>
+  <div class="fonts" id="optFont"></div>
+  <h3>רקע וצבעים</h3>
+  <div class="row" id="optTheme"></div>
+  <h3>התאמות</h3>
+  <div class="rng"><span>גודל האות</span><input type="range" id="rSize" min="16" max="64" step="2"></div>
+  <div class="rng"><span>ריווח שורות</span><input type="range" id="rLh" min="1.3" max="3.2" step="0.05"></div>
+  <label class="chk"><input type="checkbox" id="cNum"> מספרי פסוקים</label>
+  <label class="chk"><input type="checkbox" id="cMarks"> סימני פ / ס</label>
+  <button class="reset" id="bReset">איפוס כל ההגדרות</button>
+</div>
+
+<main id="main">
   <div id="title" class="heb"></div>
   <div id="text" class="heb"></div>
   <div class="nav"><button id="prev2">→ הפרק הקודם</button><button id="next2">הפרק הבא ←</button></div>
@@ -110,7 +189,7 @@ main{max-width:860px;margin:0 auto;padding:18px 18px 140px}
 
 <script>
 const D = /*DATA*/;
-const BOOKS = D.b, ROOTS = D.r, LEMS = D.l;
+const BOOKS = D.b, ROOTS = D.r, LEMS = D.l, BRK = D.p;
 
 /* ---------- helpers ---------- */
 const TAAM = /[֑-ֽ֯]/g;                       // טעמים + מתג
@@ -126,11 +205,54 @@ function heb(n){
 }
 const $ = id => document.getElementById(id);
 const esc = s => s.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-const opts = { nik:true, taam:true, fs:26 };
-try{ Object.assign(opts, JSON.parse(localStorage.getItem('tanakhOpts')||'{}')); }catch(e){}
-const saveOpts = () => { try{ localStorage.setItem('tanakhOpts', JSON.stringify(opts)); }catch(e){} };
 
-function parseWord(tok){            // "בְּ/רֵאשִׁ֖ית|3f|1"
+/* ---------- options ---------- */
+const FONTS = {
+  noto:     {n:'נוטו סריף',        d:'מודרני וברור',          s:1},
+  frank:    {n:'פרנק רוהל',        d:'דפוס חומש קלאסי',       s:1.04},
+  keter:    {n:'כתר',              d:'דפוס ספרי תנ״ך',        s:1.04},
+  nachlieli:{n:'נחליאלי',          d:'פשוט וקריא',            s:1.04},
+  simple:   {n:'סימפל',            d:'ללא שריפים',            s:1},
+  stama:    {n:'כתב אשורית – אשכנזי', d:'כמו בספר תורה',     s:1.22},
+  stams:    {n:'כתב אשורית – ספרדי',  d:'כמו בספר תורה',     s:1.22},
+};
+const THEMES = {
+  parch:{n:'קלף בהיר', a:'#fffdf8', b:'#7a3b12'},
+  white:{n:'לבן',      a:'#ffffff', b:'#1d4ed8'},
+  sepia:{n:'ספיה',     a:'#f3e6c6', b:'#7a3b12'},
+  scroll:{n:'קלף של ספר תורה', a:'#ead7a3', b:'#1d130a'},
+  green:{n:'ירוק עדין', a:'#f5faf2', b:'#2f6b3a'},
+  blue:{n:'כחול עדין',  a:'#f6f9fe', b:'#23527c'},
+  night:{n:'לילה',      a:'#1b1f27', b:'#e2ab6a'},
+};
+const LAYOUTS = {
+  flow:  {n:'רצוף',          d:'כמו בחומש: פסוק אחרי פסוק'},
+  lines: {n:'פסוק בשורה',    d:'כל פסוק בשורה משלו'},
+  parsha:{n:'לפי עניינים',   d:'פרשיות פתוחות וסתומות, כל עניין בפסקה'},
+  torah: {n:'ספר תורה',      d:'עמודות, שורות, ופתוחות וסתומות כמו בקלף'},
+};
+const LH_DEFAULT = {flow:2.05, lines:1.85, parsha:2.05, torah:1.95};
+const DEF = { nik:true, taam:true, fs:26, layout:'flow', font:'noto', theme:'parch', lh:null, nums:true, marks:true, prev:null };
+let opts = Object.assign({}, DEF);
+try{ Object.assign(opts, JSON.parse(localStorage.getItem('tanakhOpts')||'{}')); }catch(e){}
+if(!LAYOUTS[opts.layout]) opts.layout='flow'; if(!FONTS[opts.font]) opts.font='noto'; if(!THEMES[opts.theme]) opts.theme='parch';
+const saveOpts = () => { try{ localStorage.setItem('tanakhOpts', JSON.stringify(opts)); }catch(e){} };
+const curLh = () => opts.lh || LH_DEFAULT[opts.layout];
+
+function applyLook(){
+  const r=document.documentElement;
+  r.dataset.theme=opts.theme;
+  r.style.setProperty('--fs', opts.fs+'px');
+  r.style.setProperty('--fscale', FONTS[opts.font].s);
+  r.style.setProperty('--lhv', curLh());
+  r.style.setProperty('--ff', `"tf-${opts.font}","Times New Roman",serif`);
+  $('cNik').checked=opts.nik; $('cTaam').checked=opts.taam;
+  $('main').classList.toggle('wide', opts.layout==='torah');
+  syncSettings();
+}
+
+/* ---------- words ---------- */
+function parseWord(tok){            // "בְּ/רֵאשִׁ֖ית|3f|1|a2"
   const a = tok.split('|');
   return { raw:a[0], root:parseInt(a[1],16), si:+a[2], lem:parseInt(a[3],16) };
 }
@@ -152,10 +274,10 @@ function exactKey(raw, si){         // המילה בלי אותיות השימו
 function refText(b,c,v){ return BOOKS[b].n+' '+heb(c+1)+':'+heb(v+1); }
 
 /* ---------- reader ---------- */
-let cur = {b:0,c:0}, sel = null;
+let cur = {b:0,c:0};
 const selBook=$('selBook'), selCh=$('selCh');
 BOOKS.forEach((bk,i)=>{
-  if(D.s[i]){ const g=document.createElement('optgroup'); g.label=D.s[i]; g.dataset.g=1; selBook.appendChild(g); }
+  if(D.s[i]){ const g=document.createElement('optgroup'); g.label=D.s[i]; selBook.appendChild(g); }
   const o=document.createElement('option'); o.value=i; o.textContent=bk.n;
   selBook.lastElementChild.appendChild(o);
 });
@@ -163,24 +285,73 @@ function fillChapters(){
   selCh.innerHTML='';
   BOOKS[cur.b].c.forEach((_,i)=>{ const o=document.createElement('option'); o.value=i; o.textContent=heb(i+1); selCh.appendChild(o); });
 }
-function wordsHtml(verse, b, c, v, pred){
-  return verse.split(' ').map((tok,wi)=>{
-    const w = parseWord(tok);
-    let cls='w'; if(pred){ const m=pred(w); if(m) cls+=' m'+m; }
-    return `<span class="${cls}" data-b="${b}" data-c="${c}" data-v="${v}" data-w="${wi}">${esc(display(w.raw))}</span>`;
-  }).join(' ');
+function wordSpan(tok,b,c,v,wi,pred){
+  const w=parseWord(tok); let cls='w';
+  if(pred){ const m=pred(w); if(m) cls+=' m'+m; }
+  return `<span class="${cls}" data-b="${b}" data-c="${c}" data-v="${v}" data-w="${wi}">${esc(display(w.raw))}</span>`;
 }
-function render(scrollV){
+function wordsHtml(verse,b,c,v,pred){
+  return verse.split(' ').map((tok,wi)=>wordSpan(tok,b,c,v,wi,pred)).join(' ');
+}
+const markHtml = t => opts.marks ? `<span class="mk">${t==='P'?'פ':'ס'}</span>` : '';
+
+/* the chapter as a list of pieces: {num}, {w:html}, {br:'P'|'S'} (a break comes after the words before it) */
+function chapterHtml(b,c){
+  const ch=BOOKS[b].c[c], L=opts.layout;
+  const verseParts = v=>{
+    const toks=ch[v].split(' '), brs=(BRK[b+'.'+c+'.'+v]||[]).slice(), parts=[];
+    toks.forEach((t,wi)=>{
+      while(brs.length&&brs[0][0]===wi) parts.push({br:brs.shift()[1]});
+      parts.push({w:wordSpan(t,b,c,v,wi)});
+    });
+    while(brs.length) parts.push({br:brs.shift()[1]});
+    return parts;
+  };
+  const num = v=>`<span class="vn">${heb(v+1)}</span>`;
+  const join = ps=>ps.map(p=>p.w).filter(Boolean).join(' ');
+  let out='';
+  if(L==='flow'||L==='lines'){
+    ch.forEach((_,v)=>{
+      const parts=verseParts(v); let h=num(v), words=[];
+      const flush=()=>{ if(words.length){ h+=words.join(' '); words=[]; } };
+      parts.forEach(p=>{ if(p.w) words.push(p.w); else { flush(); h+=markHtml(p.br); } });
+      flush();
+      const end=parts.length&&parts[parts.length-1].br;
+      out+=`<span class="v${L==='lines'&&end?' e'+end.toLowerCase():''}" id="v${v}">${h}</span> `;
+    });
+    return out;
+  }
+  // paragraph layouts: parsha (every break closes a paragraph), torah (only an open break does; a closed one is a gap)
+  let pg='', paras=[];
+  const close=(t)=>{ paras.push({h:pg,t}); pg=''; };
+  ch.forEach((_,v)=>{
+    let first=true, piece='';
+    const flushPiece=()=>{ if(piece){ pg+=`<span class="v" ${first?`id="v${v}"`:''}>${first?num(v):''}${piece}</span> `; first=false; piece=''; } };
+    verseParts(v).forEach(p=>{
+      if(p.w){ piece+=(piece?' ':'')+p.w; return; }
+      flushPiece();
+      if(L==='parsha'){ pg+=markHtml(p.br); close(p.br); }
+      else if(p.br==='P'){ close('P'); }
+      else { pg+='<span class="gap"></span>'; }
+    });
+    flushPiece();
+  });
+  if(pg) close('');
+  return paras.filter(p=>p.h.trim()).map(p=>`<div class="pg pg-${p.t||'E'}${L==='torah'?' tp':''}">${p.h}</div>`).join('');
+}
+function render(scrollV,keep){
   const bk=BOOKS[cur.b], ch=bk.c[cur.c];
   $('title').textContent = bk.n+' – פרק '+heb(cur.c+1);
-  $('text').innerHTML = ch.map((vs,v)=>`<span class="v" id="v${v}"><span class="vn">${heb(v+1)}</span>${wordsHtml(vs,cur.b,cur.c,v)}</span> `).join('');
+  const t=$('text');
+  t.className=`heb L-${opts.layout}`+(opts.nums?'':' nonum')+(opts.layout==='torah'?' ruled':'');
+  t.innerHTML=chapterHtml(cur.b,cur.c);
   selBook.value=cur.b; if(selCh.options.length!==bk.c.length) fillChapters(); selCh.value=cur.c;
   const first=cur.b===0&&cur.c===0, last=cur.b===BOOKS.length-1&&cur.c===bk.c.length-1;
   ['prev','prev2'].forEach(i=>$(i).disabled=first); ['next','next2'].forEach(i=>$(i).disabled=last);
   try{ history.replaceState(null,'','#'+cur.b+'.'+(cur.c+1)); }catch(e){}
   if(scrollV!=null){
     const el=$('v'+scrollV); if(el){ el.scrollIntoView({block:'center'}); el.classList.add('flash'); }
-  } else window.scrollTo(0,0);
+  } else if(!keep) window.scrollTo(0,0);
 }
 function go(b,c,v){ cur.b=b; cur.c=c; if(selCh.options.length!==BOOKS[b].c.length) fillChapters(); render(v); }
 function step(d){
@@ -194,16 +365,46 @@ selCh.onchange=()=>{ cur.c=+selCh.value; render(); };
 ['prev','prev2'].forEach(i=>$(i).onclick=()=>step(-1));
 ['next','next2'].forEach(i=>$(i).onclick=()=>step(1));
 
-/* ---------- display options ---------- */
-function applyOpts(){
-  document.documentElement.style.setProperty('--fs', opts.fs+'px');
-  $('cNik').checked=opts.nik; $('cTaam').checked=opts.taam;
+/* ---------- settings panel ---------- */
+function build(id, map, mk){
+  const box=$(id); box.innerHTML='';
+  Object.keys(map).forEach(k=>{ const b=document.createElement('button'); b.dataset.k=k; mk(b,k,map[k]); box.appendChild(b); });
 }
-$('cNik').onchange=e=>{ opts.nik=e.target.checked; saveOpts(); refreshAll(); };
-$('cTaam').onchange=e=>{ opts.taam=e.target.checked; saveOpts(); refreshAll(); };
-$('fPlus').onclick=()=>{ opts.fs=Math.min(60,opts.fs+2); saveOpts(); applyOpts(); };
-$('fMinus').onclick=()=>{ opts.fs=Math.max(16,opts.fs-2); saveOpts(); applyOpts(); };
-function refreshAll(){ applyOpts(); render(); if(panelOn) renderResults(true); if(selW) showPop(selW); }
+build('optLayout', LAYOUTS, (b,k,o)=>{ b.className='opt'; b.innerHTML=`<b>${o.n}</b><small>${o.d}</small>`; b.onclick=()=>setLayout(k); });
+build('optFont', FONTS, (b,k,o)=>{ b.className='fnt'; b.innerHTML=`<span class="smp" style="font-family:'tf-${k}',serif">בְּרֵאשִׁ֖ית</span><small>${o.n}${o.d&&k.startsWith('stam')?'':''}</small>`; b.title=o.d; b.onclick=()=>{ opts.font=k; changed(); }; });
+build('optTheme', THEMES, (b,k,o)=>{ b.className='sw'; b.title=o.n; b.innerHTML=`<span style="background:linear-gradient(135deg,${o.a} 50%,${o.b} 50%)"></span>`; b.onclick=()=>{ opts.theme=k; changed(); }; });
+function syncSettings(){
+  document.querySelectorAll('#optLayout .opt').forEach(b=>b.classList.toggle('act',b.dataset.k===opts.layout));
+  document.querySelectorAll('#optFont .fnt').forEach(b=>b.classList.toggle('act',b.dataset.k===opts.font));
+  document.querySelectorAll('#optTheme .sw').forEach(b=>b.classList.toggle('act',b.dataset.k===opts.theme));
+  $('rSize').value=opts.fs; $('rLh').value=curLh(); $('cNum').checked=opts.nums; $('cMarks').checked=opts.marks;
+}
+function changed(){ saveOpts(); applyLook(); render(null,true); if(panelOn) renderResults(true); if(selW) showPop(selW); }
+function setLayout(l){
+  const wasTorah=opts.layout==='torah';
+  if(l==='torah' && !wasTorah){                       // a scroll-like look the first time
+    opts.prev={font:opts.font,theme:opts.theme,nums:opts.nums,lh:opts.lh};
+    if(!opts.font.startsWith('stam')) opts.font='stama';
+    opts.theme='scroll'; opts.nums=false; opts.lh=null;
+  } else if(l!=='torah' && wasTorah && opts.prev){    // and back again when leaving it
+    if(opts.font.startsWith('stam')) opts.font=opts.prev.font;
+    if(opts.theme==='scroll') opts.theme=opts.prev.theme;
+    opts.nums=opts.prev.nums; opts.lh=opts.prev.lh; opts.prev=null;
+  }
+  opts.layout=l; changed();
+}
+$('bSet').onclick=e=>{ e.stopPropagation(); $('set').classList.toggle('on'); };
+$('set').addEventListener('click',e=>e.stopPropagation());
+document.addEventListener('click',()=>$('set').classList.remove('on'));
+$('rSize').oninput=e=>{ opts.fs=+e.target.value; saveOpts(); applyLook(); };
+$('rLh').oninput=e=>{ opts.lh=+e.target.value; saveOpts(); applyLook(); };
+$('cNum').onchange=e=>{ opts.nums=e.target.checked; changed(); };
+$('cMarks').onchange=e=>{ opts.marks=e.target.checked; changed(); };
+$('cNik').onchange=e=>{ opts.nik=e.target.checked; changed(); };
+$('cTaam').onchange=e=>{ opts.taam=e.target.checked; changed(); };
+$('fPlus').onclick=()=>{ opts.fs=Math.min(64,opts.fs+2); saveOpts(); applyLook(); };
+$('fMinus').onclick=()=>{ opts.fs=Math.max(16,opts.fs-2); saveOpts(); applyLook(); };
+$('bReset').onclick=()=>{ opts=Object.assign({},DEF); changed(); };
 
 /* ---------- index (built once, on first click) ---------- */
 let IDX=null;
@@ -298,21 +499,19 @@ function appendMore(){
 $('list').addEventListener('click',e=>{
   const g=e.target.closest('[data-go]'); if(!g) return;
   const [b,c,v]=g.dataset.go.split('.').map(Number);
-  closePanel();
-  closePop(); go(b,c,v);
+  closePanel(); closePop(); go(b,c,v);
 });
 $('tWord').onclick=()=>{ mode='word'; renderResults(true); };
 $('tRoot').onclick=()=>{ mode='root'; renderResults(true); };
 function closePanel(){ panelOn=false; $('panel').classList.remove('on'); }
 $('phClose').onclick=closePanel;
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(panelOn) closePanel(); else closePop(); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').classList.contains('on')) $('set').classList.remove('on'); else if(panelOn) closePanel(); else closePop(); } });
 
 /* ---------- start ---------- */
-applyOpts();
 (function(){
   const m=location.hash.match(/^#(\d+)\.(\d+)$/);
   if(m && BOOKS[+m[1]] && BOOKS[+m[1]].c[+m[2]-1]){ cur.b=+m[1]; cur.c=+m[2]-1; }
-  fillChapters(); render();
+  fillChapters(); applyLook(); render();
 })();
 </script>
 </body>

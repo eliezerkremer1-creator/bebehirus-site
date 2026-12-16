@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Builds tanakh.html (a single offline file) from OSHB (WLC text + morphology) and the OSHB Hebrew lexicon.
 
-Usage: python3 build.py <morphhb-dir> <HebrewLexicon-dir> <font.woff2> <out.html>
+Usage: python3 build.py <morphhb-dir> <HebrewLexicon-dir> <out.html>   (fonts are read from ./fonts/*.woff2)
 """
 import sys, re, json, base64, xml.etree.ElementTree as ET
 from pathlib import Path
 
-morph, lexd, fontp, out = map(Path, sys.argv[1:5])
+morph, lexd, out = map(Path, sys.argv[1:4])
 HERE = Path(__file__).parent
 
 # ---------- books in Tanakh order: (file, hebrew name) ----------
@@ -85,13 +85,14 @@ def rid(r):
 
 SOF = "׃"
 books_out = []; nwords = 0; nmiss = 0
+breaks = {}   # "book.chapter.verse" (0-based) -> [[words before break, "P"|"S"]]
 oshb = "{http://www.bibletechnologies.net/2003/OSIS/namespace}"
 for fn, name in BOOKS:
     tree = ET.parse(morph / "wlc" / f"{fn}.xml").getroot()
     chapters = []
-    for ch in tree.iter(oshb + "chapter"):
+    for ci, ch in enumerate(tree.iter(oshb + "chapter")):
         verses = []
-        for v in ch.iter(oshb + "verse"):
+        for vi, v in enumerate(ch.iter(oshb + "verse")):
             words = []
             for el in v:
                 tag = el.tag.replace(oshb, "")
@@ -116,6 +117,9 @@ for fn, name in BOOKS:
                     else:
                         r = consonants(segs[min(sidx, len(segs)-1)]); nmiss += 1
                     words.append([text, rid(r), sidx, li]); nwords += 1
+                elif tag == "seg" and el.get("type") in ("x-pe", "x-samekh"):
+                    breaks.setdefault(f"{len(books_out)}.{ci}.{vi}", []).append(
+                        [len(words), "P" if el.get("type") == "x-pe" else "S"])
                 elif tag == "seg" and words:
                     t = el.text or ""
                     if el.get("type") in ("x-maqqef", "x-sof-pasuq", "x-paseq"):
@@ -129,10 +133,13 @@ for r in roots:
     g = root_gloss.get(r)
     root_list.append([r, g[0] if g else ""])
 
-data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS}
+data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS, "p": breaks}
 dj = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
-font64 = base64.b64encode(fontp.read_bytes()).decode()
+fontcss = "".join(
+    '@font-face{font-family:"tf-%s";src:url(data:font/woff2;base64,%s) format("woff2")}\n'
+    % (p.stem, base64.b64encode(p.read_bytes()).decode())
+    for p in sorted((HERE / "fonts").glob("*.woff2")))
 tpl = (HERE / "template.html").read_text(encoding="utf8")
-html = tpl.replace("/*FONT64*/", font64).replace("/*DATA*/", dj)
+html = tpl.replace("/*FONTS*/", fontcss).replace("/*DATA*/", dj)
 out.write_text(html, encoding="utf8")
-print(f"books={len(books_out)} verses={sum(len(c) for b in books_out for c in b['c'])} words={nwords} roots={len(roots)} lemmas={len(lemmas)} fallback_roots={nmiss} size={len(html)/1e6:.1f}MB")
+print(f"books={len(books_out)} verses={sum(len(c) for b in books_out for c in b['c'])} words={nwords} breaks={len(breaks)} roots={len(roots)} lemmas={len(lemmas)} fallback_roots={nmiss} size={len(html)/1e6:.1f}MB")

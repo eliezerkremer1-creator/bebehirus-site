@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Builds stama.woff2 / stams.woff2: the Culmus Stam (Sefer Torah) letters *with* nikud and ta'amim.
+
+The Culmus Stam fonts have empty glyphs for every vowel and cantillation mark (like a real scroll).
+Here the mark shapes are taken from Culmus "Keter YG", and new GPOS rules put them on the Stam letters:
+each mark is attached to the middle of the letter, lifted or lowered for tall letters and descenders,
+and marks that share a side stack on each other.
+
+Usage: python3 make_stam.py <culmus-dir> <out-dir>      (needs fontTools + brotli)
+Culmus fonts: GNU GPL v2 with the font-embedding exception (see LICENSE-CULMUS.txt).
+"""
+import sys
+from pathlib import Path
+from fontTools.ttLib import TTFont
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.ttGlyphPen import TTGlyphPen
+from fontTools.pens.transformPen import TransformPen
+from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
+from fontTools import subset
+
+culmus, outdir = Path(sys.argv[1]), Path(sys.argv[2])
+MARKS = [c for c in range(0x591, 0x5C8) if c not in (0x5BE, 0x5C0, 0x5C3, 0x5C6)]
+LETTERS = range(0x5D0, 0x5EB)
+MS = 1.3                                              # the marks are drawn this much bigger than in Keter, to suit the large Stam letters
+KETER_TOP, KETER_BOTTOM, KETER_MID = 1140 * MS, -60 * MS, 520 * MS   # where Keter's marks expect the letter's top / bottom / middle
+
+def make(src_name, out_name):
+    kt = TTFont(culmus / "KeterYG-Medium.ttf"); kgs = kt.getGlyphSet(); kcm = kt.getBestCmap()
+    st = TTFont(culmus / src_name); sgs = st.getGlyphSet(); scm = st.getBestCmap()
+    for t in ("GPOS", "GDEF", "GSUB"):
+        if t in st: del st[t]
+
+    # 1. copy the mark shapes from Keter into the (empty) Stam mark glyphs
+    cls = {}   # glyph name -> "above" | "below" | "mid", plus its bounds
+    for cp in MARKS:
+        kname, sname = kcm[cp], scm[cp]
+        pen = TTGlyphPen(None); kgs[kname].draw(TransformPen(pen, (MS, 0, 0, MS, 0, 0)))
+        g = pen.glyph(); st["glyf"][sname] = g
+        bp = BoundsPen(kgs); kgs[kname].draw(bp); b = tuple(v * MS for v in bp.bounds) if bp.bounds else None
+        st["hmtx"][sname] = (0, int(b[0]) if b else 0)
+        if not b: continue
+        if b[1] > 1000: side = "above"
+        elif b[3] < 0: side = "below"
+        else: side = "mid"
+        cls[sname] = (side, b)
+
+    # 2. the positioning rules
+    fea = []
+    for side in ("above", "below", "mid"):
+        for n, (s, b) in cls.items():
+            if s == side: fea.append(f"markClass {n} <anchor 0 0> @{side.upper()};")
+    letters = []
+    for cp in LETTERS:
+        if cp in scm:
+            n = scm[cp]; bp = BoundsPen(sgs); sgs[n].draw(bp)
+            if bp.bounds: letters.append((n, bp.bounds))
+    for side in ("above", "below", "mid"):
+        fea.append(f"lookup M_{side} {{")
+        for n, (x0, y0, x1, y1) in letters:
+            cx = round((x0 + x1) / 2)
+            if side == "above": y = max(0, round(y1 - KETER_TOP))
+            elif side == "below": y = min(0, round(y0 - KETER_BOTTOM))
+            else: y = round((min(y1, KETER_TOP) + max(y0, 0)) / 2 - KETER_MID)
+            fea.append(f"  pos base {n} <anchor {cx} {y}> mark @{side.upper()};")
+        fea.append(f"}} M_{side};")
+    fea.append("feature mark { lookup M_above; lookup M_below; lookup M_mid; } mark;")
+    # marks that share a side stack on each other
+    fea.append("lookup K_above {")
+    for n, (s, b) in cls.items():
+        if s == "above": fea.append(f"  pos mark {n} <anchor 0 {max(0, round(b[3] - KETER_TOP - 20))}> mark @ABOVE;")
+    fea.append("} K_above;\nlookup K_below {")
+    for n, (s, b) in cls.items():
+        if s == "below": fea.append(f"  pos mark {n} <anchor 0 {min(0, round(b[1] + 110))}> mark @BELOW;")
+    fea.append("} K_below;\nfeature mkmk { lookup K_above; lookup K_below; } mkmk;")
+    marks_all = " ".join(cls)
+    base_all = " ".join(g for g in st.getGlyphOrder() if g not in cls and g != ".notdef")
+    fea.insert(0, f"table GDEF {{ GlyphClassDef [{base_all}], , [{marks_all}], ; }} GDEF;")
+    addOpenTypeFeaturesFromString(st, "\n".join(fea))
+
+    # 3. keep only what a page needs: Hebrew + space + punctuation
+    tmp = outdir / (out_name + ".ttf"); st.save(tmp)
+    opts = subset.Options(); opts.flavor = "woff2"; opts.layout_features = ["*"]; opts.notdef_outline = True
+    f = subset.load_font(str(tmp), opts)
+    s = subset.Subsetter(opts)
+    s.populate(unicodes=[0x20, 0xA0, *range(0x590, 0x600), *range(0x200C, 0x2010), *range(0xFB1D, 0xFB50)])
+    s.subset(f); subset.save_font(f, str(outdir / (out_name + ".woff2")), opts)
+    tmp.unlink()
+    print(out_name, (outdir / (out_name + ".woff2")).stat().st_size, "bytes;", len(letters), "letters,", len(cls), "marks")
+
+make("StamAshkenazCLM.ttf", "stama")
+make("StamSefaradCLM.ttf", "stams")
