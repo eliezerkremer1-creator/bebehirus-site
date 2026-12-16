@@ -65,6 +65,8 @@ def raster(gs, name, bounds, scale=0.2, pad=40):
         d.polygon([px(*p) for p in c], fill=255 if area(c) * outer_sign > 0 else 0)
     return np.array(img) > 127, x0 - pad, y1 + pad, scale
 
+DAGESH_CLEAR = 135    # smallest gap (font units) between the dot's centre and the letter; lower = the dot sits closer
+
 def dagesh_spot(gs, name, bounds, dot_w):
     """Where a dagesh goes: the middle of the open space inside the letter; for a thin letter (vav, yud...) just left of its stem."""
     import numpy as np
@@ -85,6 +87,7 @@ def dagesh_spot(gs, name, bounds, dot_w):
     walls[:, :max(ix0, 0) + 2] = True; walls[:, min(ix1, W) - 2:] = True; walls[min(iy_floor, H):, :] = True
     dist = distance_transform_edt(~walls) / sc                       # distance to the nearest ink or wall, in font units
     best, bp = -1, None
+    cands = []
     for yy in range(0, H, 2):
         y = oy - yy / sc
         if y < max(y0, 0) + 80 or y > body_top - 80: continue
@@ -94,7 +97,13 @@ def dagesh_spot(gs, name, bounds, dot_w):
             above = ink[max(0, yy - int(900 * sc)):yy, xx].any()        # there is ink above (a bar roof) ...
             side = ink[yy, :xx].any() or ink[yy, xx:].any()             # ... and ink to a side
             if not (above and side): continue
+            cands.append((dist[yy, xx], x, y))
             if dist[yy, xx] > best: best, bp = dist[yy, xx], (x, y)
+    if cands:                                                        # not the very middle of the room, but the spot with just enough
+        cy, cx = np.argwhere(ink).mean(axis=0)                       # clearance that lies closest to the letter's body
+        cx, cy = ox + cx / sc, oy - cy / sc
+        need = min(best, DAGESH_CLEAR)
+        bp = min(((x - cx) ** 2 + (y - cy) ** 2, (x, y)) for d, x, y in cands if d >= need)[1]
     return (round(bp[0]), round(bp[1])) if bp else (round((x0 + x1) / 2), round((max(y0, 0) + body_top) / 2))
 
 def centroid_x(gs, name):

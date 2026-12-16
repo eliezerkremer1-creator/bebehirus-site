@@ -5,6 +5,8 @@ Usage: python3 build.py <morphhb-dir> <HebrewLexicon-dir> <out.html>   (fonts ar
 """
 import sys, re, json, base64, xml.etree.ElementTree as ET
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from parshiyot import PARSHIYOT
 
 morph, lexd, out = map(Path, sys.argv[1:4])
 HERE = Path(__file__).parent
@@ -133,7 +135,8 @@ for r in roots:
     g = root_gloss.get(r)
     root_list.append([r, g[0] if g else ""])
 
-data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS, "p": breaks}
+data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS, "p": breaks,
+        "pr": [[n, bi, c - 1, v - 1] for n, bi, c, v in PARSHIYOT]}
 dj = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 fontcss = "".join(
     '@font-face{font-family:"tf-%s";src:url(data:font/woff2;base64,%s) format("woff2")}\n'

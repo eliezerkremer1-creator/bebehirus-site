@@ -121,15 +121,27 @@ main.wide{max-width:1240px}
 #splash button:hover,#splash button:focus-visible{background:#8a4a1c;transform:translateY(-2px);outline:none}
 body.locked{overflow:hidden}
 
+#pick{position:fixed;top:56px;inset-inline-start:12px;z-index:45;width:min(560px,calc(100% - 24px));max-height:calc(100% - 70px);overflow:auto;background:var(--card);border:1px solid var(--accent2);border-radius:14px;box-shadow:0 10px 36px #00000045;padding:14px 16px 16px;display:none}
+#pick.on{display:block}
+.plist{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pitem{text-align:start;padding:10px 12px;line-height:1.35}
+.pitem b{display:block;font-size:22px;color:var(--accent);font-weight:400}
+.pitem small{color:var(--muted);font-size:12px}
+.pitem.act{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset;background:var(--hover)}
+#sub{text-align:center;color:var(--muted);margin:-10px 0 14px;font-size:15px}
+.chm{font-family:"Segoe UI",system-ui,sans-serif;font-size:.42em;font-weight:700;color:var(--muted);background:var(--hover);border-radius:999px;padding:.1em .8em;margin-inline:.6em;white-space:nowrap}
+.L-lines .chm,.L-parsha .chm{display:block;width:max-content;margin:.9em auto .4em}
+.nonum .chm{display:none}
+
 /* settings */
 #set{position:fixed;top:56px;inset-inline-start:12px;z-index:45;width:min(430px,calc(100% - 24px));max-height:calc(100% - 70px);overflow:auto;background:var(--card);border:1px solid var(--accent2);border-radius:14px;box-shadow:0 10px 36px #00000045;padding:14px 16px 16px;display:none}
 #set.on{display:block}
 #setBack{position:fixed;inset:0;z-index:44;background:#0006;display:none}
 #setBack.on{display:block}
-#set .sethead{position:sticky;top:-14px;z-index:3;margin:-14px -16px 10px;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;border-radius:14px 14px 0 0}
-#set .sethead b{font-size:18px;color:var(--accent)}
-#set .sethead button{padding:8px 16px;font-size:16px}
-#set .done{position:sticky;bottom:-16px;width:100%;margin-top:14px;padding:13px;font-size:18px;z-index:3}
+#set .sethead,#pick .sethead{position:sticky;top:-14px;z-index:3;margin:-14px -16px 10px;padding:12px 16px;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;border-radius:14px 14px 0 0}
+#set .sethead b,#pick .sethead b{font-size:18px;color:var(--accent)}
+#set .sethead button,#pick .sethead button{padding:8px 16px;font-size:16px}
+#set .done,#pick .done{position:sticky;bottom:-16px;width:100%;margin-top:14px;padding:13px;font-size:18px;z-index:3}
 #set .ver{margin-top:8px;text-align:center;font-size:12px;color:var(--muted)}
 #set h3{margin:14px 0 6px;font-size:14px;color:var(--accent);letter-spacing:.02em}
 #set h3:first-child{margin-top:0}
@@ -150,7 +162,7 @@ body.locked{overflow:hidden}
 #set .chk{margin:4px 14px 0 0}
 #set .reset{margin-top:14px;width:100%}
 @media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}#text.L-torah{padding:16px 14px}header h1{display:none}#set{top:auto;bottom:8px;max-height:75%}}
-@media print{#splash,header,#pop,#panel,#set,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
+@media print{#splash,header,#pop,#panel,#set,#pick,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
 </style>
 </head>
 <body class="locked">
@@ -165,6 +177,7 @@ body.locked{overflow:hidden}
   <h1>תנ״ך</h1>
   <select id="selBook" aria-label="ספר"></select>
   <select id="selCh" aria-label="פרק"></select>
+  <button id="bParsha" title="בחירת פרשה">📜 פרשיות</button>
   <button id="prev" title="הפרק הקודם">→ קודם</button>
   <button id="next" title="הפרק הבא">הבא ←</button>
   <span class="sp"></span>
@@ -176,6 +189,11 @@ body.locked{overflow:hidden}
 </header>
 
 <div id="setBack"></div>
+<div id="pick" role="dialog" aria-label="פרשיות">
+  <div class="sethead"><b id="pickTitle">פרשיות</b><button id="pickX">✕ סגור</button></div>
+  <div class="plist" id="pickList"></div>
+  <button class="primary done" id="pickChap">קריאה לפי פרקים</button>
+</div>
 <div id="set" role="dialog" aria-label="עיצוב">
   <div class="sethead"><b>עיצוב</b><button id="setX">✕ סגור</button></div>
   <h3>סוג תצוגה</h3>
@@ -196,6 +214,7 @@ body.locked{overflow:hidden}
 
 <main id="main">
   <div id="title" class="heb"></div>
+  <div id="sub"></div>
   <div id="text" class="heb"></div>
   <div class="nav"><button id="prev2">→ הפרק הקודם</button><button id="next2">הפרק הבא ←</button></div>
   <p class="hint">לחצו על כל מילה כדי לחפש אותה, או את השורש שלה, בכל התנ״ך.</p>
@@ -223,6 +242,7 @@ body.locked{overflow:hidden}
 <script>
 const D = /*DATA*/;
 const BOOKS = D.b, ROOTS = D.r, LEMS = D.l, BRK = D.p;
+const PR = D.pr.map(([n,b,c,v])=>({n,b,c,v}));   // the 54 weekly parshiyot
 
 /* ---------- helpers ---------- */
 const TAAM = /[֑-ֽ֯]/g;                       // טעמים + מתג
@@ -307,7 +327,7 @@ function exactKey(raw, si){         // המילה בלי אותיות השימו
 function refText(b,c,v){ return BOOKS[b].n+' '+heb(c+1)+':'+heb(v+1); }
 
 /* ---------- reader ---------- */
-let cur = {b:0,c:0};
+let cur = {b:0,c:0,p:null};
 const selBook=$('selBook'), selCh=$('selCh');
 BOOKS.forEach((bk,i)=>{
   if(D.s[i]){ const g=document.createElement('optgroup'); g.label=D.s[i]; selBook.appendChild(g); }
@@ -328,11 +348,12 @@ function wordsHtml(verse,b,c,v,pred){
 }
 const markHtml = t => opts.marks ? `<span class="mk">${t==='P'?'פ':'ס'}</span>` : '';
 
-/* the chapter as a list of pieces: {num}, {w:html}, {br:'P'|'S'} (a break comes after the words before it) */
-function chapterHtml(b,c){
-  const ch=BOOKS[b].c[c], L=opts.layout;
-  const verseParts = v=>{
-    const toks=ch[v].split(' '), brs=(BRK[b+'.'+c+'.'+v]||[]).slice(), parts=[];
+/* a stretch of the text as html: one chapter, or a whole parsha that runs over several chapters */
+function stretchHtml(b,c0,v0,c1,v1,labels){
+  const L=opts.layout, items=[];
+  for(let c=c0;c<=c1;c++){ const n=BOOKS[b].c[c].length; for(let v=(c===c0?v0:0); v<=(c===c1?v1:n-1); v++) items.push([c,v]); }
+  const verseParts=(c,v)=>{
+    const toks=BOOKS[b].c[c][v].split(' '), brs=(BRK[b+'.'+c+'.'+v]||[]).slice(), parts=[];
     toks.forEach((t,wi)=>{
       while(brs.length&&brs[0][0]===wi) parts.push({br:brs.shift()[1]});
       parts.push({w:wordSpan(t,b,c,v,wi)});
@@ -340,27 +361,27 @@ function chapterHtml(b,c){
     while(brs.length) parts.push({br:brs.shift()[1]});
     return parts;
   };
-  const num = v=>`<span class="vn">${heb(v+1)}</span>`;
-  const join = ps=>ps.map(p=>p.w).filter(Boolean).join(' ');
+  const num=v=>`<span class="vn">${heb(v+1)}</span>`;
+  const chm=(c,v)=>labels&&v===0?`<span class="chm">פרק ${heb(c+1)}</span>`:'';
   let out='';
   if(L==='flow'||L==='lines'){
-    ch.forEach((_,v)=>{
-      const parts=verseParts(v); let h=num(v), words=[];
+    items.forEach(([c,v])=>{
+      const parts=verseParts(c,v); let h=chm(c,v)+num(v), words=[];
       const flush=()=>{ if(words.length){ h+=words.join(' '); words=[]; } };
       parts.forEach(p=>{ if(p.w) words.push(p.w); else { flush(); h+=markHtml(p.br); } });
       flush();
       const end=parts.length&&parts[parts.length-1].br;
-      out+=`<span class="v${L==='lines'&&end?' e'+end.toLowerCase():''}" id="v${v}">${h}</span> `;
+      out+=`<span class="v${L==='lines'&&end?' e'+end.toLowerCase():''}" id="v${c}-${v}">${h}</span> `;
     });
     return out;
   }
   // paragraph layouts: parsha (every break closes a paragraph), torah (only an open break does; a closed one is a gap)
   let pg='', paras=[];
-  const close=(t)=>{ paras.push({h:pg,t}); pg=''; };
-  ch.forEach((_,v)=>{
+  const close=t=>{ paras.push({h:pg,t}); pg=''; };
+  items.forEach(([c,v])=>{
     let first=true, piece='';
-    const flushPiece=()=>{ if(piece){ pg+=`<span class="v" ${first?`id="v${v}"`:''}>${first?num(v):''}${piece}</span> `; first=false; piece=''; } };
-    verseParts(v).forEach(p=>{
+    const flushPiece=()=>{ if(piece){ pg+=`${first?chm(c,v):''}<span class="v" ${first?`id="v${c}-${v}"`:''}>${first?num(v):''}${piece}</span> `; first=false; piece=''; } };
+    verseParts(c,v).forEach(p=>{
       if(p.w){ piece+=(piece?' ':'')+p.w; return; }
       flushPiece();
       if(L==='parsha'){ pg+=markHtml(p.br); close(p.br); }
@@ -372,31 +393,60 @@ function chapterHtml(b,c){
   if(pg) close('');
   return paras.filter(p=>p.h.trim()).map(p=>`<div class="pg pg-${p.t||'E'}${L==='torah'?' tp':''}">${p.h}</div>`).join('');
 }
+function parshaEnd(i){                       // [chapter, verse] of the last verse of parsha i
+  const P=PR[i], nx=PR[i+1];
+  if(nx&&nx.b===P.b) return nx.v>0?[nx.c,nx.v-1]:[nx.c-1,BOOKS[P.b].c[nx.c-1].length-1];
+  const cs=BOOKS[P.b].c; return [cs.length-1,cs[cs.length-1].length-1];
+}
 function render(scrollV,keep){
-  const bk=BOOKS[cur.b], ch=bk.c[cur.c];
-  $('title').textContent = bk.n+' – פרק '+heb(cur.c+1);
+  let html,title,sub='',first,last,hash;
+  if(cur.p!=null){
+    const P=PR[cur.p], [c1,v1]=parshaEnd(cur.p);
+    cur.b=P.b; cur.c=P.c;
+    title='פרשת '+P.n; sub=`${BOOKS[P.b].n} ${heb(P.c+1)}:${heb(P.v+1)} – ${heb(c1+1)}:${heb(v1+1)}`;
+    html=stretchHtml(P.b,P.c,P.v,c1,v1,true);
+    first=cur.p===0; last=cur.p===PR.length-1; hash='#p'+cur.p;
+  } else {
+    const bk=BOOKS[cur.b], n=bk.c[cur.c].length;
+    title=bk.n+' – פרק '+heb(cur.c+1);
+    html=stretchHtml(cur.b,cur.c,0,cur.c,n-1,false);
+    first=cur.b===0&&cur.c===0; last=cur.b===BOOKS.length-1&&cur.c===bk.c.length-1; hash='#'+cur.b+'.'+(cur.c+1);
+  }
+  $('title').textContent=title; $('sub').textContent=sub; $('sub').style.display=sub?'':'none';
   const t=$('text');
   t.className=`heb L-${opts.layout}`+(opts.nums?'':' nonum')+(opts.layout==='torah'?' ruled':'');
-  t.innerHTML=chapterHtml(cur.b,cur.c);
-  selBook.value=cur.b; if(selCh.options.length!==bk.c.length) fillChapters(); selCh.value=cur.c;
-  const first=cur.b===0&&cur.c===0, last=cur.b===BOOKS.length-1&&cur.c===bk.c.length-1;
+  t.innerHTML=html;
+  if(selCh.options.length!==BOOKS[cur.b].c.length) fillChapters();
+  selBook.value=cur.b; selCh.value=cur.c;
+  $('bParsha').style.display=cur.b<5?'':'none';
   ['prev','prev2'].forEach(i=>$(i).disabled=first); ['next','next2'].forEach(i=>$(i).disabled=last);
-  try{ history.replaceState(null,'','#'+cur.b+'.'+(cur.c+1)); }catch(e){}
+  try{ history.replaceState(null,'',hash); }catch(e){}
   if(scrollV!=null){
-    const el=$('v'+scrollV); if(el){ el.scrollIntoView({block:'center'}); el.classList.add('flash'); }
+    const el=$('v'+cur.c+'-'+scrollV); if(el){ el.scrollIntoView({block:'center'}); el.classList.add('flash'); }
   } else if(!keep) window.scrollTo(0,0);
 }
-function go(b,c,v){ cur.b=b; cur.c=c; if(selCh.options.length!==BOOKS[b].c.length) fillChapters(); render(v); }
+function go(b,c,v){ cur.p=null; cur.b=b; cur.c=c; if(selCh.options.length!==BOOKS[b].c.length) fillChapters(); render(v); }
 function step(d){
+  if(cur.p!=null){ const p=cur.p+d; if(p<0||p>=PR.length) return; cur.p=p; render(); return; }
   let {b,c}=cur; c+=d;
   if(c<0){ if(b===0) return; b--; c=BOOKS[b].c.length-1; }
   else if(c>=BOOKS[b].c.length){ if(b===BOOKS.length-1) return; b++; c=0; }
   go(b,c);
 }
-selBook.onchange=()=>{ cur.b=+selBook.value; cur.c=0; fillChapters(); render(); };
-selCh.onchange=()=>{ cur.c=+selCh.value; render(); };
+selBook.onchange=()=>{ cur.p=null; cur.b=+selBook.value; cur.c=0; fillChapters(); render(); if(cur.b<5) openPick(); };
+selCh.onchange=()=>{ cur.p=null; cur.c=+selCh.value; render(); };
 ['prev','prev2'].forEach(i=>$(i).onclick=()=>step(-1));
 ['next','next2'].forEach(i=>$(i).onclick=()=>step(1));
+
+/* ---------- choosing a parsha ---------- */
+function openPick(){
+  const bk=cur.b; $('pickTitle').textContent='פרשיות ספר '+BOOKS[bk].n;
+  $('pickList').innerHTML=PR.map((p,i)=>p.b!==bk?'':`<button class="pitem${cur.p===i?' act':''}" data-i="${i}"><b class="heb">${p.n}</b><small>${heb(p.c+1)}:${heb(p.v+1)} – ${(([c,v])=>heb(c+1)+':'+heb(v+1))(parshaEnd(i))}</small></button>`).join('');
+  openSheet('pick');
+}
+$('bParsha').onclick=e=>{ e.stopPropagation(); openPick(); };
+$('pickList').addEventListener('click',e=>{ const b=e.target.closest('.pitem'); if(!b) return; closeSheets(); cur.p=+b.dataset.i; render(); });
+['pickX','pickChap'].forEach(i=>$(i).onclick=()=>closeSheets());
 
 /* ---------- settings panel ---------- */
 function build(id, map, mk){
@@ -426,9 +476,10 @@ function setLayout(l){
   }
   opts.layout=l; changed();
 }
-function setOpen(on){ $('set').classList.toggle('on',on); $('setBack').classList.toggle('on',on); if(on) $('set').scrollTop=0; }
-$('bSet').onclick=e=>{ e.stopPropagation(); setOpen(!$('set').classList.contains('on')); };
-['setX','setDone','setBack'].forEach(i=>$(i).onclick=()=>setOpen(false));
+function closeSheets(){ ['set','pick','setBack'].forEach(i=>$(i).classList.remove('on')); }
+function openSheet(id){ closeSheets(); $(id).classList.add('on'); $('setBack').classList.add('on'); $(id).scrollTop=0; }
+$('bSet').onclick=e=>{ e.stopPropagation(); if($('set').classList.contains('on')) closeSheets(); else openSheet('set'); };
+['setX','setDone','setBack'].forEach(i=>$(i).onclick=closeSheets);
 $('rSize').oninput=e=>{ opts.fs=+e.target.value; saveOpts(); applyLook(); };
 $('rLh').oninput=e=>{ opts.lh=+e.target.value; saveOpts(); applyLook(); };
 $('cNum').onchange=e=>{ opts.nums=e.target.checked; changed(); };
@@ -538,12 +589,13 @@ $('tWord').onclick=()=>{ mode='word'; renderResults(true); };
 $('tRoot').onclick=()=>{ mode='root'; renderResults(true); };
 function closePanel(){ panelOn=false; $('panel').classList.remove('on'); }
 $('phClose').onclick=closePanel;
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').classList.contains('on')) setOpen(false); else if(panelOn) closePanel(); else closePop(); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').classList.contains('on')||$('pick').classList.contains('on')) closeSheets(); else if(panelOn) closePanel(); else closePop(); } });
 
 /* ---------- start ---------- */
 (function(){
-  const m=location.hash.match(/^#(\d+)\.(\d+)$/);
+  const m=location.hash.match(/^#(\d+)\.(\d+)$/), pm=location.hash.match(/^#p(\d+)$/);
   if(m && BOOKS[+m[1]] && BOOKS[+m[1]].c[+m[2]-1]){ cur.b=+m[1]; cur.c=+m[2]-1; }
+  else if(pm && PR[+pm[1]]){ cur.p=+pm[1]; cur.b=PR[cur.p].b; cur.c=PR[cur.p].c; }
   fillChapters(); applyLook(); render();
 })();
 
