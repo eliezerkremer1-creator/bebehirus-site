@@ -106,6 +106,21 @@ main.wide{max-width:1240px}
 #busy{position:fixed;inset:0;background:var(--head);display:none;align-items:center;justify-content:center;z-index:80;font-size:20px;color:var(--accent)}
 #busy.on{display:flex}
 
+/* opening page (shiviti) */
+#splash{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:0;padding:44px 28px;text-align:center;color:#1d130a;background:radial-gradient(ellipse at 50% 38%,#f6e9bf 0%,#ead7a3 55%,#d6bb7c 100%);transition:opacity .8s ease,visibility .8s;overflow:auto}
+#splash.out{opacity:0;visibility:hidden;pointer-events:none}
+#splash::before{content:"";position:absolute;inset:14px;border:4px double #8a4a1c;border-radius:6px;pointer-events:none}
+#splash::after{content:"";position:absolute;inset:28px;border:1px solid #a9803f;border-radius:3px;pointer-events:none}
+#splash .stam{font-family:"tf-stama","Times New Roman",serif;line-height:1.25;text-shadow:0 2px 0 #fff6;font-weight:400}
+#splash .l1,#splash .l3{font-size:clamp(38px,min(9.5vw,9.5vh),112px)}
+#splash .l1{margin-bottom:.25em}
+#splash .l3{margin-top:.28em;margin-bottom:.3em}
+#splash .nm{font-size:clamp(96px,min(30vw,27vh),340px);line-height:1.15;margin:.02em 0 .1em;text-shadow:0 3px 0 #fff7,0 0 40px #fff6}
+#splash .sub{font-family:"tf-frank","Times New Roman",serif;font-size:clamp(16px,2.2vw,22px);color:#6b3410;margin:min(22px,2.5vh) 0 min(18px,2vh);letter-spacing:.03em}
+#splash button{font-family:"tf-frank","Times New Roman",serif;font-size:clamp(20px,2.6vw,28px);padding:12px 54px;border-radius:999px;border:2px solid #6b3410;background:#6b3410;color:#f6e9bf;cursor:pointer;box-shadow:0 6px 20px #0004;transition:transform .15s,background .15s}
+#splash button:hover,#splash button:focus-visible{background:#8a4a1c;transform:translateY(-2px);outline:none}
+body.locked{overflow:hidden}
+
 /* settings */
 #set{position:fixed;top:56px;inset-inline-start:12px;z-index:45;width:min(430px,calc(100% - 24px));max-height:calc(100% - 70px);overflow:auto;background:var(--card);border:1px solid var(--accent2);border-radius:14px;box-shadow:0 10px 36px #00000045;padding:14px 16px 16px;display:none}
 #set.on{display:block}
@@ -128,10 +143,17 @@ main.wide{max-width:1240px}
 #set .chk{margin:4px 14px 0 0}
 #set .reset{margin-top:14px;width:100%}
 @media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}#text.L-torah{padding:16px 14px}header h1{display:none}#set{top:auto;bottom:8px;max-height:75%}}
-@media print{header,#pop,#panel,#set,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
+@media print{#splash,header,#pop,#panel,#set,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
 </style>
 </head>
-<body>
+<body class="locked">
+<div id="splash" role="dialog" aria-label="שִׁוִּיתִי">
+  <div class="stam l1">שִׁוִּיתִי</div>
+  <div class="stam nm">&#x5D9;&#x5B4;&#x5D4;&#x5B0;&#x5D5;&#x5B6;&#x5D4;</div>
+  <div class="stam l3">לְנֶגְדִּי תָמִיד</div>
+  <div class="sub">תנ״ך עם ניקוד וטעמים</div>
+  <button id="enter" autofocus>כניסה</button>
+</div>
 <header>
   <h1>תנ״ך</h1>
   <select id="selBook" aria-label="ספר"></select>
@@ -512,6 +534,19 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').class
   const m=location.hash.match(/^#(\d+)\.(\d+)$/);
   if(m && BOOKS[+m[1]] && BOOKS[+m[1]].c[+m[2]-1]){ cur.b=+m[1]; cur.c=+m[2]-1; }
   fillChapters(); applyLook(); render();
+})();
+
+/* ---------- opening page ---------- */
+(function(){
+  const sp=$('splash');
+  function enter(){
+    if(sp.classList.contains('out')) return;
+    sp.classList.add('out'); document.body.classList.remove('locked');
+    setTimeout(()=>{ sp.style.display='none'; }, 900);
+  }
+  $('enter').onclick=enter;
+  document.addEventListener('keydown',e=>{ if(!sp.classList.contains('out') && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); enter(); } });
+  setTimeout(()=>{ try{ $('enter').focus({preventScroll:true}); }catch(e){} }, 50);
 })();
 </script>
 </body>
