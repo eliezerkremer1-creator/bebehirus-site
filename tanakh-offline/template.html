@@ -114,6 +114,16 @@ main.wide{max-width:1240px}
 .res .ref{font-size:14px;font-weight:700;color:var(--accent2);cursor:pointer;display:inline-block;margin-bottom:2px;text-decoration:underline dotted}
 .res .ref:hover{color:var(--accent)}
 .res .tx{font-size:calc(var(--fsz) * .88);line-height:1.95;text-align:start}
+.w.msel{background:var(--hl);outline:2px solid var(--accent);border-radius:4px}
+#bMulti.act{background:var(--accent);color:var(--onacc);border-color:var(--accent)}
+#mbar{position:fixed;inset-inline:0;bottom:0;z-index:47;display:none;justify-content:center;padding:10px;pointer-events:none}
+#mbar.on{display:flex}
+#mbar .card{pointer-events:auto;width:min(760px,100%);background:var(--card);border:1px solid var(--accent2);border-radius:14px;box-shadow:0 8px 30px #0000004a;padding:10px 12px}
+#mbar .mt{font-size:14px;color:var(--muted);margin-bottom:6px}
+#mchips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+#mchips button{font-size:20px;padding:2px 12px}
+#mbar .btns{display:flex;flex-wrap:wrap;gap:6px}
+#mbar .btns button{flex:1;padding:8px 10px}
 .w.m1{background:var(--hl)}
 .w.m2{background:var(--hl2)}
 #more{display:block;margin:14px auto}
@@ -176,7 +186,7 @@ body.locked{overflow:hidden}
 #set .chk{margin:4px 14px 0 0}
 #set .reset{margin-top:14px;width:100%}
 @media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}#text.L-torah{padding:16px 14px}header h1{display:none}#set{top:auto;bottom:8px;max-height:75%}}
-@media print{#splash,header,#pop,#panel,#set,#pick,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
+@media print{#mbar,#splash,header,#pop,#panel,#set,#pick,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
 </style>
 </head>
 <body class="locked">
@@ -191,6 +201,7 @@ body.locked{overflow:hidden}
   <h1>תנ״ך</h1>
   <select id="selBook" aria-label="ספר"></select>
   <select id="selCh" aria-label="פרק"></select>
+  <button id="bMulti" title="בחירת כמה מילים וחיפוש שלהן יחד">☑ כמה מילים</button>
   <button id="bParsha" title="בחירת פרשה">📜 פרשיות</button>
   <button id="prev" title="הפרק הקודם">→ קודם</button>
   <button id="next" title="הפרק הבא">הבא ←</button>
@@ -234,10 +245,20 @@ body.locked{overflow:hidden}
   <p class="hint">לחצו על כל מילה כדי לחפש אותה, או את השורש שלה, בכל התנ״ך.</p>
 </main>
 
+<div id="mbar"><div class="card">
+  <div class="mt" id="mtxt"></div>
+  <div id="mchips" class="heb"></div>
+  <div class="btns">
+    <button class="primary" id="mGo">חיפוש המילים יחד</button>
+    <button id="mClear">נקה בחירה</button>
+    <button id="mDone">סיום</button>
+  </div>
+</div></div>
 <div id="pop"><div class="card">
   <div class="top"><div class="big heb" id="pWord"></div><button class="x" id="pClose" aria-label="סגור">✕</button></div>
   <div class="info" id="pInfo"></div>
   <div class="btns">
+    <button id="bAdd">➕ הוסף עוד מילים</button>
     <button class="primary" id="bWord"></button>
     <button class="primary" id="bRoot"></button>
   </div>
@@ -248,7 +269,7 @@ body.locked{overflow:hidden}
     <div class="row"><h2 id="phTitle"></h2><button id="phClose">סגור ✕</button></div>
     <div class="sub" id="phSub"></div>
     <div id="scope"><button id="scopeBtn">📖 בחירת ספרים לחיפוש: כל התנ״ך</button><div id="scopeBox"></div></div>
-    <div id="tabs"><button id="tWord">המילה עצמה</button><button id="tRoot">כל השורש</button></div>
+    <div id="tabs"><button id="tWord">המילה עצמה</button><button id="tRoot">כל השורש</button><button id="tSeq" style="display:none">ברצף</button></div>
   </div>
   <div id="list"></div>
 </aside>
@@ -439,6 +460,7 @@ function render(scrollV,keep){
   if(scrollV!=null){
     const el=$('v'+cur.c+'-'+scrollV); if(el){ el.scrollIntoView({block:'center'}); el.classList.add('flash'); }
   } else if(!keep) window.scrollTo(0,0);
+  markMulti();
 }
 function go(b,c,v){ cur.p=null; cur.b=b; cur.c=c; if(selCh.options.length!==BOOKS[b].c.length) fillChapters(); render(v); }
 function step(d){
@@ -549,29 +571,89 @@ $('bWord').onclick=()=>openPanel('word');
 $('bRoot').onclick=()=>openPanel('root');
 document.addEventListener('click',e=>{
   const el=e.target.closest('.w'); if(!el) return;
+  if(multi){ if(el.closest('#text')) toggleMulti(el); return; }
   document.querySelectorAll('.w.sel').forEach(x=>x.classList.remove('sel')); el.classList.add('sel');
   showPop(wordAt(el));
 });
 
+/* ---------- picking several words ---------- */
+let multi=false, msel=[];
+const mkey=m=>m.b+'.'+m.c+'.'+m.v+'.'+m.wi;
+function markMulti(){
+  document.querySelectorAll('#text .w.msel').forEach(e=>e.classList.remove('msel'));
+  if(!multi) return;
+  msel.forEach(m=>{ const e=document.querySelector(`#text .w[data-b="${m.b}"][data-c="${m.c}"][data-v="${m.v}"][data-w="${m.wi}"]`); if(e) e.classList.add('msel'); });
+}
+function drawMbar(){
+  $('mbar').classList.toggle('on',multi);
+  $('bMulti').classList.toggle('act',multi);
+  $('bMulti').textContent=multi?'☑ כמה מילים (פעיל)':'☑ כמה מילים';
+  $('mtxt').textContent=msel.length?`נבחרו ${msel.length} מילים – לחיצה על מילה בטקסט מוסיפה או מורידה אותה (גם בפרקים אחרים)`:'לחצו על כמה מילים בטקסט, ואז על "חיפוש המילים יחד"';
+  $('mchips').innerHTML=msel.map((m,i)=>`<button data-i="${i}">${esc(m.txt)} ✕</button>`).join('');
+  $('mGo').disabled=msel.length<2; $('mClear').disabled=!msel.length;
+  markMulti();
+}
+function setMulti(on){ multi=on; if(on){ closePop(); closePanel(); } else msel=[]; drawMbar(); }
+function toggleMulti(el){
+  const w=wordAt(el), i=msel.findIndex(m=>mkey(m)===mkey(w));
+  if(i>=0) msel.splice(i,1);
+  else msel.push({b:w.b,c:w.c,v:w.v,wi:w.wi,root:w.root,key:w.key,txt:display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'')});
+  drawMbar();
+}
+$('bMulti').onclick=()=>setMulti(!multi);
+$('mDone').onclick=()=>setMulti(false);
+$('mClear').onclick=()=>{ msel=[]; drawMbar(); };
+$('mchips').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; msel.splice(+b.dataset.i,1); drawMbar(); });
+$('mGo').onclick=()=>{ if(msel.length<2) return; mode='word'; panelMulti=true; withIndex(()=>{ panelOn=true; $('panel').classList.add('on'); renderResults(true); }); };
+$('bAdd').onclick=()=>{ const w=selW; closePop(); multi=true; msel=[]; if(w){ const el=document.querySelector(`#text .w[data-b="${w.b}"][data-c="${w.c}"][data-v="${w.v}"][data-w="${w.wi}"]`); if(el) toggleMulti(el); } drawMbar(); };
+
 /* ---------- results panel ---------- */
-let panelOn=false, shown=0, scope=new Set(), allHits=[];  // scope: empty = the whole Tanakh
+let panelOn=false, panelMulti=false, curPred=null, shown=0, scope=new Set(), allHits=[];  // scope: empty = the whole Tanakh
 const SECS=[['תורה',0,5],['נביאים',5,26],['כתובים',26,BOOKS.length]]; const PAGE=100; let hits=[];
 function openPanel(m){
-  mode=m; if(!selW) return;
+  mode=m; if(!selW) return; panelMulti=false;
   withIndex(()=>{ panelOn=true; $('panel').classList.add('on'); renderResults(true); });
 }
+/* several words together: the verses that hold all of them (as words, as roots, or one right after the other) */
+function multiHits(){
+  const ws=msel.slice();
+  const sameV=ws.every(x=>x.b===ws[0].b&&x.c===ws[0].c&&x.v===ws[0].v);
+  const ordered=sameV?ws.slice().sort((a,b)=>a.wi-b.wi):ws;
+  const lists=ws.map(x=>mode==='root'?IDX.byRoot.get(x.root):IDX.byKey.get(x.key)).map(l=>l||[]);
+  lists.sort((a,b)=>a.length-b.length);
+  const sets=lists.slice(1).map(l=>new Set(l));
+  let ids=lists[0].filter(id=>sets.every(s=>s.has(id)));
+  if(mode==='seq'){
+    const keys=ordered.map(x=>x.key), n=keys.length;
+    ids=ids.filter(id=>{
+      const ks=IDX.vs[id].split(' ').map(tok=>{ const p=parseWord(tok); return exactKey(p.raw,p.si); });
+      for(let i=0;i+n<=ks.length;i++){ let ok=true; for(let j=0;j<n;j++) if(ks[i+j]!==keys[j]){ ok=false; break; } if(ok) return true; }
+      return false;
+    });
+  }
+  return ids;
+}
 function renderResults(reset){
-  if(!selW||!IDX) return;
-  const w=selW, r=ROOTS[w.root];
-  const isRoot=mode==='root';
-  allHits=(isRoot?IDX.byRoot.get(w.root):IDX.byKey.get(w.key))||[];
+  if(!IDX||(!selW&&!panelMulti)) return;
+  let isRoot=mode==='root', nWords;
+  $('tSeq').style.display=panelMulti?'':'none';
+  if(panelMulti){
+    allHits=multiHits(); curPred=mode==='root'?(x=>msel.some(m=>m.root===x.root)?1:0):(x=>msel.some(m=>m.key===exactKey(x.raw,x.si))?2:0);
+    $('phTitle').innerHTML=`<span class="heb">${msel.map(m=>esc(m.txt)).join(' + ')}</span>`;
+    $('tWord').textContent='המילים עצמן'; $('tRoot').textContent='השורשים (המושג)';
+  } else {
+    const w=selW, r=ROOTS[w.root];
+    allHits=(isRoot?IDX.byRoot.get(w.root):IDX.byKey.get(w.key))||[];
+    curPred=isRoot?(x=>x.root===w.root?1:0):(x=>exactKey(x.raw,x.si)===w.key?2:0);
+    const shownWord=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'');
+    $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`;
+    $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
+  }
   hits=scope.size?allHits.filter(id=>scope.has(IDX.vb[id])):allHits;
   buildScope();
-  $('tRoot').classList.toggle('act',isRoot); $('tWord').classList.toggle('act',!isRoot);
-  const shownWord=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'');
-  $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`;
-  const nWords = countOcc(hits, isRoot, w);
-  $('phSub').textContent = (scope.size?'בספרים שנבחרו: ':'')+`${hits.length.toLocaleString('he')} פסוקים · ${nWords.toLocaleString('he')} מופעים`;
+  $('tRoot').classList.toggle('act',isRoot); $('tWord').classList.toggle('act',mode==='word'); $('tSeq').classList.toggle('act',mode==='seq');
+  nWords=countOcc(hits);
+  $('phSub').textContent = (scope.size?'בספרים שנבחרו: ':'')+`${hits.length.toLocaleString('he')} פסוקים`+(panelMulti?' שבהם כל המילים':` · ${nWords.toLocaleString('he')} מופעים`);
   if(reset){ $('list').innerHTML=''; shown=0; $('list').scrollTop=0; }
   appendMore();
 }
@@ -596,9 +678,9 @@ $('scopeBox').addEventListener('click',e=>{
   if(t.classList.contains('sa')){ const [,a,z]=SECS[+t.dataset.s]; for(let b=a;b<z;b++) t.checked?scope.add(b):scope.delete(b); renderResults(true); }
   else if(t.classList.contains('sb')){ t.checked?scope.add(+t.dataset.b):scope.delete(+t.dataset.b); renderResults(true); }
 });
-function countOcc(ids,isRoot,w){
+function countOcc(ids){
   let n=0; for(const id of ids){
-    for(const tok of IDX.vs[id].split(' ')){ const x=parseWord(tok); if(isRoot? x.root===w.root : exactKey(x.raw,x.si)===w.key) n++; }
+    for(const tok of IDX.vs[id].split(' ')){ if(curPred(parseWord(tok))) n++; }
   } return n;
 }
 function appendMore(){
@@ -609,7 +691,7 @@ function appendMore(){
   for(let i=shown;i<end;i++){
     const id=hits[i], b=IDX.vb[id], c=IDX.vc[id], v=IDX.vv[id];
     if(b!==lastB){ html+=`<div class="bk">${BOOKS[b].n}</div>`; lastB=b; }
-    const pred = isRoot ? (x=>x.root===w.root?1:0) : (x=>exactKey(x.raw,x.si)===w.key?2:0);
+    const pred = curPred;
     html+=`<div class="res"><span class="ref" data-go="${b}.${c}.${v}">${refText(b,c,v)}</span><div class="tx heb">${wordsHtml(IDX.vs[id],b,c,v,pred)}</div></div>`;
   }
   list.insertAdjacentHTML('beforeend',html); shown=end;
@@ -622,10 +704,11 @@ function appendMore(){
 $('list').addEventListener('click',e=>{
   const g=e.target.closest('[data-go]'); if(!g) return;
   const [b,c,v]=g.dataset.go.split('.').map(Number);
-  closePanel(); closePop(); go(b,c,v);
+  closePanel(); closePop(); go(b,c,v); if(multi) drawMbar();
 });
 $('tWord').onclick=()=>{ mode='word'; renderResults(true); };
 $('tRoot').onclick=()=>{ mode='root'; renderResults(true); };
+$('tSeq').onclick=()=>{ mode='seq'; renderResults(true); };
 function closePanel(){ panelOn=false; $('panel').classList.remove('on'); }
 $('phClose').onclick=closePanel;
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').classList.contains('on')||$('pick').classList.contains('on')) closeSheets(); else if(panelOn) closePanel(); else closePop(); } });
