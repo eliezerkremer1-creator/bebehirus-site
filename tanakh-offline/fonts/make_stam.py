@@ -34,6 +34,69 @@ def band_center(font, name, lo, hi, fallback):
     xs = [x for x, y in coords if lo <= y <= hi]
     return round((min(xs) + max(xs)) / 2) if xs else fallback
 
+def raster(gs, name, bounds, scale=0.2, pad=40):
+    """The letter as a black/white picture (1 pixel = 1/scale font units); returns (array, x_of_column_0, y_of_row_0)."""
+    import numpy as np
+    from PIL import Image, ImageDraw
+    from fontTools.pens.recordingPen import DecomposingRecordingPen
+    x0, y0, x1, y1 = bounds
+    W, H = int((x1 - x0 + 2 * pad) * scale) + 1, int((y1 - y0 + 2 * pad) * scale) + 1
+    px = lambda x, y: ((x - x0 + pad) * scale, (y1 + pad - y) * scale)
+    rec = DecomposingRecordingPen(gs); gs[name].draw(rec)
+    contours, cur, last = [], [], None
+    for op, args in rec.value:
+        if op == "moveTo": cur = [args[0]]; last = args[0]
+        elif op == "lineTo": cur.append(args[0]); last = args[0]
+        elif op == "qCurveTo":
+            pts = list(args)
+            if pts[-1] is None: pts = pts[:-1] + [cur[0]]
+            offs, end = pts[:-1], pts[-1]
+            for i, o in enumerate(offs):
+                nxt = end if i == len(offs) - 1 else ((o[0] + offs[i + 1][0]) / 2, (o[1] + offs[i + 1][1]) / 2)
+                for t in (0.25, 0.5, 0.75, 1):
+                    cur.append(((1 - t) ** 2 * last[0] + 2 * (1 - t) * t * o[0] + t * t * nxt[0], (1 - t) ** 2 * last[1] + 2 * (1 - t) * t * o[1] + t * t * nxt[1]))
+                last = nxt
+        elif op in ("closePath", "endPath"): contours.append(cur); cur = []
+    area = lambda c: sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(c, c[1:] + c[:1])) / 2
+    contours = [c for c in contours if len(c) > 2]
+    img = Image.new("L", (W, H), 0); d = ImageDraw.Draw(img)
+    outer_sign = 1 if area(max(contours, key=lambda c: abs(area(c)))) > 0 else -1
+    for c in sorted(contours, key=lambda c: -abs(area(c))):
+        d.polygon([px(*p) for p in c], fill=255 if area(c) * outer_sign > 0 else 0)
+    return np.array(img) > 127, x0 - pad, y1 + pad, scale
+
+def dagesh_spot(gs, name, bounds, dot_w):
+    """Where a dagesh goes: the middle of the open space inside the letter; for a thin letter (vav, yud...) just left of its stem."""
+    import numpy as np
+    from scipy.ndimage import distance_transform_edt
+    ink, ox, oy, sc = raster(gs, name, bounds)
+    H, W = ink.shape
+    x0, y0, x1, y1 = bounds
+    body_top = min(y1, 1150)
+    to_px = lambda x, y: (int((x - ox) * sc), int((oy - y) * sc))
+    if x1 - x0 < 560:                       # thin letter: the dot goes beside the stem, at mid height
+        ymid = (max(y0, 0) + body_top) / 2
+        _, row = to_px(x0, ymid)
+        cols = np.where(ink[row])[0]
+        left = ox + cols.min() / sc if len(cols) else x0
+        return round(left - 40 - dot_w / 2), round(ymid)
+    walls = ink.copy()                                               # the baseline and the letter's own side edges count as walls,
+    ix0, iy_floor = to_px(x0, max(y0, 0)); ix1, _ = to_px(x1, 0)      # so an open-bottomed letter (dalet, resh) gets its dot in the middle of the room
+    walls[:, :max(ix0, 0) + 2] = True; walls[:, min(ix1, W) - 2:] = True; walls[min(iy_floor, H):, :] = True
+    dist = distance_transform_edt(~walls) / sc                       # distance to the nearest ink or wall, in font units
+    best, bp = -1, None
+    for yy in range(0, H, 2):
+        y = oy - yy / sc
+        if y < max(y0, 0) + 80 or y > body_top - 80: continue
+        for xx in range(0, W, 2):
+            x = ox + xx / sc
+            if x < x0 + 80 or x > x1 - 80 or ink[yy, xx]: continue
+            above = ink[max(0, yy - int(900 * sc)):yy, xx].any()        # there is ink above (a bar roof) ...
+            side = ink[yy, :xx].any() or ink[yy, xx:].any()             # ... and ink to a side
+            if not (above and side): continue
+            if dist[yy, xx] > best: best, bp = dist[yy, xx], (x, y)
+    return (round(bp[0]), round(bp[1])) if bp else (round((x0 + x1) / 2), round((max(y0, 0) + body_top) / 2))
+
 def centroid_x(gs, name):
     from fontTools.pens.statisticsPen import StatisticsPen
     sp = StatisticsPen(glyphset=gs); gs[name].draw(sp); return sp.meanX
@@ -80,7 +143,9 @@ def make(src_name, out_name):
                 cx = round((cx + cx_mid) / 2) if side != "mid" else cx_mid
             if side == "above": y = round(y1 + GAP_ABOVE - ABOVE_REF)      # hug the top of this very letter (low letters like yud too)
             elif side == "below": y = round(y0 - GAP_BELOW - BELOW_REF)    # hug the bottom of this very letter
-            else: y = round((min(y1, 1150) + max(y0, 0)) / 2 - MID_REF)
+            else:                                                            # dagesh: where there is room inside this very letter
+                cx, cy = dagesh_spot(sgs, n, (x0, y0, x1, y1), 182)
+                y = round(cy - MID_REF)
             fea.append(f"  pos base {n} <anchor {cx} {y}> mark @{side.upper()};")
         fea.append(f"}} M_{side};")
     fea.append("feature mark { lookup M_above; lookup M_below; lookup M_mid; } mark;")
