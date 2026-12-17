@@ -656,7 +656,7 @@ function renderResults(reset){
   buildScope();
   $('tRoot').classList.toggle('act',isRoot); $('tWord').classList.toggle('act',mode==='word'); $('tSeq').classList.toggle('act',mode==='seq');
   nWords=countOcc(hits);
-  $('phSub').textContent = (scope.size?'בספרים שנבחרו: ':'')+`${hits.length.toLocaleString('he')} פסוקים`+(panelMulti?' שבהם כל המילים':` · ${nWords.toLocaleString('he')} מופעים`);
+  $('phSub').textContent = (scope.size?'בספרים שנבחרו: ':'')+(panelMulti?`${hits.length.toLocaleString('he')} פסוקים שבהם כל המילים`:`${nWords.toLocaleString('he')} מופעים ב־${hits.length.toLocaleString('he')} פסוקים`);
   if(reset){ $('list').innerHTML=''; shown=0; $('list').scrollTop=0; }
   appendMore();
 }
