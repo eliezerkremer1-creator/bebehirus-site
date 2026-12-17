@@ -202,8 +202,11 @@ body.locked{overflow:hidden}
 #lic summary{cursor:pointer;padding:8px 12px;font-weight:700}
 #lic pre{white-space:pre-wrap;direction:ltr;text-align:left;font-size:12px;line-height:1.45;margin:0;padding:6px 12px 12px;max-height:50vh;overflow:auto}
 #lic .ltr{direction:ltr;text-align:left;unicode-bidi:plaintext}
-.liclink{background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;padding:6px;font-size:13px}
-#splash .liclink{color:#6b3410;margin-top:6px}
+.liclink{background:none!important;border:none!important;color:var(--muted);cursor:pointer;padding:2px 6px;font-size:11px;opacity:.5;font-family:inherit;box-shadow:none}
+.liclink:hover{opacity:.9;text-decoration:underline}
+#splash button.liclink{color:#6b3410;position:absolute;bottom:12px;inset-inline-start:16px;margin:0;padding:2px 6px;font-size:11px;font-family:system-ui,sans-serif;border-radius:0;background:none;box-shadow:none;transform:none;opacity:.45}
+#splash button.liclink:hover{opacity:.9;transform:none;background:none}
+#set .liclink{display:block;margin:14px auto 0!important}
 @media print{#lic,#mbar,#splash,header,#pop,#panel,#set,#pick,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
 </style>
 </head>
@@ -253,7 +256,7 @@ body.locked{overflow:hidden}
   <label class="chk"><input type="checkbox" id="cNum"> מספרי פסוקים</label>
   <label class="chk"><input type="checkbox" id="cMarks"> סימני פ / ס</label>
   <button class="reset" id="bReset">איפוס כל ההגדרות</button>
-  <button class="liclink" id="licOpen2" style="margin-top:10px">ℹ מקורות ורישיונות</button>
+  <button class="liclink" id="licOpen2">מקורות ורישיונות</button>
   <button class="primary done" id="setDone">סיום – חזרה לקריאה</button>
   <div class="ver">גרסה: /*BUILD*/</div>
 </div>
