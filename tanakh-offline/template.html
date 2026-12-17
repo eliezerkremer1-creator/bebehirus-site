@@ -118,6 +118,9 @@ main.wide{max-width:1240px}
 .res .ref:hover{color:var(--accent)}
 .res .tx{font-size:calc(var(--fsz) * .88);line-height:1.95;text-align:start}
 .w.msel{background:var(--hl);outline:2px solid var(--accent);border-radius:4px}
+#qf{display:flex;gap:4px}#q{width:170px;padding:6px 10px;border:1px solid var(--line);border-radius:9px;background:#fff}
+#rootPick{display:none;flex-wrap:wrap;gap:5px;margin-top:6px;align-items:center;font-size:13px;color:var(--muted)}
+#rootPick.on{display:flex}#rootPick button{padding:2px 9px}#rootPick button.act{background:var(--accent);color:var(--onacc);border-color:var(--accent)}
 #bMulti.act{background:var(--accent);color:var(--onacc);border-color:var(--accent)}
 #mbar{position:fixed;inset-inline:0;bottom:0;z-index:47;display:none;justify-content:center;padding:10px;pointer-events:none}
 #mbar.on{display:flex}
@@ -204,6 +207,7 @@ body.locked{overflow:hidden}
   <h1>תנ״ך</h1>
   <select id="selBook" aria-label="ספר"></select>
   <select id="selCh" aria-label="פרק"></select>
+  <form id="qf" autocomplete="off"><input id="q" placeholder="🔍 הקלידו מילה לספירה" dir="rtl" enterkeyhint="search"><button class="primary">חפש</button></form>
   <button id="bMulti" title="בחירת כמה מילים וחיפוש שלהן יחד">☑ כמה מילים</button>
   <button id="bParsha" title="בחירת פרשה">📜 פרשיות</button>
   <button id="prev" title="הפרק הקודם">→ קודם</button>
@@ -272,6 +276,7 @@ body.locked{overflow:hidden}
     <div class="row"><h2 id="phTitle"></h2><button id="phClose">סגור ✕</button></div>
     <div class="sub" id="phSub"></div>
     <div id="scope"><button id="scopeBtn">📖 בחירת ספרים לחיפוש: כל התנ״ך</button><div id="scopeBox"></div></div>
+    <div id="rootPick"></div>
     <div id="tabs"><button id="tWord">המילה עצמה</button><button id="tRoot">כל השורש</button><button id="tSeq" style="display:none">ברצף</button></div>
   </div>
   <div id="list"></div>
@@ -532,8 +537,15 @@ $('bReset').onclick=()=>{ opts=Object.assign({},DEF); changed(); };
 
 /* ---------- index (built once, on first click) ---------- */
 let IDX=null;
+const FIN={'ך':'כ','ם':'מ','ן':'נ','ף':'פ','ץ':'צ'};
+const consCache=new Map();
+function consKey(raw,si){        // the word without prefix letters, without any vowels or marks, final letters made regular
+  const ck=raw+'|'+si; let k=consCache.get(ck);
+  if(k===undefined){ k=exactKey(raw,si).replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>FIN[c]); consCache.set(ck,k); }
+  return k;
+}
 function buildIndex(){
-  const vb=[],vc=[],vv=[],vs=[]; const byRoot=new Map(), byKey=new Map();
+  const vb=[],vc=[],vv=[],vs=[]; const byRoot=new Map(), byKey=new Map(), byCons=new Map();
   BOOKS.forEach((bk,b)=>bk.c.forEach((ch,c)=>ch.forEach((verse,v)=>{
     const id=vs.length; vb.push(b); vc.push(c); vv.push(v); vs.push(verse);
     for(const tok of verse.split(' ')){
@@ -541,9 +553,10 @@ function buildIndex(){
       let a=byRoot.get(w.root); if(!a) byRoot.set(w.root,a=[]); if(a[a.length-1]!==id) a.push(id);
       const k=exactKey(w.raw,w.si);
       a=byKey.get(k); if(!a) byKey.set(k,a=[]); if(a[a.length-1]!==id) a.push(id);
+      const kc=consKey(w.raw,w.si); a=byCons.get(kc); if(!a) byCons.set(kc,a=[]); if(a[a.length-1]!==id) a.push(id);
     }
   })));
-  IDX={vb,vc,vv,vs,byRoot,byKey};
+  IDX={vb,vc,vv,vs,byRoot,byKey,byCons};
 }
 function withIndex(fn){
   if(IDX) return fn();
@@ -579,6 +592,36 @@ document.addEventListener('click',e=>{
   showPop(wordAt(el));
 });
 
+/* ---------- typing a word to count it ---------- */
+function toast(m){ const e=$('busy'); e.textContent=m; e.classList.add('on'); clearTimeout(toast.t); toast.t=setTimeout(()=>{ e.classList.remove('on'); e.textContent='מכין את האינדקס… (פעם אחת בלבד)'; },2200); }
+function norm(s){ return s.replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>FIN[c]); }
+function rootsOf(q){          // which roots do the words with this spelling belong to (most frequent first)
+  const m=new Map();
+  for(const id of IDX.byCons.get(q)||[]) for(const tok of IDX.vs[id].split(' ')){ const w=parseWord(tok); if(consKey(w.raw,w.si)===q) m.set(w.root,(m.get(w.root)||0)+1); }
+  return [...m.entries()].sort((a,b)=>b[1]-a[1]);
+}
+function runTyped(){
+  let q=norm($('q').value); if(!q){ toast('הקלידו מילה בעברית'); return; }
+  withIndex(()=>{
+    let note='', use=q;
+    if(!(IDX.byCons.get(use)||[]).length){                 // maybe it has a prefix letter (ו ה ב כ ל מ ש): try without it
+      for(let i=1;i<=2&&use.length>2;i++){ const c=use.slice(1); use=c; if((IDX.byCons.get(c)||[]).length){ note='חיפשתי בלי אות השימוש: '+q.slice(0,q.length-c.length); break; } }
+    }
+    let cands=rootsOf(use);
+    if(!cands.length){                                       // not a word in the text; maybe a root itself
+      const ids=[]; ROOTS.forEach((r,i)=>{ if(norm(r[0])===q) ids.push(i); });
+      if(!ids.length){ toast('לא נמצאה המילה "'+$('q').value.trim()+'" בתנ״ך'); return; }
+      cands=ids.map(i=>[i,0]); use=q; note='';
+    }
+    cands=cands.filter((c,i)=>i===0||ROOTS[c[0]][0].length<=4);
+    typed={q:use,show:$('q').value.replace(/[^א-ת]/g,'').slice(note?q.length-use.length:0),note,cands:cands.slice(0,6),root:cands[0][0]};
+    selW=null; panelMulti=false; mode=(IDX.byCons.get(use)||[]).length?'word':'root';
+    panelOn=true; $('panel').classList.add('on'); renderResults(true);
+  });
+}
+$('qf').addEventListener('submit',e=>{ e.preventDefault(); runTyped(); });
+$('rootPick').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b||!typed) return; typed.root=+b.dataset.r; renderResults(true); });
+
 /* ---------- picking several words ---------- */
 let multi=false, msel=[];
 const mkey=m=>m.b+'.'+m.c+'.'+m.v+'.'+m.wi;
@@ -607,14 +650,14 @@ $('bMulti').onclick=()=>setMulti(!multi);
 $('mDone').onclick=()=>setMulti(false);
 $('mClear').onclick=()=>{ msel=[]; drawMbar(); };
 $('mchips').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; msel.splice(+b.dataset.i,1); drawMbar(); });
-$('mGo').onclick=()=>{ if(msel.length<2) return; mode='word'; panelMulti=true; withIndex(()=>{ panelOn=true; $('panel').classList.add('on'); renderResults(true); }); };
+$('mGo').onclick=()=>{ if(msel.length<2) return; mode='word'; panelMulti=true; typed=null; withIndex(()=>{ panelOn=true; $('panel').classList.add('on'); renderResults(true); }); };
 $('bAdd').onclick=()=>{ const w=selW; closePop(); multi=true; msel=[]; if(w){ const el=document.querySelector(`#text .w[data-b="${w.b}"][data-c="${w.c}"][data-v="${w.v}"][data-w="${w.wi}"]`); if(el) toggleMulti(el); } drawMbar(); };
 
 /* ---------- results panel ---------- */
-let panelOn=false, panelMulti=false, curPred=null, shown=0, scope=new Set(), allHits=[];  // scope: empty = the whole Tanakh
+let typed=null, panelOn=false, panelMulti=false, curPred=null, shown=0, scope=new Set(), allHits=[];  // scope: empty = the whole Tanakh
 const SECS=[['תורה',0,5],['נביאים',5,26],['כתובים',26,BOOKS.length]]; const PAGE=100; let hits=[];
 function openPanel(m){
-  mode=m; if(!selW) return; panelMulti=false;
+  mode=m; if(!selW) return; panelMulti=false; typed=null;
   withIndex(()=>{ panelOn=true; $('panel').classList.add('on'); renderResults(true); });
 }
 /* several words together: the verses that hold all of them (as words, as roots, or one right after the other) */
@@ -637,13 +680,23 @@ function multiHits(){
   return ids;
 }
 function renderResults(reset){
-  if(!IDX||(!selW&&!panelMulti)) return;
+  if(!IDX||(!selW&&!panelMulti&&!typed)) return;
   let isRoot=mode==='root', nWords;
   $('tSeq').style.display=panelMulti?'':'none';
   if(panelMulti){
     allHits=multiHits(); curPred=mode==='root'?(x=>msel.some(m=>m.root===x.root)?1:0):(x=>msel.some(m=>m.key===exactKey(x.raw,x.si))?2:0);
     $('phTitle').innerHTML=`<span class="heb">${msel.map(m=>esc(m.txt)).join(' + ')}</span>`;
     $('tWord').textContent='המילים עצמן'; $('tRoot').textContent='השורשים (המושג)';
+  } else if(typed){
+    const rn=typed.root!=null?ROOTS[typed.root][0]:null;
+    if(mode==='seq') mode='word'; isRoot=mode==='root'&&typed.root!=null; if(mode==='root'&&typed.root==null) mode='word';
+    allHits=(isRoot?IDX.byRoot.get(typed.root):IDX.byCons.get(typed.q))||[];
+    curPred=isRoot?(x=>x.root===typed.root?1:0):(x=>consKey(x.raw,x.si)===typed.q?2:0);
+    $('phTitle').innerHTML=isRoot?`שורש <span class="heb">${rn}</span>`:`המילה <span class="heb">${esc(typed.show)}</span> <small style="font-size:12px;color:var(--muted)">(בלי ניקוד)</small>`;
+    $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
+    const rp=$('rootPick');
+    rp.classList.toggle('on',isRoot&&typed.cands.length>1);
+    rp.innerHTML='השורש יכול להיות: '+typed.cands.map(([id,n])=>`<button data-r="${id}" class="heb${id===typed.root?' act':''}">${ROOTS[id][0]}</button>`).join('');
   } else {
     const w=selW, r=ROOTS[w.root];
     allHits=(isRoot?IDX.byRoot.get(w.root):IDX.byKey.get(w.key))||[];
@@ -652,11 +705,12 @@ function renderResults(reset){
     $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`;
     $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
   }
+  if(!typed) $('rootPick').classList.remove('on');
   hits=scope.size?allHits.filter(id=>scope.has(IDX.vb[id])):allHits;
   buildScope();
   $('tRoot').classList.toggle('act',isRoot); $('tWord').classList.toggle('act',mode==='word'); $('tSeq').classList.toggle('act',mode==='seq');
   nWords=countOcc(hits);
-  $('phSub').textContent = (scope.size?'בספרים שנבחרו: ':'')+(panelMulti?`${hits.length.toLocaleString('he')} פסוקים שבהם כל המילים`:`${nWords.toLocaleString('he')} מופעים ב־${hits.length.toLocaleString('he')} פסוקים`);
+  $('phSub').textContent = (scope.size?'בספרים שנבחרו: ':'')+(panelMulti?`${hits.length.toLocaleString('he')} פסוקים שבהם כל המילים`:`${nWords.toLocaleString('he')} מופעים ב־${hits.length.toLocaleString('he')} פסוקים`)+(typed&&typed.note&&!isRoot?' · '+typed.note:'');
   if(reset){ $('list').innerHTML=''; shown=0; $('list').scrollTop=0; }
   appendMore();
 }
