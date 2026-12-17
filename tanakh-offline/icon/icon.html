@@ -1,7 +1,24 @@
 <!doctype html><meta charset=utf-8><style>
 @font-face{font-family:S;src:url(../fonts/frank.woff2)}
 html,body{margin:0;background:transparent}
-.i{width:1024px;height:1024px;border-radius:224px;background:radial-gradient(circle at 50% 35%,#7a4a22,#3a1f0c 75%);position:relative;overflow:hidden}
+.i{width:1024px;height:1024px;border-radius:224px;background:radial-gradient(circle at 50% 30%,#7a4a22,#3a1f0c 75%);position:relative;overflow:hidden}
 .i:before{content:"";position:absolute;inset:36px;border:10px solid #d9a93f;border-radius:190px}
-.i b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:normal 820px/1 S;color:#f0c75a;padding-bottom:60px;text-shadow:0 8px 0 #1e0f05}
-</style><div class=i><b>ת</b></div>
+svg{position:absolute;inset:0}
+</style><div class=i><svg viewBox="0 0 1024 1024">
+<!-- cover -->
+<path d="M110 360 Q310 300 512 370 Q714 300 914 360 L914 760 Q714 700 512 770 Q310 700 110 760Z" fill="#c9922f"/>
+<!-- pages stack edge -->
+<path d="M140 385 Q320 335 512 395 Q704 335 884 385 L884 735 Q704 690 512 750 Q320 690 140 735Z" fill="#e8d3a0"/>
+<!-- left & right page -->
+<path d="M150 380 Q320 335 504 398 L504 730 Q320 672 150 718Z" fill="#fbf1d6"/>
+<path d="M874 380 Q704 335 520 398 L520 730 Q704 672 874 718Z" fill="#f6e8c3"/>
+<path d="M512 398 L512 732" stroke="#b98a3a" stroke-width="8"/>
+<!-- text lines -->
+<g stroke="#c9a96a" stroke-width="9" stroke-linecap="round" fill="none">
+<path d="M200 470 Q300 442 440 480"/><path d="M200 535 Q300 507 440 545"/><path d="M200 600 Q300 572 440 610"/><path d="M200 665 Q300 637 440 675"/>
+<path d="M584 480 Q724 442 824 470"/><path d="M584 545 Q724 507 824 535"/><path d="M584 610 Q724 572 824 600"/><path d="M584 675 Q724 637 824 665"/></g>
+<!-- ribbon -->
+<path d="M560 735 L560 860 L596 828 L632 860 L632 748Z" fill="#9c2a1f"/>
+<!-- letter -->
+<text x="512" y="360" text-anchor="middle" font-family="S" font-size="430" fill="#f0c75a" stroke="#1e0f05" stroke-width="6" paint-order="stroke">ת</text>
+</svg></div>
