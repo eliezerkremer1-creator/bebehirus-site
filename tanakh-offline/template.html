@@ -96,6 +96,7 @@ main.wide{max-width:1240px}
 #ph .row{display:flex;align-items:center;gap:8px}
 #ph h2{margin:0;font-size:19px;flex:1;color:var(--accent)}
 #ph .sub{color:var(--muted);font-size:14px;margin-top:4px}
+#malL{display:block;font-size:13px;margin:6px 2px 0;color:var(--muted);cursor:pointer}
 #tabs{display:flex;gap:6px;margin-top:8px}
 #tabs button{flex:1;padding:6px}
 #scope{margin-top:8px}
@@ -264,6 +265,10 @@ body.locked{overflow:hidden}
 #lic .ltr{direction:ltr;text-align:left;unicode-bidi:plaintext}
 .liclink{background:none!important;border:none!important;color:var(--muted);cursor:pointer;padding:2px 6px;font-size:11px;opacity:.5;font-family:inherit;box-shadow:none}
 .liclink:hover{opacity:.9;text-decoration:underline}
+#splash .gz{margin-top:min(22px,2.5vh);max-width:min(640px,88vw);font-family:"tf-frank","Times New Roman",serif;color:#4a2508}
+#splash .gz .q{font-size:clamp(15px,2.1vw,20px);line-height:1.5}
+#splash .gz .s{font-size:12px;opacity:.75;margin-top:2px}
+#splash .gz .n{font-size:clamp(13px,1.7vw,16px);margin-top:8px;font-weight:700}
 #splash button.liclink{color:#6b3410;position:absolute;bottom:12px;inset-inline-start:16px;margin:0;padding:2px 6px;font-size:11px;font-family:system-ui,sans-serif;border-radius:0;background:none;box-shadow:none;transform:none;opacity:.45}
 #splash button.liclink:hover{opacity:.9;transform:none;background:none}
 #set .liclink{display:block;margin:14px auto 0!important}
@@ -277,6 +282,7 @@ body.locked{overflow:hidden}
   <div class="stam l3">לְנֶגְדִּי תָמִיד</div>
   <div class="sub">תנ״ך עם ניקוד וטעמים</div>
   <button id="enter" autofocus>כניסה</button>
+  <div class="gz"><div class="q">״אמר רבי יוחנן: כל הגוזל את חבירו שוה פרוטה – כאילו נוטל נשמתו ממנו״</div><div class="s">בבא קמא קי״ט ע״א</div><div class="n">תוכנה זו מיועדת לשימוש מי שרכש אותה בלבד.</div></div>
   <button class="liclink" id="licOpen1">מקורות ורישיונות</button>
 </div>
 <header>
@@ -357,6 +363,7 @@ body.locked{overflow:hidden}
     <div id="scope"><button id="scopeBtn">📖 בחירת ספרים לחיפוש: כל התנ״ך</button><div id="scopeBox"></div></div>
     <div id="rootPick"></div>
     <div id="tabs"><button id="tWord">המילה עצמה</button><button id="tRoot">כל השורש</button><button id="tSeq" style="display:none">ברצף</button></div>
+    <label id="malL" title="אותה מילה בדיוק, גם אם כתובה חסר או מלא (למשל קוֹל / קֹל)"><input type="checkbox" id="cMal"> גם כתיב חסר ומלא</label>
   </div>
   <div id="list"></div>
 </aside>
@@ -720,8 +727,27 @@ function consKey(raw,si){        // the word without prefix letters, without any
   if(k===undefined){ k=exactKey(raw,si).replace(/[^א-ת]/g,'').replace(/[ךםןףץ]/g,c=>FIN[c]); consCache.set(ck,k); }
   return k;
 }
+/* same word, ignoring chaser/malei spelling: the vowels stay, the letters that only carry a vowel (ו, י) are dropped */
+const malCache=new Map();
+function malKey(raw,si){
+  const ck=raw+'|'+si; let k=malCache.get(ck); if(k!==undefined) return k;
+  const s=exactKey(raw,si).replace(/[\u0591-\u05AF\u05BD\u05BF\u05C0\u05C3-\u05C6]/g,'');
+  const cl=[]; for(const ch of s){ if(/[\u05D0-\u05EA]/.test(ch)) cl.push({l:ch,m:[]}); else if(cl.length) cl[cl.length-1].m.push(ch.charCodeAt(0)); }
+  const out=[];
+  for(let i=0;i<cl.length;i++){ const c=cl[i], prev=out[out.length-1];
+    if(i>0&&prev&&c.l==='ו'&&c.m.length===1&&c.m[0]===0x5B9){ prev.m.push(0x5B9); continue; }   // holam male
+    if(i>0&&prev&&c.l==='ו'&&c.m.length===1&&c.m[0]===0x5BC){ prev.m.push(0x5BB); continue; }   // shuruk = kubutz
+    if(i>0&&prev&&c.l==='י'&&c.m.length===0&&prev.m.some(x=>x===0x5B4||x===0x5B5||x===0x5B6)) continue; // chiriq/tzere/segol male
+    out.push({l:c.l,m:c.m.slice()});
+  }
+  k=out.map(c=>c.l+[...new Set(c.m)].sort((a,b)=>a-b).map(x=>String.fromCharCode(x)).join('')).join('');
+  malCache.set(ck,k); return k;
+}
+let malOpt=false; try{ malOpt=localStorage.getItem('tanakhMal')==='1'; }catch(e){}
+const kk=(raw,si)=>malOpt?malKey(raw,si):exactKey(raw,si);
+const ix=()=>malOpt?IDX.byMal:IDX.byKey;
 function buildIndex(){
-  const vb=[],vc=[],vv=[],vs=[]; const byRoot=new Map(), byKey=new Map(), byCons=new Map();
+  const vb=[],vc=[],vv=[],vs=[]; const byRoot=new Map(), byKey=new Map(), byCons=new Map(), byMal=new Map();
   BOOKS.forEach((bk,b)=>bk.c.forEach((ch,c)=>ch.forEach((verse,v)=>{
     const id=vs.length; vb.push(b); vc.push(c); vv.push(v); vs.push(verse);
     for(const tok of verse.split(' ')){
@@ -729,10 +755,11 @@ function buildIndex(){
       let a=byRoot.get(w.root); if(!a) byRoot.set(w.root,a=[]); if(a[a.length-1]!==id) a.push(id);
       const k=exactKey(w.raw,w.si);
       a=byKey.get(k); if(!a) byKey.set(k,a=[]); if(a[a.length-1]!==id) a.push(id);
+      const km=malKey(w.raw,w.si); a=byMal.get(km); if(!a) byMal.set(km,a=[]); if(a[a.length-1]!==id) a.push(id);
       const kc=consKey(w.raw,w.si); a=byCons.get(kc); if(!a) byCons.set(kc,a=[]); if(a[a.length-1]!==id) a.push(id);
     }
   })));
-  IDX={vb,vc,vv,vs,byRoot,byKey,byCons};
+  IDX={vb,vc,vv,vs,byRoot,byKey,byCons,byMal};
 }
 function withIndex(fn){
   if(IDX) return fn();
@@ -819,7 +846,7 @@ function setMulti(on){ multi=on; if(on){ closePop(); closePanel(); } else msel=[
 function toggleMulti(el){
   const w=wordAt(el), i=msel.findIndex(m=>mkey(m)===mkey(w));
   if(i>=0) msel.splice(i,1);
-  else msel.push({b:w.b,c:w.c,v:w.v,wi:w.wi,root:w.root,key:w.key,txt:display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'')});
+  else msel.push({b:w.b,c:w.c,v:w.v,wi:w.wi,root:w.root,key:w.key,raw:w.raw,si:w.si,txt:display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'')});
   drawMbar();
 }
 $('bMulti').onclick=()=>setMulti(!multi);
@@ -841,14 +868,14 @@ function multiHits(){
   const ws=msel.slice();
   const sameV=ws.every(x=>x.b===ws[0].b&&x.c===ws[0].c&&x.v===ws[0].v);
   const ordered=sameV?ws.slice().sort((a,b)=>a.wi-b.wi):ws;
-  const lists=ws.map(x=>mode==='root'?IDX.byRoot.get(x.root):IDX.byKey.get(x.key)).map(l=>l||[]);
+  const lists=ws.map(x=>mode==='root'?IDX.byRoot.get(x.root):ix().get(malOpt?malKey(x.raw,x.si):x.key)).map(l=>l||[]);
   lists.sort((a,b)=>a.length-b.length);
   const sets=lists.slice(1).map(l=>new Set(l));
   let ids=lists[0].filter(id=>sets.every(s=>s.has(id)));
   if(mode==='seq'){
-    const keys=ordered.map(x=>x.key), n=keys.length;
+    const keys=ordered.map(x=>kk(x.raw,x.si)), n=keys.length;
     ids=ids.filter(id=>{
-      const ks=IDX.vs[id].split(' ').map(tok=>{ const p=parseWord(tok); return exactKey(p.raw,p.si); });
+      const ks=IDX.vs[id].split(' ').map(tok=>{ const p=parseWord(tok); return kk(p.raw,p.si); });
       for(let i=0;i+n<=ks.length;i++){ let ok=true; for(let j=0;j<n;j++) if(ks[i+j]!==keys[j]){ ok=false; break; } if(ok) return true; }
       return false;
     });
@@ -860,7 +887,7 @@ function renderResults(reset){
   let isRoot=mode==='root', nWords;
   $('tSeq').style.display=panelMulti?'':'none';
   if(panelMulti){
-    allHits=multiHits(); curPred=mode==='root'?(x=>msel.some(m=>m.root===x.root)?1:0):(x=>msel.some(m=>m.key===exactKey(x.raw,x.si))?2:0);
+    allHits=multiHits(); curPred=mode==='root'?(x=>msel.some(m=>m.root===x.root)?1:0):(x=>msel.some(m=>kk(m.raw,m.si)===kk(x.raw,x.si))?2:0);
     $('phTitle').innerHTML=`<span class="heb">${msel.map(m=>esc(m.txt)).join(' + ')}</span>`;
     $('tWord').textContent='המילים עצמן'; $('tRoot').textContent='השורשים (המושג)';
   } else if(typed){
@@ -875,8 +902,9 @@ function renderResults(reset){
     rp.innerHTML='השורש יכול להיות: '+typed.cands.map(([id,n])=>`<button data-r="${id}" class="heb${id===typed.root?' act':''}">${ROOTS[id][0]}</button>`).join('');
   } else {
     const w=selW, r=ROOTS[w.root];
-    allHits=(isRoot?IDX.byRoot.get(w.root):IDX.byKey.get(w.key))||[];
-    curPred=isRoot?(x=>x.root===w.root?1:0):(x=>exactKey(x.raw,x.si)===w.key?2:0);
+    const wk=kk(w.raw,w.si);
+    allHits=(isRoot?IDX.byRoot.get(w.root):ix().get(wk))||[];
+    curPred=isRoot?(x=>x.root===w.root?1:0):(x=>kk(x.raw,x.si)===wk?2:0);
     const shownWord=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'');
     $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`;
     $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
@@ -884,6 +912,7 @@ function renderResults(reset){
   if(!typed) $('rootPick').classList.remove('on');
   hits=scope.size?allHits.filter(id=>scope.has(IDX.vb[id])):allHits;
   buildScope();
+  $('malL').style.display=(typed||isRoot)?'none':'';$('cMal').checked=malOpt;
   $('tRoot').classList.toggle('act',isRoot); $('tWord').classList.toggle('act',mode==='word'); $('tSeq').classList.toggle('act',mode==='seq');
   nWords=countOcc(hits);
   $('phSub').textContent = (scope.size?'בספרים שנבחרו: ':'')+(panelMulti?`${hits.length.toLocaleString('he')} פסוקים שבהם כל המילים`:`${nWords.toLocaleString('he')} מופעים ב־${hits.length.toLocaleString('he')} פסוקים`)+(typed&&typed.note&&!isRoot?' · '+typed.note:'');
@@ -903,6 +932,7 @@ function buildScope(){
   $('scopeBox').innerHTML=h;
   $('scopeBtn').textContent='📖 בחירת ספרים לחיפוש: '+(scope.size?(scope.size===1?BOOKS[[...scope][0]].n:scope.size+' ספרים'):'כל התנ״ך');
 }
+$('cMal').onchange=e=>{ malOpt=e.target.checked; try{localStorage.setItem('tanakhMal',malOpt?'1':'0');}catch(x){} renderResults(true); };
 $('scopeBtn').onclick=()=>$('scopeBox').classList.toggle('on');
 $('scopeBox').addEventListener('click',e=>{
   const t=e.target;
