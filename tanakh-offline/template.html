@@ -364,9 +364,9 @@ body.locked{overflow:hidden}
   <details class="card noprint" id="planSet"><summary>הגדרות התכנית</summary>
     <div class="r"><label>מה לומדים: <select id="plScope"></select></label></div>
     <div class="r"><label>בכמה זמן: <select id="plDur"><option value="6">חצי שנה</option><option value="12" selected>שנה אחת</option><option value="24">שנתיים</option><option value="36">שלוש שנים</option><option value="0">עד תאריך שאבחר</option></select></label>
-      <label id="plEndL" style="display:none">עד: <input type="date" id="plEnd"></label></div>
+      <label id="plEndL" style="display:none">עד: <span class="hpk" data-for="plEnd"></span></label></div>
     <div class="r"><label>ימי לימוד: <select id="plDays"><option value="all">כל הימים</option><option value="noshab" selected>בלי שבת</option><option value="nofri">בלי שישי ושבת</option></select></label></div>
-    <div class="r"><label>מתחילים ב: <input type="date" id="plStart"></label></div>
+    <div class="r"><label>מתחילים ב: <span class="hpk" data-for="plStart"></span></label></div>
     <div class="r"><label>חלוקה: <select id="plSplit"><option value="ch" selected>לפי פרקים שלמים</option><option value="v">לפי פסוקים (כמות שווה בכל יום)</option></select></label></div>
     <div class="r"><button class="primary" id="plBuild">בנה לי תכנית</button><button id="plReset">מחק את התכנית</button></div>
   </details>
@@ -953,7 +953,7 @@ const addDays=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
 const todayD=()=>{ const n=new Date(); return new Date(n.getFullYear(),n.getMonth(),n.getDate()); };
 const HEBDATE=new Intl.DateTimeFormat('he-u-ca-hebrew',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 const GREG=new Intl.DateTimeFormat('he-IL',{day:'numeric',month:'long',year:'numeric'});
-function planDateText(d){ try{ return HEBDATE.format(d)+' ('+GREG.format(d)+')'; }catch(e){ return d.toLocaleDateString(); } }
+function planDateText(d){ try{ return HEBDATE.format(d); }catch(e){ return d.toLocaleDateString(); } }
 function planRange(sc){ if(sc==='all') return [0,BOOKS.length]; if(sc[0]==='s'){ const s=SECS[+sc.slice(1)]; return [s[1],s[2]]; } return [+sc.slice(1),+sc.slice(1)+1]; }
 function planDayOk(d,mode){ const w=d.getDay(); return mode==='all'||(mode==='noshab'?w!==6:(w!==6&&w!==5)); }
 function segLabel(s){
@@ -1024,6 +1024,43 @@ function planOpts(){
   const months=+$('plDur').value;
   return {scope:$('plScope').value,months,days:$('plDays').value,start:$('plStart').value||ymd(todayD()),end:$('plEnd').value||ymd(addDays(todayD(),364)),split:$('plSplit').value};
 }
+
+/* Hebrew-date picker: year / month / day selects; value is stored as yyyy-mm-dd (hidden) */
+const HP_EN=new Intl.DateTimeFormat('en-u-ca-hebrew-nu-latn',{day:'numeric',month:'long',year:'numeric'});
+const HP_HE=new Intl.DateTimeFormat('he-u-ca-hebrew',{month:'long'});
+const HP_HY=new Intl.DateTimeFormat('he-u-ca-hebrew',{year:'numeric'});
+function hpParts(d){ const o={}; HP_EN.formatToParts(d).forEach(x=>{o[x.type]=x.value;}); return {y:+o.year,m:o.month,d:+o.day}; }
+function hpYear(Y){ // months of Hebrew year Y: [{key,name,first:Date,n}]
+  const out=[], idx={}; let d=new Date(Y-3761,7,20,12);
+  for(let i=0;i<400;i++,d=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1,12)){
+    const q=hpParts(d); if(q.y<Y) continue; if(q.y>Y) break;
+    if(!(q.m in idx)){ idx[q.m]=out.length; out.push({key:q.m,name:HP_HE.format(d),first:d,n:0}); }
+    out[idx[q.m]].n++;
+  }
+  return out;
+}
+function hpInit(span){
+  const id=span.dataset.for, hid=document.createElement('input'); hid.type='hidden'; hid.id=id;
+  const sd=document.createElement('select'), sm=document.createElement('select'), sy=document.createElement('select');
+  span.append(sd,sm,sy,hid); let val='';
+  const Y0=hpParts(new Date()).y;
+  for(let y=Y0-1;y<=Y0+8;y++){ const o=document.createElement('option'); o.value=y; o.textContent=HP_HY.format(new Date(y-3761+1,0,1,12)).replace(/[^\u05D0-\u05EA"״׳']/g,'')||y; sy.append(o); }
+  // year label: take Hebrew year of a date known to be in year y (Jan 1 of y-3760)
+  [...sy.options].forEach(o=>{ o.textContent=HP_HY.format(new Date(+o.value-3760,0,1,12)); });
+  let months=[];
+  function fillMonths(keep){ months=hpYear(+sy.value); sm.innerHTML=months.map((m,i)=>`<option value="${i}">${m.name}</option>`).join(''); sm.value=Math.min(keep,months.length-1); fillDays(0); }
+  function fillDays(keep){ const m=months[+sm.value]; sd.innerHTML=Array.from({length:m.n},(_,i)=>`<option value="${i}">${heb(i+1)}</option>`).join(''); sd.value=Math.min(keep,m.n-1); }
+  function commit(){ const m=months[+sm.value], d=new Date(m.first.getFullYear(),m.first.getMonth(),m.first.getDate()+ +sd.value,12); val=ymd(d); }
+  function show(v){ val=v; const d=fromYmd(v), q=hpParts(d); if(![...sy.options].some(o=>+o.value===q.y)) { const o=document.createElement('option'); o.value=q.y; o.textContent=HP_HY.format(d); sy.append(o); }
+    sy.value=q.y; months=hpYear(q.y); sm.innerHTML=months.map((m,i)=>`<option value="${i}">${m.name}</option>`).join('');
+    const mi=months.findIndex(m=>m.key===q.m); sm.value=mi; fillDays(q.d-1); }
+  sy.onchange=()=>{ const k=+sm.value; fillMonths(k); commit(); };
+  sm.onchange=()=>{ fillDays(+sd.value); commit(); };
+  sd.onchange=commit;
+  Object.defineProperty(hid,'value',{get(){return val;},set(v){ if(v) show(v); }});
+  show(ymd(new Date()));
+}
+document.querySelectorAll('.hpk').forEach(hpInit);
 $('plScope').innerHTML='<option value="all">כל התנ״ך</option>'+SECS.map(([n],i)=>`<option value="s${i}">${n} בלבד</option>`).join('')+'<optgroup label="ספר מסוים">'+BOOKS.map((b,i)=>`<option value="b${i}">${b.n}</option>`).join('')+'</optgroup>';
 $('plStart').value=ymd(todayD()); $('plEnd').value=ymd(addDays(todayD(),364));
 $('plDur').onchange=()=>{ $('plEndL').style.display=$('plDur').value==='0'?'':'none'; };
