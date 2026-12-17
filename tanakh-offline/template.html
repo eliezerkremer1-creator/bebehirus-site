@@ -222,6 +222,8 @@ body.locked{overflow:hidden}
 #gem .vs{padding:5px 0;border-bottom:1px dotted var(--line)}
 #gem .vs a{color:var(--accent);cursor:pointer;font-size:13px;font-weight:700;text-decoration:underline;display:inline-block;margin-inline-end:8px}
 #gem mark{background:var(--hl);border-radius:4px;padding:0 2px;color:inherit}
+#gem .gtabs{margin-top:12px}
+#gem .gtabs button{flex:1}
 @media print{#gem{display:none!important}}
 #lic{position:fixed;inset:0;z-index:300;background:var(--bg);overflow:auto;display:none}
 #lic.on{display:block}
@@ -264,7 +266,7 @@ body.locked{overflow:hidden}
   <label class="chk"><input type="checkbox" id="cTaam" checked> טעמים</label>
   <button id="fMinus" title="הקטן">א−</button>
   <button id="fPlus" title="הגדל">א+</button>
-  <button id="bGem">🔢 גימטריא</button>
+  <button id="bGem">✨ פרפראות לחכמה</button>
   <button id="bSet" class="primary">⚙ עיצוב</button>
 </header>
 
@@ -330,15 +332,17 @@ body.locked{overflow:hidden}
   </div>
   <div id="list"></div>
 </aside>
-<div id="gem" role="dialog" aria-label="גימטריא"><div class="in">
-  <div class="top"><h2>🔢 גימטריא</h2><button class="primary" id="gemX">← חזרה לתנ״ך</button></div>
+<div id="gem" role="dialog" aria-label="פרפראות לחכמה"><div class="in">
+  <div class="top"><h2>✨ פרפראות לחכמה</h2><button class="primary" id="gemX">← חזרה לתנ״ך</button></div>
+  <div class="seg gtabs" id="gTab"><button data-p="gem" class="act">גימטריא</button><button data-p="rt">ראשי וסופי תיבות</button><button data-p="sub">אתב״ש ואלב״ם</button><button data-p="mil">מילוי</button><button data-p="els">דילוג אותיות</button></div>
+  <div class="r" style="margin:10px 0 0"><label>חיפוש ב: <select id="gScope"></select></label></div>
+  <div class="gp" id="gp-gem">
 
   <div class="card">
     <h3>הקלידו מספר, או מילה, או פסוק</h3>
     <textarea id="gIn" class="heb" placeholder="מספר (למשל 358) למציאת מילים וקבוצות מילים בתנ״ך, או טקסט בעברית לחישוב הגימטריא שלו" dir="rtl"></textarea>
-    <div class="r"><span>שיטה:</span><div class="seg" id="gMeth"><button data-m="reg" class="act">רגיל</button><button data-m="gad">גדול (סופיות 500–900)</button><button data-m="sid">סידורי</button><button data-m="kat">קטן</button></div></div>
-    <div class="r"><button class="primary" id="gGo">חשב / חפש</button>
-      <label>חיפוש ב: <select id="gScope"></select></label></div>
+    <div class="r"><span>שיטה:</span><div class="seg" id="gMeth"><button data-m="reg" class="act">רגיל</button><button data-m="gad">גדול (סופיות 500–900)</button><button data-m="sid">סידורי</button><button data-m="kat">קטן</button><button data-m="kdm">קדמי</button><button data-m="prt">פרטי</button></div></div>
+    <div class="r"><button class="primary" id="gGo">חשב / חפש</button></div>
   </div>
 
   <div class="card">
@@ -347,6 +351,42 @@ body.locked{overflow:hidden}
   </div>
 
   <div id="gOut"></div>
+  </div>
+
+  <div class="gp" id="gp-rt" style="display:none">
+    <div class="card"><h3>ראשי תיבות וסופי תיבות של פסוק</h3>
+      <div class="r" id="rtPick"></div><div id="rtOut"></div></div>
+    <div class="card"><h3>חיפוש: איפה ראשי התיבות (או סופי התיבות) של מילים רצופות מרכיבים מילה?</h3>
+      <input type="text" id="rtQ" class="heb" placeholder="למשל: אמת" dir="rtl">
+      <div class="r"><div class="seg" id="rtM"><button data-m="first" class="act">ראשי תיבות</button><button data-m="last">סופי תיבות</button></div><button class="primary" id="rtGo">חפש</button></div>
+      <p class="note">המילים צריכות לבוא אחת אחרי השנייה באותו פסוק. מילים קצרות ימצאו הרבה פעמים במקרה.</p>
+      <div id="rtRes"></div></div>
+  </div>
+
+  <div class="gp" id="gp-sub" style="display:none">
+    <div class="card"><h3>חילוף אותיות</h3>
+      <textarea id="sbIn" class="heb" placeholder="הקלידו מילה או כמה מילים" dir="rtl"></textarea>
+      <div class="r"><div class="seg" id="sbM"><button data-m="atb" class="act">אתב״ש (א↔ת, ב↔ש…)</button><button data-m="alb">אלב״ם (א↔ל, ב↔מ…)</button></div><button class="primary" id="sbGo">חלף</button></div>
+      <div id="sbOut"></div></div>
+    <div class="card"><h3>מילים בתנ״ך שהחילוף שלהן הוא גם מילה בתנ״ך</h3>
+      <div class="r"><label>שיטה: <select id="sbM2"><option value="atb">אתב״ש</option><option value="alb">אלב״ם</option></select></label><label>לפחות <select id="sbMin"><option>3</option><option selected>4</option><option>5</option></select> אותיות</label><button class="primary" id="sbFind">חפש</button></div>
+      <div id="sbRes"></div></div>
+  </div>
+
+  <div class="gp" id="gp-mil" style="display:none">
+    <div class="card"><h3>מילוי</h3>
+      <textarea id="mlIn" class="heb" placeholder="הקלידו מילה, למשל שם הוי״ה או כל מילה אחרת" dir="rtl"></textarea>
+      <div class="r"><label>ה׳: <select id="mlH"><option value="הא">הא</option><option value="הה">הה</option><option value="הי" selected>הי</option></select></label><label>ו׳: <select id="mlV"><option value="וו">וו</option><option value="ויו" selected>ויו</option><option value="ואו">ואו</option></select></label><button class="primary" id="mlGo">חשב</button></div>
+      <div id="mlOut"></div></div>
+  </div>
+
+  <div class="gp" id="gp-els" style="display:none">
+    <div class="card"><h3>דילוג אותיות</h3>
+      <input type="text" id="elQ" class="heb" placeholder="מילה לחיפוש, למשל תורה" dir="rtl">
+      <div class="r"><label>דילוג עד: <input type="number" id="elMax" value="300" min="2" max="3000" style="width:90px;font-size:15px;padding:6px"></label><label><input type="checkbox" id="elBack" checked> גם לאחור</label><button class="primary" id="elGo">חפש</button></div>
+      <p class="note">מחפש את אותיות המילה במרווחים קבועים בתוך הספר (בלי רווחים בין המילים). זה חיפוש מתמטי: מילים קצרות יימצאו הרבה פעמים במקרה. הדילוג 1 (רצוף) לא נכלל.</p>
+      <div id="elOut"></div></div>
+  </div>
 </div></div>
 <div id="lic" role="dialog" aria-label="מקורות ורישיונות"><div class="in">
   <div class="top"><h2>מקורות ורישיונות</h2><button class="primary" id="licX">✕ סגור</button></div>
@@ -860,13 +900,15 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('lic').class
 const GV={א:1,ב:2,ג:3,ד:4,ה:5,ו:6,ז:7,ח:8,ט:9,י:10,כ:20,ל:30,מ:40,נ:50,ס:60,ע:70,פ:80,צ:90,ק:100,ר:200,ש:300,ת:400};
 const GF={ך:500,ם:600,ן:700,ף:800,ץ:900}, GR={ך:'כ',ם:'מ',ן:'נ',ף:'פ',ץ:'צ'};
 const ORD='אבגדהוזחטיכלמנסעפצקרשת';
-const METH={reg:'רגיל',gad:'גדול',sid:'סידורי',kat:'קטן'};
+const METH={reg:'רגיל',gad:'גדול',sid:'סידורי',kat:'קטן',kdm:'קדמי',prt:'פרטי'};
 let gmeth='reg';
 function letterVal(ch,m){
   if(m==='gad') return GF[ch]||GV[ch]||0;
   const c=GR[ch]||ch; const v=GV[c]; if(!v) return 0;
   if(m==='sid') return ORD.indexOf(c)+1;
   if(m==='kat') return +String(v)[0];
+  if(m==='kdm'){ let s=0; for(let k=0;k<=ORD.indexOf(c);k++) s+=GV[ORD[k]]; return s; }
+  if(m==='prt') return v*v;
   return v;
 }
 const letters=s=>s.replace(/[^א-ת]/g,'');
@@ -959,7 +1001,6 @@ $('gOut').addEventListener('click',e=>{
   const f=e.target.closest('#gFind'); if(f){ gFindNumber(+f.dataset.n); return; }
   const tb=e.target.closest('#gTabs button'); if(tb&&gRes){ gRes.tab=tb.dataset.t; gDrawRes(); return; }
   if(e.target.closest('#gMoreB')){ gDrawRes(true); return; }
-  const go=e.target.closest('[data-go]'); if(go){ const [b,c,v]=go.dataset.go.split('.').map(Number); $('gem').classList.remove('on'); go2(b,c,v); return; }
   const hd=e.target.closest('.row .hd'); if(hd) gOpenRow(hd.parentNode);
 });
 function go2(b,c,v){ closePanel(); closePop(); go(b,c,v); }
@@ -973,6 +1014,96 @@ $('gPick').onclick=()=>{
   const b=+$('gBk').value,c=+$('gCh').value,v=+$('gVs').value;
   $('gIn').value=BOOKS[b].c[c][v].split(' ').map(t=>splitWords(parseWord(t).raw).map(letters).join(' ')).join(' ').trim();
   gRun();
+};
+
+
+/* ---- tabs of the page ---- */
+$('gTab').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return;
+  document.querySelectorAll('#gTab button').forEach(x=>x.classList.toggle('act',x===b));
+  document.querySelectorAll('#gem .gp').forEach(p=>p.style.display=p.id==='gp-'+b.dataset.p?'':'none'); });
+$('gem').addEventListener('click',e=>{
+  const go=e.target.closest('[data-go]'); if(go){ const [b,c,v]=go.dataset.go.split('.').map(Number); $('gem').classList.remove('on'); go2(b,c,v); return; }
+  const fd=e.target.closest('[data-find]'); if(fd){ $('gem').classList.remove('on'); $('q').value=fd.dataset.find; runTyped(); }
+});
+const nf=s=>s.replace(/[ךםןףץ]/g,c=>GR[c]);                        // finals -> regular
+const toFinal=s=>s.replace(/[כמנפצ]$/,c=>({כ:'ך',מ:'ם',נ:'ן',פ:'ף',צ:'ץ'}[c]));
+const finalWords=s=>s.split(/\s+/).map(toFinal).join(' ');
+function pickerInit(boxId,onPick,label){
+  const box=$(boxId); box.innerHTML=`<select class="pb"></select><select class="pc"></select><select class="pv"></select><button>${label}</button>`;
+  const [sb,sc,sv,bt]=box.children;
+  sb.innerHTML=BOOKS.map((b,i)=>`<option value="${i}">${b.n}</option>`).join('');
+  const fc=()=>{ sc.innerHTML=BOOKS[+sb.value].c.map((_,i)=>`<option value="${i}">פרק ${heb(i+1)}</option>`).join(''); fv(); };
+  const fv=()=>{ sv.innerHTML=BOOKS[+sb.value].c[+sc.value].map((_,i)=>`<option value="${i}">פסוק ${heb(i+1)}</option>`).join(''); };
+  sb.onchange=fc; sc.onchange=fv; fc(); bt.onclick=()=>onPick(+sb.value,+sc.value,+sv.value);
+}
+function verseWords(b,c,v){ const ws=[]; BOOKS[b].c[c][v].split(' ').forEach(t=>splitWords(parseWord(t).raw).forEach(p=>ws.push({r:p,c:letters(p)}))); return ws; }
+function vsRow(vs,i,j){ return `<div class="vs heb"><a data-go="${vs.b}.${vs.c}.${vs.v}">${refText(vs.b,vs.c,vs.v)}</a>${vsHtml(vs,i,j)}</div>`; }
+
+/* ---- first / last letters ---- */
+pickerInit('rtPick',(b,c,v)=>{
+  const ws=verseWords(b,c,v); const f=ws.map(w=>w.c[0]).join(''), l=nf(ws.map(w=>w.c[w.c.length-1]).join(''));
+  $('rtOut').innerHTML=`<div class="tot"><div><b class="heb">${f}</b><small>ראשי תיבות · גימטריא ${wordVal(f,'reg')}</small></div><div><b class="heb">${finalWords(l)}</b><small>סופי תיבות · גימטריא ${wordVal(l,'reg')}</small></div></div>`+
+   `<table><tr><th>מילה</th><th>ראשונה</th><th>אחרונה</th></tr>${ws.map(w=>`<tr><td class="w heb">${w.r.replace(TAAM,'')}</td><td class="heb">${w.c[0]}</td><td class="heb">${w.c[w.c.length-1]}</td></tr>`).join('')}</table>`;
+},'הצג');
+let rtMode='first';
+$('rtM').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; rtMode=b.dataset.m; document.querySelectorAll('#rtM button').forEach(x=>x.classList.toggle('act',x===b)); });
+$('rtGo').onclick=()=>{
+  const q=nf(letters($('rtQ').value)); if(q.length<2){ $('rtRes').innerHTML='<p class="note">הקלידו מילה של שתי אותיות לפחות.</p>'; return; }
+  gemIndex(); const sc=$('gScope').value, out=[]; let total=0;
+  for(const vs of GW){ if(!inScope(vs.b,sc)) continue;
+    const s=vs.ws.map(w=>rtMode==='first'?nf(w.c[0]):nf(w.c[w.c.length-1])).join('');
+    for(let k=s.indexOf(q);k>=0;k=s.indexOf(q,k+1)){ total++; if(out.length<300) out.push(vsRow(vs,k,k+q.length-1)); } }
+  $('rtRes').innerHTML=`<p class="note">נמצאו ${total.toLocaleString('he')} מקומות${total>300?' (מוצגים 300 הראשונים)':''}</p>`+out.join('');
+};
+
+/* ---- atbash / albam ---- */
+const SUB={atb:c=>ORD[21-ORD.indexOf(c)],alb:c=>{ const i=ORD.indexOf(c); return ORD[i<11?i+11:i-11]; }};
+function subWord(w,m){ return finalWords([...nf(w)].map(c=>SUB[m](c)).join('')); }
+let sbm='atb';
+$('sbM').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; sbm=b.dataset.m; document.querySelectorAll('#sbM button').forEach(x=>x.classList.toggle('act',x===b)); if($('sbIn').value.trim()) $('sbGo').click(); });
+$('sbGo').onclick=()=>{
+  const ws=$('sbIn').value.split(/[\s־]+/).map(letters).filter(Boolean); if(!ws.length){ $('sbOut').innerHTML='<p class="note">הקלידו מילה.</p>'; return; }
+  gemIndex(); const cnt=new Map(); GW.forEach(vs=>vs.ws.forEach(w=>{ const k=nf(w.c); cnt.set(k,(cnt.get(k)||0)+1); }));
+  $('sbOut').innerHTML=`<div class="tot"><div><b class="heb">${ws.map(w=>subWord(w,sbm)).join(' ')}</b><small>החילוף</small></div></div><table><tr><th>מקור</th><th>חילוף</th><th>המילה החדשה בתנ״ך (בדיוק כך)</th></tr>${ws.map(w=>{ const s=subWord(w,sbm), n=cnt.get(nf(s))||0; return `<tr><td class="w heb">${w}</td><td class="w heb">${s}</td><td>${n?`${n.toLocaleString('he')} פעמים · <a data-find="${s}" style="cursor:pointer;color:var(--accent);text-decoration:underline">הצג</a>`:'לא מופיעה'}</td></tr>`; }).join('')}</table>`;
+};
+$('sbFind').onclick=()=>{
+  gemIndex(); const m=$('sbM2').value, min=+$('sbMin').value, sc=$('gScope').value, cnt=new Map();
+  GW.forEach(vs=>{ if(inScope(vs.b,sc)) vs.ws.forEach(w=>{ const k=nf(w.c); cnt.set(k,(cnt.get(k)||0)+1); }); });
+  const res=[]; for(const [w,n] of cnt){ if(w.length<min) continue; const s=nf([...w].map(c=>SUB[m](c)).join('')); if(s!==w&&w<s&&cnt.has(s)) res.push([w,s,n,cnt.get(s)]); }
+  res.sort((a,b)=>b[0].length-a[0].length||(b[2]+b[3])-(a[2]+a[3]));
+  $('sbRes').innerHTML=`<p class="note">${res.length.toLocaleString('he')} זוגות${res.length>200?' (מוצגים 200)':''}. שימו לב: אות אחת ששונה בכתיב, כמו בשמות ובמילים נדירות, לפעמים נותנת זוג במקרה.</p><table><tr><th>מילה</th><th>החילוף</th><th>מופעים</th></tr>${res.slice(0,200).map(([a,b,x,y])=>`<tr><td class="w heb"><a data-find="${finalWords(a)}" style="cursor:pointer">${finalWords(a)}</a></td><td class="w heb"><a data-find="${finalWords(b)}" style="cursor:pointer">${finalWords(b)}</a></td><td>${x} · ${y}</td></tr>`).join('')}</table>`;
+};
+
+/* ---- milui ---- */
+const MIL={א:'אלף',ב:'בית',ג:'גימל',ד:'דלת',ה:'הא',ו:'וו',ז:'זין',ח:'חית',ט:'טית',י:'יוד',כ:'כף',ל:'למד',מ:'מם',נ:'נון',ס:'סמך',ע:'עין',פ:'פא',צ:'צדי',ק:'קוף',ר:'ריש',ש:'שין',ת:'תיו'};
+$('mlGo').onclick=()=>{
+  const ws=$('mlIn').value.split(/[\s־]+/).map(letters).filter(Boolean); if(!ws.length){ $('mlOut').innerHTML='<p class="note">הקלידו מילה.</p>'; return; }
+  const name=c=>{ c=GR[c]||c; return c==='ה'?$('mlH').value:c==='ו'?$('mlV').value:MIL[c]; };
+  $('mlOut').innerHTML=ws.map(w=>{
+    const parts=[...w].map(c=>({c,n:name(c)})), full=parts.map(p=>p.n).join(''), base=wordVal(w,'reg'), fv=wordVal(full,'reg');
+    return `<div class="card" style="margin:8px 0"><div class="tot"><div><b class="heb" style="font-size:22px">${w}</b><small>גימטריא ${base}</small></div><div><b>${fv}</b><small>המילוי כולו</small></div><div><b>${fv-base}</b><small>מה שנוסף (בלי האותיות עצמן)</small></div></div><table><tr><th>אות</th><th>המילוי</th><th>ערך</th></tr>${parts.map(p=>`<tr><td class="w heb">${p.c}</td><td class="heb">${p.n}</td><td>${wordVal(p.n,'reg')}</td></tr>`).join('')}</table></div>`;
+  }).join('');
+};
+
+/* ---- skip letters (equidistant letter sequences) ---- */
+$('elGo').onclick=()=>{
+  const q=nf(letters($('elQ').value)); if(q.length<3){ $('elOut').innerHTML='<p class="note">הקלידו מילה של שלוש אותיות לפחות.</p>'; return; }
+  const maxd=Math.max(2,Math.min(3000,+$('elMax').value||300)), back=$('elBack').checked, sc=$('gScope').value;
+  gemIndex(); const res=[]; let total=0, cur=-1, str='', map=[];
+  const flush=()=>{
+    if(!str) return; const n=str.length, L=q.length, first=q[0];
+    for(let i=0;i<n;i++){ if(str[i]!==first) continue;
+      for(let d=2;d<=maxd;d++){
+        for(const dir of back?[1,-1]:[1]){
+          const step=d*dir, end=i+step*(L-1); if(end<0||end>=n) continue;
+          let ok=true; for(let k=1;k<L;k++){ if(str[i+step*k]!==q[k]){ ok=false; break; } }
+          if(ok){ total++; if(res.length<150) res.push({a:map[i],z:map[end],d:step}); }
+        } } }
+  };
+  GW.forEach(vs=>{ if(!inScope(vs.b,sc)) return; if(vs.b!==cur){ flush(); cur=vs.b; str=''; map=[]; }
+    vs.ws.forEach(w=>{ const c=nf(w.c); for(const ch of c){ str+=ch; map.push(vs); } }); });
+  flush();
+  $('elOut').innerHTML=`<p class="note">נמצאו ${total.toLocaleString('he')} מקומות${total>150?' (מוצגים 150 הראשונים)':''}.</p>`+res.map(r=>`<div class="vs"><a data-go="${r.a.b}.${r.a.c}.${r.a.v}">${refText(r.a.b,r.a.c,r.a.v)}</a> ← ${refText(r.z.b,r.z.c,r.z.v)} · דילוג ${Math.abs(r.d)}${r.d<0?' לאחור':''}</div>`).join('');
 };
 
 /* ---------- sources and licences ---------- */
