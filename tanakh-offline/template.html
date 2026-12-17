@@ -307,8 +307,8 @@ body.locked{overflow:hidden}
   <h3>המילון</h3>
   <p>השורשים והפירושים באנגלית מבוססים על <span class="ltr">OpenScriptures Hebrew Lexicon</span>, שמבוסס על מילון <span class="ltr">Brown-Driver-Briggs</span> ועל מילון <span class="ltr">Strong</span>.</p>
   <h3>הגופנים</h3>
-  <p><b>נוטו סריף</b> (Noto Serif Hebrew): <span class="ltr">SIL Open Font License 1.1</span>.</p>
-  <p><b>פרנק רוהל, כתר, נחליאלי, סימפל, סת״ם אשכנזי וסת״ם ספרדי</b>: מפרויקט <span class="ltr">Culmus</span>, תחת רישיון <span class="ltr">GNU General Public License v2</span> עם חריג להטמעת גופן במסמך.</p>
+  <p><b>נוטו סריף, נוטו סנס וכתב רש״י</b> (Noto Serif Hebrew, Noto Sans Hebrew, Noto Rashi Hebrew): <span class="ltr">SIL Open Font License 1.1</span>.</p>
+  <p><b>פרנק רוהל, כתר, נחליאלי, סימפל, שופר, סת״ם אשכנזי וסת״ם ספרדי</b>: מפרויקט <span class="ltr">Culmus</span>, תחת רישיון <span class="ltr">GNU General Public License v2</span> עם חריג להטמעת גופן במסמך.</p>
   <p><b>שני גופני הכתב האשורי (סת״ם)</b> שבתוכנה הם <b>גרסאות ששונו</b> של גופני Culmus: הוספנו להם ניקוד וטעמים (צורות הסימנים הועתקו מהגופן כתר, <span class="ltr">Keter YG</span>) וכללי מיקום שנוצרו בתוכנה. הם נשארים תחת הרישיון GPL, ומותר לכל אדם להעתיק אותם, לשנות אותם ולהפיץ אותם בהתאם לרישיון.</p>
   <p>קובצי המקור של הגופנים ותוכנית היצירה שלהם (<span class="ltr">make_stam.py</span>) כלולים בחבילת התוכנה, בתיקייה <span class="ltr">licenses-and-font-sources</span>, ואפשר לקבלם גם בבקשה ממפיץ התוכנה.</p>
   <h3>נוסחי הרישיונות</h3>
@@ -343,6 +343,9 @@ const FONTS = {
   keter:    {n:'כתר',              d:'דפוס ספרי תנ״ך',        s:1.04},
   nachlieli:{n:'נחליאלי',          d:'פשוט וקריא',            s:1.04},
   simple:   {n:'סימפל',            d:'ללא שריפים',            s:1},
+  notosans: {n:'נוטו סנס',         d:'ללא שריפים, מודרני',     s:1},
+  shofar:   {n:'שופר',             d:'מודגש ובולט',           s:1.04},
+  rashi:    {n:'כתב רש״י',         d:'כמו בפרשנים',           s:1.12},
   stama:    {n:'כתב אשורית – אשכנזי', d:'כמו בספר תורה',     s:1.22},
   stams:    {n:'כתב אשורית – ספרדי',  d:'כמו בספר תורה',     s:1.22},
 };

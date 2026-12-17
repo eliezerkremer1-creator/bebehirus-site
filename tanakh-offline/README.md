@@ -24,7 +24,7 @@
 
 - הטקסט והניתוח: Open Scriptures Hebrew Bible (github.com/openscriptures/morphhb), מבוסס על כתב יד לנינגרד (WLC). רישיון CC BY 4.0.
 - השורשים: github.com/openscriptures/HebrewLexicon.
-- גופנים: Noto Serif Hebrew (SIL OFL); Culmus: פרנק רוהל, כתר, נחליאלי, סימפל, סת״ם אשכנזי וספרדי (GPL עם חריג להטמעת גופן, ראו `fonts/LICENSE-CULMUS.txt`).
+- גופנים: Noto Serif Hebrew (SIL OFL, כולל נוטו סנס וכתב רש״י); Culmus: פרנק רוהל, כתר, נחליאלי, סימפל, שופר, סת״ם אשכנזי וספרדי (GPL עם חריג להטמעת גופן, ראו `fonts/LICENSE-CULMUS.txt`).
 
 ## מגבלות
 - הטקסט הוא של כתב יד לנינגרד כמו שהוא; קרי וכתיב לא מוצגים בנפרד.

@@ -149,7 +149,7 @@ lic = [(n, (HERE / "fonts" / f).read_text(encoding="utf8", errors="replace")) fo
     ("Open Scriptures Hebrew Bible (CC BY 4.0)", "LICENSE-OSHB.md"),
     ("Culmus fonts: notice and special exception", "LICENSE-CULMUS.txt"),
     ("GNU General Public License v2 (Culmus fonts and the modified Stam fonts)", "GNU-GPL.txt"),
-    ("Noto Serif Hebrew: SIL Open Font License 1.1", "LICENSE-NOTO.txt")]]
+    ("Noto Serif, Noto Sans and Noto Rashi Hebrew: SIL Open Font License 1.1", "LICENSE-NOTO.txt")]]
 html = tpl.replace("/*LICENSES*/", json.dumps(lic, ensure_ascii=False).replace("</", "<\\/")).replace("/*BUILD*/", build).replace("/*FONTS*/", fontcss).replace("/*DATA*/", dj)
 out.write_text(html, encoding="utf8")
 print(f"books={len(books_out)} verses={sum(len(c) for b in books_out for c in b['c'])} words={nwords} breaks={len(breaks)} roots={len(roots)} lemmas={len(lemmas)} fallback_roots={nmiss} size={len(html)/1e6:.1f}MB")

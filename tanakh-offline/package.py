@@ -4,7 +4,7 @@ Usage: python3 package.py <tanakh.html> <culmus-dir> <out.zip>"""
 import sys, zipfile, re
 from pathlib import Path
 html, culmus, out = map(Path, sys.argv[1:4]); here = Path(__file__).parent
-fam = re.compile(r"^(FrankRuehlCLM|KeterYG|NachlieliCLM|SimpleCLM|StamAshkenazCLM|StamSefaradCLM)")
+fam = re.compile(r"^(FrankRuehlCLM|KeterYG|ShofarRegular|NachlieliCLM|SimpleCLM|StamAshkenazCLM|StamSefaradCLM)")
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(html, "tanakh.html")
     d = "licenses-and-font-sources/"
