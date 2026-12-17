@@ -956,7 +956,7 @@ const todayD=()=>{ const n=new Date(); return new Date(n.getFullYear(),n.getMont
 const HEBDATE=new Intl.DateTimeFormat('he-u-ca-hebrew',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 const GREG=new Intl.DateTimeFormat('he-IL',{day:'numeric',month:'long',year:'numeric'});
 function planDateText(d){ try{ return HEBDATE.format(d); }catch(e){ return d.toLocaleDateString(); } }
-function planRange(sc){ if(sc==='all') return [0,BOOKS.length]; if(sc[0]==='s'){ const s=SECS[+sc.slice(1)]; return [s[1],s[2]]; } return [+sc.slice(1),+sc.slice(1)+1]; }
+function planRange(sc){ if(sc==='all') return [0,BOOKS.length]; if(sc==='nk') return [5,BOOKS.length]; if(sc[0]==='s'){ const s=SECS[+sc.slice(1)]; return [s[1],s[2]]; } return [+sc.slice(1),+sc.slice(1)+1]; }
 function planDayOk(d,mode){ const w=d.getDay(); return mode==='all'||(mode==='noshab'?w!==6:(w!==6&&w!==5)); }
 function segLabel(s){
   const n=BOOKS[s.b].n, last=BOOKS[s.b].c[s.c1].length-1;
@@ -1063,7 +1063,7 @@ function hpInit(span){
   show(ymd(new Date()));
 }
 document.querySelectorAll('.hpk').forEach(hpInit);
-$('plScope').innerHTML='<option value="all">כל התנ״ך</option>'+SECS.map(([n],i)=>`<option value="s${i}">${n} בלבד</option>`).join('')+'<optgroup label="ספר מסוים">'+BOOKS.map((b,i)=>`<option value="b${i}">${b.n}</option>`).join('')+'</optgroup>';
+$('plScope').innerHTML='<option value="all">כל התנ״ך</option>'+'<option value="nk">נביאים וכתובים (בלי תורה)</option>'+SECS.map(([n],i)=>`<option value="s${i}">${n} בלבד</option>`).join('')+'<optgroup label="ספר מסוים">'+BOOKS.map((b,i)=>`<option value="b${i}">${b.n}</option>`).join('')+'</optgroup>';
 $('plStart').value=ymd(todayD()); $('plEnd').value=ymd(addDays(todayD(),364));
 $('plDur').onchange=()=>{ $('plEndL').style.display=$('plDur').value==='0'?'':'none'; };
 $('plBuild').onclick=()=>{
