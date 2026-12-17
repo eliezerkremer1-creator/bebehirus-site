@@ -7,6 +7,8 @@ html, culmus, out = map(Path, sys.argv[1:4]); here = Path(__file__).parent
 fam = re.compile(r"^(FrankRuehlCLM|KeterYG|ShofarRegular|NachlieliCLM|SimpleCLM|StamAshkenazCLM|StamSefaradCLM)")
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(html, "tanakh.html")
+    for f in ["tanakh.ico", "tanakh-icon.png"]: z.write(here / "icon" / f, "icon/" + f)
+    z.writestr("icon/README.txt", "tanakh.ico = the program icon for a desktop shortcut (Windows: right-click a shortcut to tanakh.html > Properties > Change Icon > Browse > tanakh.ico).\n")
     d = "licenses-and-font-sources/"
     for f in ["LICENSE-OSHB.md", "LICENSE-CULMUS.txt", "GNU-GPL.txt", "LICENSE-NOTO.txt", "make_stam.py"]:
         z.write(here / "fonts" / f, d + f)
