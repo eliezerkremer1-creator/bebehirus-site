@@ -140,15 +140,15 @@ main.wide{max-width:1240px}
 #busy.on{display:flex}
 
 /* opening page (shiviti) */
-#splash{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:0;padding:44px 28px;text-align:center;color:#1d130a;background:radial-gradient(ellipse at 50% 38%,#f6e9bf 0%,#ead7a3 55%,#d6bb7c 100%);transition:opacity .8s ease,visibility .8s;overflow:auto}
+#splash{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:0;padding:min(44px,5vh) 34px;text-align:center;color:#1d130a;background:radial-gradient(ellipse at 50% 38%,#f6e9bf 0%,#ead7a3 55%,#d6bb7c 100%);transition:opacity .8s ease,visibility .8s;overflow:auto}
 #splash.out{opacity:0;visibility:hidden;pointer-events:none}
 #splash::before{content:"";position:absolute;inset:14px;border:4px double #8a4a1c;border-radius:6px;pointer-events:none}
 #splash::after{content:"";position:absolute;inset:28px;border:1px solid #a9803f;border-radius:3px;pointer-events:none}
 #splash .stam{font-family:"tf-stama","Times New Roman",serif;line-height:1.25;text-shadow:0 2px 0 #fff6;font-weight:400}
-#splash .l1,#splash .l3{font-size:clamp(38px,min(9.5vw,9.5vh),112px)}
+#splash .l1,#splash .l3{font-size:clamp(26px,min(9.5vw,7vh),112px)}
 #splash .l1{margin-bottom:.25em}
 #splash .l3{margin-top:.28em;margin-bottom:.3em}
-#splash .nm{font-size:clamp(96px,min(30vw,27vh),340px);line-height:1.15;margin:.02em 0 .1em;text-shadow:0 3px 0 #fff7,0 0 40px #fff6}
+#splash .nm{font-size:clamp(70px,min(30vw,21vh),340px);line-height:1.15;margin:.02em 0 .1em;text-shadow:0 3px 0 #fff7,0 0 40px #fff6}
 #splash .sub{font-family:"tf-frank","Times New Roman",serif;font-size:clamp(16px,2.2vw,22px);color:#6b3410;margin:min(22px,2.5vh) 0 min(18px,2vh);letter-spacing:.03em}
 #splash button{font-family:"tf-frank","Times New Roman",serif;font-size:clamp(20px,2.6vw,28px);padding:12px 54px;border-radius:999px;border:2px solid #6b3410;background:#6b3410;color:#f6e9bf;cursor:pointer;box-shadow:0 6px 20px #0004;transition:transform .15s,background .15s}
 #splash button:hover,#splash button:focus-visible{background:#8a4a1c;transform:translateY(-2px);outline:none}
@@ -266,10 +266,12 @@ body.locked{overflow:hidden}
 .liclink{background:none!important;border:none!important;color:var(--muted);cursor:pointer;padding:2px 6px;font-size:11px;opacity:.5;font-family:inherit;box-shadow:none}
 .liclink:hover{opacity:.9;text-decoration:underline}
 #splash .gz{margin-top:min(22px,2.5vh);max-width:min(640px,88vw);font-family:"tf-frank","Times New Roman",serif;color:#4a2508}
-#splash .gz .q{font-size:clamp(15px,2.1vw,20px);line-height:1.5}
+#splash .gz .q{font-size:clamp(13px,min(2.1vw,2.6vh),20px);line-height:1.45}
 #splash .gz .s{font-size:12px;opacity:.75;margin-top:2px}
-#splash .gz .n{font-size:clamp(13px,1.7vw,16px);margin-top:8px;font-weight:700}
-#splash button.liclink{color:#6b3410;position:absolute;bottom:12px;inset-inline-start:16px;margin:0;padding:2px 6px;font-size:11px;font-family:system-ui,sans-serif;border-radius:0;background:none;box-shadow:none;transform:none;opacity:.45}
+#splash .gz .n{font-size:clamp(12px,min(1.7vw,2.2vh),16px);margin-top:6px;font-weight:700}
+#splash .gz{padding-bottom:4px}
+@media(max-height:620px){#splash .sub{margin:4px 0 6px;font-size:14px}#splash button#enter{padding:6px 40px;font-size:18px}#splash .gz{margin-top:6px}}
+#splash button.liclink{color:#6b3410;position:absolute;bottom:34px;inset-inline-start:36px;margin:0;padding:2px 6px;font-size:11px;font-family:system-ui,sans-serif;border-radius:0;background:none;box-shadow:none;transform:none;opacity:.45}
 #splash button.liclink:hover{opacity:.9;transform:none;background:none}
 #set .liclink{display:block;margin:14px auto 0!important}
 @media print{#lic,#mbar,#splash,header,#pop,#panel,#set,#pick,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
