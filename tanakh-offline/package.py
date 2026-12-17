@@ -1,0 +1,18 @@
+#!/usr/bin/env python3
+"""Makes the zip to hand out: tanakh.html + licenses-and-font-sources/ (licences, original Culmus fonts, make_stam.py).
+Usage: python3 package.py <tanakh.html> <culmus-dir> <out.zip>"""
+import sys, zipfile, re
+from pathlib import Path
+html, culmus, out = map(Path, sys.argv[1:4]); here = Path(__file__).parent
+fam = re.compile(r"^(FrankRuehlCLM|KeterYG|NachlieliCLM|SimpleCLM|StamAshkenazCLM|StamSefaradCLM)")
+with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+    z.write(html, "tanakh.html")
+    d = "licenses-and-font-sources/"
+    for f in ["LICENSE-OSHB.md", "LICENSE-CULMUS.txt", "GNU-GPL.txt", "LICENSE-NOTO.txt", "make_stam.py"]:
+        z.write(here / "fonts" / f, d + f)
+    for f in sorted(culmus.iterdir()):
+        if fam.match(f.name) and f.suffix in (".ttf", ".otf"): z.write(f, d + "culmus-original-fonts/" + f.name)
+    z.writestr(d + "README.txt", "Fonts in tanakh.html: Noto Serif Hebrew (SIL OFL 1.1) and Culmus fonts (GPL v2 with font exception).\n"
+      "The two Stam fonts inside the program are modified versions of Culmus Stam Ashkenaz/Sefarad (nikud and taamim added from Keter YG).\n"
+      "make_stam.py in this folder produces them from the original fonts in culmus-original-fonts/.\n")
+print(out)

@@ -192,7 +192,19 @@ body.locked{overflow:hidden}
 #set .chk{margin:4px 14px 0 0}
 #set .reset{margin-top:14px;width:100%}
 @media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}#text.L-torah{padding:16px 14px}header h1{display:none}#set{top:auto;bottom:8px;max-height:75%}}
-@media print{#mbar,#splash,header,#pop,#panel,#set,#pick,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
+#lic{position:fixed;inset:0;z-index:300;background:var(--bg);overflow:auto;display:none}
+#lic.on{display:block}
+#lic .in{max-width:760px;margin:0 auto;padding:18px 20px 60px;line-height:1.7}
+#lic h2{color:var(--accent);margin:0}
+#lic h3{color:var(--accent);margin:22px 0 4px;font-size:17px}
+#lic .top{display:flex;align-items:center;gap:10px;justify-content:space-between;position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+#lic details{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--card)}
+#lic summary{cursor:pointer;padding:8px 12px;font-weight:700}
+#lic pre{white-space:pre-wrap;direction:ltr;text-align:left;font-size:12px;line-height:1.45;margin:0;padding:6px 12px 12px;max-height:50vh;overflow:auto}
+#lic .ltr{direction:ltr;text-align:left;unicode-bidi:plaintext}
+.liclink{background:none;border:none;color:var(--muted);text-decoration:underline;cursor:pointer;padding:6px;font-size:13px}
+#splash .liclink{color:#6b3410;margin-top:6px}
+@media print{#lic,#mbar,#splash,header,#pop,#panel,#set,#pick,#setBack,.nav,.hint{display:none!important}#text{border:none;box-shadow:none}}
 </style>
 </head>
 <body class="locked">
@@ -202,6 +214,7 @@ body.locked{overflow:hidden}
   <div class="stam l3">לְנֶגְדִּי תָמִיד</div>
   <div class="sub">תנ״ך עם ניקוד וטעמים</div>
   <button id="enter" autofocus>כניסה</button>
+  <button class="liclink" id="licOpen1">מקורות ורישיונות</button>
 </div>
 <header>
   <h1>תנ״ך</h1>
@@ -240,6 +253,7 @@ body.locked{overflow:hidden}
   <label class="chk"><input type="checkbox" id="cNum"> מספרי פסוקים</label>
   <label class="chk"><input type="checkbox" id="cMarks"> סימני פ / ס</label>
   <button class="reset" id="bReset">איפוס כל ההגדרות</button>
+  <button class="liclink" id="licOpen2" style="margin-top:10px">ℹ מקורות ורישיונות</button>
   <button class="primary done" id="setDone">סיום – חזרה לקריאה</button>
   <div class="ver">גרסה: /*BUILD*/</div>
 </div>
@@ -281,6 +295,22 @@ body.locked{overflow:hidden}
   </div>
   <div id="list"></div>
 </aside>
+<div id="lic" role="dialog" aria-label="מקורות ורישיונות"><div class="in">
+  <div class="top"><h2>מקורות ורישיונות</h2><button class="primary" id="licX">✕ סגור</button></div>
+  <h3>הטקסט והניתוח</h3>
+  <p>טקסט המקרא מבוסס על כתב יד לנינגרד (Westminster Leningrad Codex), שהוא נחלת הכלל. הפירוק לשורשים ולחלקי מילה לקוח מ־<span class="ltr">Open Scriptures Hebrew Bible</span>, ברישיון <span class="ltr">CC BY 4.0</span>.</p>
+  <p class="ltr">Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb</p>
+  <p>שינויים שנעשו: הטקסט חולק לפסוקים ולפרקים לפי חלוקת המסורה, אוחד עם נתוני השורשים, ונוספו סימוני פרשיות פתוחות וסתומות, ורשימת פרשיות השבוע. התוכנה אינה מאושרת על ידי Open Scriptures.</p>
+  <h3>המילון</h3>
+  <p>השורשים והפירושים באנגלית מבוססים על <span class="ltr">OpenScriptures Hebrew Lexicon</span>, שמבוסס על מילון <span class="ltr">Brown-Driver-Briggs</span> ועל מילון <span class="ltr">Strong</span>.</p>
+  <h3>הגופנים</h3>
+  <p><b>נוטו סריף</b> (Noto Serif Hebrew): <span class="ltr">SIL Open Font License 1.1</span>.</p>
+  <p><b>פרנק רוהל, כתר, נחליאלי, סימפל, סת״ם אשכנזי וסת״ם ספרדי</b>: מפרויקט <span class="ltr">Culmus</span>, תחת רישיון <span class="ltr">GNU General Public License v2</span> עם חריג להטמעת גופן במסמך.</p>
+  <p><b>שני גופני הכתב האשורי (סת״ם)</b> שבתוכנה הם <b>גרסאות ששונו</b> של גופני Culmus: הוספנו להם ניקוד וטעמים (צורות הסימנים הועתקו מהגופן כתר, <span class="ltr">Keter YG</span>) וכללי מיקום שנוצרו בתוכנה. הם נשארים תחת הרישיון GPL, ומותר לכל אדם להעתיק אותם, לשנות אותם ולהפיץ אותם בהתאם לרישיון.</p>
+  <p>קובצי המקור של הגופנים ותוכנית היצירה שלהם (<span class="ltr">make_stam.py</span>) כלולים בחבילת התוכנה, בתיקייה <span class="ltr">licenses-and-font-sources</span>, ואפשר לקבלם גם בבקשה ממפיץ התוכנה.</p>
+  <h3>נוסחי הרישיונות</h3>
+  <div id="licTexts"></div>
+</div></div>
 <div id="busy">מכין את האינדקס… (פעם אחת בלבד)</div>
 
 <script>
@@ -768,7 +798,14 @@ $('tRoot').onclick=()=>{ mode='root'; renderResults(true); };
 $('tSeq').onclick=()=>{ mode='seq'; renderResults(true); };
 function closePanel(){ panelOn=false; $('panel').classList.remove('on'); }
 $('phClose').onclick=closePanel;
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('set').classList.contains('on')||$('pick').classList.contains('on')) closeSheets(); else if(panelOn) closePanel(); else closePop(); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('lic').classList.contains('on')) $('lic').classList.remove('on'); else if($('set').classList.contains('on')||$('pick').classList.contains('on')) closeSheets(); else if(panelOn) closePanel(); else closePop(); } });
+
+/* ---------- sources and licences ---------- */
+const LIC=/*LICENSES*/;
+$('licTexts').innerHTML=LIC.map(([n,x])=>`<details><summary class="ltr">${esc(n)}</summary><pre>${esc(x)}</pre></details>`).join('');
+const licOpen=()=>{ $('lic').classList.add('on'); $('lic').scrollTop=0; };
+['licOpen1','licOpen2'].forEach(i=>$(i).onclick=licOpen);
+$('licX').onclick=()=>$('lic').classList.remove('on');
 
 /* ---------- start ---------- */
 (function(){
