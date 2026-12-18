@@ -164,6 +164,10 @@ body.locked{overflow:hidden}
 .pitem small{color:var(--muted);font-size:12px}
 .pitem.act{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent) inset;background:var(--hover)}
 #sub{text-align:center;color:var(--muted);margin:-10px 0 14px;font-size:15px}
+.aly{display:inline-block;font-family:"Segoe UI",system-ui,sans-serif;font-size:.4em;font-weight:700;color:#fff;background:var(--accent);border-radius:6px;padding:.1em .8em;margin-inline:.5em;white-space:nowrap}
+.L-lines .aly,.L-parsha .aly,.L-torah .aly{display:block;width:max-content;margin:1em auto .3em}
+#alBar{display:none;flex-wrap:wrap;gap:5px;justify-content:center;margin:8px 0 2px}
+#alBar.on{display:flex}#alBar button{padding:4px 11px;font-size:14px}#alBar button.act{background:var(--accent);color:var(--onacc);border-color:var(--accent)}
 .chm{font-family:"Segoe UI",system-ui,sans-serif;font-size:.42em;font-weight:700;color:var(--muted);background:var(--hover);border-radius:999px;padding:.1em .8em;margin-inline:.6em;white-space:nowrap}
 .L-lines .chm,.L-parsha .chm{display:block;width:max-content;margin:.9em auto .4em}
 .nonum .chm{display:none}
@@ -339,6 +343,7 @@ body.locked{overflow:hidden}
 <main id="main">
   <div id="title" class="heb"></div>
   <div id="sub"></div>
+  <div id="alBar" class="noprint"></div>
   <div id="text" class="heb"></div>
   <div class="nav"><button id="prev2">→ הפרק הקודם</button><button id="next2">הפרק הבא ←</button></div>
   <p class="hint">לחצו על כל מילה כדי לחפש אותה, או את השורש שלה, בכל התנ״ך.</p>
@@ -578,8 +583,11 @@ function wordsHtml(verse,b,c,v,pred){
 const markHtml = t => opts.marks ? `<span class="mk">${t==='P'?'פ':'ס'}</span>` : '';
 
 /* a stretch of the text as html: one chapter, or a whole parsha that runs over several chapters */
+let ALIMAP=null;                                  // 'c.v' -> name of the aliyah that starts at this verse (full parsha view only)
+const ALN=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שביעי'];
 function stretchHtml(b,c0,v0,c1,v1,labels){
   const L=opts.layout, items=[];
+  const aly=(c,v)=>ALIMAP&&ALIMAP[c+'.'+v]?`<span class="aly">${ALIMAP[c+'.'+v]}</span>`:'';
   for(let c=c0;c<=c1;c++){ const n=BOOKS[b].c[c].length; for(let v=(c===c0?v0:0); v<=(c===c1?v1:n-1); v++) items.push([c,v]); }
   const verseParts=(c,v)=>{
     const toks=BOOKS[b].c[c][v].split(' '), brs=(BRK[b+'.'+c+'.'+v]||[]).slice(), parts=[];
@@ -595,7 +603,7 @@ function stretchHtml(b,c0,v0,c1,v1,labels){
   let out='';
   if(L==='flow'||L==='lines'){
     items.forEach(([c,v])=>{
-      const parts=verseParts(c,v); let h=chm(c,v)+num(v), words=[];
+      const parts=verseParts(c,v); let h=aly(c,v)+chm(c,v)+num(v), words=[];
       const flush=()=>{ if(words.length){ h+=words.join(' '); words=[]; } };
       parts.forEach(p=>{ if(p.w) words.push(p.w); else { flush(); h+=markHtml(p.br); } });
       flush();
@@ -609,7 +617,7 @@ function stretchHtml(b,c0,v0,c1,v1,labels){
   const close=t=>{ paras.push({h:pg,t}); pg=''; };
   items.forEach(([c,v])=>{
     let first=true, piece='';
-    const flushPiece=()=>{ if(piece){ pg+=`${first?chm(c,v):''}<span class="v" ${first?`id="v${c}-${v}"`:''}>${first?num(v):''}${piece}</span> `; first=false; piece=''; } };
+    const flushPiece=()=>{ if(piece){ pg+=`${first?aly(c,v)+chm(c,v):''}<span class="v" ${first?`id="v${c}-${v}"`:''}>${first?num(v):''}${piece}</span> `; first=false; piece=''; } };
     verseParts(c,v).forEach(p=>{
       if(p.w){ piece+=(piece?' ':'')+p.w; return; }
       flushPiece();
@@ -638,14 +646,19 @@ function render(scrollV,keep){
     const P=PR[cur.p], [c1,v1]=parshaEnd(cur.p);
     cur.b=P.b; cur.c=P.c;
     title='פרשת '+P.n; sub=`${BOOKS[P.b].n} ${heb(P.c+1)}:${heb(P.v+1)} – ${heb(c1+1)}:${heb(v1+1)}`;
-    html=stretchHtml(P.b,P.c,P.v,c1,v1,true);
-    first=cur.p===0; last=cur.p===PR.length-1; hash='#p'+cur.p;
+    const AL=D.al[cur.p], a=cur.al;
+    if(a!=null&&AL&&AL[a]){ const r=AL[a]; title+=' – '+ALN[a]; sub=`${BOOKS[P.b].n} ${heb(r[0]+1)}:${heb(r[1]+1)} – ${heb(r[2]+1)}:${heb(r[3]+1)}`; ALIMAP=null; html=stretchHtml(P.b,r[0],r[1],r[2],r[3],true); }
+    else { cur.al=null; ALIMAP={}; (AL||[]).forEach((r,i)=>{ ALIMAP[r[0]+'.'+r[1]]=ALN[i]; }); html=stretchHtml(P.b,P.c,P.v,c1,v1,true); ALIMAP=null; }
+    first=cur.p===0&&(cur.al==null||cur.al===0); last=cur.p===PR.length-1&&(cur.al==null||cur.al===6); hash='#p'+cur.p+(cur.al!=null?'a'+cur.al:'');
+    $('alBar').innerHTML='<button data-a="">כל הפרשה</button>'+ALN.map((n,i)=>`<button data-a="${i}">${n}</button>`).join('');
+    [...$('alBar').children].forEach(b=>b.classList.toggle('act',(b.dataset.a===''?null:+b.dataset.a)===cur.al));
   } else {
     const bk=BOOKS[cur.b], n=bk.c[cur.c].length;
     title=bk.n+' – פרק '+heb(cur.c+1);
     html=stretchHtml(cur.b,cur.c,0,cur.c,n-1,false);
     first=cur.b===0&&cur.c===0; last=cur.b===BOOKS.length-1&&cur.c===bk.c.length-1; hash='#'+cur.b+'.'+(cur.c+1);
   }
+  $('alBar').classList.toggle('on',cur.pl==null&&cur.p!=null);
   $('title').textContent=title; $('sub').textContent=sub; $('sub').style.display=sub?'':'none';
   const t=$('text');
   t.className=`heb L-${opts.layout}`+(opts.nums?'':' nonum')+(opts.layout==='torah'?' ruled':'');
@@ -663,7 +676,7 @@ function render(scrollV,keep){
 function go(b,c,v){ cur.p=null; cur.pl=null; cur.b=b; cur.c=c; if(selCh.options.length!==BOOKS[b].c.length) fillChapters(); render(v); }
 function step(d){
   if(cur.pl!=null&&PLAN){ const n=cur.pl+d; if(n<0||n>=PLAN.days.length) return; cur.pl=n; planMarkOpened(); render(); return; }
-  if(cur.p!=null){ const p=cur.p+d; if(p<0||p>=PR.length) return; cur.p=p; render(); return; }
+  if(cur.p!=null){ if(cur.al!=null){ const a=cur.al+d; if(a>=0&&a<=6){ cur.al=a; render(); return; } const p=cur.p+d; if(p<0||p>=PR.length) return; cur.p=p; cur.al=d>0?0:6; render(); return; } const p=cur.p+d; if(p<0||p>=PR.length) return; cur.p=p; render(); return; }
   let {b,c}=cur; c+=d;
   if(c<0){ if(b===0) return; b--; c=BOOKS[b].c.length-1; }
   else if(c>=BOOKS[b].c.length){ if(b===BOOKS.length-1) return; b++; c=0; }
@@ -671,6 +684,7 @@ function step(d){
 }
 selBook.onchange=()=>{ cur.p=null; cur.pl=null; cur.b=+selBook.value; cur.c=0; fillChapters(); render(); if(cur.b<5) openPick(); };
 selCh.onchange=()=>{ cur.p=null; cur.pl=null; cur.c=+selCh.value; render(); };
+$('alBar').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b||cur.p==null) return; cur.al=b.dataset.a===''?null:+b.dataset.a; render(); });
 ['prev','prev2'].forEach(i=>$(i).onclick=()=>step(-1));
 ['next','next2'].forEach(i=>$(i).onclick=()=>step(1));
 
@@ -681,7 +695,7 @@ function openPick(){
   openSheet('pick');
 }
 $('bParsha').onclick=e=>{ e.stopPropagation(); openPick(); };
-$('pickList').addEventListener('click',e=>{ const b=e.target.closest('.pitem'); if(!b) return; closeSheets(); cur.pl=null; cur.p=+b.dataset.i; render(); });
+$('pickList').addEventListener('click',e=>{ const b=e.target.closest('.pitem'); if(!b) return; closeSheets(); cur.pl=null; cur.al=null; cur.p=+b.dataset.i; render(); });
 ['pickX','pickChap'].forEach(i=>$(i).onclick=()=>closeSheets());
 
 /* ---------- settings panel ---------- */
@@ -1389,9 +1403,9 @@ $('licX').onclick=()=>$('lic').classList.remove('on');
 
 /* ---------- start ---------- */
 (function(){
-  const m=location.hash.match(/^#(\d+)\.(\d+)$/), pm=location.hash.match(/^#p(\d+)$/);
+  const m=location.hash.match(/^#(\d+)\.(\d+)$/), pm=location.hash.match(/^#p(\d+)(?:a([0-6]))?$/);
   if(m && BOOKS[+m[1]] && BOOKS[+m[1]].c[+m[2]-1]){ cur.b=+m[1]; cur.c=+m[2]-1; }
-  else if(pm && PR[+pm[1]]){ cur.p=+pm[1]; cur.b=PR[cur.p].b; cur.c=PR[cur.p].c; }
+  else if(pm && PR[+pm[1]]){ cur.p=+pm[1]; cur.al=pm[2]!=null?+pm[2]:null; cur.b=PR[cur.p].b; cur.c=PR[cur.p].c; }
   fillChapters(); applyLook(); render();
 })();
 

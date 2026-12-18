@@ -6,7 +6,7 @@ Usage: python3 build.py <morphhb-dir> <HebrewLexicon-dir> <out.html>   (fonts ar
 import sys, re, json, base64, xml.etree.ElementTree as ET
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from parshiyot import PARSHIYOT
+from parshiyot import PARSHIYOT, ALIYOT
 
 morph, lexd, out = map(Path, sys.argv[1:4])
 HERE = Path(__file__).parent
@@ -135,8 +135,27 @@ for r in roots:
     g = root_gloss.get(r)
     root_list.append([r, g[0] if g else ""])
 
+# the aliyot must cover each parsha exactly, one after the other
+def _next(bi, c, v):          # the verse after (c, v), both 1-based
+    cs = books_out[bi]["c"]
+    return (c, v + 1) if v < len(cs[c - 1]) else (c + 1, 1)
+for i, (n, bi, c, v) in enumerate(PARSHIYOT):
+    end = None
+    if i + 1 < len(PARSHIYOT) and PARSHIYOT[i + 1][1] == bi:
+        nc, nv = PARSHIYOT[i + 1][2], PARSHIYOT[i + 1][3]
+        end = (nc, nv)
+    else:
+        end = (len(books_out[bi]["c"]) + 1, 1)
+    al = ALIYOT[i]; assert len(al) == 7, n
+    pos = (c, v)
+    for a in al:
+        assert (a[0], a[1]) == pos, (n, a, pos)
+        assert 1 <= a[3] <= len(books_out[bi]["c"][a[2] - 1]), (n, a)
+        pos = _next(bi, a[2], a[3])
+    assert pos == end, (n, pos, end)
 data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS, "p": breaks,
-        "pr": [[n, bi, c - 1, v - 1] for n, bi, c, v in PARSHIYOT]}
+        "pr": [[n, bi, c - 1, v - 1] for n, bi, c, v in PARSHIYOT],
+        "al": [[[a[0] - 1, a[1] - 1, a[2] - 1, a[3] - 1] for a in al] for al in ALIYOT]}
 dj = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
 fontcss = "".join(
     '@font-face{font-family:"tf-%s";src:url(data:font/woff2;base64,%s) format("woff2")}\n'
