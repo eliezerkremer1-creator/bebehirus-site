@@ -251,6 +251,9 @@ body.locked{overflow:hidden}
 #gem .row.open .bd{display:block}
 #gem .vs{padding:5px 0;border-bottom:1px dotted var(--line)}
 #gem .vs a{color:var(--accent);cursor:pointer;font-size:13px;font-weight:700;text-decoration:underline;display:inline-block;margin-inline-end:8px}
+#gem mark.el{background:#ffd23f;color:#000;font-weight:900;box-shadow:0 0 0 2px #d9820b;border-radius:3px;padding:0 1px}
+#gem .wd{background:var(--hl);border-radius:4px;padding:0 1px}
+#gem .elc{margin:8px 0}#gem .elh{font-size:13px;color:var(--muted);margin-bottom:4px}
 #gem mark{background:var(--hl);border-radius:4px;padding:0 2px;color:inherit}
 #gem .gtabs{margin-top:12px}
 #gem .gtabs button{flex:1}
@@ -1285,10 +1288,23 @@ $('rtM').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b
 let rtOrd='ord';
 $('rtO').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; rtOrd=b.dataset.o; document.querySelectorAll('#rtO button').forEach(x=>x.classList.toggle('act',x===b)); });
 function vsHtmlSet(vs,set){ return vs.ws.map((w,k)=>(set.has(k)?'<mark>':'')+esc(display(w.r))+(set.has(k)?'</mark>':'')).join(' '); }
+/* the verse with single letters marked (loc = letter numbers in the verse) and, lightly, whole words (wset) */
+function vsHtmlLetters(vs,loc,wset){
+  let n=0;
+  return vs.ws.map((w,k)=>{
+    const d=display(w.r); let h='', open=false;
+    for(const ch of d){
+      if(/[א-ת]/.test(ch)){ if(open){ h+='</mark>'; open=false; } if(loc.has(n)){ h+='<mark class="el">'; open=true; } n++; }
+      h+=esc(ch);
+    }
+    if(open) h+='</mark>';
+    return wset&&wset.has(k)?`<span class="wd">${h}</span>`:h;
+  }).join(' ');
+}
 $('rtGo').onclick=()=>{
   const q=nf(letters($('rtQ').value)); if(q.length<2){ $('rtRes').innerHTML='<p class="note">הקלידו מילה של שתי אותיות לפחות.</p>'; return; }
   gemIndex(); const sc=$('gScope').value, out=[], n=q.length, sq=[...q].sort().join(''); let total=0;
-  const add=(vs,set)=>{ total++; if(out.length<300) out.push(`<div class="vs heb"><a data-go="${vs.b}.${vs.c}.${vs.v}">${refText(vs.b,vs.c,vs.v)}</a>${vsHtmlSet(vs,set)}</div>`); };
+  const add=(vs,set)=>{ total++; if(out.length<300){ const loc=new Set(); let off=0; vs.ws.forEach((w,k)=>{ if(set.has(k)) loc.add(rtMode==='first'?off:off+w.c.length-1); off+=w.c.length; }); out.push(`<div class="vs heb"><a data-go="${vs.b}.${vs.c}.${vs.v}">${refText(vs.b,vs.c,vs.v)}</a>${vsHtmlLetters(vs,loc,set)}</div>`); } };
   const rng=(i,j)=>{ const s=new Set(); for(let k=i;k<=j;k++) s.add(k); return s; };
   for(const vs of GW){ if(!inScope(vs.b,sc)) continue;
     const arr=vs.ws.map(w=>rtMode==='first'?nf(w.c[0]):nf(w.c[w.c.length-1])), s=arr.join('');
@@ -1334,7 +1350,7 @@ $('mlGo').onclick=()=>{
 $('elGo').onclick=()=>{
   const q=nf(letters($('elQ').value)); if(q.length<3){ $('elOut').innerHTML='<p class="note">הקלידו מילה של שלוש אותיות לפחות.</p>'; return; }
   const maxd=Math.max(2,Math.min(3000,+$('elMax').value||300)), back=$('elBack').checked, sc=$('gScope').value;
-  gemIndex(); const res=[]; let total=0, cur=-1, str='', map=[];
+  gemIndex(); const res=[]; let total=0, cur=-1, str='', map=[], loc=[];
   const flush=()=>{
     if(!str) return; const n=str.length, L=q.length, first=q[0];
     for(let i=0;i<n;i++){ if(str[i]!==first) continue;
@@ -1342,13 +1358,16 @@ $('elGo').onclick=()=>{
         for(const dir of back?[1,-1]:[1]){
           const step=d*dir, end=i+step*(L-1); if(end<0||end>=n) continue;
           let ok=true; for(let k=1;k<L;k++){ if(str[i+step*k]!==q[k]){ ok=false; break; } }
-          if(ok){ total++; if(res.length<150) res.push({a:map[i],z:map[end],d:step}); }
+          if(ok){ total++; if(res.length<150){ const pos=[]; for(let k=0;k<L;k++) pos.push([map[i+step*k],loc[i+step*k]]); res.push({a:map[i],z:map[end],d:step,pos}); } }
         } } }
   };
-  GW.forEach(vs=>{ if(!inScope(vs.b,sc)) return; if(vs.b!==cur){ flush(); cur=vs.b; str=''; map=[]; }
-    vs.ws.forEach(w=>{ const c=nf(w.c); for(const ch of c){ str+=ch; map.push(vs); } }); });
+  GW.forEach(vs=>{ if(!inScope(vs.b,sc)) return; if(vs.b!==cur){ flush(); cur=vs.b; str=''; map=[]; loc=[]; }
+    let li=0; vs.ws.forEach(w=>{ const c=nf(w.c); for(const ch of c){ str+=ch; map.push(vs); loc.push(li++); } }); });
   flush();
-  $('elOut').innerHTML=`<p class="note">נמצאו ${total.toLocaleString('he')} מקומות${total>150?' (מוצגים 150 הראשונים)':''}.</p>`+res.map(r=>`<div class="vs"><a data-go="${r.a.b}.${r.a.c}.${r.a.v}">${refText(r.a.b,r.a.c,r.a.v)}</a> ← ${refText(r.z.b,r.z.c,r.z.v)} · דילוג ${Math.abs(r.d)}${r.d<0?' לאחור':''}</div>`).join('');
+  const card=r=>{ const vm=new Map(); r.pos.forEach(([vs,l])=>{ if(!vm.has(vs)) vm.set(vs,new Set()); vm.get(vs).add(l); });
+    const vss=[...vm.keys()].sort((x,y)=>(x.b-y.b)||(x.c-y.c)||(x.v-y.v));
+    return `<div class="card elc"><div class="elh">${refText(r.a.b,r.a.c,r.a.v)} ← ${refText(r.z.b,r.z.c,r.z.v)} · <b>דילוג ${Math.abs(r.d)}</b>${r.d<0?' (לאחור)':''}</div>`+vss.map(vs=>`<div class="vs heb"><a data-go="${vs.b}.${vs.c}.${vs.v}">${refText(vs.b,vs.c,vs.v)}</a>${vsHtmlLetters(vs,vm.get(vs),null)}</div>`).join('')+'</div>'; };
+  $('elOut').innerHTML=`<p class="note">נמצאו ${total.toLocaleString('he')} מקומות${total>150?' (מוצגים 150 הראשונים)':''}. אותיות המילה מסומנות בצהוב בתוך הפסוקים.</p>`+res.map(card).join('');
 };
 
 /* ---------- sources and licences ---------- */
