@@ -812,14 +812,12 @@ function rootsOf(q){          // which roots do the words with this spelling bel
   for(const id of IDX.byCons.get(q)||[]) for(const tok of IDX.vs[id].split(' ')){ const w=parseWord(tok); if(consKey(w.raw,w.si)===q) m.set(w.root,(m.get(w.root)||0)+1); }
   return [...m.entries()].sort((a,b)=>b[1]-a[1]);
 }
-function formsOf(q){          // the different words (by vowels) that share these letters: e.g. דָּוִד / דּוֹד / דּוּד
+const gloss=lem=>{ const L=LEMS[lem]||['','']; const g=(L[1]||'').split(/[.;,(]/)[0].trim().slice(0,18); return g||L[0]||''; };
+function formsOf(q){          // the different words that share these letters, told apart by vowels AND by meaning (e.g. יוֹסֵף the name / יוֹסֵף "he will add")
   const g=new Map();
   for(const id of IDX.byCons.get(q)||[]) for(const tok of IDX.vs[id].split(' ')){ const w=parseWord(tok); if(consKey(w.raw,w.si)!==q) continue;
-    const k=malKey(w.raw,w.si); let o=g.get(k); if(!o) g.set(k,o={k,ex:new Map()}); const e=exactKey(w.raw,w.si); o.ex.set(e,(o.ex.get(e)||0)+1); }
-  const out=[...g.values()].map(o=>{ const disp=[...o.ex.entries()].sort((a,b)=>b[1]-a[1])[0][0].replace(/[־׃׀]/g,''); let n=0;
-    for(const id of IDX.byMal.get(o.k)||[]) for(const tok of IDX.vs[id].split(' ')){ const w=parseWord(tok); if(malKey(w.raw,w.si)===o.k) n++; }
-    return {k:o.k,disp,n}; });
-  return out.sort((a,b)=>b.n-a.n);
+    const mk=malKey(w.raw,w.si), k=mk+'|'+w.lem; let o=g.get(k); if(!o) g.set(k,o={k,mk,lem:w.lem,n:0,ex:new Map()}); o.n++; const e=exactKey(w.raw,w.si); o.ex.set(e,(o.ex.get(e)||0)+1); }
+  return [...g.values()].map(o=>({k:o.k,mk:o.mk,lem:o.lem,n:o.n,disp:[...o.ex.entries()].sort((a,b)=>b[1]-a[1])[0][0].replace(/[־׃׀]/g,'')})).sort((a,b)=>b.n-a.n);
 }
 function runTyped(){
   let q=norm($('q').value); if(!q){ toast('הקלידו מילה בעברית'); return; }
@@ -841,7 +839,7 @@ function runTyped(){
   });
 }
 $('qf').addEventListener('submit',e=>{ e.preventDefault(); runTyped(); });
-$('formPick').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b||!typed) return; typed.form=b.dataset.k||null; renderResults(true); });
+$('formPick').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; if(typed){ typed.form=b.dataset.k||null; renderResults(true); } else if(selW){ selW.msel=b.dataset.l===undefined?'all':+b.dataset.l; renderResults(true); } });
 $('rootPick').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b||!typed) return; typed.root=+b.dataset.r; renderResults(true); });
 
 /* ---------- picking several words ---------- */
@@ -901,6 +899,12 @@ function multiHits(){
   }
   return ids;
 }
+const meanCache=new Map();
+function meanings(wk,ids){        // [[lemma index, count]] for the verses of one spelled word: one entry per meaning
+  const key=(malOpt?'m':'e')+wk; let r=meanCache.get(key); if(r) return r;
+  const m=new Map(); for(const id of ids) for(const tok of IDX.vs[id].split(' ')){ const x=parseWord(tok); if(kk(x.raw,x.si)===wk) m.set(x.lem,(m.get(x.lem)||0)+1); }
+  r=[...m].sort((a,b)=>b[1]-a[1]); meanCache.set(key,r); return r;
+}
 function renderResults(reset){
   if(!IDX||(!selW&&!panelMulti&&!typed)) return;
   let isRoot=mode==='root', nWords;
@@ -913,26 +917,32 @@ function renderResults(reset){
     const rn=typed.root!=null?ROOTS[typed.root][0]:null;
     if(mode==='seq') mode='word'; isRoot=mode==='root'&&typed.root!=null; if(mode==='root'&&typed.root==null) mode='word';
     const tf=!isRoot&&typed.form;
-    allHits=(isRoot?IDX.byRoot.get(typed.root):(tf?IDX.byMal.get(typed.form):IDX.byCons.get(typed.q)))||[];
-    curPred=isRoot?(x=>x.root===typed.root?1:0):(tf?(x=>malKey(x.raw,x.si)===typed.form?2:0):(x=>consKey(x.raw,x.si)===typed.q?2:0));
-    $('phTitle').innerHTML=isRoot?`שורש <span class="heb">${rn}</span>`:(tf?`המילה <span class="heb">${esc(typed.forms.find(f=>f.k===typed.form).disp)}</span>`:`המילה <span class="heb">${esc(typed.show)}</span> <small style="font-size:12px;color:var(--muted)">(בלי ניקוד, כל המילים באותן אותיות)</small>`);
+    const TF=tf?typed.forms.find(f=>f.k===typed.form):null;
+    curPred=isRoot?(x=>x.root===typed.root?1:0):(TF?(x=>x.lem===TF.lem&&malKey(x.raw,x.si)===TF.mk?2:0):(x=>consKey(x.raw,x.si)===typed.q?2:0));
+    allHits=(isRoot?IDX.byRoot.get(typed.root):(TF?(IDX.byMal.get(TF.mk)||[]).filter(id=>IDX.vs[id].split(' ').some(tok=>curPred(parseWord(tok)))):IDX.byCons.get(typed.q)))||[];
+    $('phTitle').innerHTML=isRoot?`שורש <span class="heb">${rn}</span>`:(TF?`המילה <span class="heb">${esc(TF.disp)}</span> <small dir="ltr" style="font-size:12px;color:var(--muted)">${esc(gloss(TF.lem))}</small>`:`המילה <span class="heb">${esc(typed.show)}</span> <small style="font-size:12px;color:var(--muted)">(בלי ניקוד, כל המילים באותן אותיות)</small>`);
     $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
     const rp=$('rootPick');
     rp.classList.toggle('on',isRoot&&typed.cands.length>1);
     const fp=$('formPick'), many=!isRoot&&typed.forms.length>1;
     fp.classList.toggle('on',many);
-    fp.innerHTML=many?'איזו מילה? <button class="heb'+(tf?'':' act')+'">הכול</button>'+typed.forms.slice(0,8).map(f=>`<button data-k="${f.k}" class="heb${f.k===typed.form?' act':''}">${esc(f.disp)} (${f.n.toLocaleString('he')})</button>`).join(''):'';
+    fp.innerHTML=many?'איזו מילה? <button class="heb'+(tf?'':' act')+'">הכול</button>'+typed.forms.slice(0,10).map(f=>`<button data-k="${f.k}" class="heb${f.k===typed.form?' act':''}">${esc(f.disp)} <small dir="ltr">${esc(gloss(f.lem))}</small> (${f.n.toLocaleString('he')})</button>`).join(''):'';
     rp.innerHTML='השורש יכול להיות: '+typed.cands.map(([id,n])=>`<button data-r="${id}" class="heb${id===typed.root?' act':''}">${ROOTS[id][0]}</button>`).join('');
   } else {
     const w=selW, r=ROOTS[w.root];
     const wk=kk(w.raw,w.si);
-    allHits=(isRoot?IDX.byRoot.get(w.root):ix().get(wk))||[];
-    curPred=isRoot?(x=>x.root===w.root?1:0):(x=>kk(x.raw,x.si)===wk?2:0);
+    const base=(isRoot?IDX.byRoot.get(w.root):ix().get(wk))||[];
+    let groups=[]; if(!isRoot){ groups=meanings(wk,base); if(w.msel===undefined) w.msel=groups.length>1?w.lem:'all'; }
+    const lf=(groups.length>1&&w.msel!=='all')?w.msel:null;
+    curPred=isRoot?(x=>x.root===w.root?1:0):(x=>kk(x.raw,x.si)===wk&&(lf===null||x.lem===lf)?2:0);
+    allHits=lf===null?base:base.filter(id=>IDX.vs[id].split(' ').some(tok=>curPred(parseWord(tok))));
+    { const fp=$('formPick'), many=groups.length>1; fp.classList.toggle('on',many);
+      fp.innerHTML=many?'באיזה מובן? <button class="heb'+(lf===null?' act':'')+'">הכול</button>'+groups.slice(0,10).map(([lem,n])=>`<button data-l="${lem}" class="heb${lem===lf?' act':''}">${esc((LEMS[lem]||[''])[0])} <small dir="ltr">${esc(gloss(lem))}</small> (${n.toLocaleString('he')})</button>`).join(''):''; }
     const shownWord=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'');
-    $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`;
+    $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`+(lf!==null?` <small dir="ltr" style="font-size:12px;color:var(--muted)">${esc(gloss(lf))}</small>`:'');
     $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
   }
-  if(!typed){ $('rootPick').classList.remove('on'); $('formPick').classList.remove('on'); }
+  if(!typed){ $('rootPick').classList.remove('on'); if(panelMulti||isRoot) $('formPick').classList.remove('on'); }
   hits=scope.size?allHits.filter(id=>scope.has(IDX.vb[id])):allHits;
   buildScope();
   $('malL').style.display=(typed||isRoot)?'none':'';$('cMal').checked=malOpt;
