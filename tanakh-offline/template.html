@@ -144,6 +144,7 @@ main.wide{max-width:1240px}
 
 /* opening page (shiviti) */
 #splash{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:0;padding:min(44px,5vh) 34px;text-align:center;color:#1d130a;background:radial-gradient(ellipse at 50% 38%,#f6e9bf 0%,#ead7a3 55%,#d6bb7c 100%);transition:opacity .8s ease,visibility .8s;overflow:auto}
+#spIn{display:flex;flex-direction:column;align-items:center;flex:0 0 auto}
 #splash.out{opacity:0;visibility:hidden;pointer-events:none}
 #splash::before{content:"";position:absolute;inset:14px;border:4px double #8a4a1c;border-radius:6px;pointer-events:none}
 #splash::after{content:"";position:absolute;inset:28px;border:1px solid #a9803f;border-radius:3px;pointer-events:none}
@@ -316,12 +317,14 @@ body.locked{overflow:hidden}
 </head>
 <body class="locked">
 <div id="splash" role="dialog" aria-label="שִׁוִּיתִי">
+  <div id="spIn">
   <div class="stam l1">שִׁוִּיתִי</div>
   <div class="stam nm">&#x5D9;&#x5B4;&#x5D4;&#x5B0;&#x5D5;&#x5B8;&#x5D4;</div>
   <div class="stam l3">לְנֶגְדִּי תָמִיד</div>
   <div class="sub">תנ״ך עם ניקוד וטעמים</div>
   <button id="enter" autofocus>כניסה</button>
   <div class="gz"><div class="q">״כֵּן אָרְחוֹת כָּל־בֹּצֵעַ בָּצַע, אֶת־נֶפֶשׁ בְּעָלָיו יִקָּח״</div><div class="s">משלי א׳ י״ט</div><div class="n">תוכנה זו מיועדת לשימוש מי שרכש אותה בלבד.</div></div>
+  </div>
   <button class="liclink" id="licOpen1">מקורות ורישיונות</button>
 </div>
 <header>
@@ -1513,6 +1516,11 @@ $('licX').onclick=()=>$('lic').classList.remove('on');
     sp.classList.add('out'); document.body.classList.remove('locked');
     setTimeout(()=>{ sp.style.display='none'; }, 900);
   }
+  const fit=()=>{ const el=$('spIn'); if(!el||sp.classList.contains('out')) return;      // shrink the contents so they always stay inside the inner frame
+    el.style.zoom=''; let k=1;
+    for(let i=0;i<3;i++){ const room=sp.clientHeight-2*36, roomW=sp.clientWidth-2*44, r=el.getBoundingClientRect(); if(r.height<=room&&r.width<=roomW) break;
+      k=Math.max(.3,k*Math.min(room/r.height,roomW/r.width)*.99); el.style.zoom=k.toFixed(3); } };
+  fit(); addEventListener('resize',fit); setTimeout(fit,300); setTimeout(fit,1200); if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fit);
   $('enter').onclick=enter;
   document.addEventListener('keydown',e=>{ if(!sp.classList.contains('out') && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); enter(); } });
   setTimeout(()=>{ try{ $('enter').focus({preventScroll:true}); }catch(e){} }, 50);
