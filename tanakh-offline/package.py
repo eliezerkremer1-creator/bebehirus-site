@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Makes the zip to hand out: tanakh.html + licenses-and-font-sources/ (licences, original Culmus fonts, make_stam.py).
-Usage: python3 package.py <tanakh.html> <culmus-dir> <out.zip>"""
+Usage: python3 package.py <tanakh.html> <culmus-dir> <out.zip> [mefarshim-dir]"""
 import sys, zipfile, re
 from pathlib import Path
 html, culmus, out = map(Path, sys.argv[1:4]); here = Path(__file__).parent
+mef = Path(sys.argv[4]) if len(sys.argv) > 4 else None      # the folder made by build_mef.py
 fam = re.compile(r"^(FrankRuehlCLM|KeterYG|ShofarRegular|NachlieliCLM|SimpleCLM|StamAshkenazCLM|StamSefaradCLM)")
 with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
     z.write(html, "tanakh.html")
+    if mef:
+        for f in sorted(mef.iterdir()):
+            if f.suffix in (".js", ".txt"): z.write(f, "mefarshim/" + f.name)
     for f in ["tanakh.ico", "tanakh-icon.png"]: z.write(here / "icon" / f, "icon/" + f)
     z.writestr("icon/README.txt", "tanakh.ico = the program icon for a desktop shortcut (Windows: right-click a shortcut to tanakh.html > Properties > Change Icon > Browse > tanakh.ico).\n")
     d = "licenses-and-font-sources/"

@@ -202,6 +202,33 @@ body.locked{overflow:hidden}
 #set .chk{margin:4px 14px 0 0}
 #set .reset{margin-top:14px;width:100%}
 @media(max-width:600px){main{padding:10px 8px 150px}#text{padding:14px 12px}#text.L-torah{padding:16px 14px}header h1{display:none}#set{top:auto;bottom:8px;max-height:75%}}
+#mef{position:fixed;inset:0;z-index:60;background:var(--bg);overflow:auto;display:none}
+#mef.on{display:block}
+#mef .in{max-width:900px;margin:0 auto;padding:0 18px 70px}
+#mef .top{position:sticky;top:0;background:var(--bg);padding:10px 0 8px;border-bottom:1px solid var(--line);z-index:3}
+#mef .top .r1{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#mef h2{margin:0;color:var(--accent);font-size:20px;flex:1;min-width:180px}
+#mef .sub{color:var(--muted);font-size:13px;margin:2px 0 6px}
+#mef .pick{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px;font-size:14px}
+#mef .pick button{border-radius:999px;padding:5px 13px;font-size:14px}
+#mef .pick button.act{background:var(--accent);color:var(--onacc);border-color:var(--accent)}
+#mef .pick button.act::before{content:"✓ "}
+#mef .pick .opt{margin-inline-start:auto;display:flex;gap:10px;align-items:center;color:var(--muted);font-size:13px}
+#mef .bkh{font-size:22px;color:var(--accent);margin:18px 0 4px;font-weight:700}
+#mef .vc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:12px 0;scroll-margin-top:150px}
+#mef .vc.none{padding:6px 14px;opacity:.85}
+#mef .vr{font-size:13px;color:var(--accent2);font-weight:700}
+#mef .vt{font-size:calc(var(--fs)*.92);line-height:1.9}
+#mef .vc.none .vt{font-size:calc(var(--fs)*.78)}
+#mef .cm{border-top:1px dashed var(--line);margin-top:8px;padding-top:8px;display:flex;gap:10px;align-items:flex-start}
+#mef .cn{flex:0 0 auto;min-width:74px;text-align:center;font-size:12.5px;font-weight:700;color:var(--onacc);background:var(--accent);border-radius:8px;padding:3px 8px;margin-top:3px}
+#mef .cn.k1{background:#2f6b4f}#mef .cn.k2{background:#2d5b8a}#mef .cn.k3{background:#7a4a8c}#mef .cn.k4{background:#8a5a1d}#mef .cn.k5{background:#a23b3b}#mef .cn.k6{background:#3f7a80}#mef .cn.k7{background:#666}
+#mef .ct{flex:1;font-size:17px;line-height:1.75}
+#mef .ct p{margin:0 0 7px}#mef .ct p:last-child{margin:0}
+#mef .ct b{color:var(--accent)}
+#mef.rashi .ct{font-family:"tf-rashi",serif;font-size:19px}
+#mef .msg{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:16px 0;line-height:1.7}
+@media print{#mef{display:none!important}}
 #plan{position:fixed;inset:0;z-index:60;background:var(--bg);overflow:auto;display:none}
 #plan.on{display:block}
 #plan .in{max-width:860px;margin:0 auto;padding:0 18px 70px}
@@ -311,6 +338,7 @@ body.locked{overflow:hidden}
   <label class="chk"><input type="checkbox" id="cTaam" checked> טעמים</label>
   <button id="fMinus" title="הקטן">א−</button>
   <button id="fPlus" title="הגדל">א+</button>
+  <button id="bMef" title="הטקסט הפתוח עם מפרשים">📖 מפרשים</button>
   <button id="bPlan">📅 לימוד יומי</button>
   <button id="bGem">✨ פרפראות לחכמה</button>
   <button id="bSet" class="primary">⚙ עיצוב</button>
@@ -381,6 +409,14 @@ body.locked{overflow:hidden}
   </div>
   <div id="list"></div>
 </aside>
+<div id="mef" role="dialog" aria-label="מפרשים"><div class="in">
+  <div class="top">
+    <div class="r1"><h2 id="mefTitle">מפרשים</h2><button id="mefPrev">→ קודם</button><button id="mefNext">הבא ←</button><select id="mefJump" aria-label="מעבר לפסוק"></select><button class="primary" id="mefX">← חזרה לתנ״ך</button></div>
+    <div class="pick" id="mefPick"></div>
+  </div>
+  <div class="sub" id="mefSub"></div>
+  <div id="mefBody"></div>
+</div></div>
 <div id="plan" role="dialog" aria-label="לימוד יומי"><div class="in">
   <div class="top"><h2>📅 לימוד יומי</h2><button class="primary" id="planX">← חזרה לתנ״ך</button></div>
   <div id="planToday"></div>
@@ -460,6 +496,8 @@ body.locked{overflow:hidden}
   <p>שינויים שנעשו: הטקסט חולק לפסוקים ולפרקים לפי חלוקת המסורה, אוחד עם נתוני השורשים, ונוספו סימוני פרשיות פתוחות וסתומות, ורשימת פרשיות השבוע. התוכנה אינה מאושרת על ידי Open Scriptures.</p>
   <h3>המילון</h3>
   <p>השורשים והפירושים באנגלית מבוססים על <span class="ltr">OpenScriptures Hebrew Lexicon</span>, שמבוסס על מילון <span class="ltr">Brown-Driver-Briggs</span> ועל מילון <span class="ltr">Strong</span>.</p>
+  <h3>המפרשים</h3>
+  <p>פירושי רש״י, אבן עזרא, רמב״ן, ספורנו, רשב״ם, רד״ק, מצודת דוד ומצודת ציון נלקחו מאתר <span class="ltr">Sefaria.org</span>, ורק ממהדורות שמסומנות שם כנחלת הכלל (<span class="ltr">Public Domain</span>) או <span class="ltr">CC0</span>. רשימת המהדורות לכל ספר נמצאת בתיקייה <span class="ltr">mefarshim</span>, בקבצים <span class="ltr">sources.txt</span>. הפירושים לא הוגהו מחדש, וייתכנו בהם טעויות הקלדה.</p>
   <h3>הגופנים</h3>
   <p><b>נוטו סריף, נוטו סנס וכתב רש״י</b> (Noto Serif Hebrew, Noto Sans Hebrew, Noto Rashi Hebrew): <span class="ltr">SIL Open Font License 1.1</span>.</p>
   <p><b>פרנק רוהל, כתר, נחליאלי, סימפל, שופר, סת״ם אשכנזי וסת״ם ספרדי</b>: מפרויקט <span class="ltr">Culmus</span>, תחת רישיון <span class="ltr">GNU General Public License v2</span> עם חריג להטמעת גופן במסמך.</p>
@@ -1023,7 +1061,7 @@ $('tRoot').onclick=()=>{ mode='root'; renderResults(true); };
 $('tSeq').onclick=()=>{ mode='seq'; renderResults(true); };
 function closePanel(){ panelOn=false; $('panel').classList.remove('on'); }
 $('phClose').onclick=closePanel;
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('lic').classList.contains('on')) $('lic').classList.remove('on'); else if($('plan').classList.contains('on')) $('plan').classList.remove('on'); else if($('gem').classList.contains('on')) $('gem').classList.remove('on'); else if($('set').classList.contains('on')||$('pick').classList.contains('on')) closeSheets(); else if(panelOn) closePanel(); else closePop(); } });
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if($('lic').classList.contains('on')) $('lic').classList.remove('on'); else if($('mef').classList.contains('on')) $('mef').classList.remove('on'); else if($('plan').classList.contains('on')) $('plan').classList.remove('on'); else if($('gem').classList.contains('on')) $('gem').classList.remove('on'); else if($('set').classList.contains('on')||$('pick').classList.contains('on')) closeSheets(); else if(panelOn) closePanel(); else closePop(); } });
 
 
 /* ---------- daily study plan ---------- */
@@ -1150,6 +1188,62 @@ $('plBuild').onclick=()=>{
   PLAN=p; planSave(); planDraw(); $('planSet').open=false; $('planToday').scrollIntoView();
 };
 $('plReset').onclick=()=>{ if(!PLAN||confirm('למחוק את התכנית ואת הסימונים?')){ PLAN=null; cur.pl=null; try{ localStorage.removeItem(PKEY); }catch(e){} planDraw(); } };
+/* ---------- commentaries (מפרשים): the open text with the commentators beneath each verse ---------- */
+const MEFS=D.mf||[], MEF={}, MEFP={};
+let mefSel; try{ mefSel=JSON.parse(localStorage.getItem('tanakhMef')||'null'); }catch(e){} if(!Array.isArray(mefSel)) mefSel=['rashi'];
+let mefOpt; try{ mefOpt=JSON.parse(localStorage.getItem('tanakhMefOpt')||'{}'); }catch(e){ mefOpt={}; }
+window.MEF_LOADED=(k,d)=>{ MEF[k]=d; };
+function mefLoad(k){
+  if(MEF[k]) return Promise.resolve(true);
+  if(!MEFP[k]) MEFP[k]=new Promise(res=>{ const sc=document.createElement('script'); sc.src='mefarshim/'+k+'.js'; sc.onload=()=>res(!!MEF[k]); sc.onerror=()=>{ delete MEFP[k]; res(false); }; document.head.appendChild(sc); });
+  return MEFP[k];
+}
+function mefSegs(){                    // the stretch of text that is open now in the reader
+  if(cur.pl!=null&&PLAN) return PLAN.days[cur.pl].segs.map(s=>({b:s.b,c0:s.c0,v0:s.v0,c1:s.c1,v1:s.v1}));
+  if(cur.p!=null){ const P=PR[cur.p], AL=D.al[cur.p]; if(cur.al!=null&&AL&&AL[cur.al]){ const r=AL[cur.al]; return [{b:P.b,c0:r[0],v0:r[1],c1:r[2],v1:r[3]}]; } const e=parshaEnd(cur.p); return [{b:P.b,c0:P.c,v0:P.v,c1:e[0],v1:e[1]}]; }
+  return [{b:cur.b,c0:cur.c,v0:0,c1:cur.c,v1:BOOKS[cur.b].c[cur.c].length-1}];
+}
+const mefTxt=t=>esc(t).replace(/&lt;(\/?)b&gt;/g,'<$1b>');
+let mefTok=0;
+async function mefDraw(keepScroll){
+  const segs=mefSegs(), books=[...new Set(segs.map(s=>s.b))], tok=++mefTok;
+  const avail=MEFS.filter(m=>books.some(b=>m.b.includes(b)));
+  $('mefTitle').textContent=$('title').textContent+' – מפרשים'; $('mefSub').textContent=$('sub').style.display==='none'?'':$('sub').textContent;
+  $('mefPrev').disabled=$('prev').disabled; $('mefNext').disabled=$('next').disabled;
+  $('mef').classList.toggle('rashi',!!mefOpt.rashi);
+  $('mefPick').innerHTML=(avail.length?'<span>מפרשים:</span>'+avail.map(m=>`<button data-k="${m.k}" class="${mefSel.includes(m.k)?'act':''}">${m.n}</button>`).join(''):'')+
+    `<span class="opt"><label class="chk"><input type="checkbox" id="mefOnly"${mefOpt.only?' checked':''}> רק פסוקים עם פירוש</label><label class="chk"><input type="checkbox" id="mefRashi"${mefOpt.rashi?' checked':''}> כתב רש״י</label></span>`;
+  const body=$('mefBody');
+  if(!avail.length){ body.innerHTML='<div class="msg">אין בתוכנה מפרשים לספר הזה.</div>'; $('mefJump').innerHTML=''; return; }
+  const use=avail.filter(m=>mefSel.includes(m.k));
+  if(!use.length){ body.innerHTML='<div class="msg">בחרו למעלה מפרש אחד או יותר.</div>'; $('mefJump').innerHTML=''; return; }
+  if(use.some(m=>!MEF[m.k])) body.innerHTML='<div class="msg">טוען את המפרשים…</div>';
+  const ok=await Promise.all(use.map(m=>mefLoad(m.k))); if(tok!==mefTok) return;
+  const miss=use.filter((m,i)=>!ok[i]);
+  let h=miss.length?`<div class="msg"><b>לא נמצאו הקבצים של: ${miss.map(m=>m.n).join(', ')}.</b><br>המפרשים שמורים בתיקייה <span dir="ltr">mefarshim</span>, שצריכה להיות באותה תיקייה שבה נמצא הקובץ <span dir="ltr">tanakh.html</span>. אם העתקתם רק את הקובץ עצמו, העתיקו גם את התיקייה.</div>`:'', jump='', nShown=0;
+  segs.forEach(s=>{
+    if(segs.length>1) h+=`<div class="bkh heb">${BOOKS[s.b].n}</div>`;
+    for(let c=s.c0;c<=s.c1;c++){ const n=BOOKS[s.b].c[c].length;
+      for(let v=(c===s.c0?s.v0:0); v<=(c===s.c1?s.v1:n-1); v++){
+        let cm='';
+        use.forEach(m=>{ const a=((MEF[m.k]||{})[s.b]||{})[c+'.'+v]; if(a) cm+=`<div class="cm"><span class="cn k${MEFS.indexOf(m)}">${m.n}</span><div class="ct">${a.map(t=>'<p>'+mefTxt(t)+'</p>').join('')}</div></div>`; });
+        if(!cm&&mefOpt.only) continue;
+        const id='mv'+s.b+'-'+c+'-'+v; nShown++;
+        jump+=`<option value="${id}">${heb(c+1)}:${heb(v+1)}</option>`;
+        h+=`<div class="vc${cm?'':' none'}" id="${id}"><span class="vr">${refText(s.b,c,v)}</span><div class="vt heb">${BOOKS[s.b].c[c][v].split(' ').map(t=>esc(display(parseWord(t).raw))).join(' ')}</div>${cm}</div>`;
+      } }
+  });
+  if(!nShown) h+='<div class="msg">אין פירוש של המפרשים שנבחרו על הפסוקים האלה.</div>';
+  body.innerHTML=h; $('mefJump').innerHTML='<option value="">מעבר לפסוק…</option>'+jump;
+  if(!keepScroll) $('mef').scrollTop=0;
+}
+$('bMef').onclick=()=>{ closePop(); $('mef').classList.add('on'); mefDraw(); };
+$('mefX').onclick=()=>$('mef').classList.remove('on');
+$('mefPrev').onclick=()=>{ $('prev').click(); mefDraw(); };
+$('mefNext').onclick=()=>{ $('next').click(); mefDraw(); };
+$('mefJump').onchange=e=>{ const el=$(e.target.value); if(el) el.scrollIntoView({block:'start'}); e.target.value=''; };
+$('mefPick').addEventListener('click',e=>{ const b=e.target.closest('button[data-k]'); if(!b) return; const k=b.dataset.k; mefSel=mefSel.includes(k)?mefSel.filter(x=>x!==k):[...mefSel,k]; try{ localStorage.setItem('tanakhMef',JSON.stringify(mefSel)); }catch(e){} mefDraw(true); });
+$('mefPick').addEventListener('change',e=>{ if(e.target.id==='mefOnly') mefOpt.only=e.target.checked; else if(e.target.id==='mefRashi') mefOpt.rashi=e.target.checked; else return; try{ localStorage.setItem('tanakhMefOpt',JSON.stringify(mefOpt)); }catch(e){} mefDraw(true); });
 $('bPlan').onclick=()=>{ $('plan').classList.add('on'); $('plan').scrollTop=0; if(PLAN) planFillForm(PLAN.opts); planDraw(); };
 $('planX').onclick=()=>$('plan').classList.remove('on');
 $('planToggle').onclick=()=>{ const l=$('planList'), on=l.style.display==='none'; l.style.display=on?'':'none'; $('planToggle').textContent=on?'הסתר את הלוח':'הצג את כל הימים'; };

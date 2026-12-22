@@ -160,7 +160,8 @@ import os
 if os.environ.get("LEM_EXPORT"):
     _j.dump([[i, lem_eid[i], lemmas[i][0], entries[lem_eid[i]]["pos"], entries[lem_eid[i]]["strong"], lemmas[i][1]] for i in range(1, len(lemmas))],
             open(os.environ["LEM_EXPORT"], "w", encoding="utf8"), ensure_ascii=False)
-data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS, "p": breaks,
+MF = _j.loads((HERE / "mefarshim-index.json").read_text(encoding="utf8")) if (HERE / "mefarshim-index.json").exists() else []
+data = {"mf": MF, "b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS, "p": breaks,
         "pr": [[n, bi, c - 1, v - 1] for n, bi, c, v in PARSHIYOT],
         "al": [[[a[0] - 1, a[1] - 1, a[2] - 1, a[3] - 1] for a in al] for al in ALIYOT]}
 dj = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
