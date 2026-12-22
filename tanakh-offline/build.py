@@ -70,14 +70,17 @@ for eid, e in entries.items():
             root_gloss[r] = (e["d"], isv)
 
 # ---------- text ----------
-lemmas, lem_idx = [["", ""]], {}
+import json as _j
+HE = _j.loads((HERE / "lemma_he.json").read_text(encoding="utf8")) if (HERE / "lemma_he.json").exists() else {}
+lemmas, lem_idx, lem_eid = [["", "", ""]], {}, [None]
 def find(num, letter):
     return lex_by_key.get((num, letter)) or lex_by_key.get((num, None))
 def lid(eid):
     if eid not in lem_idx:
         e = entries.get(eid)
         lem_idx[eid] = len(lemmas)
-        lemmas.append([e["w"], e["d"]] if e else ["", ""])
+        lemmas.append([e["w"], e["d"], HE.get(eid, "")] if e else ["", "", ""])
+        lem_eid.append(eid)
     return lem_idx[eid]
 roots, root_idx = [], {}
 def rid(r):
@@ -153,6 +156,10 @@ for i, (n, bi, c, v) in enumerate(PARSHIYOT):
         assert 1 <= a[3] <= len(books_out[bi]["c"][a[2] - 1]), (n, a)
         pos = _next(bi, a[2], a[3])
     assert pos == end, (n, pos, end)
+import os
+if os.environ.get("LEM_EXPORT"):
+    _j.dump([[i, lem_eid[i], lemmas[i][0], entries[lem_eid[i]]["pos"], entries[lem_eid[i]]["strong"], lemmas[i][1]] for i in range(1, len(lemmas))],
+            open(os.environ["LEM_EXPORT"], "w", encoding="utf8"), ensure_ascii=False)
 data = {"b": books_out, "r": root_list, "l": lemmas, "s": SECTIONS, "p": breaks,
         "pr": [[n, bi, c - 1, v - 1] for n, bi, c, v in PARSHIYOT],
         "al": [[[a[0] - 1, a[1] - 1, a[2] - 1, a[3] - 1] for a in al] for al in ALIYOT]}

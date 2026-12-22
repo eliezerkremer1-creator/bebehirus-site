@@ -27,6 +27,7 @@ html[data-theme=scroll]{--bg:#c9b283;--paper:#ead7a3;--paperimg:radial-gradient(
 html,body{margin:0;height:100%}
 body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,Arial,sans-serif}
 .heb{font-family:var(--ff)}
+.gh{font-family:"Segoe UI",system-ui,Arial,sans-serif;font-size:12px;font-weight:600;color:var(--accent2)}.ge{font-size:11px;color:var(--muted);opacity:.8}
 header{position:sticky;top:0;z-index:20;background:var(--head);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:8px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 header .shiv{font-family:"tf-stama","Times New Roman",serif;font-weight:400;font-size:30px;line-height:1.5;text-align:center;color:var(--accent);white-space:nowrap;overflow:hidden;padding-top:6px}
 @media(max-width:1180px){header .shiv{order:-1;flex:0 0 100%;font-size:28px;line-height:1.4;padding:0}header h1{margin-inline-start:0}}
@@ -802,7 +803,7 @@ function showPop(w){
   const r=ROOTS[w.root];
   $('pWord').textContent=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'') || display(w.raw);
   const L=LEMS[w.lem];
-  $('pInfo').innerHTML=`שורש: <b class="heb">${r[0]}</b>`+(L[0]?` &nbsp;·&nbsp; צורת המילון: <span class="heb">${esc(L[0])}</span>`:'')+(L[1]?` &nbsp;·&nbsp; <span dir="ltr">${esc(L[1])}</span>`:'')+`<br>${refText(w.b,w.c,w.v)}`;
+  $('pInfo').innerHTML=`שורש: <b class="heb">${r[0]}</b>`+(L[0]?` &nbsp;·&nbsp; צורת המילון: <span class="heb">${esc(L[0])}</span>`:'')+(L[2]?` &nbsp;·&nbsp; <b>${esc(L[2])}</b>`:'')+(L[1]?` &nbsp;·&nbsp; <span dir="ltr">${esc(L[1])}</span>`:'')+`<br>${refText(w.b,w.c,w.v)}`;
   $('bWord').textContent='המילה עצמה בכל התנ״ך';
   $('bRoot').textContent='כל הפסוקים עם השורש '+r[0];
   $('pop').classList.add('on');
@@ -826,6 +827,7 @@ function rootsOf(q){          // which roots do the words with this spelling bel
   for(const id of IDX.byCons.get(q)||[]) for(const tok of IDX.vs[id].split(' ')){ const w=parseWord(tok); if(consKey(w.raw,w.si)===q) m.set(w.root,(m.get(w.root)||0)+1); }
   return [...m.entries()].sort((a,b)=>b[1]-a[1]);
 }
+const glossHtml=lem=>{ const he=((LEMS[lem]||[])[2]||'').trim(), en=gloss(lem); return (he?`<small class="gh">${esc(he)}</small>`:'')+(en?` <small dir="ltr" class="ge">${esc(en)}</small>`:''); };
 const gloss=lem=>{ const L=LEMS[lem]||['','']; const g=(L[1]||'').split(/[.;,(]/)[0].trim().slice(0,18); return g||L[0]||''; };
 function formsOf(q){          // the different words that share these letters, told apart by vowels AND by meaning (e.g. יוֹסֵף the name / יוֹסֵף "he will add")
   const g=new Map();
@@ -934,13 +936,13 @@ function renderResults(reset){
     const TF=tf?typed.forms.find(f=>f.k===typed.form):null;
     curPred=isRoot?(x=>x.root===typed.root?1:0):(TF?(x=>x.lem===TF.lem&&malKey(x.raw,x.si)===TF.mk?2:0):(x=>consKey(x.raw,x.si)===typed.q?2:0));
     allHits=(isRoot?IDX.byRoot.get(typed.root):(TF?(IDX.byMal.get(TF.mk)||[]).filter(id=>IDX.vs[id].split(' ').some(tok=>curPred(parseWord(tok)))):IDX.byCons.get(typed.q)))||[];
-    $('phTitle').innerHTML=isRoot?`שורש <span class="heb">${rn}</span>`:(TF?`המילה <span class="heb">${esc(TF.disp)}</span> <small dir="ltr" style="font-size:12px;color:var(--muted)">${esc(gloss(TF.lem))}</small>`:`המילה <span class="heb">${esc(typed.show)}</span> <small style="font-size:12px;color:var(--muted)">(בלי ניקוד, כל המילים באותן אותיות)</small>`);
+    $('phTitle').innerHTML=isRoot?`שורש <span class="heb">${rn}</span>`:(TF?`המילה <span class="heb">${esc(TF.disp)}</span> ${glossHtml(TF.lem)}`:`המילה <span class="heb">${esc(typed.show)}</span> <small style="font-size:12px;color:var(--muted)">(בלי ניקוד, כל המילים באותן אותיות)</small>`);
     $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
     const rp=$('rootPick');
     rp.classList.toggle('on',isRoot&&typed.cands.length>1);
     const fp=$('formPick'), many=!isRoot&&typed.forms.length>1;
     fp.classList.toggle('on',many);
-    fp.innerHTML=many?'איזו מילה? <button class="heb'+(tf?'':' act')+'">הכול</button>'+typed.forms.slice(0,10).map(f=>`<button data-k="${f.k}" class="heb${f.k===typed.form?' act':''}">${esc(f.disp)} <small dir="ltr">${esc(gloss(f.lem))}</small> (${f.n.toLocaleString('he')})</button>`).join(''):'';
+    fp.innerHTML=many?'איזו מילה? <button class="heb'+(tf?'':' act')+'">הכול</button>'+typed.forms.slice(0,10).map(f=>`<button data-k="${f.k}" class="heb${f.k===typed.form?' act':''}">${esc(f.disp)} ${glossHtml(f.lem)} (${f.n.toLocaleString('he')})</button>`).join(''):'';
     rp.innerHTML='השורש יכול להיות: '+typed.cands.map(([id,n])=>`<button data-r="${id}" class="heb${id===typed.root?' act':''}">${ROOTS[id][0]}</button>`).join('');
   } else {
     const w=selW, r=ROOTS[w.root];
@@ -951,9 +953,9 @@ function renderResults(reset){
     curPred=isRoot?(x=>x.root===w.root?1:0):(x=>kk(x.raw,x.si)===wk&&(lf===null||x.lem===lf)?2:0);
     allHits=lf===null?base:base.filter(id=>IDX.vs[id].split(' ').some(tok=>curPred(parseWord(tok))));
     { const fp=$('formPick'), many=groups.length>1; fp.classList.toggle('on',many);
-      fp.innerHTML=many?'באיזה מובן? <button class="heb'+(lf===null?' act':'')+'">הכול</button>'+groups.slice(0,10).map(([lem,n])=>`<button data-l="${lem}" class="heb${lem===lf?' act':''}">${esc((LEMS[lem]||[''])[0])} <small dir="ltr">${esc(gloss(lem))}</small> (${n.toLocaleString('he')})</button>`).join(''):''; }
+      fp.innerHTML=many?'באיזה מובן? <button class="heb'+(lf===null?' act':'')+'">הכול</button>'+groups.slice(0,10).map(([lem,n])=>`<button data-l="${lem}" class="heb${lem===lf?' act':''}">${esc((LEMS[lem]||[''])[0])} ${glossHtml(lem)} (${n.toLocaleString('he')})</button>`).join(''):''; }
     const shownWord=display(w.raw.split('/').slice(w.si).join('')).replace(/[־׃׀]/g,'');
-    $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`+(lf!==null?` <small dir="ltr" style="font-size:12px;color:var(--muted)">${esc(gloss(lf))}</small>`:'');
+    $('phTitle').innerHTML = isRoot ? `שורש <span class="heb">${r[0]}</span>` : `המילה <span class="heb">${esc(shownWord)}</span>`+(lf!==null?` ${glossHtml(lf)}`:'');
     $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
   }
   if(!typed){ $('rootPick').classList.remove('on'); if(panelMulti||isRoot) $('formPick').classList.remove('on'); }
