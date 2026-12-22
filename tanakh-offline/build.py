@@ -72,6 +72,7 @@ for eid, e in entries.items():
 # ---------- text ----------
 import json as _j
 HE = _j.loads((HERE / "lemma_he.json").read_text(encoding="utf8")) if (HERE / "lemma_he.json").exists() else {}
+EN_FIX = {"gez": "war"}      # the lexicon index gives "then" for לָחֶם (Judges 5:8, Strong 3901: battle)
 lemmas, lem_idx, lem_eid = [["", "", ""]], {}, [None]
 def find(num, letter):
     return lex_by_key.get((num, letter)) or lex_by_key.get((num, None))
@@ -79,7 +80,7 @@ def lid(eid):
     if eid not in lem_idx:
         e = entries.get(eid)
         lem_idx[eid] = len(lemmas)
-        lemmas.append([e["w"], e["d"], HE.get(eid, "")] if e else ["", "", ""])
+        lemmas.append([e["w"], EN_FIX.get(eid, e["d"]), HE.get(eid, "")] if e else ["", "", ""])
         lem_eid.append(eid)
     return lem_idx[eid]
 roots, root_idx = [], {}
