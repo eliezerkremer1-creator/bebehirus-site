@@ -870,10 +870,10 @@ function rootsOf(q){          // which roots do the words with this spelling bel
 }
 const glossHtml=lem=>{ const he=((LEMS[lem]||[])[2]||'').trim(), en=gloss(lem); return (he?`<small class="gh">${esc(he)}</small>`:'')+(en?` <small dir="ltr" class="ge">${esc(en)}</small>`:''); };
 const gloss=lem=>{ const L=LEMS[lem]||['','']; const g=(L[1]||'').split(/[.;,(]/)[0].trim().slice(0,18); return g||L[0]||''; };
-function formsOf(q){          // the different words that share these letters, told apart by vowels AND by meaning (e.g. יוֹסֵף the name / יוֹסֵף "he will add")
+function formsOf(q){          // the different words that share these letters, one entry per meaning (lemma); the same word in other vowels is not listed twice
   const g=new Map();
   for(const id of IDX.byCons.get(q)||[]) for(const tok of IDX.vs[id].split(' ')){ const w=parseWord(tok); if(consKey(w.raw,w.si)!==q) continue;
-    const mk=malKey(w.raw,w.si), k=mk+'|'+w.lem; let o=g.get(k); if(!o) g.set(k,o={k,mk,lem:w.lem,n:0,ex:new Map()}); o.n++; const e=exactKey(w.raw,w.si); o.ex.set(e,(o.ex.get(e)||0)+1); }
+    const mk=malKey(w.raw,w.si), k=w.lem?'L'+w.lem:mk+'|0'; let o=g.get(k); if(!o) g.set(k,o={k,mk,lem:w.lem,n:0,ex:new Map()}); o.n++; const e=exactKey(w.raw,w.si); o.ex.set(e,(o.ex.get(e)||0)+1); }
   return [...g.values()].map(o=>({k:o.k,mk:o.mk,lem:o.lem,n:o.n,disp:[...o.ex.entries()].sort((a,b)=>b[1]-a[1])[0][0].replace(/[־׃׀]/g,'')})).sort((a,b)=>b.n-a.n);
 }
 function runTyped(){
@@ -975,8 +975,8 @@ function renderResults(reset){
     if(mode==='seq') mode='word'; isRoot=mode==='root'&&typed.root!=null; if(mode==='root'&&typed.root==null) mode='word';
     const tf=!isRoot&&typed.form;
     const TF=tf?typed.forms.find(f=>f.k===typed.form):null;
-    curPred=isRoot?(x=>x.root===typed.root?1:0):(TF?(x=>x.lem===TF.lem&&malKey(x.raw,x.si)===TF.mk?2:0):(x=>consKey(x.raw,x.si)===typed.q?2:0));
-    allHits=(isRoot?IDX.byRoot.get(typed.root):(TF?(IDX.byMal.get(TF.mk)||[]).filter(id=>IDX.vs[id].split(' ').some(tok=>curPred(parseWord(tok)))):IDX.byCons.get(typed.q)))||[];
+    curPred=isRoot?(x=>x.root===typed.root?1:0):(TF?(x=>x.lem===TF.lem&&consKey(x.raw,x.si)===typed.q&&(TF.lem||malKey(x.raw,x.si)===TF.mk)?2:0):(x=>consKey(x.raw,x.si)===typed.q?2:0));
+    allHits=(isRoot?IDX.byRoot.get(typed.root):(TF?(IDX.byCons.get(typed.q)||[]).filter(id=>IDX.vs[id].split(' ').some(tok=>curPred(parseWord(tok)))):IDX.byCons.get(typed.q)))||[];
     $('phTitle').innerHTML=isRoot?`שורש <span class="heb">${rn}</span>`:(TF?`המילה <span class="heb">${esc(TF.disp)}</span> ${glossHtml(TF.lem)}`:`המילה <span class="heb">${esc(typed.show)}</span> <small style="font-size:12px;color:var(--muted)">(בלי ניקוד, כל המילים באותן אותיות)</small>`);
     $('tWord').textContent='המילה עצמה'; $('tRoot').textContent='כל השורש';
     const rp=$('rootPick');
