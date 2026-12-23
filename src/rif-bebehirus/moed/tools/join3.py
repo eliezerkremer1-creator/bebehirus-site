@@ -1,6 +1,6 @@
 import fitz,sys,os
 F7=fitz.Font(fontfile='/home/claude/er/fonts/frl700.ttf'); D4=fitz.Font(fontfile='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'); D7=fitz.Font(fontfile='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf')
-M=[("עירובין","outR/עירובין"),("פסחים","outR/פסחים"),("ראש השנה","outM/ראש השנה"),("יומא","z/יומא"),("סוכה","outR/סוכה"),("ביצה","outR/ביצה"),("תענית","z/תענית"),("מגילה","outM/מגילה"),("מועד קטן","outR/מועד קטן")]
+M=[("עירובין","outN/עירובין"),("פסחים","outN/פסחים"),("ראש השנה","outM/ראש השנה"),("יומא","z/יומא"),("סוכה","outN/סוכה"),("ביצה","outN/ביצה"),("תענית","z/תענית"),("מגילה","outM/מגילה"),("מועד קטן","outN/מועד קטן")]
 def path(m,base,ed): return f"{base}/{ed}/רי״ף {m} – שלם.pdf"
 def line(page,W,y,words,size,col):
     # words drawn RTL separated by middle dots
