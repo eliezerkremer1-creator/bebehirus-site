@@ -1,0 +1,16 @@
+data/oc/443.txt:10 | …להתרחק האדם מן העבירה – הוסיפו ⏎ L חכמים לאוסרו… → …וכדי להתרחק האדם מן העבירה – ⏎ L הוסיפו חכמים לאוסרו… | line break moved (1 word(s) down) so the phrase stays together
+data/oc/444.txt:8 | …L דסעודה שלישית ⏎ L זמנה אחר המנחה, ואז אינו יכול… → …L דסעודה שלישית זמנה אחר המנחה, ⏎ L ואז אינו יכול לעשותה לא במצה… | line break moved (3 word(s) up) so the phrase stays together
+data/oc/444.txt:21 | …מצוה, כגון למול את בנו, או ⏎ L לאכול סעודה ראשונה של אירוסין,… → …לדבר מצוה, כגון למול את בנו, ⏎ L או לאכול סעודה ראשונה של אירוסין,… | line break moved (1 word(s) down) so the phrase stays together
+data/oc/445.txt:5 | …כוותיה, וכן בספר המצות. והגאונים פסקו ⏎ L כחכמים, דאמרי: מפרר וזורה לרוח, או… → …ורש״י פוסק כוותיה, וכן בספר המצות. ⏎ L והגאונים פסקו כחכמים, דאמרי: מפרר וזורה… | line break moved (2 word(s) down) so the phrase stays together
+data/oc/446.txt:4 | …אם הוא בחול המועד – יוציאנו ⏎ L מיד; ואם הוא יום טוב –… → …הוא בחול המועד – יוציאנו מיד; ⏎ L ואם הוא יום טוב – יש… | line break moved (1 word(s) up) so the phrase stays together
+data/oc/447.txt:14 | …אלא בשנתערב בתוך הפסח; אבל אם ⏎ L נתערב קודם לכן, ונתבטל בששים –… → …דהוי במשהו, אלא בשנתערב בתוך הפסח; ⏎ L אבל אם נתערב קודם לכן, ונתבטל… | line break moved (2 word(s) down) so the phrase stays together
+data/oc/447.txt:19 | …היוצא מדופנו של כלי, לענין דבש ⏎ L ושמן של עכו״ם בפסח; וכן מליחת… → …דבש ושמן של עכו״ם בפסח; ⏎ L וכן מליחת בשר שנעשה לפני הפסח… | line break moved (4 word(s) up) so the phrase stays together
+data/oc/447.txt:27 | …הרא״ש, שהשיב להתיר על ששאלוהו בצל ⏎ L שחתכוהו בפסח בסכין שגוררין בו הבצק… → …אבי הרא״ש, שהשיב להתיר על ששאלוהו ⏎ L בצל שחתכוהו בפסח בסכין שגוררין בו… | line break moved (1 word(s) down) so the phrase stays together
+data/oc/448.txt:28 | …L אלא כאן אנו קיימין: אפילו ⏎ L לכלב של אחרים. זאת אומרת: אסור… → …L אלא כאן אנו קיימין: ⏎ L אפילו לכלב של אחרים. זאת אומרת:… | line break moved (1 word(s) down) so the phrase stays together
+data/oc/450.txt:14 | …– אסור ליהנות ממנו בפסח. מיהו ⏎ L אם קיבל כבר המעות – מותר… → …עכו״ם – אסור ליהנות ממנו בפסח. ⏎ L מיהו אם קיבל כבר המעות –… | line break moved (1 word(s) down) so the phrase stays together
+data/oc/451.txt:9 | …L אבל ⏎ L היסק שיסיקם באש – אינו מועיל… → …L אבל היסק שיסיקם באש – ⏎ L אינו מועיל בהן;… | line break moved (4 word(s) up) so the phrase stays together
+data/oc/451.txt:23 | …L וקודם ההגעלה צריך ⏎ L לשופפם יפה במשחזת או בריחים, להעביר… → …L וקודם ההגעלה ⏎ L צריך לשופפם יפה במשחזת או בריחים,… | line break moved (1 word(s) down) so the phrase stays together
+data/oc/451.txt:45 | …דבעינן למיכתב, שאין לחוש במי שמגעיל ⏎ L קודם שש שעות אם יבלע הכלי… → …לחוש במי שמגעיל קודם שש שעות ⏎ L אם יבלע הכלי ממי הגעלה –… | line break moved (3 word(s) up) so the phrase stays together
+data/oc/451.txt:58 | …קודם שישימו הטלאי; ושוב היה מצוה ⏎ L ללבן הטלאי ולהדביקו; ואף על פי… → …הכלי בשעת תיקונו, קודם שישימו הטלאי; ⏎ L ושוב היה מצוה ללבן הטלאי ולהדביקו;… | line break moved (3 word(s) down) so the phrase stays together
+data/oc/451.txt:88 | …כתב רב האי: כלי עץ מצופים ⏎ L בסמנין, ומשתמשין בהן חמץ – דינן… → …רב האי: כלי עץ מצופים בסמנין, ⏎ L ומשתמשין בהן חמץ – דינן ככלי… | line break moved (1 word(s) up) so the phrase stays together
+data/oc/455.txt:15 | לרב אלפס: אסור; אפילו במים שלא לנו; → לרב אלפס: אסור, אפילו במים שלא לנו; | semicolon cut "אסור אפילו במים שלא לנו" in two
