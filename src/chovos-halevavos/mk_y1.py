@@ -48,6 +48,8 @@ for ln in t.split('\n'):
     if note:
         body.append('<aside class="hea"><div class="nt">הערה</div>'+''.join(f'<p>{x}</p>' for x in note)+'</aside>'); note=[]
     if not ln: gap=True; continue
+    if ln.startswith('##'):
+        body.append(f'<h3 class="fs">{html.escape(ln[2:].strip())}</h3>'); gap=False; continue
     m=re.fullmatch(r'@(\d+)',ln)
     if m: pend=m.group(1); continue
     cls='ln'+(' gap' if gap else ''); gap=False
@@ -69,6 +71,7 @@ main{{max-width:720px;margin:0 auto;padding:28px 64px 70px 20px}}
 h1{{font-size:34px;margin:0;color:var(--acc);text-align:center}}
 .sub{{color:var(--soft);font-size:16px;text-align:center;margin:2px 0 6px}}
 h2{{font-size:26px;text-align:center;margin:22px 0 14px;border-bottom:2px solid var(--line);padding-bottom:6px}}
+.fs{{font-size:22px;text-align:center;color:var(--acc);margin:26px 0 10px}}
 .ln{{scroll-margin-top:12px;position:relative;margin:0}}
 .ln.gap{{margin-top:15px}}
 .pg{{position:absolute;right:-52px;top:5px;font-size:12px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:0 5px;line-height:1.5;font-family:Arial,sans-serif}}
@@ -96,7 +99,7 @@ small{{color:var(--soft);font-size:.7em;white-space:nowrap}}
 <h2>שער ייחוד ה׳</h2>
 <div class="sub">השער הראשון – בביאור דרכי ייחוד הבורא יתעלה בלב שלם</div>
 {chr(10).join(body)}
-<div class="note">מתורגם ממהדורת א״ש יהודה של המקור הערבי (ליידן תרע״ב), עמ׳ 35–37 (פתיחת השער; ההמשך עד עמ׳ 92 עוד לא תורגם). המספרים שבשוליים הם עמודי אותה מהדורה. חלוקת השורות לפי העניין אינה במקור.</div>
+<div class="note">מתורגם ממהדורת א״ש יהודה של המקור הערבי (ליידן תרע״ב), עמ׳ 35–38 (פתיחת השער והפרק הראשון; ההמשך עד עמ׳ 92 עוד לא תורגם). המספרים שבשוליים הם עמודי אותה מהדורה. חלוקת השורות לפי העניין אינה במקור.</div>
 </main>
 <button id="bmk" type="button" disabled>למקום שאחזתי</button><div id="tip"></div>
 <script>
