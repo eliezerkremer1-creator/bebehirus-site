@@ -1,0 +1,9 @@
+וכן הלכה.^^שו"ע שע"ב ה'	וכן הלכתא.^^שו"ע שע"ב ה'	print p.88: וכן הלכתא
+[שצדו אח'] גבוה	[שצדו אח'] גבוה	KEEP: print p.90 lacks the bracketed words; Gemara 77a has צדו אחד גבוה - keep bracketed
+ואפילו בבורגנין<<	ואפילו כבורגנין<<	print p.94: כבורגנין
+אתא [לקמיה דר"ז],	אתא לקמיה דר"ז,	print p.94: לקמיה דרבי זירא, no brackets
+אשתו של נכרי - משכרת	אשתו של גוי - משכרת	print p.94: גוי
+שיתוף כעל כרחו	שיתוף בעל כרחו	print p.95: בעל כרחו
+בחצר של שני מבואות	בחצר של שני מבואות	KEEP: print p.95 omits שני; Gemara has שני מבואות
+משמיה דאבא	משמיה דאבא	KEEP: print p.96 reads דרבא; Gemara 82b: (rav Yitzchak son of Rav Yehuda quoting) אבא
+[לפי] שזכין	לפי שזכין	print p.98: לפי, no brackets

@@ -1,0 +1,6 @@
+ואחד קרפיפות - רשות אחת הן<<	ואחד קרפיפות - רשות אחת הן<<	KEEP: print p.111 omits רשות אחת הן; Mishnah 89a has it
+המכניס מרה"י לתוכה, או מתוכה לרה"י - חייב	המכניס מרה"י לתוכה, או מתוכה לרה"י - חייב	KEEP: print p.114 reads מר"ה ... לר"ה (public domain) - contradicts Mishnah 94a (רה"י in R. Eliezer's clause)
+(אמרי בי רב משמיה דרב:	אמרי בי רב משמיה דרב:	print p.115 has this passage (L127-130) without parentheses - remove the opening parenthesis here and the closing one in L130
+וכן בית שנפרץ מב' רוחותיו)	וכן בית שנפרץ מב' רוחותיו	print p.115: no parentheses (see L127)
+**רבי חייא בר אשי אמר רב**	**רב חייא בר אשי אמר רב**	print p.116: רב חייא בר אשי (as in the Gemara)
+וכן הלכתא.^^שו"ע שס"ה ז'	וכן הלכה.^^שו"ע שס"ה ז'	print p.116: וכן הלכה

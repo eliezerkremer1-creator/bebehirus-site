@@ -1,0 +1,2 @@
+ביציאה ולא בכניסה -	ביציאה ולא בכניסה -	KEEP: print p.106 has ביציאה only once (haplography); Gemara 87a has both clauses
+לרבה - אסור, כיון	לרבה - אסור, כיון	KEEP: print p.109 reads רבא here and in L277 (לרבא); Gemara 88a רבה

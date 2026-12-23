@@ -1,0 +1,14 @@
+ותאני **(אבא) אבוה	ותאני **אבא אבוה	print p.118: אבא, no parentheses
+>>, כגון בשעת הגזירה;	>>, כגון בשעת השמד;	print p.118: כגון בשעת השמד
+בסכנת עכו"ם<<	בסכנת גוים<<	print p.118: בסכנת גוי'
+תנא דבי שמואל	תנא דבי שמואל	KEEP: print p.119 reads תנא ר' שמואל; Gemara 97b תנא דבי שמואל
+השתין או רקק כשוגג	השתין או רקק בשוגג	print p.121: בשוגג (Otzaria typo כשוגג)
+|כל משנאי אהבו מות]]	|כל משנאי אהבו מות]]	KEEP: print p.121 reads ומשנאי אהבו מות - contradicts the pasuk (Mishlei 8:36 כל משנאי)
+במזחילה (של י"ג טפחים) פחות	במזחילה של י"ג טפחים פחות	print p.123: של שלש עשרה טפחים, no parentheses
+"שיפא" כדגש	"שיפא" בדגש	print p.127: בדגש (Otzaria typo כדגש)
+נגר (הנגרר) שבמדינה	נגר הנגרר שבמדינה	print has הנגרר without parentheses (Gemara lacks it)
+והוא שקשור ותלוי בדלת	והוא שקשור בדלת	print + Gemara + Rashi DH lack ותלוי
+ואם עשו לו בית יד	ואם עשה לו בית יד	print + Gemara + DH: עשה
+קמיה דאבא	קמיה דאבא	KEEP: print p.132 reads קמיה דרבי אבא - misprint; speaker is Mar bar Rav Ashi about his father (Gemara קמיה אבא)
+רב אחא בר (רב) יעקב	רב אחא בר רב יעקב	print p.135: רב אחא בר רב יעקב, no parentheses
+כל משמיע קול - אסורין	כל משמיעי קול - אסורין	print p.135: משמיעי (plural, agrees with אסורין)
