@@ -1,0 +1,60 @@
+{
+ "page": 251,
+ "entries": [
+  {
+   "mark": "לו",
+   "text": "א ב ג ד מיי' פ\"ג מהל' טומאת אוכלין הלכה ד:",
+   "before": "דתני רב אושעיא",
+   "after": "ישראל ששחט בהמה טמאה",
+   "note": "Gemara letter א (a Mesoret mark preceding it omitted); ב before 'שחט' (before: 'לאחר שתצא נפשה', after: 'שחט בה אחד או'); ג before 'נחרה' (before: 'מטמאה טומאת אוכלין', after: 'נחרה אין בה טומאה'); ד before 'ועובד' (before: 'טומאה של כלום', after: 'ועובד כוכבים ששחט בהמה')"
+  },
+  {
+   "mark": "לז",
+   "text": "ה מיי' פ\"ד מהלכות שחיטה הל' יג טוש\"ע י\"ד סי' ב סעיף י:",
+   "before": "טומאה של כלום",
+   "after": "שחט עובד כוכבים במקום",
+   "note": "Gemara letter ה, in the second 'נחרה אין בה טומאה של כלום' (a Mesoret mark preceding it omitted)"
+  },
+  {
+   "mark": "לח",
+   "text": "ו מיי' פ\"א שם הל' ב סמג לאוין קלו טוש\"ע י\"ד סי' כז:",
+   "before": "וגמר שחיטתו פסולה",
+   "after": "הרוצה שיאכל מבהמה קודם",
+   "note": "Gemara letter ו, at the start of a line (a Mesoret mark preceding it omitted)"
+  },
+  {
+   "mark": "לט",
+   "text": "ז מיי' פ\"כ מהל' טומאת מת הל' ג:",
+   "before": "תציל אמר אביי",
+   "after": "אינה מצלת על הבלועים",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "מ",
+   "text": "ח מיי' פ\"א מהלכות איסורי ביאה הל' יב:",
+   "before": "מטמאה טומאת אוכלין",
+   "after": "והרובעה חייב דהא אינה",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "מא",
+   "text": "ט מיי' פ\"א מהל' שאר אבות הטומאות הלכה ח:",
+   "before": "אמר רב הונא",
+   "after": "והוא שכנסו ואמר רב",
+   "note": "Gemara letter ט, at the start of a line"
+  },
+  {
+   "mark": "מב",
+   "text": "י מיי' שם הלכה יב:",
+   "before": "ואמר רב הונא",
+   "after": "שני חצאי זיתים שישנן",
+   "note": "Gemara letter י"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לח: 'סי' כז' - the last letter is small and could be ו (כו); read as ז (YD 27 is the din of eating before the animal dies).",
+  "לח: 'סמג לאוין קלו' - middle letter read as ל; in this Rashi-script font ל and צ look almost alike (could be קצו).",
+  "לז: 'סי' ב' read as ב (flat-based Rashi-script ב)."
+ ]
+}

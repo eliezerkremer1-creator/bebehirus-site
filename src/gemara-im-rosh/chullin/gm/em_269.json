@@ -1,0 +1,38 @@
+{
+ "page": 269,
+ "entries": [
+  {
+   "mark": "יא",
+   "text": "א מיי' פ\"ט מהל' בכורים הל' יד סמג עשין קמב טוש\"ע י\"ד סי' סא [סעי' טו] וסעיף לא:",
+   "before": "דאמר רב חסדא",
+   "after": "המזיק מתנות כהונה או",
+   "note": "Gemara letter א (first of the two occurrences of 'רב חסדא המזיק מתנות'; the second has a parenthesized Mesoret mark)"
+  },
+  {
+   "mark": "יב",
+   "text": "ב [מיי' פ\"ו מהלכות תרומות הלכה ב] טוש\"ע שם סעיף ז:",
+   "before": "אמר רבי יונתן",
+   "after": "מנין שאין נותנין מתנה",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "יג",
+   "text": "ג מיי' פ\"ט מהלכות מתנות עניים הל' טו טוש\"ע י\"ד סי' רנג סעיף ד:",
+   "before": "מסיפא וחכמים אומרים",
+   "after": "עני היה באותה שעה",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "יד",
+   "text": "ד מיי' פ\"א מהל' מעשר הל' ה:",
+   "before": "מעשרותיו טבלים מנין",
+   "after": "שפטור מן התשלומין ת\"ל",
+   "note": "Gemara letter ד at the start of a line"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter; before/after are given around that letter.",
+  "יא: 'סעיף לא' read as לא (Rashi-script א, resembles ח)",
+  "יד: 'פ\"א' read as א (Rashi script)"
+ ]
+}

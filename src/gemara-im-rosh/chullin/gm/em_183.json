@@ -1,0 +1,38 @@
+{
+ "page": 183,
+ "entries": [
+  {
+   "mark": "לה",
+   "text": "א ב מיי' פי\"ד מהל' שחיטה הל' ח ועי' בהשגות ובכ\"מ ובל\"מ טוש\"ע י\"ד סי' כח סעיף טו:",
+   "before": "דם מבטל דם",
+   "after": "דם הניתז ושעל הסכין",
+   "note": "Gemara letter א here (a parenthesized Mesoret mark before it omitted); ב before 'אימתי' (before: 'אמר רבי יהודה', after: 'אימתי בזמן שאין שם')"
+  },
+  {
+   "mark": "לו",
+   "text": "ג מיי' פ\"ב מהלכות פסולי המוקדשין הל' כג:",
+   "before": "אמר ר' יוחנן",
+   "after": "לא שנו אלא שנפלו",
+   "note": "Gemara letter ג at the start of a line"
+  },
+  {
+   "mark": "לז",
+   "text": "ד מיי' פ\"ג מהלכות טומאת מת הל' יג:",
+   "before": "רביעית תנן התם",
+   "after": "כל משקה המת טהורין",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "לח",
+   "text": "ה מיי' פרק י מהלכות שאר אבות הטומאה הלכה ד:",
+   "before": "המת טהורין ורמינהו",
+   "after": "משקה טבול יום כמשקין",
+   "note": "Gemara letter ה (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לה: \"הל' ח\" and \"סעיף טו\" - small Rashi-script letters; ח could be ה",
+  "לח: in the Gemara the words \"(משקין היוצאין ממנו)\" in parentheses follow \"משקה טבול יום\"; the parenthesized words are left out of \"after\" (as in the typed text)"
+ ]
+}

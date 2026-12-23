@@ -1,0 +1,51 @@
+{
+ "page": 113,
+ "entries": [
+  {
+   "mark": "קנט",
+   "text": "א ב ג מיי' פ\"ב מהל' טומאת מת הל\"ח סמג עשין רלא ומיי' פ\"י מהל' שחיטה הלכה ב סמג עשין סג טוש\"ע יו\"ד סי' נג סעיף ד:",
+   "before": "ובית הלל אומרים",
+   "after": "חוליא אחת ואמר רב",
+   "note": "Gemara has three marks: א (here); ב: before \"יהודה אמר שמואל\", after \"וכן לטרפה הכא צלע\"; ג: before \"בלא חוליא התם\", after \"חוליא בלא צלע בשלמא\""
+  },
+  {
+   "mark": "קס",
+   "text": "ד ה מיי' פ\"י מהל' שחיטה הל\"ו סמג עשין סג טוש\"ע יו\"ד סי' ל סעי' ח:",
+   "before": "בית שמאי לחומרא:",
+   "after": "וגולגולת שנחבסה ברובה: בעי",
+   "note": "Gemara has two marks: ד (here) and ה: before \"או רוב היקיפה\", after \"תיקו: ובשר החופה רוב\""
+  },
+  {
+   "mark": "קסא",
+   "text": "ו מיי' פ\"ט מהל' שחיטה הל\"ה סמג שם טוש\"ע יו\"ד סי' מח ס\"ג:",
+   "before": "אשי ברוב קרוע",
+   "after": "או ברוב נטול תפשוט",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  },
+  {
+   "mark": "קסב",
+   "text": "ז ח ט מיי' פ\"ה מהל' שחיטה הל\"ד סמג עשין סג טוש\"ע יו\"ד סי' נז סעיף א:",
+   "before": "רבי יהודה אומר",
+   "after": "דרוסת הזאב בדקה ודרוסת",
+   "note": "Gemara has three marks: ז (here); ח: before \"אמר רבי אלעא\", after \"לא בא רבי יהודה\"; ט: before \"אמר רב חסדא\", after \"דרוסת חתול ונמייה בגדיים\""
+  },
+  {
+   "mark": "קסג",
+   "text": "י מיי' שם טוש\"ע שם סעי' ב:",
+   "before": "כאן בעופות כאן",
+   "after": "בגדיים וטלאים מכל מקום",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י"
+  },
+  {
+   "mark": "קסד",
+   "text": "כ טוש\"ע שם סעי' ד ואפילו כשאין מצילין יש דרוסה כרב חסדא אליבא דרבנן:",
+   "before": "ולא קלי זיהריה",
+   "after": "איכא דאמרי הא מני",
+   "note": "mark in Gemara printed as the Ner Mitzva letter כ"
+  }
+ ],
+ "uncertain": [
+  "Gemara line 'דברי חכמים גברא אגברא קא רמית' has an extra small mark (looks like י) before 'גברא', between marks ח and ט; it does not fit the Ein Mishpat sequence - perhaps another apparatus mark",
+  "קנט: 'הל\"ח' small type"
+ ]
+}

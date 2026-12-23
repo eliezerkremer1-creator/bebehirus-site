@@ -1,0 +1,19 @@
+{
+ "page": 218,
+ "words_checked": 336,
+ "fixes": [
+  {
+   "old": "רמא קלא הרים קול וצווח: מצוה לשמוע דברי חכמים: חובה עדיפא ממצוה. ולקמיה מפרש מאי חובותייהו:",
+   "new": "רמא קלא הרים קול וצווח: חובה עדיפא ממצוה. ולקמיה מפרש מאי חובותייהו: מצוה לשמוע דברי חכמים:",
+   "why": "word order: in the print the dibur 'חובה. עדיפא ממצוה...חובותייהו:' comes right after 'וצווח:' and 'מצוה. לשמוע דברי חכמים:' follows it (before 'אמצעיים'); confirmed at 4x"
+  },
+  {
+   "old": "חשיבות הן אצל הרשות",
+   "new": "חשובות הן אצל הרשות",
+   "why": "print: חשובות (vav after ב), confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches: 4 wide lines at top, right column down to 'ומבליעין בהן את זוהם התבשיל:' (catchword סולדת)."
+ ]
+}

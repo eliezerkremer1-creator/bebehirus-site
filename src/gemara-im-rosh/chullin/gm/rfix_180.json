@@ -1,0 +1,14 @@
+{
+ "page": 180,
+ "words_checked": 388,
+ "fixes": [
+  {
+   "old": "די בקב חרובין מתפרנס",
+   "new": "די [לו] בקב חרובין מתפרנס",
+   "why": "the print has the emendation 'די [לו] בקב חרובין' (square brackets = add); typed text lacks it. Confirmed at 4x."
+  }
+ ],
+ "notes": [
+  "Rashi: wide lines at top right, then right column (ending 'שאנו רואין שנגע בה:'). Coverage matches."
+ ]
+}

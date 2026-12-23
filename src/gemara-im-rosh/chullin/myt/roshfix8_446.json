@@ -1,0 +1,16 @@
+{
+ "page": 446,
+ "perek": 8,
+ "first_words": "ויש לי ללמוד מכאן שאם עשה",
+ "last_words": "המים הראשונים שנשארו: ובשר שנתבשל בלא",
+ "words_checked": 171,
+ "fixes": [
+  {
+   "perek": 8,
+   "old": "הרי נמלח גס הטמא",
+   "new": "הרי נמלח גם הטמא",
+   "why": "wrong letter ס for ם"
+  }
+ ],
+ "notes": []
+}

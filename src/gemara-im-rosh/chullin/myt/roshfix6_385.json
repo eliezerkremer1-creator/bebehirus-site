@@ -1,0 +1,16 @@
+{
+ "page": 385,
+ "perek": 6,
+ "first_words": "מעשה לברכה אחרונה רק בין הברכה",
+ "last_words": "גבי שמש שמברך על כל פרוסה",
+ "words_checked": 702,
+ "fixes": [
+  {
+   "perek": 6,
+   "old": "בחדא ידא: וכן היכא דסח",
+   "new": "בחדא ידא: היכא דסח",
+   "why": "print has (וכן) in round parentheses = deleted"
+  }
+ ],
+ "notes": []
+}

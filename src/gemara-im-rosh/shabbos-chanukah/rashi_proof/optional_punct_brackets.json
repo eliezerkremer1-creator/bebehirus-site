@@ -1,0 +1,83 @@
+[
+ {
+  "where": "rashi",
+  "page_or_amud": "כב.",
+  "unit_index": 48,
+  "dh": "מתירין",
+  "find": "לטלית חדש ובמנחות",
+  "replace": "לטלית חדש. ובמנחות",
+  "note": "period in print"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כב.",
+  "unit_index": 49,
+  "dh": "הלכ' כר\"ש",
+  "find": "או בונה ומשום",
+  "replace": "או בונה. ומשום",
+  "note": "period in print"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כב:",
+  "unit_index": 62,
+  "dh": "ובה היה מסיים",
+  "find": "עד הערב ומשנה",
+  "replace": "עד הערב. ומשנה",
+  "note": "period in print"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כב:",
+  "unit_index": 62,
+  "dh": "ובה היה מסיים",
+  "find": "ממזבח העולה ונראה",
+  "replace": "ממזבח העולה. ונראה",
+  "note": "period in print"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כב:",
+  "unit_index": 62,
+  "dh": "ובה היה מסיים",
+  "find": "את השאר והא דאמרינן",
+  "replace": "את השאר. והא דאמרינן",
+  "note": "period in print"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כב:",
+  "unit_index": 75,
+  "dh": "והוציאה לחוץ",
+  "find": "כדאמר לעיל דצריך",
+  "replace": "כדאמר לעיל [כא:] דצריך",
+  "note": "square-bracket reference in print, absent in booklet"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כג.",
+  "unit_index": 91,
+  "dh": "הרואה",
+  "find": "החצרות דולק ומצאתי",
+  "replace": "החצרות דולק. ומצאתי",
+  "note": "period in print"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כג:",
+  "unit_index": 132,
+  "dh": "עמוד הענן",
+  "find": "שישקע עמוד הענן אלמא",
+  "replace": "שישקע עמוד הענן. אלמא",
+  "note": "period in print"
+ },
+ {
+  "where": "rashi",
+  "page_or_amud": "כד.",
+  "unit_index": 153,
+  "dh": "ערבית",
+  "find": "אינו מתפלל תפלת תענית וסוף",
+  "replace": "אינו מתפלל תפלת תענית. וסוף",
+  "note": "period in print"
+ }
+]

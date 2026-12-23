@@ -1,0 +1,12 @@
+{
+ "page": 189,
+ "words_checked": 588,
+ "fixes": [
+  {
+   "old": "ואי בדאיקרי ואיתור הא",
+   "new": "ואי בדאיקרי ואיסור הא",
+   "why": "print reads ואיסור (samekh, confirmed at 8x against ת of תנא in same line); note: likely a printer's error for ואיתור (cf. Gemara דאייתור) - editor to decide"
+  }
+ ],
+ "notes": []
+}

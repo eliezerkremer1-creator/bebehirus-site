@@ -1,0 +1,24 @@
+{
+ "page": 179,
+ "entries": [
+  {
+   "mark": "יח",
+   "text": "א מיי' פ\"ב מהל' שחיטה הל' ב סמג עשין סג:",
+   "before": "חולין בעזרה ר\"ש",
+   "after": "מתיר בהנאה וחכמים אוסרין",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "יט",
+   "text": "ב (מיי' פי\"ד שם) סמג עשין סד טוש\"ע י\"ד סי' כח סעיף יח:",
+   "before": "עביד הכי והתניא",
+   "after": "השוחט וצריך לדם חייב",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "יח: \"פ\"ב\" - the perek letter is shaped a little differently from the ב of \"הל' ב\" and could be ג (\"פ\"ג\"); transcribed as ב",
+  "יט: \"סעיף יח\" - small letters; could be יט"
+ ]
+}

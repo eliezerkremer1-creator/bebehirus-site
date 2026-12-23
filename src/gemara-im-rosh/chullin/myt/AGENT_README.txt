@@ -1,0 +1,27 @@
+TASK: exact transcription of the commentary "מעדני יו"ט" (Maadanei Yom Tov) from scanned pages of a Gemara (Piskei HaRosh section, Chullin).
+
+Page images (300 dpi, ~2610x3540 px): /home/claude/myt/p-<N>.png
+
+PAGE LAYOUT: top = the Rosh text (two columns, square letters) with small "הגה"ה" boxes; below it short bands titled רש"י / דברי חמודות; then a band with the centered heading "מעדני יו"ט" (square bold letters; the heading may be split across the gutter, e.g. "מעדני" on the right half and "יו"ט" on the left half); then possibly "תפארת שמואל"; at the very bottom, under a thin rule, footnotes. Transcribe ONLY the "מעדני יו"ט" band: from just under its heading down to the next heading ("תפארת שמואל") or the footnote rule or the page end.
+The band is set in TWO COLUMNS: read the whole RIGHT column first (top to bottom), then the LEFT column. (Verify on each page; if on some page the band is a single full-width block, read it as such.) The text is in Rashi script; each note begins with a small bracketed Hebrew letter [א] [ב] ... followed by the dibur hamaschil (lemma) in SQUARE letters ending with a period, then the note in Rashi script, usually ending with a colon. A new chapter inside the band is marked "פרק ב" etc. in bold square letters.
+A page's band may begin with the CONTINUATION of a note from the previous page (no bracket letter at the start).
+
+HOW TO WORK: do NOT use any OCR / pdftotext / text layer (it is corrupt). Use Python PIL to make a small thumbnail to locate the band, then crop the band into tiles (one column wide, about 350-450 px tall, at full 300-dpi resolution, with a little overlap) and READ each tile image with the Read tool. Transcribe by eye, word for word.
+ACCURACY RULES (very important - this is a sacred text that will be printed):
+- Copy exactly what is printed: keep every abbreviation (וכו', ע"כ, דמש"ה), gershayim and apostrophes, parentheses and square brackets, and the final colon. Do not expand, modernise, "correct" or complete anything from memory.
+- Easily confused letters in this Rashi font: ד/ר, ם/ס, ב/כ, ה/ח/ת, ו/ז/י, ג/נ, ט/ע. Decide by context only when the print is unclear.
+- Skip the tiny footnote reference marks like "כב)" or "א)" that sit inside the text (they point to the bottom footnotes); do not transcribe the bottom footnotes.
+- If a word is truly unreadable write ⟨?⟩ in its place and list it in "uncertain".
+- After transcribing a page, RE-READ every tile once more against your transcription and fix slips (dropped words, skipped lines, wrong letters). Check especially that no line was skipped at tile boundaries.
+
+OUTPUT: for each page N write the file /home/claude/myt/out_<N>.json (UTF-8, ensure_ascii False) with this structure:
+{"page": N,
+ "notes": [ {"cont": true,  "l": "", "dh": "", "t": "text continuing the last note of the previous page"},
+            {"cont": false, "l": "צ", "dh": "ולשון מותר משמע אף לכתחלה.", "t": "תמיהני דהא ...:", "perek": 1}, ... ],
+ "uncertain": ["note צ: word after 'דהא' unclear", ...]}
+- "l" = the bracket letter(s); "dh" = the square-letter lemma including its final period; "t" = the rest of the note.
+- "perek": 1 normally; from the point where a "פרק ב" heading appears inside the band, use 2.
+- Include a first item with "cont": true only if the band starts with a continuation. If the last note of the page is cut off at the page end, just transcribe what is there.
+- If a page has no "מעדני יו"ט" band at all, write {"page": N, "notes": [], "uncertain": ["no band on this page"]}.
+Write the JSON with a Python script file (not inline shell quoting) so Hebrew quotes are preserved. Keep your scratch files in /home/claude/myt/work_<N>/.
+Your final message: one line per page - number of notes, first and last bracket letter, and any uncertain spots.

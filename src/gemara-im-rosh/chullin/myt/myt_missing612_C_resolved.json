@@ -1,0 +1,68 @@
+[
+ {
+  "idx": 1972,
+  "pg": 450,
+  "l": "ב",
+  "dh": "נ\"ל דגרס והרמב\"ן בנו\"ן:",
+  "found": true,
+  "kb": "בעלמא והוא הנקרא מי חלב",
+  "ka": "והרמב\"ם ז\"ל פ\"א מהלכות",
+  "confidence": "high",
+  "note": "p450 right col line 5: [ב] before 'והרמב\"ס ז\"ל' (print has והרמב\"ס; MYT says read והרמב\"ן). The dh field is really the note text; lemma is והרמב\"ם. (occurrences of kb+ka in file: 1)"
+ },
+ {
+  "idx": 1989,
+  "pg": 451,
+  "l": "ח",
+  "dh": "כיון דאבא ישראל",
+  "found": true,
+  "kb": "דאיעברה מעובד כוכבים אבל איעברה מישראל",
+  "ka": "כיון דרובא ישראל חייב",
+  "confidence": "high",
+  "note": "p451 left col: [ח] before 'כיון דרובא ישראל' (MYT reads דאבא). (occurrences of kb+ka in file: 1)"
+ },
+ {
+  "idx": 2012,
+  "pg": 454,
+  "l": "ט",
+  "dh": "וקיימא לן כר\"ח בן אנטיגנוס והיינו שייר בחיטי.",
+  "found": true,
+  "kb": "על מוגרמת שהיא כשירה",
+  "ka": "וקי\"ל כרבי חנינא בן אנטיגנוס",
+  "confidence": "high",
+  "note": "p454 right col: [ט] before 'וקי\"ל כרבי חנינא'. (occurrences of kb+ka in file: 1)"
+ },
+ {
+  "idx": 2022,
+  "pg": 454,
+  "l": "ט",
+  "dh": "דקנים אטמא.",
+  "found": true,
+  "kb": "ואיהו גופיה קאמר לעיל דף קלב:",
+  "ka": "דקניס אטמא כי כן",
+  "confidence": "high",
+  "note": "p454 left col: [ט] after '(דף קלב:)' before 'דקנים אטמא'. Typed text has 'דקניס' (ס for ם) - possible typo in Rosh file. (occurrences of kb+ka in file: 1)"
+ },
+ {
+  "idx": 2045,
+  "pg": 456,
+  "l": "ה",
+  "dh": "קן מ\"מ.",
+  "found": true,
+  "kb": "ת\"ל כי יקרא במאורע. קן",
+  "ka": "קן מכל מקום. צפור",
+  "confidence": "medium",
+  "note": "p456 right col: printed '...במאורע. קן / [ה] קן [ו] מכל מקום' - mark stands at line start between the two 'קן' (lemma = 'קן קן מכל מקום'). If you prefer the mark before the whole lemma, put it before the first קן (kb 'עד שימצא קן. ת\"ל כי יקרא במאורע.'). (occurrences of kb+ka in file: 1)"
+ },
+ {
+  "idx": 2049,
+  "pg": 456,
+  "l": "ט",
+  "dh": "ר\"א מחייב.",
+  "found": true,
+  "kb": "עוף טמא פטור מלשלח. קורא זכר",
+  "ka": "רבי אליעזר מחייב וחכמים פוטרין:",
+  "confidence": "high",
+  "note": "p456 left col line 2: 'קורא זכר [ט] רבי אליעזר מחייב'. (occurrences of kb+ka in file: 1)"
+ }
+]

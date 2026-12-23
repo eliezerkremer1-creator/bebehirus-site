@@ -1,0 +1,38 @@
+{
+ "page": 200,
+ "entries": [
+  {
+   "mark": "נו",
+   "text": "א מיי' פ\"ח מהל' מאכלות אסורות הל\"ז סמג לאוין קלט טוש\"ע יו\"ד סי' סה סעיף ח:",
+   "before": "ידע ליה: מתני'",
+   "after": "הנוטל גיד הנשה צריך",
+   "note": "Gemara letter א at the start of a line"
+  },
+  {
+   "mark": "נז",
+   "text": "ב מיי' שם הל\"ב:",
+   "before": "בו מצות נטילה",
+   "after": "האוכל מגיד הנשה כזית",
+   "note": "Gemara letter ב at the start of a line"
+  },
+  {
+   "mark": "נח",
+   "text": "ג מיי' שם הל\"ג:",
+   "before": "בו כזית חייב",
+   "after": "אכל מזה כזית ומזה",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "נט",
+   "text": "ד מיי' שם הל' [א] ב טוש\"ע יו\"ד סי' ק סעיף א בהג\"ה:",
+   "before": "[וכו']: אמר שמואל",
+   "after": "לא אסרה תורה אלא",
+   "note": "Gemara letter ד"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נז: \"הל\"ב\" - final letter small; read as ב (not נ)",
+  "נט: bracketed letter read as [א] (Rashi-type alef)"
+ ]
+}

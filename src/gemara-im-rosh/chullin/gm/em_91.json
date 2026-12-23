@@ -1,0 +1,75 @@
+{
+ "page": 91,
+ "entries": [
+  {
+   "mark": "קנא",
+   "text": "א מיי' פ\"ב מהל' שחיטה הל' ו סמג עשין סג טוש\"ע י\"ד סי' יא סעיף ג:",
+   "before": "שחיט אמר רבא",
+   "after": "בעכורים שנו: אין שוחטין",
+   "note": "Gemara mark printed as letter א."
+  },
+  {
+   "mark": "קנב",
+   "text": "ב מיי' שם סמג שם טוש\"ע י\"ד סי' יב סעיף א:",
+   "before": "רבא הכי קאמר",
+   "after": "אין שוחטין לגומא כל",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "קנג",
+   "text": "ג מיי' שם הל' ו סמג שם טוש\"ע י\"ד סי' יא סעיף ד:",
+   "before": "תניא כוותיה דרבא",
+   "after": "היה מהלך בספינה ואין",
+   "note": "Gemara mark printed as letter ג."
+  },
+  {
+   "mark": "קנד",
+   "text": "ד מיי' שם סמג שם טוש\"ע י\"ד סי' יב סעיף ב:",
+   "before": "ובחוקותיהם לא תלכו",
+   "after": "ואם עשה כן צריך",
+   "note": "Gemara mark printed as letter ד."
+  },
+  {
+   "mark": "קנה",
+   "text": "ה מיי' שם הל' יז יח סמג שם טוש\"ע י\"ד סי' ה סעיף א:",
+   "before": "בדיקה אחריו: מתני'",
+   "after": "השוחט לשם עולה לשם",
+   "note": "Gemara mark printed as letter ה (a Hagahot mark (ג) beside it)."
+  },
+  {
+   "mark": "קנו",
+   "text": "ו מיי' שם הל' כא טוש\"ע שם סעיף ג:",
+   "before": "פסולה ור\"ש מכשיר",
+   "after": "שנים אוחזין בסכין ושוחטין",
+   "note": "Gemara mark printed as letter ו (a bracketed Hagahot mark א] stands before it)."
+  },
+  {
+   "mark": "קנז",
+   "text": "ז ח ט י כ ל מיי' שם הל' יז יח טוש\"ע שם סעיף א:",
+   "before": "כשר שחיטתו פסולה",
+   "after": "השוחט לשם חטאת לשם",
+   "note": "One entry with six Gemara marks (ז ח ט י כ ל). This is mark ז. ח: before 'תמורה שחיטתו כשרה', after 'זה הכלל כל דבר'. ט: before 'ליה אמר ר' אושעיא', after 'שאני פסח הואיל והפרשתו'. י: before 'ור' יוחנן אמר', after 'אפי' בעלי מומין נמי'. כ: before 'שאינו מחוייב חטאת', after 'אבל מחוייב חטאת אימא'. ל: before 'אמר ר' אבהו', after 'באומר לשם חטאתי: לשם'."
+  },
+  {
+   "mark": "קנח",
+   "text": "מ נ מיי' שם הל' יט:",
+   "before": "זבח בתוך ביתו",
+   "after": "אבל יש לו זבח",
+   "note": "One entry with two Gemara marks (מ, נ). This is mark מ. נ: before 'זבחי א\"ר אבהו', after 'באומר לשם תמורת זבחי'."
+  },
+  {
+   "mark": "קנט",
+   "text": "ס ע מיי' שם הל' כ ובלישנא בתרא דרש\"י ז\"ל:",
+   "before": "הכלל: לאתויי מאי",
+   "after": "לאתויי עולת נזיר דמהו",
+   "note": "One entry with two Gemara marks (ס, ע). This is mark ס. ע: before 'ושאינו נידר ונידב', after 'לאתויי עולת יולדת א\"ר'."
+  }
+ ],
+ "uncertain": [
+  "קנט: 'ובלישנא בתרא דרש\"י ז\"ל' - Rashi-script reading of a non-standard phrase; verify (could be 'ובליסנא').",
+  "Rashi alef vs chet: 'סי' יא' (קנא, קנג), 'סעיף א' (קנב, קנה, קנז), 'הל' כא' (קנו) read as alef; 'יח' in 'הל' יז יח' read as chet.",
+  "קנד: 'סי' יב סעיף ב' - Rashi bet vs gimel.",
+  "Printed 'טוש\"ע י\"ד' (not יו\"ד).",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

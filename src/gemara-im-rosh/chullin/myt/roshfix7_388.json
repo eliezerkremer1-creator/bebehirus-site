@@ -1,0 +1,18 @@
+{
+ "page": 388,
+ "perek": 7,
+ "first_words": "גיד הנשה נוהג בארץ ובחו\"ל בפני",
+ "last_words": "חוטין שבחלב אסורין ואין חייבין עליו",
+ "words_checked": 168,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "על גיד הנשה . וחכ\"א",
+   "new": "על גיד הנשה דר\"מ. וחכ\"א",
+   "why": "print adds [דר\"מ] (bracketed addition) - missing in typed"
+  }
+ ],
+ "notes": [
+  "Chapter 6 at top of page ignored; ch.7 starts after 'הדרן עלך כסוי הדם'."
+ ]
+}

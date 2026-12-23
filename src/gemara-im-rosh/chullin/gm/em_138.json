@@ -1,0 +1,29 @@
+{
+ "page": 138,
+ "entries": [
+  {
+   "mark": "רעב",
+   "text": "א ב ג מיי' פ\"א מהלכות מאכלות אסורות הלכה כ סמג עשין סב טוש\"ע י\"ד סי' פב ס\"ב:",
+   "before": "בר' צדוק אומר",
+   "after": "מותחין לו חוט של",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. (start of a Gemara line). Three letters, three places: ב before \"כל עוף הקולט מן\" (before: \"בן אלעזר אומר\"); ג before \"קולט ואוכל קאמרי' אחרים\" (before: \"קלטה אמר אביי\")."
+  },
+  {
+   "mark": "רעג",
+   "text": "ד ה מיי' שם הלכה כב כג סמג שם טוש\"ע י\"ד סי' פה סעיף א:",
+   "before": "אמר רב פפא",
+   "after": "הלכך בעינן רוב ארכו",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד. Two letters, two places: ה before \"אין לו עכשיו ועתיד\" (before: \"רוב הקיפו ת\"ר\"; a Mesoret mark (ג stands just before it)."
+  },
+  {
+   "mark": "רעד",
+   "text": "ו ז מיי' פ\"א שם הלכה כא:",
+   "before": "אביי אסקרין ת\"ר",
+   "after": "את אלה מהם תאכלו",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ו. (followed by Torah Or mark 3). Two letters, two places: ז before \"להביא ציפורת כרמים ויוחנא\" (before: \"למינהו ד' פעמים\")."
+  }
+ ],
+ "uncertain": [
+  "רעד: the Gemara mark ו (before \"את אלה\") is small and looks like the digit 1 next to Torah Or 3 - probable ו"
+ ]
+}

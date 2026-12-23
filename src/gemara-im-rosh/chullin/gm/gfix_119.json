@@ -1,0 +1,15 @@
+{
+ "page": 119,
+ "words_checked": 562,
+ "fixes": [
+  {
+   "old": "שיכולה לחיות על ידי לעיטה והמראה טרפה):",
+   "new": "שיכולה לחיות על ידי לעיטה והמראה אבל אינה יכולה לחיות על ידי לעיטה והמראה טרפה):",
+   "why": "7 words of the print omitted in the typed text (skip between the two occurrences of 'לעיטה והמראה'); confirmed on enlarged crop"
+  }
+ ],
+ "notes": [
+  "The words in round parentheses '(דרב עוירא נמי)', '(ניטל לחי התחתון ... טרפה)' and '(איש)' stand in the print in parentheses exactly as typed.",
+  "Typed text begins and ends exactly with the Gemara of this amud; pasuk references in parentheses in the typed text are not in the print's running text (not reported, per rules)."
+ ]
+}

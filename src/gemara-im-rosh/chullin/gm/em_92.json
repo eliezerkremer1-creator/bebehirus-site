@@ -1,0 +1,147 @@
+{
+ "page": 92,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "א מיי' פ\"ג מהל' שחיטה הלכה יט ופ\"ז הלכה א סמג עשין סג טוש\"ע יו\"ד סימן לג סעיף ג:",
+   "before": "אלו טרפות בבהמה",
+   "after": "נקובת הוושט ופסוקת הגרגרת",
+   "note": "Gemara mark printed as letter א. (Serial mark and Ner Mitzva letter are both א on this page - a new perek starts.)"
+  },
+  {
+   "mark": "ב",
+   "text": "ב מיי' שם פ\"ג הלכה כג סמג שם טוש\"ע יו\"ד סי' לד סעי' א:",
+   "before": "בבהמה נקובת הוושט",
+   "after": "ופסוקת הגרגרת ניקב קרום",
+   "note": "Gemara mark printed as letter ב (at start of line)."
+  },
+  {
+   "mark": "ג",
+   "text": "ג מיי' שם פ\"ו הל\"ג סמג שם טוש\"ע יו\"ד סימן לא סעיף א:",
+   "before": "הוושט ופסוקת הגרגרת",
+   "after": "ניקב קרום של מוח",
+   "note": "Gemara mark printed as letter ג."
+  },
+  {
+   "mark": "ד",
+   "text": "ד מיי' שם הל\"ה סמג שם טוש\"ע שם סי' מ סעיף א:",
+   "before": "קרום של מוח",
+   "after": "ניקב הלב לבית חללו",
+   "note": "Gemara mark printed as letter ד."
+  },
+  {
+   "mark": "ה",
+   "text": "ה מיי' שם פ\"ט הל\"א סמג שם טוש\"ע שם סימן לב סעי' א:",
+   "before": "הלב לבית חללו",
+   "after": "נשברה השדרה ונפסק החוט",
+   "note": "Gemara mark printed as letter ה."
+  },
+  {
+   "mark": "ו",
+   "text": "ו מיי' שם פ\"ח הל' כא סמג שם טוש\"ע שם סי' מא סעי' א:",
+   "before": "ונפסק החוט שלה",
+   "after": "ניטל הכבד ולא נשתייר",
+   "note": "Gemara mark printed as letter ו (a Mesoret/Hagahot mark ג) beside it)."
+  },
+  {
+   "mark": "ז",
+   "text": "ז מיי' שם פ\"ו הל\"א ופ\"ז הלכה א סמג שם טוש\"ע שם סי' לו סעי' א [וסימן לה סעיף א]:",
+   "before": "נשתייר הימנו כלום",
+   "after": "הריאה שניקבה או שחסרה",
+   "note": "Gemara mark printed as letter ז (a mark ג) beside it)."
+  },
+  {
+   "mark": "ח",
+   "text": "ח מיי' שם פ\"ו הל\"י סמג שם טוש\"ע יו\"ד סי' מח סעי' א:",
+   "before": "שתינקב לבית הסמפונות",
+   "after": "ניקבה הקבה ניקבה המרה",
+   "note": "Gemara mark printed as letter ח (end of line). The ד) before 'עד שתינקב' is a Mesoret/Hagahot mark, not Ein Mishpat."
+  },
+  {
+   "mark": "ט",
+   "text": "ט מיי' שם הל\"ו סמג שם טוש\"ע יו\"ד סי' מב סעי' א:",
+   "before": "הסמפונות ניקבה הקבה",
+   "after": "ניקבה המרה ניקבו הדקין",
+   "note": "Gemara mark printed as letter ט."
+  },
+  {
+   "mark": "י",
+   "text": "י מיי' שם הלי\"ג סמג שם טוש\"ע יו\"ד סי' מו סעיף א:",
+   "before": "הקבה ניקבה המרה",
+   "after": "ניקבו הדקין הכרס הפנימית",
+   "note": "Gemara mark printed as letter י."
+  },
+  {
+   "mark": "יא",
+   "text": "כ ל מיי' שם הלי\"א סמג שם טוש\"ע יו\"ד סי' מח סעי' ב ג:",
+   "before": "המרה ניקבו הדקין",
+   "after": "הכרס הפנימית שניקבה או",
+   "note": "One entry with two Gemara marks (כ, ל). This is mark כ (a Hagahot mark (ה) beside it). Mark ל: before 'רבי יהודה אומר', after 'הגדולה טפח והקטנה ברובה'."
+  },
+  {
+   "mark": "יב",
+   "text": "מ מיי' שם טוש\"ע שם סעי' ז:",
+   "before": "טפח והקטנה ברובה",
+   "after": "המסס ובית הכוסות שניקבו",
+   "note": "Gemara mark printed as letter מ."
+  },
+  {
+   "mark": "יג",
+   "text": "נ מיי' שם פ\"ט הלכה (ח) ט סמג שם טוש\"ע יו\"ד סי' נח סעי' א:",
+   "before": "הכוסות שניקבו לחוץ",
+   "after": "נפלה מן הגג נשתברו",
+   "note": "Gemara mark printed as letter נ (at start of line)."
+  },
+  {
+   "mark": "יד",
+   "text": "ס מיי' שם פ\"י הל\"א סמג שם טוש\"ע יו\"ד סי' נד סעי' א:",
+   "before": "נפלה מן הגג",
+   "after": "נשתברו רוב צלעותיה ודרוסת",
+   "note": "Gemara mark printed as letter ס."
+  },
+  {
+   "mark": "טו",
+   "text": "ע פ מיי' שם פ\"ה הל\"ד סמג שם טוש\"ע יו\"ד סי' נז סעי' א:",
+   "before": "נשתברו רוב צלעותיה",
+   "after": "ודרוסת הזאב רבי יהודה",
+   "note": "One entry with two Gemara marks (ע, פ). This is mark ע. Mark פ: before 'רבי יהודה אומר', after 'דרוסת הזאב בדקה ודרוסת'."
+  },
+  {
+   "mark": "",
+   "text": "צ [מיי' שם הלכה ה ו טוש\"ע שם סעיף ג]:",
+   "before": "ודרוסת ארי בגסה",
+   "after": "דרוסת הנץ בעוף הדק",
+   "note": "This entry has NO bold serial mark in the column (only the Ner Mitzva letter צ, whole entry in brackets) - probably belongs with the preceding serial טו. Gemara mark printed as letter צ."
+  },
+  {
+   "mark": "טז",
+   "text": "ק מיי' פ\"ד מהל' מאכלות אסורות הל\"ט [ופ\"ה מהלכות שחיטה ה\"א ופי\"א ה\"א] טוי\"ד סי' כט [וטוש\"ע י\"ד סימן נז סעיף יח]:",
+   "before": "הגס בעוף הגס",
+   "after": "זה הכלל כל שאין",
+   "note": "Gemara mark printed as letter ק (bracketed Hagahot mark (א] and Mesoret mark י) stand earlier in the line)."
+  },
+  {
+   "mark": "",
+   "text": "ר [מיי' פ\"ד מהלכות מאכלות אסורות הלכה ו ז ח ופ\"ה מהלכות שחיטה הלכה ג]:",
+   "before": "בן לקיש רמז",
+   "after": "לטרפה מן התורה מנין",
+   "note": "This entry has NO bold serial mark (only Ner Mitzva letter ר, whole entry in brackets) - probably belongs with serial טז. Gemara mark printed as letter ר."
+  },
+  {
+   "mark": "",
+   "text": "ש מיי' פ\"ד מהל' מאכ\"א הל\"ט [ופ\"ה מהלכות שחיטה ה\"א ופי\"א ה\"א] טוי\"ד סימן כ\"ט [וטוש\"ע י\"ד סימן נז סעיף יח]:",
+   "before": "חיה טרפה מכלל",
+   "after": "דטרפה אינה חיה מנא",
+   "note": "This entry has NO bold serial mark (only Ner Mitzva letter ש) - probably belongs with serial טז. Gemara mark printed as letter ש."
+  }
+ ],
+ "uncertain": [
+  "Three entries (צ, ר, ש) have no bold serial mark in the column; recorded with mark \"\".",
+  "Rashi alef read in many places ('הלכה א', 'סעי' א', 'הל\"א', 'ה\"א', 'סי' מא', 'סימן לא') - Rashi alef vs chet; 'סי' מח' (ח, יא) read as plain chet.",
+  "ג: 'סימן לא' - last glyph identical to the alef of 'סעיף א' (not ה).",
+  "ט: 'סי' מב' - Rashi bet (could be read נ/ג).",
+  "טז and ש: the bracket before 'וטוש\"ע' is printed oddly (looks like '{' / '|'); written as '['.",
+  "Mesoret/Hagahot marks with half-paren (ג), ד), י), ז), ט), י)) in the Gemara were skipped.",
+  "Marks in the Gemara are the Ner Mitzva letters."
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "page": 32,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [טוש\"ע י\"ד סימן א סעיף ג]:",
+   "before": "ששחט אם ראהו",
+   "after": "מתחלה ועד סוף מותר",
+   "note": "entry has no bold serial mark (begins directly with the Ner Mitzva letter א; next entry is פב). mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "פב",
+   "text": "ב ג מיי' פ\"ד מהלכות שחיטה הלכה ז סמג עשין סג טוש\"ע י\"ד סימן א סעיף א וסעיף ד:",
+   "before": "והלך ומצא שחוט",
+   "after": "חזקתו שחוט אלמא אמרינן",
+   "note": "Gemara has two marks: ב (here) and ג: before \"שחוט אלמא אמרינן\", after \"רוב מצויין אצל שחיטה\""
+  },
+  {
+   "mark": "פג",
+   "text": "ד ה טוש\"ע שם סעיף ג:",
+   "before": "שחיטה מומחין הן",
+   "after": "לעולם דידע דלא גמיר",
+   "note": "Gemara has two marks: ד (here) and ה: before \"דידע דלא גמיר\", after \"וכגון דשחט קמן חד\""
+  },
+  {
+   "mark": "פד",
+   "text": "ו ז מיי' פ\"ד מהלכות תרומות הלכה ו [טוש\"ע י\"ד סימן שלא סעיף לד]:",
+   "before": "מאי אמר ליה",
+   "after": "אין חזקתו תרום מה",
+   "note": "Gemara has two marks: ו (here) and ז: before \"כורא דמלחא לעולם\", after \"אין חזקה שליח עושה\""
+  },
+  {
+   "mark": "פה",
+   "text": "ח מיי' שם הלכה ג:",
+   "before": "תורם שלא מדעת",
+   "after": "והתורם שלא מדעת אין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "פו",
+   "text": "ט י כ מיי' פ\"ד מהלכות שחיטה הלכ' ח ועיין בכ\"מ שהאריך סמג עשין סג טוש\"ע י\"ד סי' א סעיף ד:",
+   "before": "דכ\"ע לא פליגי",
+   "after": "דשרי באשפה שבשוק דכולי",
+   "note": "Gemara has three marks: ט (here); י: before \"עלמא לא פליגי\", after \"דאסור כי פליגי באשפה\"; כ: before \"שבבית ומר סבר\", after \"אין אדם עשוי להטיל\""
+  }
+ ],
+ "uncertain": [
+  "first entry: no serial mark printed - 'mark' left empty",
+  "פו: 'הלכ' ח' - read as ח (glyph differs from the column's א)"
+ ]
+}

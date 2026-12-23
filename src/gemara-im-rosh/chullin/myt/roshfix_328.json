@@ -1,0 +1,18 @@
+{
+ "page": 328,
+ "perek": 3,
+ "first_words": "מילתא דתליא בסברא. רבה בב\"ח אגמריה",
+ "last_words": "זה מאיסר. דהכא בעינן נכנס ויוצא",
+ "words_checked": 357,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "זה הרואה טריפה לעצמות דרש מר",
+   "new": "זה הרואה טריפה לעצמו. דרש מר",
+   "why": "print: לעצמו. דרש"
+  }
+ ],
+ "notes": [
+  "Reference in typed text 'דנדה דף כו:' - print has (דף כ:); source reference, not listed as a fix."
+ ]
+}

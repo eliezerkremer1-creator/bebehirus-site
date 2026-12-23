@@ -1,0 +1,58 @@
+{
+ "page": 148,
+ "entries": [
+  {
+   "mark": "כ",
+   "text": "א מיי' פ\"ד מהלכות בכורות הלכה יד טוש\"ע יו\"ד סימן שיט סעיף ח:",
+   "before": "הכי נמי קאמר",
+   "after": "בד\"א במחתך ומשליך אבל",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כא",
+   "text": "ב ג מיי' שם הלכה טז טוש\"ע שם סעיף ד [וסימן יד סעיף ג]:",
+   "before": "שדינן ליה פשיטא",
+   "after": "דלא שבקינן רובא דעובר",
+   "note": "Gemara letter ב here; letter ג is before 'למישדייה' (before: 'מיעוט דבגואי מהו', after: 'למישדייה בתר רוב אבר')"
+  },
+  {
+   "mark": "כב",
+   "text": "ד ה ו ז מיי' פ\"ד מהלכות בכורות הלכה יז [טור י\"ד סימן שטו]:",
+   "before": "אבר בעי רבא",
+   "after": "כרכו בסיב מהו בטליתו",
+   "note": "Gemara letter ד here; ה before 'בטליתו' (before: 'כרכו בסיב מהו', after: 'בטליתו מהו בשליתו אורחיה'); ו before 'בשליא' (before: 'אורחיה הוא אלא', after: 'בשליא אחרת מהו כרכתו'); ז before 'כרכתו' (before: 'בשליא אחרת מהו', after: 'כרכתו ואחזתו והוציאתו מהו')"
+  },
+  {
+   "mark": "כג",
+   "text": "ח מיי' שם הלכה יח [טור שם]:",
+   "before": "ויצא מאליו מהו",
+   "after": "הדביק שני רחמים ויצא",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "כד",
+   "text": "ט מיי' שם הלכה יט [טור שם]:",
+   "before": "בעי רב אחא",
+   "after": "נפתחו כותלי בית הרחם",
+   "note": "Gemara letter ט"
+  },
+  {
+   "mark": "כה",
+   "text": "י מיי' שם הלכה כ [טור שם]:",
+   "before": "נעקרו ליתנהו אלא",
+   "after": "נעקרו ותלו ליה בצואריה",
+   "note": "Gemara letter י"
+  },
+  {
+   "mark": "כו",
+   "text": "כ ל מיי' שם הלכ' כא [טור שם]:",
+   "before": "זירא מרבי אסי",
+   "after": "עומד מרובה על הפרוץ",
+   "note": "Gemara letter כ here; ל before 'לא קא מיבעיא' on the last Gemara line (before: 'בעולם אבל נגממו', after: 'לא קא מיבעיא ליה:')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כב: \"טור י\"ד\" - small type, could be read \"יו\"ד\"; read as printed \"י\"ד\""
+ ]
+}

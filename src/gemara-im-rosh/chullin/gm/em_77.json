@@ -1,0 +1,52 @@
+{
+ "page": 77,
+ "entries": [
+  {
+   "mark": "צא",
+   "text": "א מיי' פי\"א מהל' אבות הטומאה הלי\"ב:",
+   "before": "טהרת תרומה אין",
+   "after": "על טהרת הקדש לא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "צב",
+   "text": "ב מיי' שם הלי\"א:",
+   "before": "יוחנן אמר עולא",
+   "after": "האוכל שלישי של חולין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "צג",
+   "text": "ג מיי' שם הל\"ב:",
+   "before": "רב המנונא לעולא",
+   "after": "הראשון שבחולין טמא ומטמא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "צד",
+   "text": "ד מיי' שם הלי\"א:",
+   "before": "פוסל ואינו מטמא",
+   "after": "והשלישי נאכל בנזיד הדמע",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "",
+   "text": "ה [מיי' פט\"ו מהלכות טומאת אוכלין הלכה ח ועכס\"מ]:",
+   "before": "הדמע ואי אמרת",
+   "after": "נפסל גופו מלאכול בתרומה",
+   "note": "entry has no bold serial mark (only Ner Mitzva letter ה, bracketed text); Gemara mark printed as ה"
+  },
+  {
+   "mark": "",
+   "text": "ו מיי' פי\"א מהלכות אבות הטומאות הלכה יא:",
+   "before": "לגופיה אמר ליה",
+   "after": "הנח לנזיד הדמע דליכא",
+   "note": "entry has no bold serial mark (only Ner Mitzva letter ו); Gemara mark printed as ו"
+  }
+ ],
+ "uncertain": [
+  "צא: 'הלי\"ב' (ב/ג)",
+  "צג: 'הל\"ב' (ב/ג)",
+  "ה: 'ועכס\"מ' read as printed (likely ועכ\"מ with extra letter); 'פט\"ו' small type"
+ ]
+}

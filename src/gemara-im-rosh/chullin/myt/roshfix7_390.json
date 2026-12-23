@@ -1,0 +1,24 @@
+{
+ "page": 390,
+ "perek": 7,
+ "first_words": "פרוקי מיפרקא כשהיא הולכת איבריה מתפרקין",
+ "last_words": "ועוד כתב שיש מן הגאונים שכתבו",
+ "words_checked": 249,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "ורב אלפת ז\"ל פירש",
+   "new": "ורב אלפס ז\"ל פירש",
+   "why": "print אלפס"
+  },
+  {
+   "perek": 7,
+   "old": "חלב שעל הקיבה הוא ראש המיעים",
+   "new": "חלב שעל ראש המיעים",
+   "why": "print has (הקיבה הוא) in round parentheses = deleted; typed keeps it"
+  }
+ ],
+ "notes": [
+  "Print reads 'דמפרב לבני מיעיא' (apparent print misprint); typed 'דמפרש' kept, not reported."
+ ]
+}

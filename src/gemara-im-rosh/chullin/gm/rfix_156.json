@@ -1,0 +1,14 @@
+{
+ "page": 156,
+ "words_checked": 532,
+ "fixes": [
+  {
+   "old": "מכל בבהמה תאכלו:... וחייב באותו",
+   "new": "מכל בבהמה תאכלו: וחייב באותו",
+   "why": "stray '...' after תאכלו: is not in the print"
+  }
+ ],
+ "notes": [
+  "Whole amud read (4 full-width lines at top, inner column, 7 wide lines at the bottom); coverage matches the typed file exactly."
+ ]
+}

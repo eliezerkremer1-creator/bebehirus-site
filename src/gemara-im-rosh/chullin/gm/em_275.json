@@ -1,0 +1,46 @@
+{
+ "page": 275,
+ "entries": [
+  {
+   "mark": "מד",
+   "text": "א מיי' פ\"ט מהל' בכורים הל' י סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף כה:",
+   "before": "הכא במאי עסקינן",
+   "after": "דיתיב עובד כוכבים אמסחתא",
+   "note": "Gemara letter א (first words of the amud)"
+  },
+  {
+   "mark": "מה",
+   "text": "ב מיי' פ\"א מהל' אסורי מזבח הל' יב:",
+   "before": "והא אנן תנן",
+   "after": "פסולי המוקדשין נמכרים באיטליז",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before 'תנן' omitted)"
+  },
+  {
+   "mark": "מו",
+   "text": "ג מיי' פ\"ט מהל' בכורים הל' יב סמג עשין קנ [קמב] טוש\"ע י\"ד סי' סא סעיף כו:",
+   "before": "אמר רב הונא",
+   "after": "שותף בראש פטור מן",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "מז",
+   "text": "ד מיי' שם פ\"א הלכה א:",
+   "before": "בר רב דתניא",
+   "after": "עשרים וארבע מתנות כהונה",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "",
+   "text": "ה [טוש\"ע שם סעיף ט]:",
+   "before": "יותר מראשית הגז",
+   "after": "ש\"מ בתר חיובא אזלינן",
+   "note": "No bold serial mark printed (bracketed addition after מז); Gemara letter ה"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מה, מז: 'פ\"א' / 'הלכה א' - the hooked glyph this font uses for א; read as א",
+  "מו: 'סמג עשין קנ [קמב]' copied as printed",
+  "unmarked ה entry: 'סעיף ט' - the single letter is slightly blurred (ט, possibly מ); read as ט"
+ ]
+}

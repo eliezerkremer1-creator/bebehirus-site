@@ -1,0 +1,23 @@
+{
+ "page": 149,
+ "entries": [
+  {
+   "mark": "כז",
+   "text": "א מיי' פ\"ב מהלכות שאר אבות הטומאה הל\"ב:",
+   "before": "מתני'",
+   "after": "בהמה שמת עוברה בתוך",
+   "note": "Gemara letter א, at the start of the Mishna; the only word before it on this page is \"מתני'\" (preceding Gemara is on the previous amud)"
+  },
+  {
+   "mark": "כח",
+   "text": "ב מיי' פ\"א שם הלכה ב:",
+   "before": "זו בהמה טהורה",
+   "after": "למדנו חיה בכלל בהמה",
+   "note": "Gemara letter ב"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כז/כח: the halacha numbers are printed in Rashi script; read as ב (\"הל\"ב\", \"הלכה ב\") - Rashi-script ב/ג/כ are similar"
+ ]
+}

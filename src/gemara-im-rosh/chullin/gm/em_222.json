@@ -1,0 +1,65 @@
+{
+ "page": 222,
+ "entries": [
+  {
+   "mark": "לז",
+   "text": "א מיי' פ\"ו מהל' ברכות הלכה יז [טוש\"ע א\"ח סימן קסד סעיף א]:",
+   "before": "דרב ואיכא דאמרי",
+   "after": "אפילו שלא בשעת הדחק",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "לח",
+   "text": "ב מיי' שם הלכה יד ועי' בכ\"מ סמג עשין כז טוש\"ע א\"ח סי' קנט סעיף ז [וברב אלפס ברכות פ\"ח דף מה: וגרסתו אמר רבא וע\"ש עוד דגרסא אחרת היה לו בסוגיא דהכא והביאו הרא\"ש הכא בסימן יד]:",
+   "before": "אמר רב פפא",
+   "after": "האי אריתא דדלאי אין",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before 'פפא' omitted)"
+  },
+  {
+   "mark": "לט",
+   "text": "ג ד מיי' שם הלכה יא יב ועיין בכ\"מ טוש\"ע שם סעיף א וסי' קס סעיף יג [וברב אלפס שם דף מו. וגרסתו א\"ל רב אשי לאמימר]:",
+   "before": "הידים ואמר רבא",
+   "after": "כלי שניקב בכונס משקה",
+   "note": "ד before 'כלי' (before: 'לידים ואמר רבא', after: 'כלי שאין בו רביעית'); Gemara letter ג here"
+  },
+  {
+   "mark": "מ",
+   "text": "ה מיי' פי\"א מהלכות מקוואות הלכה ח וע\"ש סמג שם טוש\"ע א\"ח סי' קס סעיף יג:",
+   "before": "הא לתרי דתניא",
+   "after": "מי רביעית נוטלין לידים",
+   "note": "Gemara letter ה (first occurrence; a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מא",
+   "text": "ו ז מיי' פ\"ו מהל' ברכות הל' [ד] ז טוש\"ע שם סעיף א:",
+   "before": "אמנא א\"ל אין",
+   "after": "אחזותא א\"ל אין אשיעורא",
+   "note": "ז before 'אשיעורא' (before: 'אחזותא א\"ל אין', after: 'אשיעורא אמר ליה אין'); Gemara letter ו here"
+  },
+  {
+   "mark": "מב",
+   "text": "ח מיי' פ\"ו מהלכות ברכות הלכה יא טוש\"ע א\"ח סי' קנט סעיף ג:",
+   "before": "רביעתא ואמר רבא",
+   "after": "מגופת חבית שתקנה נוטלין",
+   "note": "Gemara letter ח (first occurrence)"
+  },
+  {
+   "mark": "מג",
+   "text": "ט י מיי' שם הלכה יא טוש\"ע שם סעי' ד:",
+   "before": "נוטלין ממנה לידים",
+   "after": "חמת וכפישה שתקנן נוטלין",
+   "note": "י before 'שק' (before: 'נוטלין מהם לידים', after: 'שק וקופה אע\"פ שמקבלים'); Gemara letter ט here"
+  },
+  {
+   "mark": "מד",
+   "text": "כ מיי' פ\"ו מהלכות ברכות הלכה יח ועי' בהשגות ובכ\"מ סמג עשין כז טוש\"ע א\"ח סי' קסג סעיף א:",
+   "before": "ברכה תא שמע",
+   "after": "דשמואל אשכחיה לרב דקאכיל",
+   "note": "Gemara letter כ"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מא: 'הל' [ד] ז' - the ד is printed in square brackets, transcribed as printed."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "page": 47,
+ "entries": [
+  {
+   "mark": "קמ",
+   "text": "א ב מיי' פ\"ב מהל' שחיטה הל\"י סמג עשין סג טוש\"ע יו\"ד סי' כא סעיף ד:",
+   "before": "אלעזר בר מנויומי",
+   "after": "שחיטה העשויה כמסרק כשרה",
+   "note": "Two letters, two marks: 'א' given here; 'ב' after \"כמסרק כשרה ודלמא\" before \"במקום שחיטה מאי למימרא\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קמא",
+   "text": "ג מיי' שם פ\"א הל' יא סמג שם טוש\"ע יו\"ד שם סעיף ה:",
+   "before": "כוכבים קא נפקא",
+   "after": "אלא הכא מכדי משחט",
+   "note": "Mark 'ג'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קמב",
+   "text": "ד מיי' שם הל\"ט סמג שם טוש\"ע יו\"ד סי' כ סעיף ג:",
+   "before": "בו נקב: מתני'",
+   "after": "השוחט מן הצדדין שחיטתו",
+   "note": "Mark 'ד'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קמג",
+   "text": "ה ו מיי' פ\"ו מהל' מעשה קרבנות הלכה כג:",
+   "before": "הצדדין שחיטתו כשרה",
+   "after": "המולק מן הצדדין מליקתו",
+   "note": "Two letters, two marks: 'ה' given here; 'ו' after \"הצואר מליקתו פסולה\" before \"שכל העורף כשר למליקה\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קמד",
+   "text": "ז מיי' פ\"א מהל' שחיטה הל' (ז) [ה] סמג עשין ס טוש\"ע יו\"ד סי' כ סעיף א:",
+   "before": "העורף כשר למליקה",
+   "after": "וכל הצואר כשר לשחיטה",
+   "note": "Mark 'ז'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": [
+  "קמד: 'סמג עשין ס' - printed as a single ס (possibly a damaged סג); copied as printed."
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "page": 266,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פכ\"ה מהלכות כלים הלכה יב]:",
+   "before": "אביי הרי אמרו",
+   "after": "כופת שאור שיחדה לישיבה",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "",
+   "text": "ב [מיי' פ\"ב מהלכות טומאת אוכלין ה\"כ]:",
+   "before": "אביי הרי אמרו",
+   "after": "חבורי אוכלין ככלים דמו",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter ב"
+  },
+  {
+   "mark": "",
+   "text": "ג [מיי' פי\"ד מהלכות טומאת צרעת ה\"י]:",
+   "before": "מתנה הרי אמרו",
+   "after": "בית שסככו בזרעים טהרו",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter; before/after are given around that letter.",
+  "All three entries on this page are bracketed and have no bold serial mark; 'mark' left empty",
+  "First entry: the final colon after 'יב]' is partly faint"
+ ]
+}

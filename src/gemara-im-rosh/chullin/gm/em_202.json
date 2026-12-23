@@ -1,0 +1,46 @@
+{
+ "page": 202,
+ "entries": [
+  {
+   "mark": "סג",
+   "text": "א ב מיי' פט\"ו מהל' מאכלות אסורות הל' לב טוש\"ע יו\"ד סימן קה סעיף ה:",
+   "before": "",
+   "after": "שאני חלב דמפעפע ובחלב",
+   "note": "ב before 'ההוא' (before: 'עד שמגיע לחלבו', after: 'ההוא כחוש הוה רב'); Gemara letter א at the very start of the page (no Gemara words before it on this page)"
+  },
+  {
+   "mark": "סד",
+   "text": "ג טוש\"ע שם ס\"ח:",
+   "before": "בר יהודה אמר",
+   "after": "כוליא בחלבה הוה ושריא",
+   "note": ""
+  },
+  {
+   "mark": "סה",
+   "text": "ד מיי' פ\"ט מהל' מאכלות אסורות הל' יא סמג לאוין קלא טוש\"ע יו\"ד סי' צג:",
+   "before": "לי הא דתניא",
+   "after": "קדרה שבשל בה בשר",
+   "note": ""
+  },
+  {
+   "mark": "סו",
+   "text": "ה מיי' פט\"ו מהל' תרומות הל\"ט:",
+   "before": "בשל בנותן טעם",
+   "after": "תרומה לא יבשל בה",
+   "note": ""
+  },
+  {
+   "mark": "סז",
+   "text": "ו מיי' פט\"ו מהל' מאכלות אסורות הל' כט: ז [מיי' פט\"ו מהלכות מאכלות אסורות הלכה ל]:",
+   "before": "בנותן טעם בשלמא",
+   "after": "תרומה טעים לה כהן",
+   "note": "ז before 'אקפילא' (before: 'רבי יוחנן סמכינן', after: 'אקפילא ארמאה הכא נמי')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "סה: EM is in Rashi script. \"קלא\": the letter after קל has the same shape as the א of \"לאוין\" (could be ח); \"צג\": Rashi-script צ resembles ל, read צ by comparison with \"[צט:]\" in Rashi and context (Y\"D 93 = pot used for meat).",
+  "סג: \"לב\" (halacha) - Rashi-script ל/צ similar; read ל.",
+  "A parenthesized letter (ד) before \"אמור רבנן\" and (ט) before \"דתניא\" are not Ner Mitzva letters; omitted."
+ ]
+}

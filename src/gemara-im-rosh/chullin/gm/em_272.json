@@ -1,0 +1,88 @@
+{
+ "page": 272,
+ "entries": [
+  {
+   "mark": "כג",
+   "text": "א מיי' פ\"ט מהל' בכורים הל' כ סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף ח:",
+   "before": "לרבות רב כהנא",
+   "after": "אכל בשביל אשתו רב",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כד",
+   "text": "ב מיי' פי\"א שם הל' י סמג עשין קמד טוש\"ע י\"ד סי' שה סעיף יח:",
+   "before": "אדא בר אהבה",
+   "after": "לויה שילדה בנה פטור",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "כה",
+   "text": "ג מיי' פ\"ט שם הל' ה סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף ז:",
+   "before": "סלעים תנו רבנן",
+   "after": "הזרוע והלחיים והקבה נוהגים",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "כו",
+   "text": "ד מיי' שם טוש\"ע שם סעיף יח:",
+   "before": "נמי דקא אמר",
+   "after": "חייב בחצי מתנות מתיב",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "כז",
+   "text": "ה מיי' פ\"א מהלכות מאכלות אסורות הל' יג סמג לאוין קלח טוש\"ע י\"ד סי' סד סעיף א:",
+   "before": "לחיה ולבהמה כיצד",
+   "after": "חלבו אסור כחלב בהמה",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "כח",
+   "text": "ו מיי' פי\"ד מהלכות שחיטה הל' ד ופ\"א מהל' מאכלות אסורות הל' יג סמג עשין סד טוש\"ע י\"ד סי' כח סעיף ג:",
+   "before": "אסור כחלב בהמה",
+   "after": "ודמו חייב לכסות כדם",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "כט",
+   "text": "ז (מיי' פ\"ח מהל' מאכלות אסורות הל' ו) סמג לאוין קלט טוש\"ע י\"ד סי' סה סעיף ו:",
+   "before": "שוין לבהמה ולחיה",
+   "after": "שדמו וגידו אסורין כבהמה",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "ל",
+   "text": "ח מיי' פ\"ט מהלכות בכורים הל' ד סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף כ:",
+   "before": "עם הטבח: מתני'",
+   "after": "בכור שנתערב במאה בזמן",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "לא",
+   "text": "ט מיי' שם הל' י טוש\"ע שם סעיף כה:",
+   "before": "פוטרים לו אחד",
+   "after": "השוחט לכהן ולעובד כוכבים",
+   "note": "Gemara letter ט (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "",
+   "text": "י [מיי' שם הלכה יא טוש\"ע שם סעיף כט]:",
+   "before": "עמהן צריך שירשום",
+   "after": "ואם אמר חוץ מן",
+   "note": "No bold serial mark printed (bracketed addition between לא and לב); Gemara letter י"
+  },
+  {
+   "mark": "לב",
+   "text": "כ מיי' שם הל' טו טוש\"ע שם סעיף לג:",
+   "before": "פטור מן המתנות",
+   "after": "אמר מכור לי בני",
+   "note": "Gemara letter כ (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כד: 'פי\"א' - small yod between פ and the gershayim, read as פי\"א",
+  "כז/כח: the chapter abbreviation glyph matches the hooked א of אסורות, read as פ\"א",
+  "כט: here the glyph is a plain ח (unlike the hooked א in כז/כח), read פ\"ח"
+ ]
+}

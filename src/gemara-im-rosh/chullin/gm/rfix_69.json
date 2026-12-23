@@ -1,0 +1,14 @@
+{
+ "page": 69,
+ "words_checked": 448,
+ "fixes": [
+  {
+   "old": "שהוא רך המושכין אותו כעין",
+   "new": "שהוא רך ומושכין אותו כעין",
+   "why": "print: ומושכין (vav, not he); confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches (שמא ידרוסו ... גירי מפגימה); print then has catchword גידפי."
+ ]
+}

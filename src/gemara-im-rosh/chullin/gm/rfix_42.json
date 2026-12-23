@@ -1,0 +1,15 @@
+{
+ "page": 42,
+ "words_checked": 644,
+ "fixes": [
+  {
+   "old": "שכבר עבר: ובתים מלאים כל טוב וגו' סיפיה דקרא ואכלת ושבעת: כתלי דחזירי חזירים יבשים שקורין בקונ\"ש: אלא לאחר מכאן",
+   "new": "שכבר עבר: כתלי דחזירי חזירים יבשים שקורין בקונ\"ש: ובתים מלאים כל טוב וגו' סיפיה דקרא ואכלת ושבעת: אלא לאחר מכאן",
+   "why": "word order: in the print the comment 'כתלי דחזירי' stands BEFORE the comment 'ובתים מלאים כל טוב' (typed text has them in the Gemara's order). Seen clearly in lines 6-7 of the wide block under the Gemara. 'old' is longer than 7 words because the two whole comments swap places."
+  }
+ ],
+ "notes": [
+  "Rashi here = 4 wide lines at top, the inner (right) column, then 16 wide lines under the Gemara; typed text covers exactly this, first word to last (catchword 'סכין' excluded).",
+  "No other differences found."
+ ]
+}

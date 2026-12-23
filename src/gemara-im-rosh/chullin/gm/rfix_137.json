@@ -1,0 +1,8 @@
+{
+ "page": 137,
+ "words_checked": 188,
+ "fixes": [],
+ "notes": [
+  "Coverage: the typed file opens with d\"h מדרבנן (27 words), which in the print stands at the end of the previous page (64a, scan 136); the print Rashi of 64b begins with גיעולי ביצים. Those words were checked against scan 136 - identical."
+ ]
+}

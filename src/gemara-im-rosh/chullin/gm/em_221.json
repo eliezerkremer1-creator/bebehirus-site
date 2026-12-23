@@ -1,0 +1,29 @@
+{
+ "page": 221,
+ "entries": [
+  {
+   "mark": "לד",
+   "text": "א מיי' פי\"א מהל' מקואות הלכה ב טוש\"ע א\"ח סי' קסא סעיף א:",
+   "before": "במקדש עד הפרק",
+   "after": "וכל דבר שחוצץ בטבילה",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "לה",
+   "text": "ב מיי' פ\"ה מהל' ביאת מקדש הלכה טז:",
+   "before": "בנטילת ידים לחולין",
+   "after": "ובקידוש ידים ורגלים במקדש",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "לו",
+   "text": "ג מיי' פ\"ו מהלכות ברכות הלכה יז סמג עשין כז טוש\"ע א\"ח סי' קסד סעיף א:",
+   "before": "לחומרא אמר רב",
+   "after": "נוטל אדם את שתי",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter."
+ ]
+}

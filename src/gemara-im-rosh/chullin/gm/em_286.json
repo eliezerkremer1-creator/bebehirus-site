@@ -1,0 +1,51 @@
+{
+ "page": 286,
+ "entries": [
+  {
+   "mark": "ו",
+   "text": "א מיי' פ\"ו מהלכות ערכין הל' כב:",
+   "before": "קדש אמר רחמנא",
+   "after": "מה ביתו ברשותו אף",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "ז",
+   "text": "ב מיי' פי\"ג מהל' שחיטה הלכה ז סמג עשין סה טוש\"ע י\"ד סי' רצב סעיף ה:",
+   "before": "לא מיחייב דתנא",
+   "after": "נטל את הבנים והחזירן",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark (ג) before it omitted)"
+  },
+  {
+   "mark": "ח",
+   "text": "ג מיי' פי\"ד שם הל' ג:",
+   "before": "שחטה פטור מלכסות",
+   "after": "שחטה ואח\"כ הקדישה חייב",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "ט",
+   "text": "ד מיי' פי\"ד מהל' מעשה קרבנות הל' ד:",
+   "before": "לא מחייב והתניא",
+   "after": "איזהו נדר ואיזו היא",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted; another parenthesized (ד) before 'כל היכא דאיתיה' higher on the page is a Mesoret mark)"
+  },
+  {
+   "mark": "י",
+   "text": "ה מיי' שם הלכה ה:",
+   "before": "הרי זו עולה",
+   "after": "ומה בין נדר לנדבה",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "יא",
+   "text": "ו מיי' שם הלכה ו וע\"ש בדאמר דמי זה עלי:",
+   "before": "אינו חייב באחריותן",
+   "after": "שור זה עלי עולה",
+   "note": "Gemara letter ו"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ו: 'הל' כב' - last letter Rashi-script ב"
+ ]
+}

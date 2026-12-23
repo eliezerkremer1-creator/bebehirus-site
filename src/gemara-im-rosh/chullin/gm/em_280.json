@@ -1,0 +1,84 @@
+{
+ "page": 280,
+ "entries": [
+  {
+   "mark": "טו",
+   "text": "א מיי' פ\"ו מהלכות תפילין הל' יב סמג עשין כג טוש\"ע י\"ד סי' רפט סעיף ב:",
+   "before": "",
+   "after": "דרך ביאתך מן הימין",
+   "note": "Gemara letter א before the first word of the amud (no preceding Gemara words on this page; the preceding words 'בשותפות ... דכתיב' are on p.279)"
+  },
+  {
+   "mark": "טז",
+   "text": "ב מיי' פ\"ד מהלכות תרומות הל' ח טוש\"ע י\"ד סי' שלא סעיף לה:",
+   "before": "אין דשותפות לא",
+   "after": "כתב רחמנא מעשרותיכם אלא",
+   "note": "Gemara letter ב (the 'לא כתב רחמנא' about מעשרותיכם)"
+  },
+  {
+   "mark": "יז",
+   "text": "ג מיי' פ\"י מהלכות בכורים הל' יד סמג עשין קמב טוש\"ע שם סי' שלג סעיף י:",
+   "before": "כאן דשותפות לא",
+   "after": "כתב רחמנא מאת זובחי",
+   "note": "Gemara letter ג (the 'לא כתב רחמנא' about מאת זובחי הזבח)"
+  },
+  {
+   "mark": "יח",
+   "text": "ד מיי' פ\"ב שם הל' ח סמג עשין קמב:",
+   "before": "אין דשותפות לא",
+   "after": "כתב רחמנא בכורי כל",
+   "note": "Gemara letter ד (the 'לא כתב רחמנא' about בכורי כל אשר בארצך)"
+  },
+  {
+   "mark": "יט",
+   "text": "ה מיי' שם הל' א ע\"ש:",
+   "before": "ארצך למה לי",
+   "after": "למעוטי חוצה לארץ ציצית",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "כ",
+   "text": "ו מיי' פ\"ג מהלכות ציצית הל' ד סמג עשין כו טוש\"ע או\"ח סי' יד סעיף ה:",
+   "before": "אין דשותפות לא",
+   "after": "כתב רחמנא על כנפי",
+   "note": "Gemara letter ו (the 'לא כתב רחמנא' about כנפי בגדיהם)"
+  },
+  {
+   "mark": "כא",
+   "text": "ז מיי' שם טוש\"ע שם סעיף ג:",
+   "before": "דאמר רב יהודה",
+   "after": "טלית שאולה פטורה מן",
+   "note": "Gemara letter ז (at the start of a line)"
+  },
+  {
+   "mark": "כב",
+   "text": "ח ט מיי' פי\"א מהל' רוצח הל' ב סמג עשין עט טוש\"ע ח\"מ סי' תכז סעיף ג:",
+   "before": "אין דשותפות לא",
+   "after": "כתב רחמנא כי יפול",
+   "note": "Gemara letter ח here (the 'לא כתב רחמנא' about כי יפול); ט before 'למעוטי' (before: 'גגך למאי אתא', after: 'למעוטי בתי כנסיות ובתי')"
+  },
+  {
+   "mark": "כג",
+   "text": "י מיי' פ\"י מהלכות בכורים הל' טו סמג עשין קמג טוש\"ע י\"ד סי' שלג סעיף יג ופסק דניתן מיהן:",
+   "before": "שנים אין מצטרפות",
+   "after": "הא חמש מצטרפות והתניא",
+   "note": "Gemara letter י"
+  },
+  {
+   "mark": "כד",
+   "text": "כ מיי' פ\"א מהל' תרומות הל' יח:",
+   "before": "תרומה מנלן דתניא",
+   "after": "ישראל שלקח שדה בסוריא",
+   "note": "Gemara letter כ (at the start of the last line of the amud)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "טו: before is empty - the mark stands before the first word of the amud",
+  "Typed Gemara has scripture citations in parentheses between 'רחמנא' and the verse; they are not in the scan's running text and were left out of after-strings",
+  "יט: 'הל' א ע\"ש' - hooked glyph read as א; 'ע\"ש' copied as printed",
+  "כב: 'פי\"א' - hooked glyph read as א",
+  "כג: last words 'ופסק דניתן מיהן' copied as printed",
+  "כד: the small Gemara letter before 'ישראל' is partly blurred; read as כ by sequence"
+ ]
+}

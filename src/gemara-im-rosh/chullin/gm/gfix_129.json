@@ -1,0 +1,16 @@
+{
+ "page": 129,
+ "words_checked": 531,
+ "fixes": [
+  {
+   "old": "מקראות שראויין לשרוף כספרי מינין והן הן",
+   "new": "מקראות שראויין לשרוף והן הן",
+   "why": "the words 'כספרי מינין' are not in the print: the line ends 'שראויין לשרוף' (followed only by a small note marker) and the next line opens 'והן הן גופי תורה'. Confirmed at higher zoom and by the per-line word count. (Probably supplied in the margin note the marker points to - editor to decide.)"
+  }
+ ],
+ "notes": [
+  "Every Gemara line read from enlarged tiles and compared word by word; in addition the word count of every printed line was checked mechanically (word blobs per line vs. the typed words), all lines agree.",
+  "'(ואת) חמשת סרני' - the print has ואת in round parentheses, typed text has it the same way.",
+  "Catchword 'מה' at the foot of the page is not part of the text."
+ ]
+}

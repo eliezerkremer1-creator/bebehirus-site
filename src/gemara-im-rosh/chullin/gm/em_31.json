@@ -1,0 +1,29 @@
+{
+ "page": 31,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ה מהלכות עבודת יוה\"כ הלכה יח עכ\"מ ולח\"מ]:",
+   "before": "שוים וליחוש דילמא",
+   "after": "חד מינייהו טריפה הוא",
+   "note": "entry has no bold serial mark (it begins directly with the Ner Mitzva letter א; the next entry is פ). Gemara mark א is in the first Gemara line; 'שוים וליחוש' are the last words of the previous amud (p-030), 'דילמא' is the first word on this page"
+  },
+  {
+   "mark": "פ",
+   "text": "ב מיי' פ\"ג מהלכות עבודת יוה\"כ הלכה ז:",
+   "before": "דבדקינן ליה והתנן",
+   "after": "לא היה מגיע למחצית",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב (next to Mesoret mark ב)"
+  },
+  {
+   "mark": "פא",
+   "text": "ג מיי' פ\"כ מהלכות עדות הלכה ג:",
+   "before": "והתניא ברבי אומר",
+   "after": "לא הרגו נהרגין הרגו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  }
+ ],
+ "uncertain": [
+  "first entry: no serial mark printed - 'mark' left empty"
+ ]
+}

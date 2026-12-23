@@ -1,0 +1,44 @@
+{
+ "page": 147,
+ "entries": [
+  {
+   "mark": "טו",
+   "text": "א מיי' פ\"ה מהל' מאכלות אסורות הל' ז סמג לאוין קלו טוש\"ע י\"ד סימן יג סעיף ג:",
+   "before": "שמעון בן יוחי",
+   "after": "פרסה בבהמה תאכלו רב",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. (beside Torah Or mark 1)."
+  },
+  {
+   "mark": "טז",
+   "text": "ב מיי' פט\"ו מהלכות מעשה הקרבנות הל\"ג:",
+   "before": "יהיה בהווייתה תהא",
+   "after": "הא כיצד תמכר לצרכי",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב."
+  },
+  {
+   "mark": "יז",
+   "text": "ג מיי' פ\"ד מהלכות בכורות הל' יד טוש\"ע י\"ד סי' שיט סעיף א:",
+   "before": "דנפשיה קאמר: מתני'",
+   "after": "המבכרת המקשה לילד מחתך",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ג."
+  },
+  {
+   "mark": "יח",
+   "text": "ד מיי' שם הל' טו טוש\"ע שם סעי' ג:",
+   "before": "אחר רב הונא",
+   "after": "קדוש רבה אמר אינו",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד. (at the end of a Gemara line; 'after' continues on the next line)."
+  },
+  {
+   "mark": "יט",
+   "text": "ה מיי' שם טוש\"ע שם סעיף ג:",
+   "before": "רחם רב הונא",
+   "after": "אינו קדוש רבה אמר",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ה."
+  }
+ ],
+ "uncertain": [
+  "טז: \"פט\"ו\" read as פט\"ו (could be פ\"ו); \"הל\"ג\" as printed",
+  "טו: \"הל' ז\" - small letter, ז or ו"
+ ]
+}

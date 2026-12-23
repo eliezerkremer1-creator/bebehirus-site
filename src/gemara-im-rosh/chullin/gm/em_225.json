@@ -1,0 +1,30 @@
+{
+ "page": 225,
+ "entries": [
+  {
+   "mark": "נז",
+   "text": "א ב מיי' פ\"ט מהל' מ\"א הלכה ח וע\"ש טוש\"ע יו\"ד סי' צב סעיף א:",
+   "before": "לתוך יורה רותחת",
+   "after": "דמבלע בלע מפלט לא",
+   "note": "ב before 'כשקדם' (before: 'נייח הדר פליט', after: 'כשקדם וסילקו גופא חצי'); Gemara letter א here"
+  },
+  {
+   "mark": "נח",
+   "text": "ג מיי' שם פ\"ט הלכה א:",
+   "before": "גדולה ולוי אמר",
+   "after": "אף לוקה על בשולו",
+   "note": "Gemara letter ג at the start of a line"
+  },
+  {
+   "mark": "נט",
+   "text": "ד ה ו מיי' שם הל' י ועי' בהשגות ובמ\"מ ובכ\"מ סמג שם טוש\"ע י\"ד סי' צב סעיף ב:",
+   "before": "ובחתיכות אמר רבי",
+   "after": "נראין דברי ר' יהודה",
+   "note": "ה before 'לא' (before: 'לא פלט ואלא', after: 'לא ניער בתחלה אלא'); ו before 'אפשר' (before: 'והא פלט קסבר', after: 'אפשר לסוחטו אסור מכלל'); Gemara letter ד here (ו is in the last line of the amud; the fourth 'after' word 'מכלל' is the first word of the next amud)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נז, נח: the final letter ('סעיף א', 'הלכה א') is the small Rashi-script א (tilted top), distinct from the ח in 'הלכה ח' of נז."
+ ]
+}

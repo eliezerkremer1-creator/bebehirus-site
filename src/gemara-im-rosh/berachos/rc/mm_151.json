@@ -1,0 +1,157 @@
+{
+ "page": 151,
+ "header": "רבינו | מאימתי פרק ראשון ברכות | אשר (עמוד ד; ח ע\"ב - ח ע\"א)",
+ "first_siman_on_page": "ז",
+ "marks": [
+  {
+   "l": "ש",
+   "before": "לעולם ירוץ אדם",
+   "after": "לדבר מצוה ואפי' בשבת",
+   "siman": "ז",
+   "col": "R",
+   "note": "mark at start of line"
+  },
+  {
+   "l": "ת",
+   "before": "אמר רב הונא",
+   "after": "כל המתפלל אחורי בהכ\"נ",
+   "siman": "ז",
+   "col": "R",
+   "note": "mark at start of line; a Divrei Chamudot mark (כג) ends the previous line after הונא; an asterisk stands before אחורי"
+  },
+  {
+   "l": "א",
+   "before": "אפיה לבי כנישתא",
+   "after": "חלף ההוא טייעא חזייה.",
+   "siman": "ז",
+   "col": "R",
+   "note": "FOURTH cycle of the alphabet starts here (after [ת])"
+  },
+  {
+   "l": "ב",
+   "before": "ספסריה ופסקיה לרישיה:",
+   "after": "אריב\"ל אסור לאדם שיעבור",
+   "siman": "ז",
+   "col": "R",
+   "note": "between the mark and אריב\"ל stands the daf reference [דף ח ע\"ב] in square brackets (not a mark); a Divrei Chamudot mark (כד) stands between אריב\"ל and אסור"
+  },
+  {
+   "l": "ג",
+   "before": "לא אמרן אלא",
+   "after": "דלא דרי טונא. ודלא",
+   "siman": "ז",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ד",
+   "before": "וגו': ואמר ר\"י",
+   "after": "משום רבי יוסי אין",
+   "siman": "ז",
+   "col": "R",
+   "note": "between וגו': and ואמר stands the daf reference [דף ח ע\"א] in square brackets; mark [ה] stands between יוסי and אין"
+  },
+  {
+   "l": "ה",
+   "before": "משום רבי יוסי",
+   "after": "אין תפלתו של אדם",
+   "siman": "ז",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ו",
+   "before": "כביר ולא ימאס",
+   "after": "רבי יוסי ב\"ח אומר",
+   "siman": "ז",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ז",
+   "before": "בתורה ובגמילות חסדים",
+   "after": "ומתפלל עם הצבור שחרית",
+   "siman": "ז",
+   "col": "R",
+   "note": "mark [ח] stands between הצבור and שחרית"
+  },
+  {
+   "l": "ח",
+   "before": "ומתפלל עם הצבור",
+   "after": "שחרית וערבית מעלה אני",
+   "siman": "ז",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ט",
+   "before": "איכא סבי בבבל.",
+   "after": "תמה ואמר [מכדי] כתיב",
+   "siman": "ז",
+   "col": "R",
+   "note": "last line of right column; [מכדי] is a word printed in square brackets in the text (an insertion, not a mark)"
+  },
+  {
+   "l": "י",
+   "before": "כולם ס\"ד אלא",
+   "after": "נוטל שכר כנגד כולם:",
+   "siman": "ז",
+   "col": "L",
+   "note": "mark at end of line; 'after' words open the next line"
+  },
+  {
+   "l": "כ",
+   "before": "יושב סמוך לפתח",
+   "after": "שפיר דמי. ומיהו בירושלמי",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ל",
+   "before": "אדם שומע לי",
+   "after": "לשקוד על דלתותי יום",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "מ",
+   "before": "יעקב. אמר הקב\"ה",
+   "after": "אוהב אני שערים המצויינין",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "נ",
+   "before": "אמי משמיה דעולא",
+   "after": "משעה שחרב (הקב\"ה) בית",
+   "siman": "ז",
+   "col": "L",
+   "note": "mark [ס] stands between משעה and שחרב; (הקב\"ה) is a word printed in round parentheses in the text"
+  },
+  {
+   "l": "ס",
+   "before": "משמיה דעולא משעה",
+   "after": "שחרב (הקב\"ה) בית המקדש",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ע",
+   "before": "לא הוו מצלי",
+   "after": "אלא ביני עמודי היכא",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "No gaps: continues the third cycle from page 150 ([ש] [ת]), then a fourth cycle [א]-[י], כ ל מ נ ס ע. All letters confirmed at 4x.",
+  "Siman: NO large siman letter is printed anywhere in the Rosh text of this page; all marks are given to siman ז, which is running from page 150. The new paragraphs carry only daf references ([דף ח ע\"ב], [דף ז ע\"ב], [דף ח ע\"א]). Please confirm against the next page's first siman letter.",
+  "The sub-header under the running header reads ח ע\"ב - ח ע\"א as printed (the first ח may be a misprint for ו); copied as seen.",
+  "Two הגה\"ה insets (right column lines 4-6, left column lines 4-7) are not Rosh text; no [x] marks in them. The mark (ל) in round parentheses near the end of the left column is Divrei Chamudot, ignored."
+ ]
+}

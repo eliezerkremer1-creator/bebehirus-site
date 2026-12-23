@@ -1,0 +1,31 @@
+{
+ "page": 284,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ח מהל' כלי המקדש הל' ב]:",
+   "before": "אלא למאן דאמר",
+   "after": "זהו אבנטו של כהן",
+   "note": "No bold serial mark printed (bracketed addition, continues after מב of p.283); Gemara letter א"
+  },
+  {
+   "mark": "",
+   "text": "ב [מיי' פ\"י מהל' בכורים הל' טו טוש\"ע י\"ד סי' שלג סעיף יב]:",
+   "before": "רב חסדא אמר",
+   "after": "חייב ר' נתן בר",
+   "note": "No bold serial mark printed (bracketed addition); Gemara letter ב"
+  },
+  {
+   "mark": "מג",
+   "text": "ג ד מיי' פ\"ג מה' מתנות עניים הל' יח:",
+   "before": "יהודה היא דתנן",
+   "after": "המוכר קלחי אילן בתוך",
+   "note": "Gemara letter ג here (a parenthesized Mesoret mark before 'דתנן' and a bracketed mark after it omitted); ד before 'בזמן' (before: 'רבי יהודה אימתי', after: 'בזמן שלא שייר בעל')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מג: 'מה'' printed so (abbreviation of מהלכות)",
+  "first entry: 'פ\"ח' - plain ח (not the hooked א glyph)"
+ ]
+}

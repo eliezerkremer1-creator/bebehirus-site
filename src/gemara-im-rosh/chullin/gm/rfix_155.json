@@ -1,0 +1,19 @@
+{
+ "page": 155,
+ "words_checked": 538,
+ "fixes": [
+  {
+   "old": "עושה ניפול אלא לר\"ש מטהר קתני",
+   "new": "עושה ניפול אלא ר\"ש מטהר קתני",
+   "why": "print: ר\"ש without ל (confirmed at 4x)"
+  },
+  {
+   "old": "הכשר לאחר פרישתן ויקבל טומאת",
+   "new": "הכשר לאחר פרישתו ויקבל טומאת",
+   "why": "print: פרישתו (confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "Print has 'אבל רבי ודאי לא פליגי' with a note marker (margin apparatus suggests another reading); typed matches the print, left as is."
+ ]
+}

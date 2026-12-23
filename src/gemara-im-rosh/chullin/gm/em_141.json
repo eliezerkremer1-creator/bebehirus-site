@@ -1,0 +1,29 @@
+{
+ "page": 141,
+ "entries": [
+  {
+   "mark": "רעו",
+   "text": "א מיי' פ\"א מהל' מאכלות אסורות הל' כד סמג עשין סב טוש\"ע י\"ד סי' פג סעיף ג:",
+   "before": "מותר תנן התם",
+   "after": "כל שיש לו סנפיר",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. (after the Mesoret mark (ח) before תנן)."
+  },
+  {
+   "mark": "רעז",
+   "text": "ב מיי' פ\"ב שם הלכה ד:",
+   "before": "לו ולמה שנאן",
+   "after": "לעבור עליו בעשה ולא",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב."
+  },
+  {
+   "mark": "רעח",
+   "text": "ג ד מיי' שם הל' יח סמג לאוין קלב טוש\"ע י\"ד סי' פד סעיף א:",
+   "before": "מהן ואינו נמנע",
+   "after": "ת\"ל תאכלו מכל אשר",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ג. (at the start of a Gemara line). Two letters, two places: ד before \"בכלים אע\"ג דלית\" (before: \"לא תיכול הא\")."
+  }
+ ],
+ "uncertain": [
+  "רעז: \"הלכה ד\" - last letter small, ד or ז (read ד)"
+ ]
+}

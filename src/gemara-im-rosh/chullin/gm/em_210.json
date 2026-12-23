@@ -1,0 +1,23 @@
+{
+ "page": 210,
+ "entries": [
+  {
+   "mark": "צו",
+   "text": "א ב מיי' פ\"ח מהלכות מאכלות אסורות הלכה ו:",
+   "before": "יהודה אמר רב",
+   "after": "האוכל גיד הנשה של",
+   "note": "ב before 'של' (before: 'באוכל גיד הנשה', after: 'של עולה ושל שור')"
+  },
+  {
+   "mark": "צז",
+   "text": "ג מיי' פי\"ח מהלכות פסולי המוקדשין הלכה יג:",
+   "before": "הגלילי היא דתנן",
+   "after": "טמא שאכל קדש בין",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Parenthesized letters (ה) before איסור, (ג) before יצתה and before דתנן, (ד) before שפיר, (ה) before ואמר are not Ner Mitzva letters; omitted."
+ ]
+}

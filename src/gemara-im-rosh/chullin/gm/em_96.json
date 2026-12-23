@@ -1,0 +1,47 @@
+{
+ "page": 96,
+ "entries": [
+  {
+   "mark": "לז",
+   "text": "א ב מיי' פ\"א מהל' שחיטה הל' ו וכפי' בה\"ג סמג עשין סג טוש\"ע יו\"ד סי' כ סעי' ב:",
+   "before": "אמר רב נחמן",
+   "after": "עד כדי תפיסת יד",
+   "note": "One entry with two Gemara marks (א, ב). This is mark א. Mark ב: before 'רבה בר אבוה', after 'עד כדי שישעיר איני' (end of line)."
+  },
+  {
+   "mark": "לח",
+   "text": "ג מיי' שם פ\"ט הל' כא ועי' היטב בכ\"מ סמג שם טוש\"ע יו\"ד סי' כד סעי' טו:",
+   "before": "נחמן אמר שמואל",
+   "after": "תורבץ הוושט שניטל כולו",
+   "note": "Gemara mark printed as letter ג."
+  },
+  {
+   "mark": "לט",
+   "text": "ד ה מיי' שם פ\"ח הל' כג סמג שם טוש\"ע יו\"ד סימן לג סעי' א:",
+   "before": "פפא קשיא מתניתין",
+   "after": "ניטל לחי התחתון כשר",
+   "note": "One entry with two Gemara marks (ד, ה). This is mark ד (the earlier 'ד)' with half-paren before 'ניטל לחי' in the line 'ותנא תונא' is a Mesoret mark). Mark ה: before 'פפא לא קשיא', after 'הא דאיעקור איעקורי הא' (at start of line)."
+  },
+  {
+   "mark": "מ",
+   "text": "ו מיי' שם פ\"ט הל' כא ועיין בכ\"מ סמג שם טוש\"ע שם סי' כד סט\"ז:",
+   "before": "לא תימא כולו",
+   "after": "אלא אימא רובו והאמר",
+   "note": "Gemara mark printed as letter ו."
+  },
+  {
+   "mark": "מא",
+   "text": "ז ח מיי' שם סמג שם טוש\"ע יו\"ד שם וסי' לג סעי' י:",
+   "before": "חנה אמר שמואל",
+   "after": "סימנים שנדלדלו ברובן טרפה",
+   "note": "One entry with two Gemara marks (ז, ח). This is mark ז (end of line). Mark ח: before 'בריה דרב אידי', after 'הא דאקפל איקפולי התם'."
+  }
+ ],
+ "uncertain": [
+  "לז: 'פ\"א' - Rashi alef (with foot), distinct from plain ח in לט 'פ\"ח'.",
+  "לט: final 'סעי' א' Rashi alef (vs chet); 'הל' כג'.",
+  "לח/מ: 'הל' כא' Rashi alef. מ: ending printed 'סט\"ז' (apparently = סעיף ט\"ז; the second letter could be ע) - verify.",
+  "Half-paren marks in the Gemara (ג) ד) י)) are Mesoret HaShas marks and were skipped.",
+  "Marks in the Gemara are the Ner Mitzva letters."
+ ]
+}

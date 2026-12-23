@@ -1,0 +1,92 @@
+{
+ "page": 441,
+ "notes": [
+  {
+   "cont": false,
+   "l": "ה",
+   "dh": "ה\"ג לאורחא או להצניע.",
+   "t": "וכן הלשון בתוספות:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ו",
+   "dh": "דשיעור מליחה כשיעור צליה.",
+   "t": "עיין בד\"ח סעיף קל\"ה:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ז",
+   "dh": "",
+   "t": "ה\"ג וכן משמע פרק הקומץ רבה דקאמר טעמא:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ח",
+   "dh": "הא לאו הכי לבעי מליחה.",
+   "t": "משום ברית מלח כשאר בשר. הר\"ן:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ט",
+   "dh": "דם שבשלו",
+   "t": "גרסינן קודם דם שמלחו:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "י",
+   "dh": "מדפטר דם שמלחו כמו דם שבשלו.",
+   "t": "וטעמא דדם שבשלו משום דכיון שנתבשל נפק ליה מתורת דם ודכוותה נמי מלחו דכיון דמליח כרותח דצלי הרי נשתנה ואינו עובר עליו וכיון שכן היכי תיסק אדעתין דבעי מליחה והא אי מלחו ליה נפק מתורת דם וכיון דמש\"ה פריך ש\"מ דמליחה זו דקדשים קרו להו אינן נאכלים מחמת מלחו:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "כ",
+   "dh": "יכול תבונהו.",
+   "t": "גרסינן דלא\"ג דבברייתא קתני יכול תבונהו ואמר רבא בר עולא דה\"ק יכול יתבונגו כתבן בטיט הא א\"ל אביי יתבוננו מבעי ליה ורבא מסיק דה\"ק יכול תבוניהו ומפרש רב אשי יכול יתן בו טעם כבינה כו':",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ל",
+   "dh": "אמר רבא",
+   "t": "וכן לקדירה. כך גורס רבינו לעיל בפ\"ק ס\"ס י\"ט:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "מ",
+   "dh": "",
+   "t": "וה\"מ. דשרי בשאינו נאכל מחמת מלחו:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "נ",
+   "dh": "אבל צלי",
+   "t": "גרס:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ס",
+   "dh": "",
+   "t": "חם לתוך צונן כו'. ופלוגתייהו דרב ושמואל כשנטלו מן האור אלא שעדיין הוא חם שאילו האחד מהם על האור או האיסור או ההיתר כולהו מודו דכחם בתוך חם דמי כ\"כ הר\"ן ועיין ד\"ח:",
+   "perek": 8
+  }
+ ],
+ "uncertain": [
+  "on this page the band is a single full-width block (6 lines), not two columns; read line by line right to left",
+  "band starts with a new note [ה] (p.440 ended with [ד]); ends with [ס] at the end of the band (last line short)",
+  "note [ו]: 'סעיף קל\"ה' as printed (looks ל; Rashi ל/צ identical)",
+  "note [ז]: no square lemma - all in t",
+  "note [ט]: 'דם שבשלו' in lighter square letters (no period), 'גרסינן' starts t",
+  "note [כ]: lemma 'יכול' (square ב/כ) by context; 'דלא\"ג' as printed; 'יתבונגו' (sic) as printed; 'כבינה' as printed",
+  "note [ל]: only 'אמר רבא' bold square; 'וכן לקדירה.' Rashi starts t",
+  "note [מ] 'וה\"מ.' and note [ס] 'חם לתוך צונן כו'.' appear in Rashi-like script - dh empty, all in t (could be light square lemmas)"
+ ]
+}

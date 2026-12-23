@@ -1,0 +1,59 @@
+{
+ "page": 104,
+ "entries": [
+  {
+   "mark": "קב",
+   "text": "א מיי' פ\"ח מהל' שחיטה הל' כה סמג עשין פב טוש\"ע יו\"ד סי' מה סעי' ב:",
+   "before": "",
+   "after": "שלפוחית שלה כשרה התליע",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א; it stands before the first Gemara word of the page (after a Mesoret HaShas mark), so no Gemara words precede it on this page"
+  },
+  {
+   "mark": "קג",
+   "text": "ב מיי' פ\"ו מהל' שחיטה הל\"ט סמג עשין סג טוש\"ע יו\"ד סי' מח סעיף ד:",
+   "before": "ליבנה לרגל שלישי",
+   "after": "התירוה להם: אמר רב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "קד",
+   "text": "ג מיי' שם פ\"ז הל\"ה סמג שם טוש\"ע יו\"ד סי' לט סעיף כב וע\"ש:",
+   "before": "משמיה דאבימי אמר",
+   "after": "אחד זה ואחד זה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קה",
+   "text": "ד ה מיי' שם הלכה ג ד [ופי\"א הל' י] טוש\"ע שם סעיף יח:",
+   "before": "אמר רב נחמן",
+   "after": "ריאה שנקבה ודופן סותמתה",
+   "note": "Gemara has two marks: ד (here) and ה: before \"כשרה אמר רבינא\", after \"והוא דסביך בבשרא אמר\""
+  },
+  {
+   "mark": "קו",
+   "text": "ו מיי' פרק טז מהל' איסורי ביאה הל\"ה סמג לאוין קי טוש\"ע אה\"ע סימן ה סעיף ד:",
+   "before": "סביך נמי דהא",
+   "after": "תניא ניקב פסול מפני",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו (a Mesoret HaShas mark stands just before it)"
+  },
+  {
+   "mark": "קז",
+   "text": "ז מיי' פ\"ז מהל' שחיטה הל\"ג סמג עשין סג טוש\"ע יו\"ד סי' לו ס\"ג:",
+   "before": "כה\"ג לא למעוטי",
+   "after": "קרום שעלה מחמת מכה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז (a Mesoret HaShas mark stands just before it)"
+  },
+  {
+   "mark": "קח",
+   "text": "ח ט מיי' פ\"ז מהל' שחיטה הל\"י [ופ\"א ה\"ה] סמג עשין סג טוש\"ע יו\"ד סי' לז סעי' א:",
+   "before": "צמחין מהו א\"ל",
+   "after": "כשרה א\"ל אף אני",
+   "note": "Gemara has two marks: ח (here) and ט: before \"דאמר רב מתנא\", after \"מליא מוגלא טרפה מים\""
+  }
+ ],
+ "uncertain": [
+  "קב: 'סמג עשין פב' - read as פב (not סג); small type",
+  "קח: 'הל\"י' - position of gershayim unclear (could be הלי\")",
+  "קה: '[ופי\"א הל' י]' small type"
+ ]
+}

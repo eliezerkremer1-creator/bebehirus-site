@@ -1,0 +1,82 @@
+{
+ "page": 182,
+ "entries": [
+  {
+   "mark": "כה",
+   "text": "א מיי' פי\"ד מהל' שחיטה הל' טו סמג עשין סד טוש\"ע י\"ד סי' כח סעיף ח:",
+   "before": "ומכסי בחדא: מתני'",
+   "after": "שחט ולא כסה וראהו",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כו",
+   "text": "ב מיי' שם הל' ז טוש\"ע שם סעיף יח:",
+   "before": "אחר חייב לכסות",
+   "after": "כסהו ונתגלה פטור מלכסות",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "כז",
+   "text": "ג מיי' שם הל' טו טוש\"ע שם סעיף ח:",
+   "before": "ת\"ר ושפך וכסה",
+   "after": "מי ששפך יכסה שחט",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כח",
+   "text": "ד מיי' שם הל' טז טוש\"ע שם סעיף ו:",
+   "before": "אידך ושפך וכסה",
+   "after": "במה ששפך בו יכסה",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "כט",
+   "text": "ה מיי' פ\"ז מהל' חובל הל' יד סמג עשין סד טוש\"ע ח\"מ סי' שפב טור י\"ד סי' כח:",
+   "before": "ששפך הוא יכסנו",
+   "after": "מעשה באחד ששחט וקדם",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "ל",
+   "text": "ו מיי' פי\"א מהלכות אבידה הלכה יד סמג עשין עד טוש\"ע ח\"מ סי' רסז סעיף ב:",
+   "before": "אבדה דאמר מר",
+   "after": "השב אפילו מאה פעמים",
+   "note": "Gemara letter ו (very faint; a Torah Or numeral 5 beside it and a bracketed Rabbenu Gershom/gloss mark before it omitted)"
+  },
+  {
+   "mark": "לא",
+   "text": "ז מיי' פי\"ד מהלכות שחיטה הל' ז סמג עשין סד טוש\"ע י\"ד סי' כח סעיף יח:",
+   "before": "אמר רבי יוחנן",
+   "after": "לא שנו אלא שחזר",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "לב",
+   "text": "ח ט מיי' שם הל' ט טוש\"ע שם סעיף י:",
+   "before": "שנא מהא דתניא",
+   "after": "השוחט ונבלע דם בקרקע",
+   "note": "Gemara letter ח here; ט before 'כשרשומו' (before: 'חייב לכסות התם', after: 'כשרשומו ניכר: מתני' דם')"
+  },
+  {
+   "mark": "לג",
+   "text": "י מיי' פי\"ד שם הל' ו סמג עשין סד טוש\"ע י\"ד סי' כח סעיף יג:",
+   "before": "כשרשומו ניכר: מתני'",
+   "after": "דם שנתערב במים אם",
+   "note": "Gemara letter י (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "לד",
+   "text": "כ מיי' שם טוש\"ע שם סעיף יג ומיי' פ\"ב מהלכות פסולי המוקדשין הלכה כג:",
+   "before": "דם חייב לכסות",
+   "after": "נתערב ביין רואין אותו",
+   "note": "Gemara letter כ"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כט: \"חובל\" - the ב is a narrow Rashi-script glyph; \"שפב\" read with ב (Ch\"M 382, preventing another's mitzva)",
+  "ל: \"פי\"א\" - the letter after the gershayim could also be read as ח (\"פי\"ח\"); \"רסז\" - middle letter could be ס/ם",
+  "ל: the Gemara letter ו before \"השב\" is a tiny faint stroke next to the Torah Or numeral 5",
+  "כה, כז, לא, לג: small סעיף/הל' numbers (ח, טו, יח, יג) are small Rashi-script letters; ח could be ה, יח could be יא"
+ ]
+}

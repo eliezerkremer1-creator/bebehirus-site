@@ -1,0 +1,8 @@
+{
+ "page": 211,
+ "words_checked": 256,
+ "fixes": [],
+ "notes": [
+  "Coverage matches; print catchword 'לא' not in typed (correct)."
+ ]
+}

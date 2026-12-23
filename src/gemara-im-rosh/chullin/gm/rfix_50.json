@@ -1,0 +1,20 @@
+{
+ "page": 50,
+ "words_checked": 420,
+ "fixes": [
+  {
+   "old": "שנחתכו רגליה דהיינו אחרונים מן הארכובה",
+   "new": "שנחתכו רגליה דהיינו האחרונים מן הארכובה",
+   "why": "print: האחרונים (with ה); confirmed at 4x"
+  },
+  {
+   "old": "לרבוץ על יריכה ומתכסת",
+   "new": "לרבוץ על יריכיה ומתכסת",
+   "why": "print: יריכיה (plural, extra yod before ה); the following word is יריכה as typed; confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage identical (מ\"מ קשיא ... ממליקת חטאת:).",
+  "Print has a note mark around 'הקריב' in 'מדלא כתיב הקריב אלא והקריבו' - reference mark only, text same."
+ ]
+}

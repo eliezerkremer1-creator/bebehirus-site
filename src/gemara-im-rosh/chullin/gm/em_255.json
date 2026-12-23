@@ -1,0 +1,31 @@
+{
+ "page": 255,
+ "entries": [
+  {
+   "mark": "מט",
+   "text": "א מיי' פ\"א מהל' שאר אבות הטומאות הלכה י:",
+   "before": "משום ר\"ש אומר",
+   "after": "המפשיט בשרצים חבור עד",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "נ",
+   "text": "ב מיי' פכ\"ד מהל' כלים הל' ח:",
+   "before": "רבי יהודה וחכ\"א",
+   "after": "עד שימעיטנו מחמשה טפחים",
+   "note": "Gemara letter ב, at the start of a line"
+  },
+  {
+   "mark": "נא",
+   "text": "ג מיי' פט\"ז שם הלכה ב:",
+   "before": "מתיב רבי ירמיה",
+   "after": "תנור שנטמא כיצד מטהרין",
+   "note": "Gemara letter ג (a Mesoret mark preceding it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נ: 'פכ\"ד' - the gershayim are faint (look like a single stroke).",
+  "נא: 'פט\"ז' read as ט\"ז."
+ ]
+}

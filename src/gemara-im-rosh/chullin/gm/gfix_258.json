@@ -1,0 +1,14 @@
+{
+ "page": 258,
+ "words_checked": 326,
+ "fixes": [
+  {
+   "old": "ומאי קמ\"ל מילי מילי קא משמע",
+   "new": "ומאי קמ\"ל מילי קא משמע",
+   "why": "print has a single מילי here (confirmed at 4x; Rashi's dibur hamaschil reads מילי מילי)"
+  }
+ ],
+ "notes": [
+  "Coverage matches."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "page": 271,
+ "entries": [
+  {
+   "mark": "יט",
+   "text": "א מיי' פ\"ו מהלכות מתנות עניים הל' ב ופ\"ו מהל' תרומות הל' א סמג לאוין רנד:",
+   "before": "בן עזריה דתניא",
+   "after": "תרומה לכהן מעשר ראשון",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before דתניא omitted)"
+  },
+  {
+   "mark": "כ",
+   "text": "ב מיי' פ\"א מהלכות מעשר הל' ד:",
+   "before": "מי אמר אין",
+   "after": "לבתר דקנסינהו עזרא אימר",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "כא",
+   "text": "ג מיי' פ\"ט מהל' בכורים הל' כ סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף ח:",
+   "before": "דרב חסדא עולא",
+   "after": "הוה יהיב מתנתא לכהנתא",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כב",
+   "text": "ד מיי' פי\"ב מהל' מעשה קרבנות הל' [ט] י:",
+   "before": "איתיביה רבא לעולא",
+   "after": "מנחת כהנת נאכלת מנחת",
+   "note": "Gemara letter ד at the start of a line (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter; before/after are given around that letter.",
+  "יט: 'הל' א' and 'סעיף ח' (כא): Rashi-script letters read as א / ח",
+  "כב: 'פי\"ב' - read as ב after י"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "page": 23,
+ "words_checked": 613,
+ "fixes": [],
+ "notes": [
+  "Coverage matches (catchword 'ליבן' not counted). The bottom full-width block was read in two half-width tiles; words at the seam checked in the overlap."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "page": 276,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ט מהל' בכורים הל' יח] טוש\"ע י\"ד סי' סא סעיף כט]:",
+   "before": "ורמינהו",
+   "after": "על מנת שהמתנות שלי נותן",
+   "note": "No bold serial mark printed (entry starts directly with א; by sequence after מז of p.275); Gemara letter א. Only one Gemara word ('ורמינהו') precedes the mark on this amud. The brackets are printed as shown ('[מיי' ... יח]' and a closing ']' after 'כט' with no matching opening bracket)."
+  },
+  {
+   "mark": "מח",
+   "text": "ב מיי' פ\"ה מהל' גזילה הל' ד סמג עשין עג טוש\"ע ח\"מ סי' שסא סעיף ה ו:",
+   "before": "דאמר רב חסדא",
+   "after": "גזל ולא נתייאשו הבעלים",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מט",
+   "text": "ג מיי' פ\"ט מהל' בכורים הל' יד טוש\"ע י\"ד סי' סא סעיף לא:",
+   "before": "בפני עצמה רב אמר",
+   "after": "מתנות כהונה נגזלות ורב",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "נ",
+   "text": "ד מיי' שם הלכה יג סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף לג:",
+   "before": "אין נגזלות: מתני'",
+   "after": "גר שנתגייר והיתה לו",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "נא",
+   "text": "ה ו מיי' פ\"ד מהל' מתנות עניים הל' ט:",
+   "before": "רבי מאיר אומר",
+   "after": "הכל לעניים שספק לקט",
+   "note": "Gemara letter ה here; ו before 'ספק' (before: 'משום רבי מאיר', after: 'ספק לקט לקט ספק')"
+  },
+  {
+   "mark": "נב",
+   "text": "ז מיי' פ\"ח מהל' בכורים הל' ט טוש\"ע י\"ד סי' של סעיף ד:",
+   "before": "אביי והרי עיסה",
+   "after": "נעשית עד שלא נתגייר",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "",
+   "text": "ח [מיי' פ\"א מהל' מחוסרי כפרה דין יא]:",
+   "before": "לחיוב וארבע לפטור",
+   "after": "קרבן אשתו וחלה ובכור",
+   "note": "No bold serial mark printed (bracketed addition after נב); Gemara letter ח"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "unmarked א: 'הל' יח]' and 'כט]' - brackets as printed (an opening bracket before מיי', a closing one after יח, and another closing one after כט); 'יח' last letter is the hooked glyph (ח/א), read יח",
+  "נ: 'סעיף לג' read clearly; מט: 'סעיף לא' - last letter hooked glyph, read א",
+  "unmarked ח: 'פ\"א' and 'יא' - hooked glyph read as א"
+ ]
+}

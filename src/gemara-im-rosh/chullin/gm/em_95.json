@@ -1,0 +1,40 @@
+{
+ "page": 95,
+ "entries": [
+  {
+   "mark": "לג",
+   "text": "א מיי' פ\"ג מהל' שחיטה הל' כא סמג עשין סג טוש\"ע יו\"ד סי' לג סעי' ט:",
+   "before": "כהנא ויתיב וקאמר",
+   "after": "נמצאת אתמר אבל ישב",
+   "note": "Gemara mark printed as letter א (at start of line)."
+  },
+  {
+   "mark": "לד",
+   "text": "ב מיי' שם פ\"ו הל\"ג טוש\"ע יו\"ד סי' לג סעיף ג:",
+   "before": "הוושט רב אמר",
+   "after": "במשהו ושמואל אמר ברובו",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "לה",
+   "text": "ג מיי' שם פ\"א הל\"ה סמג שם טוש\"ע יו\"ד סי' כ סעי' ב:",
+   "before": "בר אביי אלא",
+   "after": "כל שחותכו ועומד במקומו",
+   "note": "Gemara mark printed as letter ג."
+  },
+  {
+   "mark": "לו",
+   "text": "ד ע\"ש בהג\"ה:",
+   "before": "כל שחותכו וכויץ",
+   "after": "יונה אמר זירא מבלעתא",
+   "note": "Gemara mark printed as letter ד (a bracketed Hagahot mark [א) and a Mesoret mark י) stand just before it)."
+  }
+ ],
+ "uncertain": [
+  "לד: 'הל\"ג' - last letter Rashi gimel vs bet; 'פ\"ו' could be ז.",
+  "לג: 'הל' כא' Rashi alef (vs chet).",
+  "לו: entry text is only 'ד ע\"ש בהג\"ה:' (no Rambam reference).",
+  "Half-paren marks in the Gemara (ג) ה) ד) י)) are Mesoret HaShas marks and were skipped.",
+  "Marks in the Gemara are the Ner Mitzva letters."
+ ]
+}

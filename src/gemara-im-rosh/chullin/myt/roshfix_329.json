@@ -1,0 +1,16 @@
+{
+ "page": 329,
+ "perek": 3,
+ "first_words": "משום דאין כאן חסרון שהדלת סותם",
+ "last_words": "בין לבית חלל קטן טריפה מדקאמר",
+ "words_checked": 601,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "מעוף של מים דהכתה חולדה",
+   "new": "מעוף דהכתה חולדה",
+   "why": "print has (של מים) in round parentheses = delete; typed keeps it as plain text"
+  }
+ ],
+ "notes": []
+}

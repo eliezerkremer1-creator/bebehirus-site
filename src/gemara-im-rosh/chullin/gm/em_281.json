@@ -1,0 +1,74 @@
+{
+ "page": 281,
+ "entries": [
+  {
+   "mark": "כה",
+   "text": "א מיי' פ\"ה מהל' תרומות הל' ג:",
+   "before": "תורמין וב\"ה אומרים",
+   "after": "תורמין אף ראשית הגז",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כו",
+   "text": "ב מיי' פ\"ג שם הל' ה [טוש\"ע י\"ד סימן שלא סעיף כא]:",
+   "before": "ניכרין אין והתנן",
+   "after": "האומר כל גרני תרומה",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before 'והתנן' omitted)"
+  },
+  {
+   "mark": "כז",
+   "text": "ג מיי' פ\"ה מהלכות בכורים הל' א סמג עשין קמג טוש\"ע י\"ד סי' שכב סעיף א:",
+   "before": "כל גרני תרומה",
+   "after": "וכל עיסתי חלה לא",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כח",
+   "text": "ד מיי' פ\"י שם הל' ח סמג שם טוש\"ע י\"ד סי' שלג סעיף ו:",
+   "before": "כל גזיי ראשית",
+   "after": "דבריו קיימין ותניא אידך",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "כט",
+   "text": "ה מיי' שם הל' א טוש\"ע שם סעיף א:",
+   "before": "רבי אלעאי אומר",
+   "after": "ראשית הגז אינו נוהג",
+   "note": "Gemara letter ה (a parenthesized Mesoret mark before 'רבי אלעאי' omitted)"
+  },
+  {
+   "mark": "ל",
+   "text": "ו מיי' פ\"ד מהלכות ק\"ש הל' ח ופ\"ד מהל' תפלה הל' ד וע\"ש ופ\"א מהל' ברכות הל' ט ופ\"י מהל' ס\"ת הל' ח סמג עשין יח טוש\"ע א\"ח סי' פח וטוש\"ע י\"ד סי' רפב סעיף ט:",
+   "before": "בן בתירה אומר",
+   "after": "אין דברי תורה מקבלין",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "לא",
+   "text": "ז מיי' פ\"ה מהל' כלאים הל' א [ב] סמג לאוין רפ טוש\"ע י\"ד סי' רצו סעיף א:",
+   "before": "רבי יאשיה אומר",
+   "after": "לעולם אין חייב עד",
+   "note": "Gemara letter ז (a parenthesized Mesoret mark before 'רבי יאשיה' omitted)"
+  },
+  {
+   "mark": "",
+   "text": "ח [מיי' פ\"י מהלכות בכורים הלכה ז]:",
+   "before": "חומר בראשית הגז",
+   "after": "שנוהג בטרפות מה שאין",
+   "note": "No bold serial mark printed (bracketed addition after לא); Gemara letter ח"
+  },
+  {
+   "mark": "",
+   "text": "ט [טוש\"ע י\"ד סימן סא סעיף ו]:",
+   "before": "הגז שנוהג בטרפות",
+   "after": "מה שאין כן במתנות",
+   "note": "No bold serial mark printed (bracketed addition after לא); Gemara letter ט"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Hooked glyph read as א throughout: כו 'סעיף כא', כז 'הל' א'/'סעיף א', כט 'הל' א'/'סעיף א', ל 'ופ\"א מהל' ברכות', לא 'הל' א [ב]'/'סעיף א'",
+  "ל: 'סי' פח' - second letter could be ה (פה); read פח",
+  "לא: 'פ\"ה מהל' כלאים' - letter after פ read as ה"
+ ]
+}

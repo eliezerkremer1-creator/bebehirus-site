@@ -1,0 +1,30 @@
+{
+ "page": 198,
+ "entries": [
+  {
+   "mark": "מח",
+   "text": "א ב מיי' פ\"ח מהל' מאכלות אסורות הל' יא יב סמג לאוין קמח טוש\"ע י\"ד סי' סג סעיף א:",
+   "before": "והתניא רבי אומר",
+   "after": "מקולין וטבחי ישראל בשר",
+   "note": "Gemara letter א here (the second occurrence of 'רבי אומר מקולין' on the page); ב before 'אמר רב בשר' (before: 'הכא דאיתחזק איסורא', after: 'אמר רב בשר כיון'; a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מט",
+   "text": "ג מיי' שם הלכה יא סמג שם טוש\"ע י\"ד סי' קי סעיף ג:",
+   "before": "תא שמע תשע",
+   "after": "חנויות כולן מוכרות בשר",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "נ",
+   "text": "ד מיי' פי\"ט מהלכות פסולי המוקדשין הל' ד:",
+   "before": "ורואהו תא שמע",
+   "after": "נמצא בגבולין אברים נבלות",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "The parenthesized small ג before 'מצא בה בשר' is a Mesoret HaShas mark, not an Ein Mishpat letter."
+ ]
+}

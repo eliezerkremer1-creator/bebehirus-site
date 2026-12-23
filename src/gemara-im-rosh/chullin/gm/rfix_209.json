@@ -1,0 +1,8 @@
+{
+ "page": 209,
+ "words_checked": 452,
+ "fixes": [],
+ "notes": [
+  "Coverage matches. The print has a lone catchword 'ה\"ג' after the last comment (start of next amud's Rashi) - correctly not in typed."
+ ]
+}

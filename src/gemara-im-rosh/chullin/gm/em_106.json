@@ -1,0 +1,36 @@
+{
+ "page": 106,
+ "entries": [
+  {
+   "mark": "קיז",
+   "text": "א ב מיי' פ\"ו מהל' שחיטה הלי\"ב סמג עשין סג טוש\"ע יו\"ד סי' מח סעיף ח:",
+   "before": "בעובי בית הכוסות",
+   "after": "מצד אחד כשרה משני",
+   "note": "Gemara has two marks: א (here) and ב: before \"משני צדדין טרפה\", after \"ולא אמרינן ליחזי אי\""
+  },
+  {
+   "mark": "קיח",
+   "text": "ג מיי' שם (פ\"ה) [פ\"ו] הלכה ט סמג שם טוש\"ע יו\"ד סי' מא סעיף ז:",
+   "before": "אדא בר מניומי",
+   "after": "מכשר אתו שיילוה לרבינא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קיט",
+   "text": "ד מיי' שם [פ\"ו] הלכה ז סמג שם טוש\"ע יו\"ד סי' מב סעיף ט:",
+   "before": "שקילו גלימא דטרופאי",
+   "after": "ההיא קשיתא דאישתכח במרה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "קכ",
+   "text": "ה ו מיי' פ\"ז מהל' שחיטה הלכה יג והלכה טו סמג עשין סג טוש\"ע יו\"ד סי' לו סעיף ה: ז [מיי' שם הלכה טו טוש\"ע שם]:",
+   "before": "לא תלינן והלכתא",
+   "after": "תלינן אמר רב שמואל",
+   "note": "Gemara marks: ה (here); ו: before \"מסתברא דהא תלינן\", after \"בזואב מורנא פליגי בה\" (a Mesoret HaShas mark stands just before it). The bracketed 'ז [...]' has no bold Ein Mishpat mark of its own and is printed within entry קכ; Gemara mark ז: before \"לאחר שחיטה פריש\", after \"והלכתא לאחר שחיטה פריש:\""
+  }
+ ],
+ "uncertain": [
+  "קיח: '(פ\"ה) [פ\"ו]' as printed (parentheses then brackets)"
+ ]
+}

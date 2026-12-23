@@ -1,0 +1,8 @@
+{
+ "page": 236,
+ "words_checked": 904,
+ "fixes": [],
+ "notes": [
+  "Coverage: Rashi on the scan p-236 ends at '...וקשיא לי חדא דמסתברא קרא כי רבי לאחותו גדולה' (catchword 'לאיסורא'). The last 215 words of the typed file ('לאיסורא רבי שנאסרה עמו במעשר ... תניינא לפרה ורחל ואידך למאי:') are printed at the top of Rashi on p-237 (קיד:), before 'היא עצמה בחלבה'. Checked them word by word against the p-237 scan: no differences. rashi_237.txt starts at 'היא עצמה', so nothing is missing or doubled between the two files."
+ ]
+}

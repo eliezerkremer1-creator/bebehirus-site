@@ -1,0 +1,95 @@
+{
+ "page": 162,
+ "entries": [
+  {
+   "mark": "עח",
+   "text": "א מיי' פ\"י מהל' קרבן פסח הל\"י:",
+   "before": "רב פפא לרבה",
+   "after": "ר\"ש בן לקיש ואיסורא",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "עט",
+   "text": "ב מיי' פ\"ח מהל' שחיטה הלי\"ב סמג עשין סג טוש\"ע יו\"ד סי' נה סעי' ט:",
+   "before": "ר\"ש בן לקיש",
+   "after": "ואיסורא דאורייתא ואת אמרת",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "פ",
+   "text": "ג מיי' שם טוש\"ע שם סעי' ה:",
+   "before": "ויצא לחוץ תנן",
+   "after": "מה לי נפל מה",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before תנן omitted)"
+  },
+  {
+   "mark": "פא",
+   "text": "ד ה מיי' פ\"ה מהל' מאכלות אסורות הל\"ח טוש\"ע שם סעי' י:",
+   "before": "א\"ל רבינא לרבא",
+   "after": "מתלקט מהו מתרוסס מהו",
+   "note": "Gemara letter ד here; ה before 'ניקב' (before: 'קודרו איבעיא להו', after: 'ניקב מהו נקלף מהו'); a second tiny mark (looks like ג) follows the ה there, apparently a Hagahot mark"
+  },
+  {
+   "mark": "פב",
+   "text": "ו מיי' שם טוש\"ע שם סעי' יא:",
+   "before": "לחכמים ולרופאים ואמרו",
+   "after": "מסרטו בעצם ומעלה ארוכה",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "פג",
+   "text": "ז מיי' פ\"ה מהל' מאכלות אסורות הלכה יג:",
+   "before": "גרמא דידיה: מתני'",
+   "after": "השוחט את הבהמה ומצא",
+   "note": "Gemara letter ז (start of the Mishna)"
+  },
+  {
+   "mark": "פד",
+   "text": "ח מיי' פ\"ג מהל' טומאת אוכלין הלט\"ו [ופ\"א מהלכות אבות הטומאה הלט\"ו]:",
+   "before": "נפש היפה תאכלנה",
+   "after": "ואינה מטמאה לא טומאת",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "פה",
+   "text": "ט מיי' פ\"ה מהל' מאכלות אסורו' הלי\"ג:",
+   "before": "לא טומאת נבלות",
+   "after": "שליא שיצתה מקצתה אסורה",
+   "note": "Gemara letter ט (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "פו",
+   "text": "י מיי' פ\"י מהל' איסורי ביאה הלי\"ד סמג לאוין קיא ועשין רמג טוש\"ע יו\"ד סי' קלד סעי' ד:",
+   "before": "מקצתה אסורה באכילה",
+   "after": "סימן ולד באשה וסימן",
+   "note": "Gemara letter י (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "פז",
+   "text": "כ ל מיי' פ\"ד מהל' בכורות הל\"י טוש\"ע יו\"ד סי' שטו סעי' ז:",
+   "before": "סימן ולד באשה",
+   "after": "וסימן ולד בבהמה המבכרת",
+   "note": "Gemara letter כ here; ל before 'המבכרת' (before: 'וסימן ולד בבהמה', after: 'המבכרת שהפילה שליא ישליכנה')"
+  },
+  {
+   "mark": "פח",
+   "text": "מ מיי' שם הלכה י:",
+   "before": "שליא ישליכנה לכלבים",
+   "after": "ובמוקדשין תקבר ואין קוברין",
+   "note": "Gemara letter מ"
+  },
+  {
+   "mark": "פט",
+   "text": "נ מיי' פ\"ג מהל' טומאת אוכלין הלט\"ו:",
+   "before": "יצחק בר נפחא",
+   "after": "עור חמור ששלקו מהו",
+   "note": "Gemara letter נ (last line of the amud)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "A small unparenthesized mark (looks like י or ו) before \"נקדר\" (between ה and ו) does not match any Ein Mishpat letter; not assigned",
+  "פד: the bracket before \"ופ\"א\" is faint (could be printed \"|\"); read as \"[\"",
+  "Several Rashi-script numbers (הל\"י, הלי\"ב, הלט\"ו, הלי\"ד, קיא, רמג, קלד, שטו) - please verify"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "page": 209,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [טוש\"ע י\"ד סימן צח סעיף ב]:",
+   "before": "ומינו ודבר אחר",
+   "after": "סלק את מינו כמי",
+   "note": "Entry printed at the top of the column with no bold serial mark (only the Ner Mitzva letter א); Gemara letter א"
+  },
+  {
+   "mark": "צג",
+   "text": "ב מיי' פ\"ח מהלכות מאכלות אסורות הלכה א והלכה ה סמג לאוין קלט:",
+   "before": "עליו ומבטלו: מתני'",
+   "after": "נוהג בטהורה ואינו נוהג",
+   "note": ""
+  },
+  {
+   "mark": "צד",
+   "text": "ג מיי' פ\"ג מהלכות אבות הטומאה הלכה א:",
+   "before": "בל תאכל נבלה",
+   "after": "יצא זה שאין איסורו",
+   "note": ""
+  },
+  {
+   "mark": "צה",
+   "text": "ד מיי' פ\"ד מהלכות מאכלות אסורות הלכה יח ופ\"ח הלכה ה:",
+   "before": "מחייב שתים ור\"ש",
+   "after": "פוטר לעולם קסבר יש",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "First entry (א) has no bold serial mark printed; \"mark\" left empty.",
+  "EM in Rashi script (א/ח and צ/ל look alike): first entry \"סימן צח\" read צ + closed ח (could be צא); צג \"פ\"ח ... הלכה א\"; צד \"הלכה א\"; צה \"הלכה יח ופ\"ח\" - read by shape (open = א, closed = ח).",
+  "Parenthesized letters (ה) before וכל, (ג) before יכול / האוכל, (ד) before נוהג, (ו) before שכן, and an asterisk-like mark before כל are not Ner Mitzva letters; omitted."
+ ]
+}

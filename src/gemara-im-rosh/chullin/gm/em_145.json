@@ -1,0 +1,45 @@
+{
+ "page": 145,
+ "entries": [
+  {
+   "mark": "ז",
+   "text": "א מיי' פ\"ב מהלכות אבות הטומאה הל' ט:",
+   "before": "מאיר וחכמים אומרים",
+   "after": "מגע טרפה שחוטה קתני",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א."
+  },
+  {
+   "mark": "ח",
+   "text": "ב מיי' פי\"ח מהלכות מעשה הקרבנות הל' ו:",
+   "before": "לך הכתוב גבי",
+   "after": "חטאת שיצתה חוץ למחיצתה",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב."
+  },
+  {
+   "mark": "ט",
+   "text": "ג מיי' פ\"ב מהלכות מעשר שני הלכה ט [ופ\"ג מהלכות ביכורים הלכה ד]:",
+   "before": "הוא דלא תיכול",
+   "after": "אבל יצאו חוץ למחיצתן",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ג. (not the parenthesized Mesoret marks (ג elsewhere on the page)."
+  },
+  {
+   "mark": "י",
+   "text": "ד מיי' פ\"ה מהלכות מאכלות אסורות הל' י סמג לאוין קלו טוש\"ע י\"ד סי' יד סעיף ב:",
+   "before": "",
+   "after": "",
+   "note": "Mark not found: no plain small ד in the Gemara text of this page. The only ד-type mark is a parenthesized one, (ד, before \"תלמודא אמר רבה כטרפה\" (before: \"טרפה מאי\"), which by its form is a Mesoret HaShas mark; it fits the topic (meat that left its mechitza), so it may be the intended place."
+  },
+  {
+   "mark": "יא",
+   "text": "ה ו עיי' במ\"מ פ\"ה שם הלכה י ובל\"מ ותפארת שמואל טוש\"ע שם ס\"ד:",
+   "before": "הכי רב אמר",
+   "after": "אין לידה לאברים ורבי",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ה. Two letters: the second mark (read as ו, but its shape looks like ה) is before \"כיון דהדר\" (before: \"אם תמצי לומר\", after: \"כיון דהדר הדר או\")."
+  }
+ ],
+ "uncertain": [
+  "י: Gemara mark not found (possibly the Mesoret-style (ד before \"תלמודא\")",
+  "יא: the second Gemara mark before \"כיון דהדר\" looks like ה rather than ו - check",
+  "ח: \"פי\"ח\" read as פי\"ח (could be פ\"ח)"
+ ]
+}

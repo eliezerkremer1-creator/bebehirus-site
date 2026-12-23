@@ -1,0 +1,33 @@
+{
+ "page": 207,
+ "entries": [
+  {
+   "mark": "פז",
+   "text": "א מיי' פט\"ז מהל' מאכלות אסורות הל\"ב:",
+   "before": "מין ומינו כיצד",
+   "after": "שאור של חטין שנפל",
+   "note": ""
+  },
+  {
+   "mark": "פח",
+   "text": "ב מיי' פ\"ג מהל' מאכלות אסורות הל' כב סמג לאוין קלב טוש\"ע יו\"ד סי' פג סעיף ה:",
+   "before": "קרוב למאתים דתנן",
+   "after": "דג טמא צירו אסור",
+   "note": ""
+  },
+  {
+   "mark": "פט",
+   "text": "ג מיי' פט\"ו מהל' מא\"ס הלי\"ז סמג לאוין קלט טוש\"ע יו\"ד סי' סה סעיף ט וסי' ק סעי' ב:",
+   "before": "סבירא ליה והלכתא",
+   "after": "אין בגידין בנותן טעם:",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "פז: \"פט\"ז\" - last letter read ז (could be ו); \"הל\"ב\" read ב (could be ג).",
+  "פח: \"כב\" and \"קלב\" - last letter read ב (Rashi-script ב/ג similar).",
+  "פט: abbreviation printed as \"מא\"ס\" (as it appears; last letter looks like ס).",
+  "Parenthesized letters (ה) before דתנן and (ג) before רבי ישמעאל are not Ner Mitzva letters; omitted."
+ ]
+}

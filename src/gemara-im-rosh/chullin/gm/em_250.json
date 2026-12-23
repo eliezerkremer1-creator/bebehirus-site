@@ -1,0 +1,45 @@
+{
+ "page": 250,
+ "entries": [
+  {
+   "mark": "לא",
+   "text": "א מיי' פ\"ג מהל' טומאת אוכלין הל' ג:",
+   "before": "סכין היכי דמי",
+   "after": "אי דחשיב עליה אפי'",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "לב",
+   "text": "ב ג מיי' פ\"ד שם הל' ד ופ\"א מהל' שאר אבות הטומאות הלכה ח:",
+   "before": "מיישא חד אמר",
+   "after": "מקצתו חישב עליו וחד",
+   "note": "Gemara letter ב here; ג before 'מקצתו' (before: 'עליו וחד אמר', after: 'מקצתו פלטתו חיה ומקצתו')"
+  },
+  {
+   "mark": "לג",
+   "text": "ד מיי' פ\"ג מהלכות טומאת אוכלין הל' ג [ופ\"ג מהלכות אבות הטומאה הלכה ט]:",
+   "before": "סכין תנן התם",
+   "after": "החרטום והצפרנים מיטמאין ומטמאין",
+   "note": "Gemara letter ד, at the start of a line (a Mesoret mark preceding תנן omitted)"
+  },
+  {
+   "mark": "לד",
+   "text": "ה ו מיי' פ\"ג מהלכות טו\"א הל' ד:",
+   "before": "דם: כיוצא בו",
+   "after": "השוחט בהמה: אמר רבי",
+   "note": "Gemara letter ה here; ו before 'הכשר' (before: 'מים ממקום אחר', after: 'הכשר למה לי סופו')"
+  },
+  {
+   "mark": "לה",
+   "text": "ז מיי' שם הלכה ג:",
+   "before": "לטמא טומאה חמורה",
+   "after": "וכל שסופו לטמא טומאה",
+   "note": "Gemara letter ז, at the start of a line"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לג: bracket reads 'מהלכות אבות הטומאה' (no שאר) as printed.",
+  "לב: final 'הלכה ח' - closed-top ח."
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "page": 369,
+ "perek": 3,
+ "first_words": "הכתוב. זאת תורת הבהמה כמשמעה והעוף",
+ "last_words": "ודונם בכלל ופרט וכלל. במים כלל",
+ "words_checked": 477,
+ "fixes": [
+  {
+   "old": "מנין שאין לו אלאל סנפיר וקשקש אחת",
+   "new": "מנין שאין לו אלא סנפיר וקשקשת אחת",
+   "why": "typo אלאל; print: וקשקשת",
+   "perek": 3
+  },
+  {
+   "old": "גמ' רבי יהודה אומר וכו' ת\"ר אין לו",
+   "new": "גמ' ת\"ר אין לו",
+   "why": "print has (רבי יהודה אומר וכו') in full-size round parentheses after גמ' = delete",
+   "perek": 3
+  }
+ ],
+ "notes": [
+  "page ends mid-sentence at 'במים כלל' (left column); 'כגון א) כטפא זו ב)' in print has hagaha markers א) ב) - ignored"
+ ]
+}

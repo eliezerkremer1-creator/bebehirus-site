@@ -1,0 +1,45 @@
+{
+ "page": 161,
+ "entries": [
+  {
+   "mark": "עג",
+   "text": "א מיי' פ\"ח מהל' שחיטה הלי\"ח טוש\"ע יו\"ד סימן נו סעיף ז:",
+   "before": "בר רב אשי",
+   "after": "מתני לקולא איפסיק אלימא",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "עד",
+   "text": "ב מיי' שם הלי\"ט וע' בהשגות ובכ\"מ טוש\"ע שם סעיף ח:",
+   "before": "רוב בנין בעופות",
+   "after": "שיתסר חוטי הוו אי",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "עה",
+   "text": "ג מיי' שם הלכה יח טוש\"ע שם סעי' ז:",
+   "before": "דאמרי מאי רובו",
+   "after": "רוב כל אחד ואחד",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "עו",
+   "text": "ד ה מיי' פ\"ה מהל' מאכלות אסורות הל\"ח ופ\"ח מהל' שחיטה הלי\"ב סמג עשין סג טוש\"ע יו\"ד סי' נה סעיף ה:",
+   "before": "כו': אמר רב",
+   "after": "למעלה מן הארכובה אם",
+   "note": "Gemara letter ד here; Gemara letter ה not found on this page"
+  },
+  {
+   "mark": "עז",
+   "text": "ו ז מיי' שם טוש\"ע שם סעי' ז:",
+   "before": "",
+   "after": "",
+   "note": "Gemara letters ו and ז not found on this page (the parenthesized letters before 'יישר', 'וכן', 'דרבה' are Mesoret HaShas marks)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "עו: Ner Mitzva ה not found in the Gemara; עז: ו and ז not found - the lower Gemara has a parenthesized series (ג) הדורי, ?) נשחטה, ה) יישר, ו) וכן, ז) דרבה, ט) דאמר) that I took to be Mesoret HaShas; if those are in fact the Ein Mishpat letters, ה=יישר, ו=וכן, ז=דרבה - please verify",
+  "עג: \"הלי\"ח\" Rashi script; עו: \"הל\"ח\" read as printed"
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "page": 244,
+ "words_checked": 424,
+ "fixes": [
+  {
+   "old": "עליו טמא הוא לכם לכם לכל",
+   "new": "עליו טמא הוא לכם לכל",
+   "why": "print has לכם only once here (the doubled לכם לכם is only in the next pasuk, אשר היא לכם לכם)"
+  }
+ ],
+ "notes": []
+}

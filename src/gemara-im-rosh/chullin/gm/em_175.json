@@ -1,0 +1,54 @@
+{
+ "page": 175,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "א מיי' פי\"ד מהלכות שחיטה הלכה ב סמג עשין סד:",
+   "before": "ושלא בפני הבית",
+   "after": "בחולין אבל לא במוקדשין",
+   "note": "Gemara letter א at the start of the line"
+  },
+  {
+   "mark": "ב",
+   "text": "ב מיי' שם הלכה א סמג שם טוש\"ע י\"ד סי' כח סעיף א:",
+   "before": "אבל לא במוקדשין",
+   "after": "ונוהג בחיה ובעוף במזומן",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "ג",
+   "text": "ג מיי' שם הלכה ד [ופ\"א מהלכות מאכלות אסורות הי\"ג] טוש\"ע שם סעיף ג:",
+   "before": "במזומן ובשאינו מזומן",
+   "after": "ונוהג בכוי מפני שהוא",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "ד",
+   "text": "ד מיי' פי\"ד מהלכות שחיטה ה\"ד ופ\"ג מהל' יו\"ט הל' א סמג שם טוש\"ע א\"ח סי' תצח סעיף יח [וטוש\"ע י\"ד סימן כח סעיף ג]:",
+   "before": "מפני שהוא ספק",
+   "after": "ואין שוחטין אותו בי\"ט",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "ה",
+   "text": "ה מיי' פי\"ד מהלכות שחיטה הל' יד ועיין בל\"מ סמג שם טוש\"ע י\"ד סי' כח סעיף ה:",
+   "before": "זירא דא\"ר זירא",
+   "after": "השוחט צריך שיתן עפר",
+   "note": "Gemara letter ה (a parenthesized Mesoret mark before דא\"ר omitted)"
+  },
+  {
+   "mark": "ו",
+   "text": "ו טוש\"ע שם סעיף יד: ז [מיי' פי\"ז מהלכות מעשה הקרבנות הל\"ו]:",
+   "before": "בן יוסף אומר",
+   "after": "שחט חיה ואח\"כ שחט",
+   "note": "Gemara letter ו here; ז before 'כל' (before: 'זירא דא\"ר זירא', after: 'כל הראוי לבילה אין')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Page 175 (daf פג:): the Ein Mishpat column holds only chapter-6 entries (א-ו); the chapter-5 lines at the top of the amud have no entries",
+  "ד: \"תצח\" - the middle letter has a tall ascender and could be read as ל (\"תלח\"); transcribed as צ (O.C. 498 = shechita on Yom Tov), same ambiguous glyph as on earlier pages",
+  "ו: line \"ז [מיי' ...]\" has no bold serial mark of its own (thin letter); included in entry ו",
+  "ו: \"פי\"ז\" in the ז line - the yod is a faint blob attached to the פ; could be \"פ\"ז\""
+ ]
+}

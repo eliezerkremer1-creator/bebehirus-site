@@ -1,0 +1,16 @@
+{
+ "page": 61,
+ "words_checked": 596,
+ "fixes": [
+  {
+   "old": "קפי - צף. ויצף הברזל",
+   "new": "קפי צף. ויצף הברזל",
+   "why": "stray dash ' - ' after the dibur hamaschil; print has 'קפי. צף. ויצף הברזל' with no dash (other dibur hamaschil in the file have no such mark)"
+  }
+ ],
+ "notes": [
+  "Coverage matches: begins 'משיקו במים', ends 'סמוך לחתימתה' (followed by הדרן עלך הכל שוחטין).",
+  "'לית (ליה) הלכתא' - the print also has (ליה) in round parentheses (= to delete); typed keeps it in parentheses as the print does, not reported.",
+  "Print refs [דברים כה], [יבמות קה:], [ויקרא י], [שם], [בראשית א], [ויקרא כ] absent in typed - references only."
+ ]
+}

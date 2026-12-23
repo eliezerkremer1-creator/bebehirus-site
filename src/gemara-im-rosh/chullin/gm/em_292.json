@@ -1,0 +1,24 @@
+{
+ "page": 292,
+ "entries": [
+  {
+   "mark": "לב",
+   "text": "א מיי' פי\"ג מהל' שחיטה הל' יט סמג עשין סה (טוש\"ע י\"ד סי' רצב):",
+   "before": "ניהלך בסודר: מתני'",
+   "after": "לא יטול אדם אם",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "",
+   "text": "ב ג [מיי' פ\"ח מהלכות תשובה הלכה א ופ\"ט הלכה א]:",
+   "before": "למען יאריכון ימיך",
+   "after": "בעולם שכולו ארוך ולמען",
+   "note": "No bold serial mark printed (bracketed addition after לב); Gemara letter ב here (a parenthesized Mesoret mark before it omitted); ג before 'שכר' (before: 'אם איתא דאיכא', after: 'שכר מצות בהאי עלמא')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לב: siman printed in Rashi script as 'רצב' (the צ resembles ל); copied as רצב, with the parentheses as printed",
+  "second entry: 'הלכה א' (twice) - hooked glyph read as א"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "page": 119,
+ "entries": [
+  {
+   "mark": "רד",
+   "text": "א ב מיי' פ\"ו מהל' שחיטה הלי\"ט סמג עשין סג טוש\"ע יו\"ד סי' מג סעי' ב:",
+   "before": "(דרב עוירא נמי)",
+   "after": "לא אמרן אלא בקולשיה",
+   "note": "Two letters: א given here; ב is before 'ואי אישתייר ביה כעובי' (before: 'אבל בסומכיה טרפה')."
+  },
+  {
+   "mark": "רה",
+   "text": "ג ד מיי' פ\"ח מהל' שחיטה הל' כו וע\"ש סמג שם טוש\"ע יו\"ד סי' מד סעי' ב:",
+   "before": "מוגלא דכשר בריאה",
+   "after": "ופסול בכוליא והרי מים",
+   "note": "Two letters: ג given here; ד is before 'ומים זכין כשרים לא' (before: 'חותכה מכאן וחיתה')."
+  },
+  {
+   "mark": "רו",
+   "text": "ה מיי' שם טוש\"ע שם סעי' ה:",
+   "before": "אבל סריח טרפה",
+   "after": "הכוליא שהקטינה בדקה עד",
+   "note": ""
+  },
+  {
+   "mark": "רז",
+   "text": "ו מיי' שם הל' כג וע\"ש בכ\"מ סמג שם טוש\"ע יו\"ד סי' לג ס\"א:",
+   "before": "התחתון: א\"ר זירא",
+   "after": "לא שנו אלא שיכולה",
+   "note": "A parenthesized '(ה' before 'א\"ר זירא' is a different mark (ignored)."
+  },
+  {
+   "mark": "רח",
+   "text": "ז מיי' שם הל' כה סמג שם טוש\"ע יו\"ד סי' מה סעי' א ב:",
+   "before": "ניטלה האם שלה:",
+   "after": "תנא האם היא טרפחת",
+   "note": ""
+  },
+  {
+   "mark": "רט",
+   "text": "ח ט מיי' פ\"ח מהל' שחיטה הל\"ט סמג שם טוש\"ע יו\"ד סי' לו סי\"ד:",
+   "before": "שצמקה ריאה שלה",
+   "after": "בידי שמים כשרה בידי",
+   "note": "Two letters: ח given here; ט is before 'חרותה בידי אדם טרפה' (before: 'תא שמע דתניא'); a parenthesized '(ז' also stands there (ignored)."
+  },
+  {
+   "mark": "רי",
+   "text": "י מיי' שם הל\"י טוש\"ע שם סעי' טו:",
+   "before": "מדרשא אמרו ליה",
+   "after": "בקיטא אייתי משיכלי חיורי",
+   "note": ""
+  },
+  {
+   "mark": "ריא",
+   "text": "כ ל מ נ ס מיי' פ\"ט שם הל\"ז וע\"ש כ\"מ סמג שם טוש\"ע יו\"ד סי' נט סעי' א:",
+   "before": "יהודה אמר שמואל",
+   "after": "על פני השדרה כולה",
+   "note": "Five letters: כ given here; ל before 'ברוחב כסלע על פני' (before: 'נהוראי משמיה דשמואל'); מ before 'ראשי פרקים רבי אלעזר' (before: 'בר חנה אמר'); נ before 'מקום טיבורו בעי רבי' (before: 'ברבי ינאי אמר'); ס before 'תיקו אמר רב כל' (before: 'וכולו קיים מאי')."
+  },
+  {
+   "mark": "ריב",
+   "text": "ע מיי' פי\"ד מהל' פסולי המוקדשין הל\"ז:",
+   "before": "שונה אותה דתניא",
+   "after": "השוחט את העולה להקטיר",
+   "note": "A parenthesized '(ל' stands before 'דתניא' (ignored)."
+  }
+ ],
+ "uncertain": [
+  "The bold serial marks on this page are cut off at the right edge of the scan (only their last letter partly visible); all serials (רד-ריב) assigned by sequence",
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (before 'כעובי', 'ניטל לחי', 'איזוהי', 'אמר רבי שמעון', 'מקום השדרה', 'שיציל', 'אל תקניטני', 'אלו שעורותיהן', '(איש)') and the hagahah bracket 'ב]' were ignored",
+  "רח: the ז mark before 'תנא' at the start of a line is very small"
+ ]
+}

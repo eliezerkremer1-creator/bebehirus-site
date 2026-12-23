@@ -1,0 +1,45 @@
+{
+ "page": 78,
+ "entries": [
+  {
+   "mark": "צה",
+   "text": "א מיי' פי\"א מהל' שאר אבות הטומאה הלכה יא:",
+   "before": "יונתן אמר רבי",
+   "after": "האוכל שלישי של תרומה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "צו",
+   "text": "ב מיי' שם הלי\"ב:",
+   "before": "דר\"נ ויתיב וקאמר",
+   "after": "האוכל שלישי של חולין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "צז",
+   "text": "ג מיי' שם פי\"ג הל\"א ופ\"י מהלכות מטמאי משכב ומושב הלכה א:",
+   "before": "ומנא תימרא דתנן",
+   "after": "בגדי עם הארץ מדרס",
+   "note": "Gemara mark printed as ג (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "צח",
+   "text": "ד מיי' פי\"ג מהל' שאר אבות הטומאה הלכה א:",
+   "before": "הארץ מדרס לפרושין",
+   "after": "בגדי פרושין מדרס לאוכלי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "צט",
+   "text": "ה מיי' שם ופי\"ב שם הלכה ז:",
+   "before": "מדרס לאוכלי תרומה",
+   "after": "בגדי אוכלי תרומה מדרס",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  }
+ ],
+ "uncertain": [
+  "צו: 'הלי\"ב' (ב/ג)",
+  "צט: 'ופי\"ב' (ב/ג)",
+  "צז: 'פי\"ג'"
+ ]
+}

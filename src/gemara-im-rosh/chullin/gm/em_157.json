@@ -1,0 +1,46 @@
+{
+ "page": 157,
+ "entries": [
+  {
+   "mark": "נב",
+   "text": "א מיי' פ\"ה מהל' מאכלות אסורות הל' טו טוש\"ע י\"ד סי' יג סעיף ג:",
+   "before": "שחיטת אמו מטהרתו",
+   "after": "קרעה ומצא בה בן",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "נג",
+   "text": "ב ג מיי' פ\"ז שם הל' ג סמג לאוין קלו טוש\"ע י\"ד סי' סד סעיף ב:",
+   "before": "ר' יהודה אומר",
+   "after": "אינו נוהג בשליל וחלבו",
+   "note": "Gemara letter ב here; ג before 'מחלוקת' (before: 'אלעזר א\"ר אושעיא', after: 'מחלוקת בבן ט\\' חי')"
+  },
+  {
+   "mark": "נד",
+   "text": "ד ה מיי' פ\"ו שם הל' ה טוש\"ע י\"ד שם וסי' סו סעיף א:",
+   "before": "שמעון בן לקיש",
+   "after": "לדברי המתיר בחלבו מתיר",
+   "note": "Gemara letter ד here; ה before 'אוסר בדמו' (before: 'לדברי המתיר בחלבו', after: 'אוסר בדמו איתיביה רבי')"
+  },
+  {
+   "mark": "נה",
+   "text": "ו מיי' שם הל' ד:",
+   "before": "דם התמצית דתניא",
+   "after": "דם התמצית באזהרה ר'",
+   "note": "Gemara letter ו (a Mesoret HaShas mark before דתניא omitted)"
+  },
+  {
+   "mark": "נו",
+   "text": "ז מיי' פי\"ב מהלכות בכורים הל' ט ועיין בהמגיה מ\"ש טוש\"ע י\"ד סי' שכא סעיף ד וע\"ש:",
+   "before": "ורב אשי אמר",
+   "after": "פודין א\"ל רב אשי",
+   "note": "Gemara letter ז"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נד: \"סעיף א\" - Rashi-script letter read as א",
+  "נו: \"פי\"ב\" read as printed (Rashi script); \"שכא\" - small letters, please verify",
+  "נג: \"הל' ג\" at line start read as ג"
+ ]
+}

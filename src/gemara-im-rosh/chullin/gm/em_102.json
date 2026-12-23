@@ -1,0 +1,30 @@
+{
+ "page": 102,
+ "entries": [
+  {
+   "mark": "פ",
+   "text": "א ב מיי' פ\"ז מהל' שחיטה הלי\"א סמג עשין סג טוש\"ע יו\"ד סי' לז סעי' ג:",
+   "before": "ואמר רבא",
+   "after": "הני תרתי בועי דסמיכי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א; it is in the first Gemara line of the page, so only 2 words precede it here (previous page ends \"...כסדרן היינו רביתייהו\"). Second mark ב: before \"לית להו בדיקותא\", after \"חדא ומתחזיא כתרתי מייתינן\""
+  },
+  {
+   "mark": "פא",
+   "text": "ג מיי' שם פ\"ח הל\"א סמג שם טוש\"ע יו\"ד סי' לה סעיף ב ובהג\"ה: ד [מיי' שם הלכה ב ג טוש\"ע שם סעיף א]:",
+   "before": "וטרפה ואמר רבא",
+   "after": "ה' אוני אית לה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג. The bracketed 'ד [...]' has no bold Ein Mishpat mark of its own; it is printed inside entry פא. Gemara mark ד: before \"מימינא ותרתי משמאלא\", after \"חסיר או יתיר או\""
+  },
+  {
+   "mark": "פב",
+   "text": "ה ו מיי' שם הל\"א טוש\"ע שם סעיף ג:",
+   "before": "למאן דיתיב אבבא",
+   "after": "לית הלכתא כוותיה דרבא",
+   "note": "Gemara has two marks: ה (here) and ו: before \"מר בר אויא\" (end of previous line), after \"כל הני חיוי ברייתא\""
+  }
+ ],
+ "uncertain": [
+  "פ: 'הלי\"א' - gershayim after י (read as printed)",
+  "פא: 'סי' לה סעיף ב' - small type"
+ ]
+}

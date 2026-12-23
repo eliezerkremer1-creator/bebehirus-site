@@ -1,0 +1,82 @@
+{
+ "page": 94,
+ "entries": [
+  {
+   "mark": "כג",
+   "text": "א מיי' פ\"ה מהל' שחיטה הלכה ג סמג עשין סג טוש\"ע יו\"ד סי' כט:",
+   "before": "תיפוק אמר עולא",
+   "after": "ח' מיני טרפות נאמרו",
+   "note": "Gemara mark printed as letter א."
+  },
+  {
+   "mark": "כד",
+   "text": "ב מיי' שם פ\"ו הלכה ו סמג שם טוש\"ע יו\"ד סי' מב סעיף א:",
+   "before": "אמר רבי יוחנן",
+   "after": "הלכה כר' יוסי בר'",
+   "note": "Gemara mark printed as letter ב (at start of line)."
+  },
+  {
+   "mark": "כה",
+   "text": "ג מיי' שם סמג שם טוש\"ע שם:",
+   "before": "אמר ר' יוחנן",
+   "after": "מרה שניקבה וכבד כותמתה",
+   "note": "Gemara mark printed as letter ג."
+  },
+  {
+   "mark": "כו",
+   "text": "ד מיי' שם הל' יח סמג שם טוש\"ע יו\"ד סי' מט סעיף א [וברב אלפס לקמן בפירקין ד' רעד: ובהרא\"ש לקמן סי' מח]:",
+   "before": "דאמר רב נחמן",
+   "after": "ניקב זה בלא זה",
+   "note": "Gemara mark printed as letter ד."
+  },
+  {
+   "mark": "כז",
+   "text": "ה מיי' שם פ\"ג הלכה כ סמג שם טוש\"ע יו\"ד סי' לג סעיף ד וסעיף ה:",
+   "before": "כשר אמר רבא",
+   "after": "שני עורות יש לו",
+   "note": "Gemara mark printed as letter ה (a Mesoret mark ט) stands before 'רבא')."
+  },
+  {
+   "mark": "כח",
+   "text": "ו מיי' שם פ\"ז הלכה כא סמג שם טוש\"ע שם סעיף ה:",
+   "before": "אדום ופנימי לבן",
+   "after": "דאי חליף טרפה אבעיא",
+   "note": "Gemara mark printed as letter ו."
+  },
+  {
+   "mark": "כט",
+   "text": "ז מיי' שם פ\"ג הלכה כ סמג שם טוש\"ע שם סעיף ד:",
+   "before": "רב אשי אדרבה",
+   "after": "וושט דאכלה ביה ופעיא",
+   "note": "Gemara mark printed as letter ז."
+  },
+  {
+   "mark": "ל",
+   "text": "ח מיי' שם פ\"ו הלכה יח סמג שם טוש\"ע יו\"ד סי' מט סעיף א [וברב אלפס שם]:",
+   "before": "דמיהנדזין בהדדי הדדי",
+   "after": "קורקבן דמיגח נייח כדקאי",
+   "note": "Gemara mark printed as letter ח."
+  },
+  {
+   "mark": "לא",
+   "text": "ט מיי' שם פ\"ג הלכה כא סמג שם טוש\"ע יו\"ד סי' לג סעיף ד:",
+   "before": "כוותיך ואמר רבה",
+   "after": "קרום שעלה מחמת מכה",
+   "note": "Gemara mark printed as letter ט."
+  },
+  {
+   "mark": "לב",
+   "text": "י מיי' שם הלכה (ח) כב סמג שם טוש\"ע שם סעי' ו [וסימן נז סעיף ח]:",
+   "before": "קרום ואמר רבה",
+   "after": "וושט אין לו בדיקה",
+   "note": "Gemara mark printed as letter י (a Mesoret mark ל) stands before 'ואמר')."
+  }
+ ],
+ "uncertain": [
+  "ל: 'הלכה יח' - Rashi chet; כו 'הל' יח' same.",
+  "כט/כז: 'פ\"ג' and 'הלכה כ' read as printed; לא: 'הלכה כא' Rashi alef.",
+  "לב: 'הלכה (ח) כב' - parentheses printed irregularly; final 'סעיף ח]' (could be יח).",
+  "Half-paren marks in the Gemara (ג) ד) ה) ו) ט) ל)) are Mesoret HaShas marks and were skipped.",
+  "Marks in the Gemara are the Ner Mitzva letters."
+ ]
+}

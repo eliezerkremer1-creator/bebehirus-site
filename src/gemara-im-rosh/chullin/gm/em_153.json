@@ -1,0 +1,24 @@
+{
+ "page": 153,
+ "entries": [
+  {
+   "mark": "מג",
+   "text": "א מיי' פ\"ב מהל' אבות הטומאה הל\"ו: ב [מיי' שם פ\"א הלכה ג]: ג מיי' שם פ\"ב הל' ו:",
+   "before": "מה מצינו",
+   "after": "בטרפה ששחיטתה מטהרתה אף",
+   "note": "Gemara letter א here (it is the first words of the amud; only 2 words before it on this page); ב before 'בהמה טמאה' (before: 'אסורה באכילה מה', after: 'בהמה טמאה אין שחיטתה'); ג before 'בן שמנה' (before: 'שיש במינה שחיטה', after: 'בן שמנה חי אין')"
+  },
+  {
+   "mark": "מד",
+   "text": "ד ה מיי' פכ\"ג מהל' כלים הלכה ט:",
+   "before": "ותניא א\"ר יוסי",
+   "after": "וכי באיזה מדרס נגע",
+   "note": "Gemara letter ד here; ה before 'ל\"ש' (before: 'עלה אמר עולא', after: 'ל\"ש אלא שלשה על')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מג: the column has one bold mark מג covering three Ner Mitzva letters א / ב / ג (ב and ג start new lines without a bold mark); transcribed as one entry",
+  "מג: \"ב [מיי' שם פ\"א הלכה ג]\" - the bracket opens before מיי' and closes after ג as printed"
+ ]
+}

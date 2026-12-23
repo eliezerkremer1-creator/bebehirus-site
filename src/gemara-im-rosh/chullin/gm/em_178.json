@@ -1,0 +1,38 @@
+{
+ "page": 178,
+ "entries": [
+  {
+   "mark": "יד",
+   "text": "א מיי' פ\"ג מהלכות מעשה קרבנות הל' ח סמג עשין קפג:",
+   "before": "נמי תקעה דתניא",
+   "after": "בני ישראל סומכין ולא",
+   "note": "Gemara letter א at the start of a line (a parenthesized Mesoret mark before דתניא omitted)"
+  },
+  {
+   "mark": "טו",
+   "text": "ב ג ד מיי' פי\"ד מהל' שחיטה הל' י סמג עשין סד טוש\"ע י\"ד סי' כח סעיף ח:",
+   "before": "ברבי תשובה: מתני'",
+   "after": "השוחט ונמצאת טריפה והשוחט",
+   "note": "Gemara letter ב here (print broken); ג before 'פוטרים' (before: 'מאיר מחייב וחכמים', after: 'פוטרים השוחט ונתנבלה בידו'); ד before 'השוחט' (before: 'מחייב וחכמים פוטרים', after: 'השוחט ונתנבלה בידו הנוחר'; a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "טז",
+   "text": "ה מיי' פי\"ב שם הלכה ה:",
+   "before": "ראויה שמה שחיטה",
+   "after": "אף הכא נמי שחיטה",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "יז",
+   "text": "ו מיי' פי\"ד שם הל' י:",
+   "before": "שחיטה ורבי שמעון",
+   "after": "אשר יאכל כתיב ורבי",
+   "note": "Gemara letter ו (a Torah Or numeral 3 beside it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "טו: \"סעיף ח\" - small Rashi-script letter, read as ח (could be ה)",
+  "טו: Gemara letter ב before \"השוחט ונמצאת טריפה\" is broken in the scan (two short strokes); read as ב by sequence"
+ ]
+}

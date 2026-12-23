@@ -1,0 +1,59 @@
+{
+ "page": 245,
+ "entries": [
+  {
+   "mark": "ט",
+   "text": "א מיי' פ\"ה מהל' טומאת אוכלין הל' כא:",
+   "before": "ישמעאל הא דתנן",
+   "after": "הפיטמא של רמון מצטרפת",
+   "note": "Gemara letter א (a Mesoret mark preceding it omitted)"
+  },
+  {
+   "mark": "י",
+   "text": "ב מיי' שם הל\"ד:",
+   "before": "תלתא קראי כתיבי",
+   "after": "על כל זרע זרוע",
+   "note": "Gemara letter ב, at the start of a line (a Torah Or mark preceding it omitted)"
+  },
+  {
+   "mark": "יא",
+   "text": "ג מיי' שם הל\"ג:",
+   "before": "ור' יוחנן אמר",
+   "after": "יש יד לטומאה ולהכשר",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "יב",
+   "text": "ד מיי' פ\"ב שם הל\"א:",
+   "before": "יד להכשר וכשם",
+   "after": "שאין מקבלין טומאה אלא",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "יג",
+   "text": "ה מיי' פי\"ב שם הל\"א [ופ\"ב הלכה ח]:",
+   "before": "אלא לכשיתלשו כך",
+   "after": "אין מקבלין הכשר אלא",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "יד",
+   "text": "ו מיי' פ\"ה שם הל\"ג:",
+   "before": "ורבי יוחנן אמר",
+   "after": "יש יד לפחות מכזית",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "טו",
+   "text": "ז מיי' פ\"ד מהל' טומאת מת הל\"ט:",
+   "before": "לפחות מכפול מיתיבי",
+   "after": "ב' עצמות ועליהן ב'",
+   "note": "Gemara letter ז, at the start of a line (a Mesoret mark preceding it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ט: 'הל' כא' - the halacha number is on its own line; read as כא.",
+  "יג: 'פי\"ב' (with yod) as printed; bracket '[ופ\"ב הלכה ח]' (ח with closed top, unlike the Rashi-script א of הל\"א)."
+ ]
+}

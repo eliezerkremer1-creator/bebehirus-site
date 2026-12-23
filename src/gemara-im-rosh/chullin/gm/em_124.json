@@ -1,0 +1,52 @@
+{
+ "page": 124,
+ "entries": [
+  {
+   "mark": "רלו",
+   "text": "א מיי' פ\"ג מהל' מאכלות אסורות הלכה (יט) [י] סמג לאוין קלב טוש\"ע י\"ד סימן פו סעיף ג:",
+   "before": "רב אשי לאמימר",
+   "after": "ושוין בביצת טריפה שאסורה",
+   "note": "A parenthesized '(א' also stands before the mark (ignored)."
+  },
+  {
+   "mark": "רלז",
+   "text": "ב מיי' פ\"ג מהלכות איסורי מזבח הלכה יב:",
+   "before": "ור' יהושע אומר",
+   "after": "יקרב במאי קא מיפלגי",
+   "note": ""
+  },
+  {
+   "mark": "",
+   "text": "ג [מיי' פ\"ז מהלכות ע\"ז הלכה יד סמג לאוין מה טוש\"ע י\"ד סימן קמב סעיף יא]:",
+   "before": "ר' אליעזר סבר",
+   "after": "זה וזה גורם אסור",
+   "note": "No bold serial printed (bracketed addition, continues after רלז). A parenthesized '(ה' also stands before the mark (ignored)."
+  },
+  {
+   "mark": "",
+   "text": "ד [מיי' פ\"ג מהלכות מאכלות אסורות הלכה יא סמג לאוין קלב טוש\"ע י\"ד סימן נז סעיף יח]:",
+   "before": "אמר אמימר הני",
+   "after": "ביעי דספק טרפה דשיחלא",
+   "note": "No bold serial printed (bracketed addition)."
+  },
+  {
+   "mark": "",
+   "text": "ה [מיי' פ\"ג מהלכות איסורי מזבח הלכה יג ופי\"ב מהלכות שחיטה הלכה י]:",
+   "before": "רבי אליעזר סבר",
+   "after": "עובר ירך אמו הוא",
+   "note": "No bold serial printed (bracketed addition)."
+  },
+  {
+   "mark": "רלח",
+   "text": "ו מיי' פי\"א מהלכות שחיטה הלכה א סמג לאוין קלב טוש\"ע י\"ד סימן נז סעיף יח וסימן פו סעיף ט:",
+   "before": "גופה היא והלכתא",
+   "after": "בזכר כל שנים עשר",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "SMG number read as קלב (last Rashi-script letter could be ג)",
+  "ג entry: 'פ\"ז מהלכות ע\"ז' and 'סימן קמב' read from small type",
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (before 'דתנן', 'ולד', 'בשנטרפה', 'רבי', 'עובר לאו', 'דאמר' etc.) ignored"
+ ]
+}

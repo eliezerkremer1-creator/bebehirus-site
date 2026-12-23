@@ -1,0 +1,30 @@
+{
+ "page": 151,
+ "entries": [
+  {
+   "mark": "לה",
+   "text": "א מיי' פט\"ז מהלכות טומאת צרעת הל\"ז:",
+   "before": "לא בעי דתנן",
+   "after": "הנכנס לבית המנוגע וכליו",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "לו",
+   "text": "ב מיי' שם הלכה ח:",
+   "before": "והן טמאין מיד",
+   "after": "היה לבוש כליו וסנדליו",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "לז",
+   "text": "ג מיי' פ\"ב מהלכות מקואות הלכה ח:",
+   "before": "טומאה בלועה דתנן",
+   "after": "בלע טבעת טמאה טובל",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לו/לז: final halacha letter read ח (Rashi script; could be confused with א); לז \"פ\"ב\" Rashi-script ב (resembles ג)"
+ ]
+}

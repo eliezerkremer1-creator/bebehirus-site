@@ -1,0 +1,67 @@
+{
+ "page": 115,
+ "entries": [
+  {
+   "mark": "קעג",
+   "text": "א טוש\"ע יו\"ד סימן נז סעיף כ:",
+   "before": "שנים עשר חודש",
+   "after": "אתי בהו לידי תקלה",
+   "note": "A parenthesized Mesoret mark '(ד' stands next to the א mark (ignored)."
+  },
+  {
+   "mark": "קעד",
+   "text": "ב [מיי' פ\"ה מהלכות שחיטה הלכה ב] טוש\"ע שם סעי' כא:",
+   "before": "וליזבנינהו לעובדי כוכבים",
+   "after": "אתו לזבנינהו לישראל וליחנקינהו",
+   "note": ""
+  },
+  {
+   "mark": "קעה",
+   "text": "ג מיי' פ\"ה מהלכות שחיטה הלי\"ג טוש\"ע שם סעי' יג [וסימן לג סעיף ח]:",
+   "before": "אימר כלבא ה\"נ",
+   "after": "ספק קניא ספק שונרא",
+   "note": ""
+  },
+  {
+   "mark": "קעו",
+   "text": "ד מיי' פ\"ט מהל' שחיטה הלכ\"א סמג עשין סג טוש\"ע יו\"ד סי' לג סעי' י:",
+   "before": "חנה אמר שמואל",
+   "after": "סימנים שנדלדלו ברובן בעי",
+   "note": ""
+  },
+  {
+   "mark": "קעז",
+   "text": "ה ו מיי' פ\"ה מהל' שחיטה הל\"ט סמג עשין סג טוש\"ע יו\"ד סי' נז סעי' כז [וסימן מח סעיף ה]:",
+   "before": "אמר רב בדרוסה",
+   "after": "עד שיאדמים בשר כנגד",
+   "note": "Two letters: ה given here; ו is before 'נתמסמס הבשר רואין אותו' (before: 'כנגד בני מעיים'; a small circle mark also stands there, ignored)."
+  },
+  {
+   "mark": "קעח",
+   "text": "ז מיי' פ\"ו מהל' שחיטה הלי\"ג טוש\"ע יו\"ד סי' לו סעי' יא:",
+   "before": "ונפלה תילחי תילחי)",
+   "after": "וטריפנא לה מדרב הונא",
+   "note": "'תלחה ונפלה תילחי תילחי' is printed in parentheses in the Gemara; the closing parenthesis kept in 'before'."
+  },
+  {
+   "mark": "",
+   "text": "ח [טוש\"ע יו\"ד סי' נא סעי' א וסימן מ סעיף ב]:",
+   "before": "רב נחמן אמר",
+   "after": "בקוץ עד שתינקב לחלל",
+   "note": "This entry has no bold serial mark printed; it starts directly with the Ner Mitzva letter ח (apparently a continuation of קעח)."
+  },
+  {
+   "mark": "קעט",
+   "text": "ט מיי' פ\"ה מהל' שחיטה הל\"י סמג עשין סג טוש\"ע יו\"ד סי' נז סעי' טז:",
+   "before": "כנגד בני מעיים",
+   "after": "בסימנים עד שיאדימו סימנים",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara the marks are the small Ner Mitzva letters (not the bold serial). Parenthesized letters in the Gemara (e.g. before 'לא', 'שרקפא', 'אתריה', 'דרוסה שאמרו', 'רבה בר בר', 'ברובן', 'ה\"ד', 'תלחה') are other marks and were ignored.",
+  "קעח: 'פ\"ו' - the letter after פ\" could be ו or ז (small Rashi-type letter); read as ו",
+  "קעה/קעח: final letter of 'הלי\"ג' read as ג (small type)",
+  "unnumbered ח entry: 'סי' נא' and 'סעי' א' - the small א glyph read as א"
+ ]
+}

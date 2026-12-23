@@ -1,0 +1,24 @@
+{
+ "page": 211,
+ "entries": [
+  {
+   "mark": "צח",
+   "text": "א מיי' פ\"ד מהלכות שגגות הלכה א ופ\"ו שם הלכה ו:",
+   "before": "איסור כולל והתניא",
+   "after": "שבת ויוה\"כ שגג ועשה",
+   "note": "Gemara letter א (a parenthesized mark (ה) before it omitted)"
+  },
+  {
+   "mark": "צט",
+   "text": "ב מיי' פ\"ה מהל' מאכלות אסורות הלכה א [טוש\"ע י\"ד סימן סב סעיף א]:",
+   "before": "אלעזר וחכמים אומרים",
+   "after": "אינו נוהג אלא בטהורין",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "EM in Rashi script: \"הלכה א\" (צח, צט) and \"סעיף א\" read as א (open glyph; א/ח look alike).",
+  "Parenthesized letters (ג) before וכי / אמרו, (ד) before אבר, (ה) before רבי and digit-like Torah Or marks are not Ner Mitzva letters; omitted."
+ ]
+}

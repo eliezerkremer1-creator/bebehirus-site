@@ -1,0 +1,65 @@
+{
+ "page": 429,
+ "notes": [
+  {
+   "cont": false,
+   "l": "ר",
+   "dh": "צונן וצונן הוא.",
+   "t": "עי' לקמן סי' ל\"ד:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ש",
+   "dh": "אמר רב חנן בר אמי",
+   "t": "גרס:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ת",
+   "dh": "אם מכירין זה את זה.",
+   "t": "ובתוס' מסיימי ומשני כעין תפיסה אחת דהיינו שמכירין זא\"ז:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "א",
+   "dh": "מותרין לאכול על שולחן אחד גר'.",
+   "t": "וכ\"ה בתוס':",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ב",
+   "dh": "",
+   "t": "גרסי' בפרק כל שעה דף ל'. ואיתא נמי בב\"מ פרק הפועלים דף נ\"א עד שיוסק התנור פי' התוספות מפני שא\"א לתנור להתקנא יפה ונדבק בו השמנונית והוי בעין עד שיוסק וכתבו רבינו לקמן סי' כ\"ט ועיין עוד שם גם עיין בד\"ח:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ג",
+   "dh": "ומסיק.",
+   "t": "בפרק כל שעה דף ל\"ו דהתם מייתי אריסא והיינו דכתב רבינו ואם לש בהו כו' ובד\"ח אכתוב דה\"ה בטח התנור באליה והרי\"ף כתב סתם ומסקנא דלא שני וכו':",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "ד",
+   "dh": "אם יש בה בנ\"ט באותה חתיכה אסורה.",
+   "t": "פירש\"י שאין באותה חתיכה לבדה ששים לבטל כו' דאי יש בה ששים כל אותה חתיכה מצטרפת לבטל הטיפה שהחלב מפעפע בכל החתיכות כדפירש הר\"ן בסוף פירקין לפי שהיא",
+   "perek": 8
+  }
+ ],
+ "uncertain": [
+  "on this page the band (4 lines) is set as ONE full-width block running across the gutter, not two columns - read line by line across",
+  "band begins directly with note [ר] (no continuation)",
+  "note ש: \"גרס:\" is in Rashi letters after the square lemma - put in t",
+  "note ב: no square lemma; text begins in Rashi letters \"גרסי' בפרק כל שעה\" - dh empty",
+  "note ג: \"אריסא\" printed so; \"בטח התנור\" - ט/ע doubtful",
+  "note ד runs to the end of the band and continues on p.430 (cut at 'לפי שהיא')"
+ ],
+ "changes": [
+  "note ת: אם מבדירין זה את זה. -> אם מכירין זה את זה."
+ ]
+}

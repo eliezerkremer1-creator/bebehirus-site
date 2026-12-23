@@ -1,0 +1,25 @@
+{
+ "page": 167,
+ "entries": [
+  {
+   "mark": "ד",
+   "text": "א מיי' פי\"ב מהל' שחיטה הל\"ח וע\"ש בכ\"מ ובל\"מ סמג לאוין קמט טוש\"ע יו\"ד סי' טז ס\"ז:",
+   "before": "רבי אליעזר אומר",
+   "after": "כלאים הבא מן העז",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before רבי omitted)"
+  },
+  {
+   "mark": "ה",
+   "text": "ב ג מיי' שם וע\"ש בהנ\"ל טוש\"ע שם סעי' ח:",
+   "before": "חסדא הכל מודים",
+   "after": "בהיא תיישה ובנה צבי",
+   "note": "Gemara letter ב here; ג before 'אין חוששין' (before: 'ורבי אליעזר סבר', after: 'אין חוששין לזרע האב')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ה: \"בהנ\"ל\" - the third letter (Rashi script) could be ג or נ; read as נ (\"בהנ\"ל\" = the above-mentioned, i.e. כ\"מ and ל\"מ)",
+  "ה: Gemara letter ג before \"אין חוששין\" is broken/faint in the scan (no parentheses visible); the parenthesized ג before \"כוי אין שוחטין\" is a Mesoret mark",
+  "ד: \"הל\"ח\" - last letter read as ח"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "page": 231,
+ "entries": [
+  {
+   "mark": "עז",
+   "text": "א ב מיי' פ\"ז מהל' מאכלות אסורות הל' כ סמג לאוין קלז טוש\"ע י\"ד סימן י סעיף ב:",
+   "before": "נחמן אמר שמואל",
+   "after": "סכין ששחט בה אסור",
+   "note": "ב before 'בעיא' (before: 'צונן אמרי לה', after: 'בעיא הדחה ואמרי לה')"
+  },
+  {
+   "mark": "עח",
+   "text": "ג מיי' שם הל' כא סמג שם טוש\"ע י\"ד סי' סט סעיף טז:",
+   "before": "יהודה אמר שמואל",
+   "after": "קערה שמלח בה בשר",
+   "note": ""
+  },
+  {
+   "mark": "עט",
+   "text": "ד מיי' פ\"ד מהלכות ברכות הל' ו וע\"ש סמג עשין ס טוש\"ע או\"ח סי' קעז סעיף א:",
+   "before": "דתני ר' חייא",
+   "after": "פת פוטרת כל מיני",
+   "note": ""
+  },
+  {
+   "mark": "פ",
+   "text": "ה מיי' וסמג שם טוש\"ע א\"ח סי' קעד סעיף ב:",
+   "before": "כל מיני מאכל",
+   "after": "ויין פוטר כל מיני",
+   "note": ""
+  },
+  {
+   "mark": "פא",
+   "text": "ו מיי' פ\"ט מהל' מאכלות אסורות הל' כג סמג לאוין קמא טוש\"ע י\"ד סימן צה סעיף א:",
+   "before": "משום אביי הלכתא",
+   "after": "דגים שעלו בקערה מותר",
+   "note": ""
+  },
+  {
+   "mark": "פב",
+   "text": "ז מיי' שם הל' כד סמג שם טוש\"ע י\"ד סי' צו סעיף א:",
+   "before": "מותר לאוכלן בכותח",
+   "after": "צנון שחתכו בסכין שחתך",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "עז: \"סימן י\" - printed so (a plain yod, clearly visible); possibly a misprint, copied as printed.",
+  "עז: \"פ\"ז\" - the letter has a head like ז (not the plain ו stroke of this font); uncertain ז/ו.",
+  "עח: \"סעיף טז\" - ז/ו uncertain.",
+  "עט: \"סמג עשין ס\" - a single round letter after עשין, read ס; uncertain.",
+  "פא \"סימן צה\" and פב \"סי' צו\" - Rashi-script צ (looks like נ).",
+  "Rashi-script א (with upper tick) vs ח read by shape: \"כא\", \"קמא\", \"סעיף א\".",
+  "Parenthesized Mesoret/Hagahot letters (before דאמר, יתיב, קדרה, תנן, בשלמא, ואמר, לאו, לרבך, יתמא, דתני, חס, צונן) omitted."
+ ]
+}

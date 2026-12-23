@@ -1,0 +1,21 @@
+{
+ "page": 71,
+ "words_checked": 453,
+ "fixes": [
+  {
+   "old": "לקרקע: קמ\"ל דלא גזרינן לשון קושיא הוא ודלא בעינן כוונה לחולין מנלן: ואין מטבילין בכיפין",
+   "new": "לקרקע: ואין מטבילין בכיפין",
+   "why": "ORDER: in the print \"ואין מטבילין בכיפין...\" follows directly after \"במחובר לקרקע:\" and \"קמ\"ל דלא גזרינן...\" comes after it (apply together with next fix)"
+  },
+  {
+   "old": "ואין מטבילין באויר: ידיו טהורות דלא",
+   "new": "ואין מטבילין באויר: קמ\"ל דלא גזרינן לשון קושיא הוא ודלא בעינן כוונה לחולין מנלן: ידיו טהורות דלא",
+   "why": "ORDER: in the print the comment \"קמ\"ל דלא גזרינן. לשון קושיא הוא ודלא בעינן כוונה לחולין מנלן:\" stands here, after \"ואין מטבילין באויר:\""
+  }
+ ],
+ "notes": [
+  "The two fixes are one transposition (the 'old' of fix 1 is longer than 7 words because the moved comment is 10 words).",
+  "The print has a note marker ב] at 'ואין מטבילין בכיפין' (margin apparatus, probably about the order). The typed order may be a deliberate correction - editor to decide; the print itself has 'ואין מטבילין בכיפין' before 'קמ\"ל דלא גזרינן'.",
+  "Coverage matches (ה\"ג וכלים ... בהמה פסולה); print then has catchword נשחטה."
+ ]
+}

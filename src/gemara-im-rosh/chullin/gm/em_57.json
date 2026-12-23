@@ -1,0 +1,43 @@
+{
+ "page": 57,
+ "entries": [
+  {
+   "mark": "קעה",
+   "text": "א מיי' פ\"ז מהל' ביאת מקדש הלי\"ב:",
+   "before": "אמר ר' חנינא",
+   "after": "עד שירתת תנן התם",
+   "note": "Mark 'א'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעו",
+   "text": "ב ג ד מיי' פ\"ה מהל' שאר אבות הטומאה הל\"ז:",
+   "before": "שירתת תנן התם",
+   "after": "בעל קרי שטבל ולא",
+   "note": "Three marks: 'ב' given here (start of a line); 'ג' after \"ר' יוסי אומר\" before \"בחולה ובזקן טמא בילד\"; 'ד' after \"אמר רבי חנינא\" before \"כל שעומד על רגלו\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעז",
+   "text": "ה מיי' פ\"ח מהל' תפלה הל' יא [ופט\"ו ה\"ד] סמג עשין יט טוש\"ע או\"ח סי' נג סעיף ו [וברב אלפס פרק הקורא את המגילה דף רעג.]:",
+   "before": "בעת זקנותי ת\"ר",
+   "after": "נתמלא זקנו ראוי לעשות",
+   "note": "Mark 'ה' (printed right after a Mesoret HaShas letter). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעח",
+   "text": "ו ז מיי' פ\"ה מהל' כלי מקדש הלט\"ו:",
+   "before": "אמר רבי אלעזר",
+   "after": "קטן פסול לעבודה ואפי'",
+   "note": "Two marks: 'ו' given here; 'ז' after \"משיביא שתי שערות\" before \"אבל אחיו הכהנים אין\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעט",
+   "text": "ח ט מיי' פי\"ג מהל' כלים הלכה א:",
+   "before": "עבודתו כשרה: מתני'",
+   "after": "טהור בכלי חרש טמא",
+   "note": "Two marks: 'ח' given here; 'ט' after \"חרש: גמ' ת\"ר\" before \"אויר כלי חרש טמא\" (a Mesoret HaShas letter is printed just before it). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": [
+  "קעח: Gemara mark before \"אבל אחיו\" read as 'ז' (small, could be confused with ו/י)."
+ ]
+}

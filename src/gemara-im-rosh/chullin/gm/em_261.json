@@ -1,0 +1,45 @@
+{
+ "page": 261,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ב מהלכות טומאת מת הלכה יא]:",
+   "before": "בהן ואלו הן",
+   "after": "מלא תרווד רקב ועצם",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter א"
+  },
+  {
+   "mark": "",
+   "text": "ב [מיי' שם הלכה י]:",
+   "before": "מלא תרווד רקב",
+   "after": "ועצם כשעורה וגולל ודופק",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter ב"
+  },
+  {
+   "mark": "סד",
+   "text": "ג מיי' פ\"ב מהל' שאר אבות הטומאות הל' יב ועי\"ש בכ\"מ:",
+   "before": "בעי רב אושעיא",
+   "after": "חישב עליה לנוקבה ולא",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "סה",
+   "text": "ד מיי' פ\"ד מהל' שאר אבות הטומאות הלכה י:",
+   "before": "מעשה דמי: מתני'",
+   "after": "ביצת השרץ המרוקמת טהורה",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "סו",
+   "text": "ה ו מיי' שם הל' יא:",
+   "before": "כל שהוא טמא",
+   "after": "עכבר שחציו בשר וחציו",
+   "note": "Gemara letter ה here; ו before 'דמתני' (before: 'פני כולו איכא', after: 'דמתני לה אסיפא רבי')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s); before/after are given around that letter.",
+  "The first two entries (א, ב) are bracketed and have no bold serial mark; 'mark' left empty",
+  "'הלכה יא' (first entry) and 'הל' יא' (סו): Rashi-script א, resembles ח"
+ ]
+}

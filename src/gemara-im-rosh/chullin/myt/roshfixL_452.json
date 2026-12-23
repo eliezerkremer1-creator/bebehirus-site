@@ -1,0 +1,15 @@
+{
+ "page": 452,
+ "fixes": [
+  {
+   "perek": 10,
+   "old": "ולא מאת מכהנים כשהוא",
+   "new": "ולא מאת הכהנים כשהוא",
+   "why": "print: הכהנים"
+  }
+ ],
+ "words_checked": 375,
+ "notes": [
+  "print reads 'משני צדדין' (צ looks like ל in this font) - typed correct"
+ ]
+}

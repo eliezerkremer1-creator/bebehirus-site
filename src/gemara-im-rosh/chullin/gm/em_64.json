@@ -1,0 +1,52 @@
+{
+ "page": 64,
+ "entries": [
+  {
+   "mark": "יב",
+   "text": "א מיי' פ\"א מהל' שחיטה הל\"ד טוש\"ע יו\"ד סי' א':",
+   "before": "וזבחת כאשר צויתיך",
+   "after": "מלמד שנצטוה משה על",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "יג",
+   "text": "ב מיי' שם הל\"ט סמג עשין סג טוש\"ע יו\"ד סי' כא סעי' א:",
+   "before": "איתמר ר\"נ אמר",
+   "after": "או וושט או קנה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "יד",
+   "text": "ג מיי' שם פ\"ג הלי\"ד טו ועיין שם סמג שם טוש\"ע יו\"ד סי' כד סעי' טו וברב אלפס פרק זה דף רסא:",
+   "before": "דחטאת העוף) מיתיבי",
+   "after": "שחט את הוושט ואחר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "",
+   "text": "ד [מיי' פ\"א מהלכות שחיטה הלכה יא טוש\"ע יו\"ד סי' כא סעיף ב]:",
+   "before": "לאישתמוטי ת\"ש שחט",
+   "after": "שני חצאי סימנין בעוף",
+   "note": "entry has no bold serial mark (only Ner Mitzva letter ד, bracketed text); Gemara mark printed as ד"
+  },
+  {
+   "mark": "טו",
+   "text": "ה ו ז מיי' שם הל\"ה ו ז סמג שם טוש\"ע יו\"ד סי' כג סעי' ה ועיין בהג\"ה בסעיף ב:",
+   "before": "סמוך לורידין ת\"ש",
+   "after": "שחט חצי גרגרת ושהה",
+   "note": "Gemara has three marks: ה (here); ו: before \"כשרה מאי לאו\", after \"בעוף ומאי גמרה גמרה\"; ז: before \"גמרה לגרגרת לא\", after \"בבהמה ומאי גמרה גמרה\""
+  },
+  {
+   "mark": "טז",
+   "text": "ח מיי' שם פ\"א הלי\"א סמג שם טוש\"ע יו\"ד סימן כא סעיף ה:",
+   "before": "לשחיטה כולה ת\"ש",
+   "after": "הרי שהיה חצי קנה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח (printed right after a Mesoret mark)"
+  }
+ ],
+ "uncertain": [
+  "יד: 'וברב אלפס' - scan looks like 'וברנ', read as וברב; 'דף רסא'",
+  "טו: 'בהג\"ה' - first letter blurred (could look like נ)",
+  "יד: 'הלי\"ד טו' read as printed (line break between הלי\"ד and טו)"
+ ]
+}

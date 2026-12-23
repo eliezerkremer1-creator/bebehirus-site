@@ -1,0 +1,38 @@
+{
+ "page": 249,
+ "entries": [
+  {
+   "mark": "כז",
+   "text": "א מיי' פ\"י מהלכות מאכלות אסורות הלכה כב:",
+   "before": "במשהו והא דתניא",
+   "after": "הטבל והחדש וההקדש והשביעית",
+   "note": "Gemara letter א, at the start of a line"
+  },
+  {
+   "mark": "כח",
+   "text": "ב מיי' פ\"ב מהל' בכורים הלכה ד:",
+   "before": "פרי אתה מביא",
+   "after": "ואי אתה מביא משקה",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "כט",
+   "text": "ג מיי' פי\"א מהל' תרומות הל' ב:",
+   "before": "וחומש ור' יהושע",
+   "after": "פוטר במאי פליגי בדון",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "ל",
+   "text": "ד מיי' פ\"י מהלכות מאכלות אסורות הלכה כב:",
+   "before": "מתרומה והא דתנן",
+   "after": "אין סופגין את הארבעים",
+   "note": "Gemara letter ד, at the start of a line"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כז/ל: 'הלכה כב' - the second letter has the flat base of Rashi-script ב (not ג).",
+  "כט: 'הל' ב' read as ב."
+ ]
+}

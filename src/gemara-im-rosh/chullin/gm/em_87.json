@@ -1,0 +1,61 @@
+{
+ "page": 87,
+ "entries": [
+  {
+   "mark": "קכט",
+   "text": "א מיי' פ\"ב מהל' שחיטה הלט\"ו סמג עשין סג טוש\"ע יו\"ד סי' ד סעי' א:",
+   "before": "כוותיה דרבי יוחנן",
+   "after": "השוחט את הבהמה לזרוק",
+   "note": "Gemara mark printed as letter א (Hagahot mark (א) beside it)."
+  },
+  {
+   "mark": "קל",
+   "text": "ב מיי' שם הלכה טז טוש\"ע שם סעי' ב ולחומרא:",
+   "before": "אלו זבחי מתים",
+   "after": "שחטה ואח\"כ חישב עליה",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "קלא",
+   "text": "ג מיי' פ\"ב מהל' גירושין הלי\"ב סמג עשין נ טוש\"ע אה\"ע סי' קמא סעיף טז:",
+   "before": "רשב\"ג דגיטין דתנן",
+   "after": "הבריא שאמר כתבו גט",
+   "note": "Gemara mark printed as letter ג. (The parenthesized ג) marks before 'הוכיח' and 'דתנן' are Hagahot marks, not Ein Mishpat.)"
+  },
+  {
+   "mark": "קלב",
+   "text": "ד מיי' שם הלי\"ג טוש\"ע שם סעי' יז:",
+   "before": "ומת אמר רשב\"ג",
+   "after": "אם מעצמו נפל ה\"ז",
+   "note": "Gemara mark printed as letter ד (at start of line). Another, bolder small ד stands before 'דתניא' (before: 'דרשב\"ג דהכא', after: 'דתניא הכותב נכסיו לאחרים') - probably a Mesoret HaShas mark; verify."
+  },
+  {
+   "mark": "קלג",
+   "text": "ה מיי' פ\"ט מהל' תרומות הל\"י:",
+   "before": "דרשב\"ג דהכא דתניא",
+   "after": "הכותב נכסיו לאחרים והיו",
+   "note": "Gemara mark printed as letter ה (at start of line)."
+  },
+  {
+   "mark": "קלד",
+   "text": "ו מיי' פ\"ד מהל' זכייה הל\"ג סמג עשין פב טוש\"ע חו\"מ סי' רמה סעי' יא:",
+   "before": "לא פליגי דקנה",
+   "after": "כי פליגי שזיכה לו",
+   "note": "Gemara mark printed as letter ו."
+  },
+  {
+   "mark": "קלה",
+   "text": "ז מיי' פ\"ב מהל' שחיטה הלי\"ד סמג עשין סג טוש\"ע יו\"ד סי' ד סעיף ה:",
+   "before": "רישך והר: מתני'",
+   "after": "השוחט לשם הרים לשם",
+   "note": "Gemara mark printed as letter ז."
+  }
+ ],
+ "uncertain": [
+  "קלא: 'סי' קמא' - last letter could be ח (קמח) - Rashi alef/chet ambiguity; 'הלי\"ב' and 'סעיף טז' read as printed.",
+  "קלד: 'סעי' יא' - last letter could be ח (יח).",
+  "קל: 'הלכה טז' (could be טו).",
+  "קלב: which small ד in the Gemara is the Ein Mishpat mark (before 'אם מעצמו' chosen; the other before 'דתניא').",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "page": 283,
+ "words_checked": 749,
+ "fixes": [
+  {
+   "old": "דניהיב עין יפה מארבעים ובינונית",
+   "new": "דניהיב עין יפה בארבעים ובינונית",
+   "why": "print: בארבעים (bet), not מארבעים; confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches. (The block at top right beginning 'עד שצבעו פטור' is Tosafot, ignored.)"
+ ]
+}

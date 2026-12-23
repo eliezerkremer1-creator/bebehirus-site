@@ -1,0 +1,14 @@
+{
+ "page": 115,
+ "words_checked": 413,
+ "fixes": [
+  {
+   "old": "כולו ולאפוקי עובי הצואר",
+   "new": "כולו לאפוקי עובי הצואר",
+   "why": "print: 'כולו. לאפוקי' without vav (confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "Coverage matches (last Rashi line runs across the full width under the Gemara)."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "page": 217,
+ "words_checked": 327,
+ "fixes": [
+  {
+   "old": "בשלמא אי אשמועינן תלת",
+   "new": "בשלמא אי אשמועינן חלת",
+   "why": "print (dibur): חלת חו\"ל בארץ - ח not ת; confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches: 4 lines at top over the Gemara, then left column, ending 'בהם כלום:' (catchword אילימא)."
+ ]
+}

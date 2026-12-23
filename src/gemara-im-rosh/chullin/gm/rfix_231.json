@@ -1,0 +1,14 @@
+{
+ "page": 231,
+ "words_checked": 473,
+ "fixes": [
+  {
+   "old": "כי קאמינא דאסור לאוכל בה רותח",
+   "new": "כי קאמינא דאסור לאכול בה רותח",
+   "why": "print reads לאכול (confirmed 4x)"
+  }
+ ],
+ "notes": [
+  "Note on fix: print 'לאכול' vs typed 'לאוכל' (same word, vav placement) - confirmed at 4x."
+ ]
+}

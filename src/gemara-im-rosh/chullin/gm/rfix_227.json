@@ -1,0 +1,8 @@
+{
+ "page": 227,
+ "words_checked": 347,
+ "fixes": [],
+ "notes": [
+  "coverage: the last 14 typed words (והא קתני שבשלו בדיעבד ... וחזר ונבלע) are not printed on p-227 (its Rashi column ends with the catchword והא); they are printed at the top of p-228 (קי.) and were checked there - text matches. rashi_228 correctly starts after them (איכא תנא)."
+ ]
+}

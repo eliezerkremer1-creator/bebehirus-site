@@ -1,0 +1,23 @@
+{
+ "page": 127,
+ "entries": [
+  {
+   "mark": "רנב",
+   "text": "א מיי' פ\"א מהל' מאכלות אסורות הלכה י ועיין בהשגות ובמ\"מ סמג עשין סב טוש\"ע י\"ד סימן פ סעיף א:",
+   "before": "חדורות בעינן הלכך",
+   "after": "היכא דמיפצלא לא ליבעי",
+   "note": "A parenthesized '(ג' before 'חדורות' and '(א' before 'מותר' (in the upper Gemara) are different marks (ignored)."
+  },
+  {
+   "mark": "רנג",
+   "text": "ב מיי' שם הלכה יב ועיין בהשגות ובמ\"מ טוש\"ע שם סעיף ד:",
+   "before": "עיני גולה הוא:",
+   "after": "וקרש אע\"פ שאין לו",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters and digit Torah-Or marks ignored",
+  "רנב: 'סימן פ סעיף א' - final small letter read as א"
+ ]
+}

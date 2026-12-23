@@ -1,0 +1,14 @@
+{
+ "page": 260,
+ "words_checked": 765,
+ "fixes": [
+  {
+   "old": "והבית מאהיל עליה: הבית טמא השתא קס\"ד אדאין בצוארו טפח קאי דקאמר ר\"מ הבית טהור וקא\"ל רבי יוסי אם הטומאה מן המשקוף ולפנים אע\"פ שאין בצוארו רוחב להיות הוא אהל הרי יש כאן אהל גדול שהבית מאהיל על הטומאה וסתם חלל הגרון אין בו טפח והוי לה טומאה טמונה: וקא\"ל ר' יוסי ברישא",
+   "new": "והבית מאהיל עליה: וקא\"ל ר' יוסי ברישא",
+   "why": "extra block: the comment 'הבית טמא השתא קס\"ד ... והוי לה טומאה טמונה:' is typed twice; in the print it appears only once, after רבי יוסי אומר רואים את הטומאה (the second typed occurrence, which is correct). Delete the first copy."
+  }
+ ],
+ "notes": [
+  "The 'old' is longer than 7 words because a whole duplicated comment (~50 words) has to be deleted."
+ ]
+}

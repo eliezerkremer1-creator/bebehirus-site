@@ -1,0 +1,14 @@
+{
+ "page": 182,
+ "words_checked": 364,
+ "fixes": [
+  {
+   "old": "משפחת בר לויאנוס: כסהו",
+   "new": "משפחת בר לויאגום: כסהו",
+   "why": "print (4x) reads לויאגום: last letter is closed final mem ם (same shape as ם in זהובים, unlike the rounded ס of כוס); the 5th letter has a ג-foot (compare הגג). The ג/נ reading is the less certain of the two"
+  }
+ ],
+ "notes": [
+  "Coverage matches the page: the Gemara begins 'הכי השתא התם' and ends 'נתערב בדם הבהמה' (catchword או)."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "page": 35,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ד מהל' קידוש החודש הל' יד ופ\"ד מהל' ביאת מקדש הל' יח:]:",
+   "before": "בדשמואל דאמר שמואל",
+   "after": "אין מעברין את השנה",
+   "note": "Entry has NO bold serial mark - only the small Ner Mitzva letter א, whole entry in square brackets. In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (א), not the bold serial mark."
+  },
+  {
+   "mark": "מד",
+   "text": "ב מיי' פ\"ה מהל' תפלה הלכה ז סמג עשין יט טוש\"ע או\"ח סימן צ ס\"א:",
+   "before": "חנינא משום ראב\"י",
+   "after": "אל יעמוד אדם במקום",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ב), not the bold serial mark."
+  },
+  {
+   "mark": "מה",
+   "text": "ג מיי' שם הלכה ד סמג שם טור שו\"ע או\"ח סי' צה ס\"א:",
+   "before": "חנינא משום ראב\"י",
+   "after": "המתפלל צריך שיכוין את",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ג), not the bold serial mark."
+  },
+  {
+   "mark": "מו",
+   "text": "ד מיי' פ\"ו שם [הל' ד'] סמג שם טוש\"ע או\"ח סימן פט ס\"ג:",
+   "before": "תאכלו על הדם",
+   "after": "לא תאכלו קודם שתתפללו",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ד), not the bold serial mark."
+  },
+  {
+   "mark": "מז",
+   "text": "ה מיי' פ\"א מהל' ק\"ש הלכה יא סמג עשין יח טוש\"ע או\"ח סימן נח ס\"א:",
+   "before": "יהודה אמר שמואל",
+   "after": "הלכה כרבי יהושע: הקורא",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ה), not the bold serial mark."
+  },
+  {
+   "mark": "מח",
+   "text": "ו מיי' שם הלכה יג טור שו\"ע שם סעיף ו:",
+   "before": "תניא נמי הכי",
+   "after": "הקורא מכאן ואילך לא",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ו), not the bold serial mark."
+  },
+  {
+   "mark": "מט",
+   "text": "ז מיי' פ\"ב שם הלכה ב סמג שם טוש\"ע או\"ח סימן סג ס\"א:",
+   "before": "ובית הלל אומרים",
+   "after": "כל אדם קורא כדרכו",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ז), not the bold serial mark. (A Mesoret HaShas mark stands between קורא and כדרכו - left out.)"
+  },
+  {
+   "mark": "",
+   "text": "ח [מיי' פ\"א שם הל' א:]:",
+   "before": "נאמר ובשכבך ובקומך",
+   "after": "בשעה שבני אדם שוכבים",
+   "note": "Entry has NO bold serial mark - only the small Ner Mitzva letter ח, in square brackets. In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ח), not the bold serial mark."
+  }
+ ],
+ "uncertain": [
+  "Gemara marks on this page are the small Ner Mitzva letters א-ח, not the serial marks מד-מט; located by those letters.",
+  "Entries א and ח have no bold serial mark (bracketed additions); 'mark' left empty.",
+  "Entry מח: the Gemara mark before 'הקורא' read as ו at 2x only (tiny glyph)."
+ ]
+}

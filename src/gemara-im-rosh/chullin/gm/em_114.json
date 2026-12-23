@@ -1,0 +1,65 @@
+{
+ "page": 114,
+ "entries": [
+  {
+   "mark": "קסה",
+   "text": "א מיי' פ\"ה מהלכות שחיטה הל' ה סמג עשין סג טוש\"ע יו\"ד סימן נז סעיף ג:",
+   "before": "מינייהו ואיכא דאמרי",
+   "after": "דרוסת הנץ בדרבי מיניה",
+   "note": ""
+  },
+  {
+   "mark": "קסו",
+   "text": "ב ג מיי' שם הלכה ד ו טוש\"ע שם סעי' א:",
+   "before": "שימי בר אשי",
+   "after": "יש דרוסה לשועל איני",
+   "note": "In the Gemara the marks are the Ner Mitzva letters (not the bold serial). This entry has two letters: ב is given here; ג is before 'אין דרוסה לכלב אמר' (before: 'רב יוסף נקטינן')."
+  },
+  {
+   "mark": "קסז",
+   "text": "ד ה מיי' שם הל\"ז טוש\"ע שם סעי' ו:",
+   "before": "אמר אביי נקטינן",
+   "after": "אין דרוסה אלא ביד",
+   "note": "Two letters: ד given here; ה is before 'אין דרוסה אלא בצפורן' (before: 'לאפוקי רגל דלא')."
+  },
+  {
+   "mark": "קסח",
+   "text": "ו מיי' שם טוש\"ע שם סעי' ז:",
+   "before": "לאפוקי שן דלא",
+   "after": "אין דרוסה אלא מדעת",
+   "note": ""
+  },
+  {
+   "mark": "קסט",
+   "text": "ז מיי' שם טוש\"ע שם סעי' ח:",
+   "before": "שלא מדעת דלא",
+   "after": "אין דרוסה אלא מחיים",
+   "note": ""
+  },
+  {
+   "mark": "קע",
+   "text": "ח מיי' שם הלי\"א טוש\"ע שם סעי' יד:",
+   "before": "דרוסה ושמואל אמר",
+   "after": "חוששין לספק דרוסה דכולי",
+   "note": ""
+  },
+  {
+   "mark": "קעא",
+   "text": "ט מיי' שם הלי\"ב טוש\"ע שם סעי' יג:",
+   "before": "דרוסה דכולי עלמא",
+   "after": "ספק על ספק לא",
+   "note": ""
+  },
+  {
+   "mark": "קעב",
+   "text": "י כ ל מיי' שם הלי\"א טוש\"ע שם סעי' ט:",
+   "before": "שונרא אימא כלבא",
+   "after": "על שתיק ואיתוב בינייהו",
+   "note": "Three letters: י given here; כ is before 'קטע רישיה דחד מינייהו' (before: 'אימר שלמא שוי'); ל is before 'איהו קא מעואי ואינהו' (before: 'מינייהו נח מריתחיה')."
+  }
+ ],
+ "uncertain": [
+  "קסו: 'הלכה ד ו' printed as two separate letters ד ו (copied as printed)",
+  "The Gemara marks on this page are the small Ner Mitzva letters (א, ב, ג...), not the bold serial numbers; a parenthesized '(ג' before 'נקטינן' and before 'אין חוששין' (after 'דאמר') is a different (Mesoret) mark and was ignored"
+ ]
+}

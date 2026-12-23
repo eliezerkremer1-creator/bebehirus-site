@@ -1,0 +1,44 @@
+{
+ "page": 152,
+ "entries": [
+  {
+   "mark": "לח",
+   "text": "א מיי' פכ\"ה מהל' טומאת מת הלי\"ב:",
+   "before": "יהודה אמר שמואל",
+   "after": "טומאה זו אינה מדברי",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "לט",
+   "text": "ב מיי' שם הלכה ח:",
+   "before": "דר' עקיבא דאמר",
+   "after": "עובר במעי אשה טמא",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "מ",
+   "text": "ג מיי' פ\"ב שם הל' טו ע\"ש בכ\"מ:",
+   "before": "ר\"ע אומר לרבות",
+   "after": "גולל ודופק ור' ישמעאל",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "מא",
+   "text": "ד מיי' פ\"ד שם הלכה א:",
+   "before": "האי מיבעי ליה",
+   "after": "לרביעית דם הבאה מן",
+   "note": "Gemara letter ד (a bracketed Hagahot mark precedes it, omitted)"
+  },
+  {
+   "mark": "מב",
+   "text": "ה ו מיי' פ\"ב מהל' אבות הטומאה הלכה ט:",
+   "before": "ושיעור אחד: מתני'",
+   "after": "בהמה המקשה לילד והוציא",
+   "note": "Gemara letter ה (start of the Mishna) here; ו before 'מגע טרפה' (before: 'ר\"מ וחכמים אומרים', after: 'מגע טרפה שחוטה מה')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לח: printed \"הלי\"ב\" (no apostrophe visible after הל) - could be intended \"הל' י\"ב\""
+ ]
+}

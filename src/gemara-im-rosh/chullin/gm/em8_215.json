@@ -1,0 +1,24 @@
+{
+ "page": 215,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "ה מיי' פ\"ט שם הל' ד ה סמג לאוין קמח טוש\"ע י\"ד סי' פז סעיף ב ג:",
+   "before": "כל",
+   "after": "הבשר אסור לבשל בחלב",
+   "note": "Gemara letter ה, right after the opening word 'כל' of the chapter's Mishna; only that one word precedes it in chapter 8"
+  },
+  {
+   "mark": "ב",
+   "text": "ו מיי' שם הלכה כ וסמג שם טוש\"ע י\"ד סי' פח סעיף א:",
+   "before": "מבשר דגים וחגבים",
+   "after": "ואסור להעלות עם הגבינה",
+   "note": "Gemara letter ו"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Only chapter-8 entries (א, ב) transcribed; the entries above them in the column (ending with קח) belong to chapter 7.",
+  "א: 'הל' ד ה' read as printed (halachot 4-5); the following ה is not a second Ner Mitzva letter."
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "page": 98,
+ "entries": [
+  {
+   "mark": "מד",
+   "text": "א מיי' פ\"ב מהל' טומאת מת הל\"ח:",
+   "before": "מתיב רב ירמיה",
+   "after": "ובגולגולת שיש בה נקב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "מה",
+   "text": "ב מיי' פ\"ג מהל' שחיטה הל' כג סמג עשין סג טוש\"ע יו\"ד סי' לד סעיף ג:",
+   "before": "גוריא אמר רב",
+   "after": "נקבים שיש בהן חסרון",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "מו",
+   "text": "ג מיי' שם טוש\"ע שם סעיף ד:",
+   "before": "מיניה דרבי אלעזר",
+   "after": "מקפלו ומניחו על פי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "מז",
+   "text": "ד מיי' שם ועיין בהשגות ובכ\"מ טוש\"ע שם סעיף ה וסעיף ו:",
+   "before": "פפא וסימניך נפיא",
+   "after": "נפחתה כדלת אמר רב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "מח",
+   "text": "ה ו מיי' שם הלכה כד טוש\"ע שם סעיף ז:",
+   "before": "שיכנס איסר לרחבו",
+   "after": "נסדקה אמר רב אפילו",
+   "note": "Gemara has two marks: ה (here) and ו: before \"רב אלא אימא\", after \"אפילו לא נשתייר בה\""
+  },
+  {
+   "mark": "מט",
+   "text": "ז ח ט מיי' שם פ\"א הלכה ו ז [ח] סמג שם טוש\"ע יו\"ד סי' כ סעי' א:",
+   "before": "קמיה דרבי יוחנן",
+   "after": "כל הצואר כולו כשר",
+   "note": "Gemara has three marks: ז (here); ח: before \"עליונה שאני אומר\", after \"כל שפושטת צוארה ורועה\"; ט: before \"אנסה עצמה מהו\", after \"תיקו יתיב רבי יוחנן\""
+  },
+  {
+   "mark": "נ",
+   "text": "י מיי' פ\"ז מהל' שחיטה הל\"א סמג עשין סג טוש\"ע יו\"ד סי' לד ס\"י:",
+   "before": "בסימנים ושחט פסולה",
+   "after": "ניקב הקנה למטה מן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י"
+  },
+  {
+   "mark": "נא",
+   "text": "כ מיי' פ\"ט מהל' מעשה הקרבנות הל\"י:",
+   "before": "כריאה תנו רבנן",
+   "after": "איזהו חזה זה הרואה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter כ"
+  },
+  {
+   "mark": "נב",
+   "text": "ל מיי' פ\"ו מהל' שחיטה הל\"ג סמג עשין סג טוש\"ע יו\"ד סי' לא ס\"א:",
+   "before": "תתאה ואמרי לה",
+   "after": "עד דאינקיב תתאה אמר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ל"
+  },
+  {
+   "mark": "נג",
+   "text": "מ נ מיי' שם טוש\"ע שם סעי' ד:",
+   "before": "משום בר קפרא",
+   "after": "מוח כל מה שבקדירה",
+   "note": "Gemara has two marks: מ (here) and נ: before \"יהושע בן לוי\", after \"כמין שני\" (last words of the page; the catchword below is \"פולין\")"
+  }
+ ],
+ "uncertain": [
+  "מד: 'פ\"ב' (ב vs כ not fully certain)",
+  "נב: 'סי' לא ס\"א' - small type, read as לא"
+ ]
+}

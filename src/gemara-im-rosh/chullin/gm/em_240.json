@@ -1,0 +1,26 @@
+{
+ "page": 240,
+ "entries": [
+  {
+   "mark": "קיב",
+   "text": "א ב מיי' פ\"ה מהל' כלאים הלי\"ג כג טוש\"ע יו\"ד סי' רצו סעי' ט יח:",
+   "before": "הזרע הא כיצד",
+   "after": "זרוע מעיקרו בהשרשה זרוע",
+   "note": "ב before 'זרוע' (before: 'זרוע מעיקרו בהשרשה', after: 'זרוע ובא הוסיף אין')"
+  },
+  {
+   "mark": "קיג",
+   "text": "ג מיי' פ\"ד מהל' מאכלות אסורות הלי\"ט ופ\"ט הלט\"ז ועי' בהשגות ובכ\"מ ובל\"מ סמג לאוין קלד טוש\"ע יו\"ד סי' פז סעי' יא:",
+   "before": "הרי זו אסורה",
+   "after": "המעמיד בעור של קבה",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "קיב: \"סי' רצו\" - the middle letter has a short ascender; read as Rashi-script צ (296, kilei hakerem), could be read ל.",
+  "קיב: \"סעי' ט יח\" - last letter read as ח (no tick); קיג \"סעי' יא\" - read as א (with tick). Rashi-script א/ח.",
+  "קיג: \"לאוין קלד\" - last letter read ד.",
+  "Parenthesized Mesoret letters and Torah Or numerals omitted."
+ ]
+}

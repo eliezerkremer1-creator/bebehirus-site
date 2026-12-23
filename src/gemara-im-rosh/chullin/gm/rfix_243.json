@@ -1,0 +1,8 @@
+{
+ "page": 243,
+ "words_checked": 190,
+ "fixes": [],
+ "notes": [
+  "Compared only the chapter 8 Rashi ('מיעוטי כתיבי' to 'אף כל כו':'). In the print the Rashi column then has the heading 'הדרן עלך כל הבשר', which the typed Rashi file leaves out. That is a heading, not a reading, so no fix is listed. Chapter 9 Rashi was not compared."
+ ]
+}

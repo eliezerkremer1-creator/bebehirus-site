@@ -1,0 +1,33 @@
+{
+ "page": 229,
+ "entries": [
+  {
+   "mark": "ע",
+   "text": "א מיי' פ\"ג מהלכות ציצית הלכה ד סמג עשין כו טוש\"ע א\"ח סי' יד סעיף ג [וברב אלפס הלכות ציצית דף עח.]:",
+   "before": "ואמר רב יהודה",
+   "after": "טלית שאולה כל שלשים",
+   "note": "Gemara letter א at the very start of the Gemara text of this page; the 3 before-words are the end of the Gemara on the previous page (p-228)"
+  },
+  {
+   "mark": "עא",
+   "text": "ב מיי' פ\"ה מהל' ממרים הל' טו [שו\"ע י\"ד סימן רמ סעיף ח בהג\"ה]:",
+   "before": "מוקר אבוה ואמיה",
+   "after": "כפתוהו אמר להו שבקוהו",
+   "note": ""
+  },
+  {
+   "mark": "עב",
+   "text": "ג מיי' פ\"ו מהל' מאכלות אסורות הל' ז ועי' במ\"מ ובכ\"מ שהאריך סמג לאוין קלז טוש\"ע י\"ד סי' עג סעיף א:",
+   "before": "לך דתנן הכבד",
+   "after": "אוסרת ואינה נאסרת מפני",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "עב: \"פ\"ו\" - gershayim partly broken in the scan.",
+  "ע: \"דף עח.\" and עא \"סעיף ח\" - Rashi-script ח vs א read by shape (no upward tick = ח).",
+  "עא: bracket begins \"[שו\"ע\" (no ט) as printed.",
+  "Parenthesized Mesoret letter before הכבד and Rashi circle before מ\"ש omitted."
+ ]
+}

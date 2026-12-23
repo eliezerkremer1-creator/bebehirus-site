@@ -1,0 +1,41 @@
+{
+ "page": 56,
+ "entries": [
+  {
+   "mark": "קע",
+   "text": "א מיי' פ\"ג מהל' עבודת יוה\"כ הלכה ג:",
+   "before": "ותניא ועשהו חטאת",
+   "after": "הגורל עושה חטאת ואין",
+   "note": "Mark 'א'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעא",
+   "text": "ב מיי' פ\"ו מהל' ביאת מקדש הל\"א סמג לאוין שו:",
+   "before": "בכהנים: גמ' ת\"ר",
+   "after": "כהנים במומין פסולים בשנים",
+   "note": "Mark 'ב'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעב",
+   "text": "ג ד מיי' פ\"ג מהל' כלי המקדש הל\"ח סמג עשין קסט:",
+   "before": "פסולים בשנים כשרים",
+   "after": "לוים במומין כשרים בשנים",
+   "note": "Two marks: 'ג' given here; 'ד' after \"עבודה ועבודת משא\" before \"לא אמרתי אלא בזמן\" (start of a line). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעג",
+   "text": "ה מיי' שם הל\"ז:",
+   "before": "שלשים הא כיצד",
+   "after": "כ\"ה ללמוד ושלשים לעבודה",
+   "note": "Mark 'ה'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קעד",
+   "text": "ו מיי' שם הל\"ח:",
+   "before": "עולמים אין נפסלין",
+   "after": "אלא בקול א\"ר יוסי",
+   "note": "Mark 'ו'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": []
+}

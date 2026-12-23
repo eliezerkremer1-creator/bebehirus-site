@@ -1,0 +1,36 @@
+{
+ "page": 368,
+ "perek": 3,
+ "first_words": "【סד】 תניא כל השרץ השורץ על",
+ "last_words": "טעונים שחיטה שהרי אחר דגים הזכירן",
+ "words_checked": 361,
+ "fixes": [
+  {
+   "old": "【סה】 עוף הדורס טמא. תניא",
+   "new": "【סה】 כל עוף הדורס טמא. תניא",
+   "why": "print adds [כל] in square brackets before עוף; typed lacks it",
+   "perek": 3
+  },
+  {
+   "old": "וזפק וקרקבט נקלף",
+   "new": "וזפק וקרקבנו נקלף",
+   "why": "print: וקרקבנו",
+   "perek": 3
+  },
+  {
+   "old": "והא צפרתא מקלט קלטה",
+   "new": "והא נפרתא מקלט קלטה",
+   "why": "print: נפרתא (as in Gemara 65a)",
+   "perek": 3
+  },
+  {
+   "old": "קולט ואוכל מאיר קאמרינן",
+   "new": "קולט ואוכל מאויר קאמרינן",
+   "why": "print: מאויר",
+   "perek": 3
+  }
+ ],
+ "notes": [
+  "first_words begin with the siman marker 【סד】"
+ ]
+}

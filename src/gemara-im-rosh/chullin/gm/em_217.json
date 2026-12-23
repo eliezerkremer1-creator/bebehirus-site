@@ -1,0 +1,31 @@
+{
+ "page": 217,
+ "entries": [
+  {
+   "mark": "ז",
+   "text": "א מיי' פ\"ה מהלכות בכורים הל' יב טוש\"ע י\"ד סי' שכג:",
+   "before": "חלת חוצה לארץ",
+   "after": "נאכלת עם הזר על",
+   "note": "Gemara letter א at the start of the amud; 'before' words are from the end of the previous amud (קד.)"
+  },
+  {
+   "mark": "ח",
+   "text": "ב ג מיי' פ\"ט מהל' מאכלות אסורות הל' כ סמג לאוין קמח טוש\"ע י\"ד סי' פח סעיף א:",
+   "before": "ב\"ש וב\"ה אומרים",
+   "after": "לא עולה ולא נאכל",
+   "note": "ג before 'באיזה' (before: 'ב\"ש ומחומרי ב\"ה', after: 'באיזה שולחן אמרו בשולחן'); Gemara letter ב here"
+  },
+  {
+   "mark": "ט",
+   "text": "ד ה מיי' שם הל' מ סמג לאוין קמח טוש\"ע י\"ד סי' פט סעיף ב:",
+   "before": "והוא אמר לה",
+   "after": "בלא נטילת ידים ובלא",
+   "note": "ה before 'הני' (before: 'לא אמר להו', after: 'הני מילי בליליא אבל'); Gemara letter ד here"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ז: the Gemara letter א is before the first word of the amud; 'before' words taken from the end of the previous amud (קד.).",
+  "ט: 'הל' מ' - the last letter after הל' is printed like מ (as read in the scan; Hilchot Maachalot Asurot ch. 9 has no halacha 40 - possibly a print error, kept as printed)."
+ ]
+}

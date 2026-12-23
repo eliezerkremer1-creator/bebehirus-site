@@ -1,0 +1,14 @@
+{
+ "page": 76,
+ "words_checked": 785,
+ "fixes": [
+  {
+   "old": "מן המשקה דהתם חומרי דמשקין הוא",
+   "new": "מן המשקה דהתם חומרא דמשקין הוא",
+   "why": "print reads חומרא (confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "Coverage mismatch: on the scan the Rashi of p-076 (לד.) begins two comments earlier than the typed file: 'בחולין שנעשו על טהרת תרומה. כלומר האי אוכל ראשון ... :' and 'על טהרת תרומה אין על טהרת הקדש לא. דבטלה דעתו ... על טהרת הקדש:'. These stand at the end of rashi_75.txt (checked there, no differences). rashi_76.txt starts at 'דקתני בשר' and from there to the end matches the page."
+ ]
+}

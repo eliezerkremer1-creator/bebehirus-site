@@ -1,0 +1,24 @@
+{
+ "page": 444,
+ "perek": 8,
+ "first_words": "העליון. אלא אמרינן דמא משריק שריק",
+ "last_words": "להדיחו כי נמחה המלח והדם שבתוכו",
+ "words_checked": 607,
+ "fixes": [
+  {
+   "perek": 8,
+   "old": "למלוח כתיקון חכמים מותר",
+   "new": "למלוח מותר",
+   "why": "print has (כתיקון חכמים) in round parentheses = delete; typed keeps it"
+  },
+  {
+   "perek": 8,
+   "old": "לאוסרו מחמת דם המלח",
+   "new": "לאוסרו מחמת המלח",
+   "why": "print has (דם) in round parentheses = delete; typed keeps it"
+  }
+ ],
+ "notes": [
+  "print reference (לעיל סימן לג) vs typed 'לעיל סימן לב' for בר יונה - reference only, not reported as fix"
+ ]
+}

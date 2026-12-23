@@ -1,0 +1,31 @@
+{
+ "page": 228,
+ "entries": [
+  {
+   "mark": "סז",
+   "text": "א מיי' פי\"א מהל' מאכלות אסורות הל' יד סמג לאוין קמט טוש\"ע י\"ד סי' קכג סעיף יד:",
+   "before": "הויא אמר ליה",
+   "after": "לאחר שנים עשר חדש",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "סח",
+   "text": "ב מיי' פ\"ה מהל' גזילה הל' ד ופט\"ז הל\"ז סמג עשין עג טוש\"ע ח\"מ סי' שסא סעיף ב ג וסי' רס סעיף א:",
+   "before": "הוה אמר ליה",
+   "after": "יאוש בעלים הוה דקדחו",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "סט",
+   "text": "ג מיי' פ\"ד מהל' תפילין הל' יג סמג עשין כב טוש\"ע א\"ח סי' לח סעיף א [וברב אלפס הל' תפילין דף עה]:",
+   "before": "ואמר רב יהודה",
+   "after": "חולי מעיין פטור מן",
+   "note": "Gemara letter ג at the start of a line (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "סח: 'סי' שסא' and 'סי' רס' - the Rashi-script ס matches the ס of 'סעיף'; final letter of שסא read as א.",
+  "סז: 'פי\"א' - Rashi-script א (Maachalot Asurot ch. 11, yayin nesech)."
+ ]
+}

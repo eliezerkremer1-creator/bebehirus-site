@@ -1,0 +1,12 @@
+{
+ "page": 222,
+ "words_checked": 259,
+ "fixes": [
+  {
+   "old": "משקה מילף ליופי ומטביל בה",
+   "new": "משקה מילף לייפי ומטביל בה",
+   "why": "print reads לייפי (two short yods, confirmed at 4x/8x), not ליופי"
+  }
+ ],
+ "notes": []
+}

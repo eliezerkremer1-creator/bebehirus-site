@@ -1,0 +1,65 @@
+{
+ "page": 70,
+ "entries": [
+  {
+   "mark": "נב",
+   "text": "א מיי' פ\"ב מהל' שחיטה הל' ט סמג עשין סג טוש\"ע יו\"ד סי' כד סעיף ג:",
+   "before": "אחד אלא פשיטא",
+   "after": "מלא צואר חוץ לשני",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "נג",
+   "text": "ב מיי' שם טוש\"ע שם סעיף ב:",
+   "before": "חוץ לשני צוארין",
+   "after": "ש\"מ מלא צואר חוץ",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "",
+   "text": "ג [מיי' שם פ\"א הל' מ]:",
+   "before": "אמר רב מנשה",
+   "after": "באיזמל שאין לו קרנים",
+   "note": "entry has no bold serial mark (only Ner Mitzva letter ג, bracketed text); Gemara mark printed as ג"
+  },
+  {
+   "mark": "נד",
+   "text": "ד ה מיי' שם פ\"ב הלי\"ב סמג שם טוש\"ע יו\"ד סי' ג סעי' א:",
+   "before": "משמע לן: מתני'",
+   "after": "נפלה סכין ושחטה אע\"פ",
+   "note": "Gemara has two marks: ד (here); ה: before \"גמ' טעמא דנפלה\", after \"הא הפילה הוא כשרה\" (a small circle mark also stands before הא)"
+  },
+  {
+   "mark": "",
+   "text": "ו ז [מיי' שם הל' יא טוש\"ע י\"ד סימן ג ס\"א]:",
+   "before": "מיכוון מאן תנא",
+   "after": "דלא בעינן כוונה לשחיטה",
+   "note": "entry has no bold serial mark (only Ner Mitzva letters ו ז, bracketed text); Gemara marks: ו (here); ז: before \"והוא אמר לה\", after \"הלכה כר' נתן והא\""
+  },
+  {
+   "mark": "נה",
+   "text": "ח מיי' פ\"א מהל' מקוואות הל\"ח סמג עשין רמח טוש\"ע יו\"ד סי' קצח סעיף מח:",
+   "before": "יהודה אמר רב",
+   "after": "טהורה לביתה ואסורה לאכול",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "נו",
+   "text": "ט מיי' שם הל\"ח:",
+   "before": "רב טהורה לביתה",
+   "after": "ואסורה לאכול בתרומה ור'",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט"
+  },
+  {
+   "mark": "נז",
+   "text": "י מיי' שם פ\"ט הל' יז סמג שם טוש\"ע יו\"ד סי' רא סעיף ה:",
+   "before": "ומנא תימרא דתנן",
+   "after": "גל שנתלש ובו ארבעים",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י"
+  }
+ ],
+ "uncertain": [
+  "נב: 'פ\"ב' (Rashi-script ב/ג)",
+  "נה: 'סי' קצח' - small type"
+ ]
+}

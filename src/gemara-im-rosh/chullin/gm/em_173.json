@@ -1,0 +1,24 @@
+{
+ "page": 173,
+ "entries": [
+  {
+   "mark": "כא",
+   "text": "א מיי' פ\"ה מהל' נזירות הל' י סמג לאוין רנ:",
+   "before": "ובשתי התראות תנינא",
+   "after": "נזיר שהיה שותה יין",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "כב",
+   "text": "ב מיי' פ\"ה מהל' כלאים הל' ב סמג לאוין רפ טוש\"ע י\"ד סי' רצז ס\"א:",
+   "before": "דאמר רבי יאשיה",
+   "after": "עד שיזרע חטה ושעורה",
+   "note": "Gemara letter ב at the start of a line"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כא: \"רנ\" - last letter (Rashi script) is short; read as נ (compared with the נ of \"נזירות\"), could be ג",
+  "כב: siman \"רצז\" - the middle letter (Rashi script) could also be read as ל (\"רלז\"); same glyph as on p. 166"
+ ]
+}

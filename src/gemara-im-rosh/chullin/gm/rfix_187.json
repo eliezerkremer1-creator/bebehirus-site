@@ -1,0 +1,9 @@
+{
+ "page": 187,
+ "words_checked": 56,
+ "fixes": [],
+ "notes": [
+  "Coverage matches for chapter 6: Rashi begins 'שיעורא בעינן' and ends 'דמצות לאו ליהנות ניתנו:'. After it the Rashi column also prints the heading 'הדרן עלך כסוי הדם'. That heading is not in rashi_187.txt and was not reported as a fix, since it is a chapter heading. Rashi on chapter 7 (גיד הנשה. ובמוקדשין...) was ignored.",
+  "A small bracket mark 'ב]' before 'שיעורא הוא דכתותי' is a note marker and was ignored."
+ ]
+}

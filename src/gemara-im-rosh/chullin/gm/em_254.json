@@ -1,0 +1,23 @@
+{
+ "page": 254,
+ "entries": [
+  {
+   "mark": "מז",
+   "text": "א ב ג ד ה מיי' פ\"א מהלכות שאר אבות הטומאות הל' י:",
+   "before": "בראש מלכים: מתני'",
+   "after": "המפשיט בבהמה ובחיה בטהורה",
+   "note": "Gemara letter א here; ב before 'המרגיל' (before: 'שיפשיט את החזה', after: 'המרגיל כולו חבור לטומאה'); ג before 'חבור' (before: 'אינו חבור וחכ\"א', after: 'חבור עד שיפשיט את'); ד before 'טהור' (before: 'מאי אמר רב', after: 'טהור המופשט רבי אסי'); ה before 'כפול' (before: 'אמר אביי טפח', after: 'כפול תניא נמי הכי')"
+  },
+  {
+   "mark": "מח",
+   "text": "ו ז מיי' פכ\"ג מהל' כלים הלכה יא:",
+   "before": "כפול תנן התם",
+   "after": "טלית שהתחיל בה לקורעה",
+   "note": "Gemara letter ו (a Mesoret mark preceding תנן omitted) here; ז before 'לא' (before: 'רבה בר אבוה', after: 'לא שנו אלא בטלית')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מז: 'פ\"א' and מח: 'הלכה יא' - Rashi-script א."
+ ]
+}

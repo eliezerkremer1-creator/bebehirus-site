@@ -1,0 +1,9 @@
+{
+ "page": 166,
+ "words_checked": 330,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'ולחנניה כתיב אותו...' to '...אלמא קסבר אין חוששין לזרע האב' (catchword 'וסימנין'). The print itself has '(מי פשיט)' and '(אלא אי)' in round parentheses with no bracketed replacement; the typed text keeps them in parentheses too, so nothing to report.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

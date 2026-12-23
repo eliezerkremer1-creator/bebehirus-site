@@ -1,0 +1,8 @@
+{
+ "page": 256,
+ "words_checked": 455,
+ "fixes": [],
+ "notes": [
+  "Coverage matches: typed Gemara corresponds exactly to the Gemara block of the page (the catchword at the foot of the block is not part of the text)."
+ ]
+}

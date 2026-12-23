@@ -1,0 +1,40 @@
+{
+ "page": 258,
+ "entries": [
+  {
+   "mark": "נז",
+   "text": "א מיי' פ\"ח מהלכות אבות הטומאות הל' ד:",
+   "before": "מתני' קולית המת",
+   "after": "וקולית המוקדשין הנוגע בהן",
+   "note": "Gemara letter א at the top of the page; the 3 'before' words are from the end of the previous page (p. 257)"
+  },
+  {
+   "mark": "נח",
+   "text": "ב מיי' פ\"ח שם הל' ד:",
+   "before": "בשר ואי דאיכא",
+   "after": "כזית מוח מבפנים טומאה",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "נט",
+   "text": "ג ד מיי' פ\"ב מהל' טומאת מת הל' ה ופ\"ב מהל' אבות הטומאות הל' יא יפ\"ד הלכה ט:",
+   "before": "לעולם דאיכא כזית",
+   "after": "ומוח מבפנים מעלה ארוכה",
+   "note": "Gemara letter ג at the start of a line; ד before 'הכא' (before: 'אמר ר' יוחנן', after: 'הכא במאי עסקינן כגון')"
+  },
+  {
+   "mark": "ס",
+   "text": "ה ו ז מיי' פ\"ד מהל' טומאת מת הל' יד:",
+   "before": "נמי תנינא הנוגע",
+   "after": "בכחצי זית ומאהיל על",
+   "note": "Gemara letter ה; ו before 'זה' (before: 'מי מצטרף והתנן', after: 'זה הכלל כל שהוא'); ז before 'אבל' (before: 'הוא אימא סיפא', after: 'אבל הנוגע בכחצי זית')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נט: printed 'יפ\"ד' (short first letter, apparently for ופ\"ד) - copied as printed; 'הל' יא' (Rashi-script א, resembles ח)",
+  "ס: Gemara letter ז is in the last line before 'אבל'; its 'after' words 'בכחצי זית' are the first words of the next page (only the catchword הנוגע is on this page)",
+  "נז: the mark is the first word of the page, so 'before' was taken from the end of page 257",
+  "A parenthesized (ד) before עצמות is a Mesoret mark, not Ein Mishpat ד"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "page": 223,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ח מהלכות אבות הטומאות הלכה ט טוש\"ע א\"ח סימן קסג סעיף א]:",
+   "before": "אבימי אמר שמואל",
+   "after": "התירו מפה לאוכלי תרומה",
+   "note": "Entry has no bold serial mark; Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מה",
+   "text": "ב מיי' פ\"ו מהלכות ברכות הלכה יט סמג עשין כז טוש\"ע א\"ח סי' קסט סעיף א [וברב אלפס ברכות פ\"ח דף מו.]:",
+   "before": "זירא אמר רב",
+   "after": "לא יתן אדם פרוסה",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "מו",
+   "text": "ג ד ה מיי' שם פ\"ז הלכה ז ועיין בכ\"מ טוש\"ע שם סעיף ג:",
+   "before": "בו שנטל ידיו",
+   "after": "והשמש מברך על כל",
+   "note": "ד before 'ואינו' (before: 'כל כוס וכוס', after: 'ואינו מברך על כל'); ה before 'דאיכא' (before: 'לא קשיא הא', after: 'דאיכא אדם חשוב הא'); Gemara letter ג here"
+  },
+  {
+   "mark": "מז",
+   "text": "ו טוש\"ע שם ס\"א:",
+   "before": "דטריד תנו רבנן",
+   "after": "לא יתן אדם פרוסה",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "מח",
+   "text": "ז מיי' פ\"ג מהל' שביתת עשור הלכה ב:",
+   "before": "בן גמליאל אומר",
+   "after": "אשה מדיחה את ידה",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "מט",
+   "text": "ח מיי' פ\"ו מהלכות ברכות הלכה יח וע\"ש סמג עשין כז טוש\"ע א\"ח סי' קסג סעי' ב [וברב אלפס שם]:",
+   "before": "מימחא נמי מחי",
+   "after": "והלכתא אוכל מחמת מאכיל",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "נ",
+   "text": "ט מיי' פ\"ט מהלכות מאכלות אסורות הלכה יז סמג לאוין קמח טוש\"ע י\"ד סי' צא סעיף א:",
+   "before": "נטילת ידים: מתני'",
+   "after": "צורר אדם בשר וגבינה",
+   "note": "Gemara letter ט"
+  },
+  {
+   "mark": "נא",
+   "text": "י מיי' שם הלכה כא סמג שם טוש\"ע י\"ד סי' פח סעיף ב:",
+   "before": "בן גמליאל אומר",
+   "after": "שני אכסנאין אוכלין על",
+   "note": "Gemara letter י (first occurrence, in the Mishna)"
+  },
+  {
+   "mark": "נב",
+   "text": "כ מיי' שם הלכה יז סמג שם טוש\"ע י\"ד סי' צא סעיף א:",
+   "before": "דקליפה לא בעי",
+   "after": "הדחה מי לא בעי:",
+   "note": "Gemara letter כ"
+  },
+  {
+   "mark": "נג",
+   "text": "ל מ מיי' שם הלכה כא סמג שם טוש\"ע י\"ד סי' פח סעיף ב וע\"ש בהג\"ה:",
+   "before": "את זה אבל",
+   "after": "מכירין זה את זה",
+   "note": "מ before 'בתפיסה' (before: 'ולא אסרו אלא', after: 'בתפיסה אחת תפיסה אחת'); Gemara letter ל here"
+  },
+  {
+   "mark": "נד",
+   "text": "נ מיי' פ\"ז מהל' י\"ט הלכה כא סמג לאוין עה טוש\"ע א\"ח סי' תקלד סעיף א:",
+   "before": "אמר רבי יוחנן",
+   "after": "מי שאין לו אלא",
+   "note": "Gemara letter נ"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "First entry: the line 'א [מיי' פ\"ח מהלכות אבות הטומאות ...]:' at the top of the column has no bold serial mark (mark left empty); its Ner Mitzva letter א is in the Gemara before 'התירו'.",
+  "מה: 'קסט סעיף א' - in this small font א and ח look alike; compared with the א of 'א\"ח' on the line above and read as א.",
+  "מו: 'שם פ\"ז' - the letter after פ is small; read as ז."
+ ]
+}

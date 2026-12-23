@@ -1,0 +1,36 @@
+{
+ "page": 109,
+ "entries": [
+  {
+   "mark": "קלד",
+   "text": "א מיי' פ\"ו מהלכות שחיטה הלכה טז סמג עשין סג טוש\"ע יו\"ד סימן מו סעיף ה:",
+   "before": "אמר רב נחמן",
+   "after": "מקום הדבק אפילו ניטל",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "קלה",
+   "text": "ב ג מיי' שם פ\"ט הל' ה ופ\"ו שם הלי\"א סמג עשין סג טוש\"ע יו\"ד סי' מח סעיף ג:",
+   "before": "יוסי בר חנינא",
+   "after": "כל הכרם כולו זו",
+   "note": "Gemara has two marks: ב (here, at the start of a line) and ג: before \"בר יפת אר\"א\", after \"לא גדולה גדולה ממש\""
+  },
+  {
+   "mark": "קלו",
+   "text": "ד ה מיי' שם פ\"ט הל\"ו טוש\"ע שם סעיף ד:",
+   "before": "דגניבא אמכרא דנהרדעא",
+   "after": "כסלע כשרה יתר מכסלע",
+   "note": "Gemara has two marks: ד (here, at the start of a line) and ה: before \"אמר רב יוסף\", after \"כגון דעיילן תלת קשייתא\""
+  },
+  {
+   "mark": "קלז",
+   "text": "ו ז מיי' שם פ\"ו הלי\"ב [ופ\"כ מהל' מכירה הלכה טו] טוש\"ע שם סעיף ח [וטוש\"ע חו\"מ סימן רכד סעיף ב] [וברב אלפס עוד בב\"ב פרק ו דף רא:]:",
+   "before": "המסס ובית הכוסות:",
+   "after": "תנו רבנן מחט שנמצאת",
+   "note": "Gemara has two marks: ו (here; a Mesoret HaShas mark stands next to it; the ו is faintly printed) and ז: before \"משני צדדים טרפה\", after \"נמצא עליה קורט דם\""
+  }
+ ],
+ "uncertain": [
+  "קלז: Gemara mark ו is broken/faint in the scan"
+ ]
+}

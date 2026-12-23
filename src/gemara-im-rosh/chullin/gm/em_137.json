@@ -1,0 +1,44 @@
+{
+ "page": 137,
+ "entries": [
+  {
+   "mark": "רסז",
+   "text": "א מיי' פ\"ג מהלכו' מ\"א הלכה י סמג לאוין קלב טוש\"ע יו\"ד סימן פו סעיף ח וסי' סו סעיף ב:",
+   "before": "שלא נפתחו עיניהם",
+   "after": "מדרבנן וקרא אסמכתא בעלמא",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. (at the start of a Gemara line)."
+  },
+  {
+   "mark": "רסח",
+   "text": "ב (מיי') סמג שם טוש\"ע י\"ד סי' פו ס\"ה:",
+   "before": "בעלמא תנו רבנן",
+   "after": "גיעולי ביצים מותרות ביצים",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב. (at the start of a Gemara line, after the Hagahot mark (א))."
+  },
+  {
+   "mark": "רסט",
+   "text": "ג מיי' שם הלכה ט סמג שם טוש\"ע י\"ד סי' סו סעיף ז:",
+   "before": "גיעולי ביצים מותרות",
+   "after": "ביצים מוזרות נפש יפה",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ג."
+  },
+  {
+   "mark": "ער",
+   "text": "ד ה מיי' שם טוש\"ע שם סעיף ג:",
+   "before": "נפש יפה תאכלם",
+   "after": "נמצא עליה קורט דם",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד. Two letters, two places: ה is before \"לא שנו אלא נמצא\" (before: \"אבוה דר' אפטוריקי\")."
+  },
+  {
+   "mark": "רעא",
+   "text": "ו מיי' שם הלכ' א:",
+   "before": "הכי אמר חזקיה",
+   "after": "מנין לביצת טמאה שהיא",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ו. (at the start of a Gemara line; the mark is faint/broken)."
+  }
+ ],
+ "uncertain": [
+  "רעא: the Gemara mark ו before \"מנין\" is faintly printed - identification as ו is probable, not certain",
+  "רסז: \"סעיף ב\" at the end - small letter, ב or כ"
+ ]
+}

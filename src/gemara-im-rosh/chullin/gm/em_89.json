@@ -1,0 +1,24 @@
+{
+ "page": 89,
+ "entries": [
+  {
+   "mark": "קלט",
+   "text": "א ב מיי' פ\"ד מהל' שגגות הלכה א:",
+   "before": "כל דהו קאמר",
+   "after": "אלא באומר בגמר זביחה",
+   "note": "One entry with two Gemara marks (א, ב). This is mark א (end of line). Mark ב: before 'הכא במאי עסקינן', after 'כגון שהיה חצי קנה'."
+  },
+  {
+   "mark": "קמ",
+   "text": "ג מיי' פ\"ח מהל' ע\"ז הל' א ועיין בהשגות ובכ\"מ ובל\"מ [ופ\"ב מהלכות שחיטה הלכה כא] סמג לאוין א טוש\"ע י\"ד סי' ד סעיף ד וסי' קמה סעיף ח:",
+   "before": "ורב יצחק אמרי",
+   "after": "אין אדם אוסר דבר",
+   "note": "Gemara mark printed as letter ג (a Hagahot mark ג) beside it)."
+  }
+ ],
+ "uncertain": [
+  "קלט: 'הלכה א' and קמ: 'הל' א', 'הלכה כא', 'לאוין א' - Rashi-type alef (with foot), distinct from the plain ח in 'פ\"ח' and 'סעיף ח'.",
+  "Printed 'טוש\"ע י\"ד' (not יו\"ד).",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

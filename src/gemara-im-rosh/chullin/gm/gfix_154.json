@@ -1,0 +1,8 @@
+{
+ "page": 154,
+ "words_checked": 337,
+ "fixes": [],
+ "notes": [
+  "Method: every line read on 2x tiles; in addition every word was matched to its ink block on the scan (word count and word width) and every letter was compared with the print's letter shapes by a classifier, flagged items re-read at 4-6x. Source references in parentheses in the typed text (e.g. (ויקרא יא, לב)) are not in the print - ignored per the rules."
+ ]
+}

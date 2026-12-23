@@ -1,0 +1,17 @@
+{
+ "page": 166,
+ "entries": [
+  {
+   "mark": "ג",
+   "text": "א ב ג ד ה מיי' פ\"ט מהל' כלאים הל\"ו ועי' שם בכ\"מ סמג לאוין רפב טוש\"ע יו\"ד סי' רצז ס\"ט:",
+   "before": "ר' יהודה אומר",
+   "after": "הנולדים מן הסוס אע\"פ",
+   "note": "Gemara letter א here (a parenthesized Mesoret mark before דתנן omitted); ב before 'עבי' (before: 'בסימנין דאמר אביי', after: 'עבי קליה בר חמרא'); ג before 'רברבן' (before: 'ואמר רב פפא', after: 'רברבן אודניה וזוטרא גנובתיה'); ד before 'שמע' (before: 'עם האם שאסור', after: 'שמע מינה ספוקי מספקא'); ה before 'אי' (before: 'ר' אבא לשמעיה', after: 'אי מעיילת לי כודנייתא')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ג: siman \"רצז\" - the middle letter (Rashi script) could also be read as ל (\"רלז\"); רצז fits YD 297 (kilayim)",
+  "ג: \"רפב\" - last letter (Rashi script) read as ב, compared with the ב of \"בכ\"מ\" on the same line"
+ ]
+}

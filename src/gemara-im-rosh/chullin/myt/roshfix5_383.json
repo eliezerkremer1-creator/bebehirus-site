@@ -1,0 +1,24 @@
+{
+ "page": 383,
+ "perek": 5,
+ "first_words": "כשחל להיות בשני בשבת הכל שוחטין",
+ "last_words": "הלילה: הדרן עלך אותו ואת בנו",
+ "words_checked": 315,
+ "fixes": [
+  {
+   "perek": 5,
+   "old": "מה שאין כן בכלא השנה",
+   "new": "מה שאין כן בכל השנה",
+   "why": "stray א (note marker א) fused: print בכל א) השנה"
+  },
+  {
+   "perek": 5,
+   "old": "אלא ודא אין לחוש",
+   "new": "אלא ודאי אין לחוש",
+   "why": "print ודאי"
+  }
+ ],
+ "notes": [
+  "Page ends at 'הדרן עלך אותו ואת בנו'; chapter 6 ignored."
+ ]
+}

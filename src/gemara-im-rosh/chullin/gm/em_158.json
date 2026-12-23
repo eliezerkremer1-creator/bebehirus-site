@@ -1,0 +1,46 @@
+{
+ "page": 158,
+ "entries": [
+  {
+   "mark": "נז",
+   "text": "א ב ג מיי' פ\"ב מהל' טומאת אוכלין הל' ו:",
+   "before": "אוכלין מפני שהוא",
+   "after": "וכל שהוא חי אינו",
+   "note": "Gemara letter א here; ב before 'משימותו' (before: 'וב\"ה אומרים' preceded by 'משיצודו', i.e. 'משיצודו וב\"ה אומרים', after: 'משימותו רבי עקיבא אומר'); ג before 'נולדו' (before: 'בעי רב חסדא', after: 'נולדו בדגים סימני טרפה')"
+  },
+  {
+   "mark": "נח",
+   "text": "ד מיי' פ\"ז מהל' מאכלות אסורות הל' א סמג לאוין קלה טוש\"ע י\"ד סי' סד סעיף ב בהגה\"ה:",
+   "before": "רבי יוחנן אמר",
+   "after": "חלבו כחלב בהמה ורבי",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "נט",
+   "text": "ה מיי' שם הל' ד טוש\"ע שם סעיף ג:",
+   "before": "רבי יוחנן אמר",
+   "after": "חלבו כחלב בהמה חדשים",
+   "note": "Gemara letter ה (line 'בן ט\\' חי ואכל רבי יוחנן אמר ה חלבו כחלב')"
+  },
+  {
+   "mark": "ס",
+   "text": "ו מיי' פ\"א מהלכות מעשה קרבנות הל' יט:",
+   "before": "שמעון בן לקיש",
+   "after": "מה חלב ושתי כליות",
+   "note": "Gemara letter ו (a bracketed Hagahot mark 'ב]' precedes it, omitted)"
+  },
+  {
+   "mark": "סא",
+   "text": "ז מיי' פ\"ה מהלכות מאכלות אסורות הל' טו ופ\"ב מהל' אבות הטומאה הל' ז סמג לאוין קלו טוש\"ע י\"ד סי' יג סעיף ג:",
+   "before": "אוסר רבא אמר",
+   "after": "לדברי המתיר נמי מותר",
+   "note": "Gemara letter ז (a Mesoret mark before רבא omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "On this amud the Ein Mishpat column is in the LEFT margin (Mesoret HaShas on the right)",
+  "נח: a small circle mark (Hagahot) is printed before \"מהל'\" in the column; omitted",
+  "נח: halacha letter after \"הל'\" read as א (Rashi script); \"סי' סד סעיף ב\" Rashi-script ב"
+ ]
+}

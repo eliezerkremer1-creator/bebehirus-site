@@ -1,0 +1,9 @@
+{
+ "page": 237,
+ "words_checked": 355,
+ "fixes": [],
+ "notes": [
+  "The typed file starts at 'היא עצמה בחלבה'. The scan's Rashi on this page starts with the end of the previous comment, which is in rashi_236.txt (see rfix_236 note).",
+  "'בכל ענינין שהוא' checked at 4x and 8x zoom: the print has ענינין, the same as the typed file."
+ ]
+}

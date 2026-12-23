@@ -1,0 +1,24 @@
+{
+ "page": 156,
+ "entries": [
+  {
+   "mark": "נ",
+   "text": "א מיי' פ\"ה מהלכות מאכלות אסורות הל' ו: ב [ש\"ע י\"ד סימן יד סעיף ו בהג\"ה]:",
+   "before": "ליה מאי קושיא",
+   "after": "כי אמרי אנא במיתה",
+   "note": "Gemara letter א here; ב before 'הושיט' (before: 'בעי רב הושעיא', after: 'הושיט את ידו למעי')"
+  },
+  {
+   "mark": "נא",
+   "text": "ג ד מיי' שם הל' יג יד סמג לאוין קלו טוש\"ע י\"ד סי' יג סעיף ג:",
+   "before": "ה' רגלים: מתני'",
+   "after": "השוחט את הבהמה ומצא",
+   "note": "Gemara letter ג (start of the Mishna) here; ד before 'שחיטת אמו' (before: 'ר\"מ וחכמים אומרים', after: 'שחיטת אמו מטהרתו ר\"ש')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נ: ב (the second line of the entry) has no bold mark of its own; included in entry נ",
+  "A small \"ג)\" in parentheses before \"כעין מיתה\" is a different marker (parenthesized), not the Ein Mishpat ג"
+ ]
+}

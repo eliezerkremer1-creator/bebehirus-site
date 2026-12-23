@@ -1,0 +1,8 @@
+{
+ "page": 213,
+ "words_checked": 485,
+ "fixes": [],
+ "notes": [
+  "Coverage matches; print catchword 'ה\"ג' not in typed (correct)."
+ ]
+}

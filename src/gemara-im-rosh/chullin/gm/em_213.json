@@ -1,0 +1,46 @@
+{
+ "page": 213,
+ "entries": [
+  {
+   "mark": "קא",
+   "text": "א מיי' פ\"ד מהל' מאכלות אסורות הלכה ג:",
+   "before": "",
+   "after": "אכל צפור טהורה בחייה",
+   "note": "Gemara letter א at the very start of the page (no Gemara words before it on this page)"
+  },
+  {
+   "mark": "קב",
+   "text": "ב מיי' פ\"ב שם הלכה כא:",
+   "before": "שהוא במיתתה בכזית",
+   "after": "וטמאה בין בחייה בין",
+   "note": ""
+  },
+  {
+   "mark": "קג",
+   "text": "ג מיי' פ\"ה שם הל' א [טור י\"ד סי' סב וברב אלפס פ\"ד דמכילתין דף רפב:]:",
+   "before": "הנפש עם הבשר",
+   "after": "זה אבר מן החי",
+   "note": ""
+  },
+  {
+   "mark": "קד",
+   "text": "ד מיי' פ\"ד שם הל' י סמג לאוין קלג טוש\"ע י\"ד סי' סב סעיף ב [וברב אלפס שם]:",
+   "before": "טרפה לא תאכלו",
+   "after": "זה בשר מן החי",
+   "note": ""
+  },
+  {
+   "mark": "קה",
+   "text": "ה מיי' שם הל' ו סמג לאוין קלד:",
+   "before": "בשר מן החי",
+   "after": "ובשר מן הטרפה ור\"ש",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "EM in Rashi script: קא \"פ\"ד\" (ד/ר), קב \"פ\"ב\" (ב/ג) and \"כא\", קג \"הל' א\" and \"רפב\", קד \"קלג\" (has a foot) - read by shape.",
+  "קג: Gemara letter ג is before the first \"זה אבר מן החי\" (R. Yochanan); קה: Gemara letter ה before \"ובשר מן הטרפה\" at the start of a line (first occurrence).",
+  "Parenthesized letters (ה) before נטל, (ג) before בחייה, (א) before אין are not Ner Mitzva letters; omitted."
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "page": 135,
+ "words_checked": 411,
+ "fixes": [
+  {
+   "old": "ולא ראה הלכך חזרה וכתב ראה",
+   "new": "ולא ראה הלכך חזר וכתב ראה",
+   "why": "print: חזר (no ה)"
+  },
+  {
+   "old": "מאי קמ\"ל הא ודאי פשיטא דאי הוו טפי הוה מני להו: ישנה דרך קצרה ואין לך עוד טהורה ובעופות אין לך עוד טמאה:",
+   "new": "ישנה דרך קצרה ואין לך עוד טהורה ובעופות אין לך עוד טמאה: מאי קמ\"ל הא ודאי פשיטא דאי הוו טפי הוה מני להו:",
+   "why": "order of comments: in the print d\"h ישנה דרך קצרה comes BEFORE d\"h מאי קמ\"ל"
+  }
+ ],
+ "notes": [
+  "Order fix is longer than 7 words (two whole comments swapped). The print has a Mesoret-haShas note mark before ישנה; wording identical."
+ ]
+}

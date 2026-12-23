@@ -1,0 +1,8 @@
+{
+ "page": 277,
+ "words_checked": 570,
+ "fixes": [],
+ "notes": [
+  "Coverage matches the scan; after the last Rashi words the print has a Rashi-area heading 'הדרן עלך הזרוע והלחיים' which is not in rashi_277.txt (perek-end banner, not Rashi text)."
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "page": 122,
+ "entries": [
+  {
+   "mark": "רל",
+   "text": "א ב מיי' פ\"ח מהל' שחיטה הלכה טו סמג עשין סג טוש\"ע י\"ד סימן נה סעיף א:",
+   "before": "למעייניה וחייטיה לכרסיה:",
+   "after": "נשתברו רגליה: ההוא צנא",
+   "note": "Two letters: א given here; ב is before 'בדקיה רבא בצומת הגידין' (before: 'דאתיא לקמיה דרבא')."
+  },
+  {
+   "mark": "רלא",
+   "text": "ג מיי' פ\"י שם הלכה ד סמג שם טוש\"ע י\"ד סימן נג סעיף א:",
+   "before": "יהודה אמר רב",
+   "after": "שמוטת יד בבהמה כשרה",
+   "note": ""
+  },
+  {
+   "mark": "רלב",
+   "text": "ד מיי' שם הלכה ד [וש\"ע י\"ד סי' נה סעיף ב]:",
+   "before": "ירך בבהמה טרפה)",
+   "after": "שמוטת ירך בעוף טרפה",
+   "note": "The words before the mark are the end of a parenthesized passage '(שמוטת ירך בבהמה טרפה)'; closing parenthesis kept."
+  },
+  {
+   "mark": "רלג",
+   "text": "ה מיי' שם סמג שם טוש\"ע שם [סי' נג] ס\"ג:",
+   "before": "הריאה ושמואל אמר",
+   "after": "תיבדק וכן אמר ר'",
+   "note": ""
+  },
+  {
+   "mark": "רלד",
+   "text": "ו טוש\"ע י\"ד סי' נג סעיף א [ה]:",
+   "before": "של מוח אלא",
+   "after": "אין לו לא לינפל",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (e.g. before 'והא', 'נהרא') ignored",
+  "רל/רלא/רלד: final small Rashi-type letter of 'סעיף' read as א (could be ח)",
+  "רלד Gemara mark before 'אין לו' is very small; read as ו"
+ ]
+}

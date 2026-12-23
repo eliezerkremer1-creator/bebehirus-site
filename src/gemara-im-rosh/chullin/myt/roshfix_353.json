@@ -1,0 +1,24 @@
+{
+ "page": 353,
+ "perek": 3,
+ "first_words": "ניטל הטחול אמר רב עוירא משמיה",
+ "last_words": "שהיתה גדולה והקטינה וניכר החסרון במקומה.",
+ "words_checked": 442,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "שנו אלא ניטל דל אבל ניקב",
+   "new": "שנו אלא ניטל אבל ניקב",
+   "why": "'דל' is a leftover of note marker (רל), not in the Rosh"
+  },
+  {
+   "perek": 3,
+   "old": "הגיע. ומים זכים לא אמרן אלא דצילי",
+   "new": "הגיע. ומים זכים דכשרים לא אמרן אלא דצילי",
+   "why": "print adds [דכשרים] in square brackets (emendation = add); typed lacks it"
+  }
+ ],
+ "notes": [
+  "References printed in parentheses - (לעיל סי' כו), (לעיל סי' כב) - appear in the typed text without parentheses; not reported as fixes per README."
+ ]
+}

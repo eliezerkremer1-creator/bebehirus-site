@@ -1,0 +1,14 @@
+{
+ "page": 124,
+ "words_checked": 303,
+ "fixes": [
+  {
+   "old": "רב פפא: שמע מינה מדרב הונא: קישות",
+   "new": "רב פפא: קישות",
+   "why": "in the print the comment 'שמע מינה. מדרב הונא:' comes after the קישות/אסורה comments, as the first Rashi of the next amud (scan p-125); not on this page"
+  }
+ ],
+ "notes": [
+  "Print emendations [עובר], [טרפה] are in the typed text as in the print."
+ ]
+}

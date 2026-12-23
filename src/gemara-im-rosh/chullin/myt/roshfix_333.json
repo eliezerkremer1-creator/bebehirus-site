@@ -1,0 +1,24 @@
+{
+ "page": 333,
+ "perek": 3,
+ "first_words": "במקום ששוכבות זו אצל זו דהיינו",
+ "last_words": "מלחות הריאה וכשירה. והסירכא אם יפרוך",
+ "words_checked": 392,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "אונא סריכא על גבי חבירתה היא",
+   "new": "אונא סריכא על חבירתה היא",
+   "why": "print has (גבי) in round parentheses = delete"
+  },
+  {
+   "perek": 3,
+   "old": "ואמרו לו שמעט עליך",
+   "new": "ואמרו לו שמענו עליך",
+   "why": "print: שמענו"
+  }
+ ],
+ "notes": [
+  "Not reported per rules (source reference): typed has \"הא אמרינן דף מז: דקרום\" with the reference as plain text; in the print it is \"(דף מז:)\" in parentheses - consider putting it in parentheses."
+ ]
+}

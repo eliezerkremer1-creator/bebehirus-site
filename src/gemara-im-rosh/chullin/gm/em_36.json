@@ -1,0 +1,29 @@
+{
+ "page": 36,
+ "entries": [
+  {
+   "mark": "ק",
+   "text": "א מיי' פ\"א מהלכות שחיטה הלכה כט סמג עשין סג טוש\"ע יו\"ד סימן יא סעיף ב:",
+   "before": "דסומא ש\"מ: מתני'",
+   "after": "השוחט בשבת וביום הכיפורים",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (next to Mesoret mark), right after the first word of the Gemara on this amud (\"מתני'\"); \"דסומא ש\"מ:\" are the last words of the previous amud (p-035)"
+  },
+  {
+   "mark": "קא",
+   "text": "ב מיי' פכ\"א מהל' שבת הלכה יח ועי' במ\"מ ובכ\"מ סמג שם טוש\"ע א\"ח סימן שכד סעי' ו ז:",
+   "before": "דהכנה היא דתנן",
+   "after": "מחתכין את הדילועין לפני",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב (next to Mesoret mark)"
+  },
+  {
+   "mark": "",
+   "text": "ג [מיי' פ\"ז מהלכות מעשר הלכה א]:",
+   "before": "ורבי יוסי ור\"ש",
+   "after": "אוסרין התם",
+   "note": "entry has no bold serial mark (begins directly with the Ner Mitzva letter ג). mark in Gemara printed as the Ner Mitzva letter ג; the mark is near the end of the amud: only \"אוסרין\" and the catchword \"התם\" follow on this page"
+  }
+ ],
+ "uncertain": [
+  "third entry: no serial mark printed - 'mark' left empty"
+ ]
+}

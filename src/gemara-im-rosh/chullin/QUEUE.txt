@@ -1,0 +1,9 @@
+PENDING agents (launch when slots free; prompts same pattern as launched ones):
+NOTE units.json: Rosh perek 9,10,11 relabeled to 10,11,12 and relinked (backup units.pre_relink.json). Rosh has no ch.9.
+NOTE: rfix_189 ואיסור per print (likely misprint for ואיתור) - apply per print
+NOTE: kitzur_p7 lacked full second re-read pass
+NOTE: rashi_236 last 215 words belong to 237 page (page-assignment only, text fine)
+NOTE: gfix_259 print 'כתוכה' misprint - typed בתוכה kept. DC6 386-388 single-pass; MYT6 388 א 'פצולים' check
+NOTE: rfix_291 Rashi order follows Bach in typed text; print order differs - keep typed? decide (default: follow print)
+NOTE: Rosh p11 siman marks differ from print (print: ב at 'מתני לא הספיק', ג at 'היו לו'); typed has ב at 'היו לו' - fix siman labels before kitzur mapping. roshfixL_454 'ועוד דאיכא' per print
+DONE: gemara 257 לאו fixed per scan

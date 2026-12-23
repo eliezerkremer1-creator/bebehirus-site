@@ -1,0 +1,8 @@
+{
+ "page": 221,
+ "words_checked": 55,
+ "fixes": [],
+ "notes": [
+  "COVERAGE MISMATCH: the page's Rashi begins 'עד הפרק. השני שבאמצע אצבעות...והוא בגב היד:' - those words are in rashi_220.txt, not here (checked there, they match). rashi_221.txt starts at 'קידוש ידים ורגלים' and matches the print to the end 'ומלטמאם:' (catchword פקתא)."
+ ]
+}

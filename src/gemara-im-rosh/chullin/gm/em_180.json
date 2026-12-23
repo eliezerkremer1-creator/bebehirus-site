@@ -1,0 +1,31 @@
+{
+ "page": 180,
+ "entries": [
+  {
+   "mark": "כ",
+   "text": "א מיי' פי\"ד מהלכות שחיטה הל' י טוש\"ע י\"ד סי' כח סעיף יז:",
+   "before": "לערב שבת: מתני'",
+   "after": "חרש שוטה וקטן ששחטו",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כא",
+   "text": "ב מיי' פי\"ב שם הל' ד סמג לאוין קמב טוש\"ע י\"ד סי' טז סעיף ט:",
+   "before": "עצמן רבי מאיר",
+   "after": "מתיר לשחוט אחריהן וחכמים",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before רבי omitted)"
+  },
+  {
+   "mark": "כב",
+   "text": "ג מיי' פט\"ז מהל' שאר אבות הטומאה הל\"ג:",
+   "before": "מאיר מטהר וחכמים",
+   "after": "מטמאין מפני שדרכו של",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כ: \"סעיף יז\" - small letters; could be יח",
+  "כא: \"קמב\" - last letter read as ב (same Rashi-script glyph as in \"הל' ב\"); elsewhere in this chapter the Smag for oso v'es beno is \"לאוין קמט\""
+ ]
+}

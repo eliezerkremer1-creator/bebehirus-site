@@ -1,0 +1,44 @@
+{
+ "page": 142,
+ "entries": [
+  {
+   "mark": "רעט",
+   "text": "א מיי' פ\"ב מהל' מאכלות אסורות הל' יח עי' מ\"מ סמג עשין סב טוש\"ע י\"ד סי' פד ס\"ב:",
+   "before": "הכל מאי רבי",
+   "after": "חריצין ונעיצין לאיסורא ומאי",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א."
+  },
+  {
+   "mark": "רפ",
+   "text": "ב מיי' שם הל' כ טוש\"ע שם סעיף ג:",
+   "before": "אמר רב הונא",
+   "after": "לא לשפי איניש שיכרא",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב."
+  },
+  {
+   "mark": "רפא",
+   "text": "ג מיי' שם הל' יט טוש\"ע שם סעיף א:",
+   "before": "",
+   "after": "",
+   "note": "Mark not found: no unparenthesized small ג found in the Gemara text of this page. The only ג-like mark is a parenthesized one, (ג), before \"אמר שמואל\" (after \"הא לא סיננן שרי\"), which looks like a Mesoret HaShas mark, so it was not taken."
+  },
+  {
+   "mark": "רפב",
+   "text": "ד מיי' שם הל' כ טוש\"ע שם סעיף ג:",
+   "before": "השורץ על הארץ",
+   "after": "לרבות יבחושין שסיננן טעמא",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד."
+  },
+  {
+   "mark": "רפג",
+   "text": "ה מיי' שם הל' טו טוש\"ע שם סעיף ו:",
+   "before": "שרי אמר שמואל",
+   "after": "קישות שהתליעה באביה",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ה. (after a small circled mark)."
+  }
+ ],
+ "uncertain": [
+  "רפא: Gemara mark not found - possibly it is the parenthesized (ג) before \"אמר שמואל\" (before: \"לא סיננן שרי\", after: \"אמר שמואל קישות שהתליעה\"); needs a human check",
+  "רפג text: \"הל' טו\" read as טו (could be טז)"
+ ]
+}

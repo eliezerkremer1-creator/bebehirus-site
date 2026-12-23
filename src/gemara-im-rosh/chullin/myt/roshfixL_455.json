@@ -1,0 +1,33 @@
+{
+ "page": 455,
+ "fixes": [
+  {
+   "perek": 11,
+   "old": "דברי תורה.והא אמר",
+   "new": "דברי תורה. והא אמר",
+   "why": "two words run together"
+  },
+  {
+   "perek": 11,
+   "old": "מנה ופרם ובלבד",
+   "new": "מנה ופרס ובלבד",
+   "why": "ם for ס (print ופרס)"
+  },
+  {
+   "perek": 11,
+   "old": "רבי אלעזר אמר כל שהו",
+   "new": "רבי אלעזר כל שהו",
+   "why": "print has (אמר) in round parentheses = delete"
+  },
+  {
+   "perek": 11,
+   "old": "שילבננו ויחננו לו",
+   "new": "שילבננו ויתננו לו",
+   "why": "ח for ת"
+  }
+ ],
+ "words_checked": 556,
+ "notes": [
+  "siman markers ch.11: print has siman ב at 'מתני' לא הספיק ליתנו' and ג at 'היו לו שני מינין'; typed has no marker before 'מתני' לא הספיק' and 【ב】 at 'היו לו' (not a word fix)"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "page": 260,
+ "entries": [
+  {
+   "mark": "סג",
+   "text": "א מיי' פכ\"ה מהל' טומאת מת הל\"ו:",
+   "before": "ר' יוסי אומר",
+   "after": "רואין מכנגד השקוף ולפנים",
+   "note": "Gemara letter א at the start of a line (a bracketed Shita Mekubetzet mark after רואין omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter; before/after are given around that letter.",
+  "סג: last letter of 'הל\"ו' could be ו or ז (Rashi script, no clear flag on top); read as ו"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "page": 99,
+ "entries": [
+  {
+   "mark": "נד",
+   "text": "א מיי' פ\"ו מהל' שחיטה הל\"ג סמג עשין סג טוש\"ע יו\"ד סימן לא ס\"ד:",
+   "before": "עצמן איני יודע",
+   "after": "ומסתברא כלפנים רבי ירמיה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "נה",
+   "text": "ב מיי' שם הל\"ה סמג שם טוש\"ע יו\"ד סי' מ סעי' א:",
+   "before": "לבית חללו קתני",
+   "after": "מה לי חלל גדול",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "נו",
+   "text": "ג ד מיי' שם טוש\"ע שם סעיף ד וסי' לד ס\"י:",
+   "before": "הלב רב אמר",
+   "after": "במשהו ושמואל אמר ברובו",
+   "note": "Gemara has two marks: ג (here) and ד: before \"דפנות סלקא דעתך\", after \"אלא שעל גבי דופני\""
+  },
+  {
+   "mark": "נז",
+   "text": "ה מיי' שם פ\"ט הל\"א סמג שם טוש\"ע שם סי' לג סעיף א:",
+   "before": "נשבר השדרה: ת\"ר",
+   "after": "חוט השדרה שנפסק ברובו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה (preceded by a Mesoret HaShas mark)"
+  },
+  {
+   "mark": "נח",
+   "text": "ו מיי' שם טוש\"ע שם סעי' ב:",
+   "before": "אמר רב הונא",
+   "after": "אין הלכה כרבי יעקב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  },
+  {
+   "mark": "נט",
+   "text": "ז מיי' שם טוש\"ע שם סעיף א:",
+   "before": "רובו רב אמר",
+   "after": "רוב עורו ואמרי לה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "ס",
+   "text": "ח ט י כ מיי' שם הל' ב טוש\"ע שם סעיף ג:",
+   "before": "יהושע בן לוי",
+   "after": "נתמרך פסול נתמסמס פסול",
+   "note": "Gemara has four marks: ח (here); ט: before \"ואיזוהי המסמסה המרכה\", after \"כל שנשפך כקיתון מסמסה\"; י: before \"שנשפך כקיתון מסמסה\", after \"כל שאינו יכול לעמוד\"; כ: before \"מפני כבדו מאי\", after \"תיקו בי רב אמרי\""
+  },
+  {
+   "mark": "סא",
+   "text": "ל מיי' שם הל\"ח [ופ\"ו הלכה ד] טוש\"ע שם סעיף ד [וסי' לא סעיף ב]:",
+   "before": "אמרי נתמסמס פסול",
+   "after": "נתמזמז כשר מיתיבי רשב\"א",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ל"
+  },
+  {
+   "mark": "סב",
+   "text": "מ מיי' שם פ\"ט הלכה ג ד ועיין בכ\"מ טוש\"ע י\"ד סימן לג ס\"ה:",
+   "before": "תא אגמרך גמרא",
+   "after": "הכי אמר שמואל עד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter מ"
+  }
+ ],
+ "uncertain": [
+  "נד: 'סימן לא ס\"ד' - small type",
+  "סב: 'י\"ד' printed without ו (not יו\"ד)"
+ ]
+}

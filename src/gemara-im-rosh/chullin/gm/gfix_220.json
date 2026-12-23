@@ -1,0 +1,14 @@
+{
+ "page": 220,
+ "words_checked": 421,
+ "fixes": [
+  {
+   "old": "אבל מטבילין בהן הידים",
+   "new": "אבל מטבילין בהם הידים",
+   "why": "print: בהם (final mem), confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches; last 5 lines widen to the left (catchword עד)."
+ ]
+}

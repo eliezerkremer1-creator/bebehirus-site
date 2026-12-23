@@ -1,0 +1,24 @@
+{
+ "page": 288,
+ "entries": [
+  {
+   "mark": "טו",
+   "text": "א מיי' פי\"ג מהל' שחיטה הל' יא טוש\"ע י\"ד סי' רצב סעיף א:",
+   "before": "כהנא אהא דתניא",
+   "after": "אם טרפה חייב בשילוח",
+   "note": "Gemara letter א (at the start of a line)"
+  },
+  {
+   "mark": "טז",
+   "text": "ב מיי' שם הל' ט טוש\"ע שם סעיף ז:",
+   "before": "טרפה חייב בשילוח",
+   "after": "אפרוחים טרפות פטור משילוח",
+   "note": "Gemara letter ב"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "טו: 'הל' יא' and 'סעיף א' - hooked glyph read as א",
+  "All other small letters in the Gemara of this amud are parenthesized Mesoret marks"
+ ]
+}

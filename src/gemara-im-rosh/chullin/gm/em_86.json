@@ -1,0 +1,38 @@
+{
+ "page": 86,
+ "entries": [
+  {
+   "mark": "קכה",
+   "text": "א מיי' פ\"ב מהל' שחיטה הלט\"ו סמג עשין סג טוש\"ע יו\"ד סי' ד סעי' א:",
+   "before": "רבי יוחנן אמר",
+   "after": "פסולה ר\"ש בן לקיש",
+   "note": "Gemara mark printed as letter א (first of two 'רבי יוחנן אמר פסולה' passages)."
+  },
+  {
+   "mark": "קכו",
+   "text": "ב מיי' פט\"ו מהל' פסולי מוקדשין הלכה י:",
+   "before": "יוחנן אמר פסולה",
+   "after": "מחשבין מעבודה לעבודה וילפינן",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "קכז",
+   "text": "ג מיי' פ\"ב מהל' שחיטה הלט\"ו:",
+   "before": "מחשבין מעבודה לעבודה",
+   "after": "וילפינן חוץ מפנים ריש",
+   "note": "Gemara mark printed as letter ג (at start of line)."
+  },
+  {
+   "mark": "קכח",
+   "text": "ד מיי' פט\"ו מהל' פסולי מוקדשין הלכה י:",
+   "before": "רבי יוחנן אמר",
+   "after": "פסולה ר\"ש בן לקיש",
+   "note": "Gemara mark printed as letter ד (second 'רבי יוחנן אמר פסולה', after 'לזרוק דמה שלא לשמה')."
+  }
+ ],
+ "uncertain": [
+  "קכו/קכח: 'פט\"ו' read as פ+ט+ו (Rashi script); 'הלכה י' (single yod).",
+  "קכה: 'סעי' א' - Rashi alef.",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

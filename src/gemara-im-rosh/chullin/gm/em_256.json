@@ -1,0 +1,39 @@
+{
+ "page": 256,
+ "entries": [
+  {
+   "mark": "נב",
+   "text": "א ב מיי' פט\"ז מהל' כלים הל' א:",
+   "before": "לשלשה ורמינהו",
+   "after": "תנור תחלתו ארבעה ושיריו",
+   "note": "Gemara letter א (a hagahot mark 'א)' preceding it omitted); ב before 'במה' (before: 'מאיר וחכמים אומרים', after: 'במה דברים אמורים בגדול')"
+  },
+  {
+   "mark": "נג",
+   "text": "ג מיי' פ\"א מהל' שאר אבות הטומאות הל' יא:",
+   "before": "למושב זב: מתני'",
+   "after": "עור שיש עליו כזית",
+   "note": "Gemara letter ג (a Mesoret mark preceding it omitted)"
+  },
+  {
+   "mark": "נד",
+   "text": "ד ה מיי' שם הל' יב:",
+   "before": "רבי עקיבא אומר",
+   "after": "לא במגע ולא במשא",
+   "note": "Gemara letter ד here; ה before 'ומודה' (before: 'במגע ולא במשא', after: 'ומודה רבי עקיבא בשני'); a hagahot mark preceding ומודה omitted"
+  },
+  {
+   "mark": "נה",
+   "text": "ו ז מיי' שם הל' יא:",
+   "before": "אמר רבי יוחנן",
+   "after": "לא שנו אלא פלטתו",
+   "note": "Gemara letter ו here; ז before 'כדאמר' (before: 'ארישא ואלא קשיא', after: 'כדאמר רב פפא במרודד'); 'במרודד' is the catchword at the foot of the page"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נה: Gemara letter ז before 'כדאמר' is small; could be read as י, taken as ז by sequence.",
+  "נה: 'הל' יא' and נג: 'הל' יא' - Rashi-script א.",
+  "נב: 'פט\"ז' read as ט\"ז."
+ ]
+}

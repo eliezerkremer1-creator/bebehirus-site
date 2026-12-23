@@ -1,0 +1,12 @@
+{
+ "page": 131,
+ "words_checked": 449,
+ "fixes": [
+  {
+   "old": "אלא תורים דכתיב רחמנא למה",
+   "new": "אלא תורים דכתב רחמנא למה",
+   "why": "print (dibur hamaschil): דכתב"
+  }
+ ],
+ "notes": []
+}

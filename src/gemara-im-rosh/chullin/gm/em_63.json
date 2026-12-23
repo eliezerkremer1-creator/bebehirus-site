@@ -1,0 +1,36 @@
+{
+ "page": 63,
+ "entries": [
+  {
+   "mark": "ח",
+   "text": "א מיי' פ\"ו מהל' מעשה קרבנות הלכה ה והלכה יא:",
+   "before": "כיצד הוא עושה",
+   "after": "חופה את הפדר על",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "ט",
+   "text": "ב מיי' פ\"א מהל' אבות הטומאה הל\"א ב:",
+   "before": "לעוף ועוף לבהמה",
+   "after": "בהמה מטמאה במגע ובמשא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "י",
+   "text": "ג ד מיי' שם פ\"ג הל\"א:",
+   "before": "במגע ובמשא עוף",
+   "after": "אינו מטמא במגע ובמשא",
+   "note": "Gemara has two marks: ג (here) and ד: before \"במגע ובמשא עוף\", after \"מטמא בגדים אבית הבליעה\""
+  },
+  {
+   "mark": "יא",
+   "text": "ה מיי' פ\"א מהל' שחיטה הל\"ג ועיין בכ\"מ ובל\"מ סמג עשין סג טוש\"ע יו\"ד סי' יג ס\"א:",
+   "before": "הים יאסף להם",
+   "after": "באסיפה בעלמא סגי להו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  }
+ ],
+ "uncertain": [
+  "ט: 'הל\"א ב:' read as printed (gershayim between ל and א)"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "page": 117,
+ "words_checked": 537,
+ "fixes": [
+  {
+   "old": "אבל נטילת ירך דרב",
+   "new": "אבל נטולת ירך דרב",
+   "why": "print: נטולת (vav, not yod; confirmed at 4x)"
+  },
+  {
+   "old": "בוקא ראש הקוליא התחובה בחור עצם האליה שקורין הנק\"א: ניביה גיד שבראשו שמחובר בחור וקטן הוא מאד: מתעכל נרקב:",
+   "new": "ניביה גיד שבראשו שמחובר בחור וקטן הוא מאד: מתעכל נרקב: בוקא ראש הקוליא התחובה בחור עצם האליה שקורין הנק\"א:",
+   "why": "word order: in the print 'בוקא' comes AFTER 'ניביה ... מתעכל נרקב:' and before 'דלא מתחמי' (a note mark stands before בוקא in the print). Transposition of whole comments."
+  },
+  {
+   "old": "נטמאת המטה טהורה: מאי",
+   "new": "נטמאת המטה טהור: מאי",
+   "why": "print: טהור (no final ה; confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "Coverage matches. Both transpositions follow the order of the print; the typed file has the logical/Gemara order."
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "page": 43,
+ "entries": [
+  {
+   "mark": "קכו",
+   "text": "א (מיי' פ\"א מהל' שחיטה הלי\"ז) סמג עשין סג טוש\"ע יו\"ד סי' יח סעי' ה:",
+   "before": "שנינו תנו רבנן",
+   "after": "סכין שיש בה פגימות",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (next to Mesoret mark), at the very start of the Gemara on this amud; 'before' words are the last line of p-042 (catchword סכין)"
+  },
+  {
+   "mark": "קכז",
+   "text": "ב מיי' שם הלי\"ד טוש\"ע שם סעי' ב:",
+   "before": "אלא פגימה אחת",
+   "after": "אוגרת פסולה מסוכסכת כשרה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "קכח",
+   "text": "ג מיי' שם הלט\"ו וט\"ז טוש\"ע שם סעי' ד:",
+   "before": "אוגרת משתי רוחות",
+   "after": "מסוכסכת מרוח אחת מאי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קכט",
+   "text": "ד ה ו מיי' שם טוש\"ע שם בהגה\"ה:",
+   "before": "מחליש מורשא בזע",
+   "after": "דקאים ארישא דסכינא סוף",
+   "note": "Gemara has three marks: ד (here); ה: before \"כי אתא בזע\", after \"כגון שהוליך ולא הביא\"; ו: before \"הביא אמר רבא\", after \"ג' מדות בסכין אוגרת\""
+  },
+  {
+   "mark": "קל",
+   "text": "ז מיי' שם הלי\"ז טוש\"ע שם סעי' ח:",
+   "before": "שחט שחיטתו כשרה",
+   "after": "עולה ויורד בסכין שוחט",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "קלא",
+   "text": "ח מיי' שם הלי\"ח טוש\"ע שם סעי' ו:",
+   "before": "מאי אמר ליה",
+   "after": "מאן יהיב לן מבשריה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "",
+   "text": "ט [מיי' שם הלכה כו טוש\"ע שם סעיף ג]:",
+   "before": "אמר רב חסדא",
+   "after": "מנין לבדיקת סכין מן",
+   "note": "entry has no bold serial mark (begins directly with the Ner Mitzva letter ט). mark in Gemara printed as the Ner Mitzva letter ט"
+  },
+  {
+   "mark": "קלב",
+   "text": "י מיי' שם הלכה כג טוש\"ע שם סעי' ט:",
+   "before": "אמר רב פפא",
+   "after": "צריכא בדיקה אבישרא ואטופרא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י (very small; identified by sequence)"
+  },
+  {
+   "mark": "קלג",
+   "text": "כ ל מיי' פ\"ז מהל' ביאת מקדש הל\"ב ופ\"ב מהל' איסורי מזבח הל\"א והל\"ד ופ\"ב מהל' בכורות הל\"א טוש\"ע יו\"ד סי' שט סעי' ב:",
+   "before": "פגימת עצם בפסח",
+   "after": "פגימת אוזן בבכור פגימת",
+   "note": "Gemara has two marks: כ (here) and ל: before \"פגימת אוזן בבכור\", after \"פגימת מום בקדשים ורב\""
+  }
+ ],
+ "uncertain": [
+  "entry ט: no serial mark printed - 'mark' left empty",
+  "קכח: 'הלט\"ו וט\"ז' - second abbreviation read as וט\"ז (ט vs ע small)",
+  "Gemara marks ו (before ג' מדות) and י (before צריכא) are tiny and were identified partly by sequence"
+ ]
+}

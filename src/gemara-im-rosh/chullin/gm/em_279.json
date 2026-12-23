@@ -1,0 +1,47 @@
+{
+ "page": 279,
+ "entries": [
+  {
+   "mark": "י",
+   "text": "א ב מיי' פ\"א מהל' תרומות הל' כ טוש\"ע י\"ד סי' שלא סעיף יא:",
+   "before": "שלקחו שדה בשותפות",
+   "after": "טבל וחולין מעורבים זה",
+   "note": "Gemara letter א here (at the start of a line); ב before 'שותפות' (before: 'אין ברירה אבל', after: 'שותפות דעובד כוכבים דברי')"
+  },
+  {
+   "mark": "יא",
+   "text": "ג מיי' פ\"ד שם הל' ח טוש\"ע י\"ד סי' שלא סעיף לה:",
+   "before": "אין דשותפות לא",
+   "after": "כתב רחמנא תרומותיכם אלא",
+   "note": "Gemara letter ג (first 'דשותפות לא כתב רחמנא', the one about תרומותיכם)"
+  },
+  {
+   "mark": "יב",
+   "text": "ד מיי' פ\"ו מהלכות בכורים הל' ו' טוש\"ע י\"ד סי' של סעיף ב:",
+   "before": "כאן דשותפות לא",
+   "after": "כתב רחמנא עריסותיכם אלא",
+   "note": "Gemara letter ד (the 'לא כתב רחמנא' about עריסותיכם)"
+  },
+  {
+   "mark": "יג",
+   "text": "ה מיי' פ\"ד מהלכות בכורות הל' א טוש\"ע י\"ד סי' שכ סעיף ב:",
+   "before": "אין דשותפות לא",
+   "after": "כתב רחמנא ובכורות בקרכם",
+   "note": "Gemara letter ה (the 'לא כתב רחמנא' about ובכורות בקרכם)"
+  },
+  {
+   "mark": "יד",
+   "text": "ו מיי' שם טוש\"ע שם סעיף ג:",
+   "before": "וצאנך למה לי",
+   "after": "למעוטי שותפות עובד כוכבים",
+   "note": "Gemara letter ו"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "י: 'פ\"א', 'שלא', 'יא' - hooked glyph read as א",
+  "יב: 'הל' ו'' printed with a geresh after ו; 'סעיף ב' / יג 'סעיף ב' - Rashi-script ב (could be confused with ג)",
+  "Scripture citations in parentheses that appear in the typed Gemara are left out of the before/after strings",
+  "Parenthesized Mesoret marks (ג) before 'יש ברירה', (ג) before 'לישראל', (ד) before 'כדי', (א) before 'ישראל' are other apparatus and were not used"
+ ]
+}

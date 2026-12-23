@@ -1,0 +1,14 @@
+{
+ "page": 175,
+ "words_checked": 362,
+ "fixes": [
+  {
+   "old": "מתני' כסוי הדם משום דבעי",
+   "new": "כסוי הדם משום דבעי",
+   "why": "the label מתני' is not in the print: after 'הדרן עלך אותו ואת בנו' Rashi opens directly with the dibur 'כסוי הדם' (large initial word), confirmed at 3-4x. If מתני' is a deliberate section label of this edition, ignore (same as earlier pages 12/62/144/164)."
+  }
+ ],
+ "notes": [
+  "Rashi of ch.6 on this page: left (inner) column from 'כסוי הדם' under the heading 'הדרן עלך אותו ואת בנו', continuing in the left half-block under the Gemara to 'פטר להו מכיסוי:' (catchword וליפרקינהו). Coverage matches typed file exactly. The chapter-5 Rashi above the heading was skipped as instructed."
+ ]
+}

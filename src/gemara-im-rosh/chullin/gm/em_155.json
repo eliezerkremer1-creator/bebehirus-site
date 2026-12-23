@@ -1,0 +1,23 @@
+{
+ "page": 155,
+ "entries": [
+  {
+   "mark": "מח",
+   "text": "א ב מיי' פ\"ב מהל' שאר אבות הטומאה הלכה ה:",
+   "before": "באבר דבהמה ד\"ה",
+   "after": "אין שחיטה עושה ניפול",
+   "note": "Gemara letter א here; no separate Gemara letter ב was found on this page"
+  },
+  {
+   "mark": "מט",
+   "text": "ג מיי' פ\"ה מהל' מאכלות אסורות הל' ו סמג לאוין קלב טוש\"ע י\"ד סי' סב סעיף ג:",
+   "before": "טרפה לא תאכלו",
+   "after": "להביא האבר והבשר המדולדלין",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מח: entry has Ner Mitzva letters \"א ב\" but only letter א was found in the Gemara"
+ ]
+}

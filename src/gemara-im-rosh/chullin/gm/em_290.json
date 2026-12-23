@@ -1,0 +1,39 @@
+{
+ "page": 290,
+ "entries": [
+  {
+   "mark": "כה",
+   "text": "א ב ג מיי' פי\"ג מהל' שחיטה הל' ה ו ז סמג עשין סה טוש\"ע י\"ד סי' רצב סעיף ה:",
+   "before": "לאפרוחים: מתני'",
+   "after": "שלחה וחזרה אפי' ארבעה",
+   "note": "Gemara letter א here; ב before 'אמר' (before: 'תשלח את האם', after: 'אמר הריני נוטל את'); ג before 'נטל' (before: 'תשלח את האם', after: 'נטל את הבנים והחזירן'); a parenthesized Mesoret mark (ג) before 'נטל' omitted"
+  },
+  {
+   "mark": "כו",
+   "text": "ד מיי' פי\"א מהל' טומאת צרעת הל' א:",
+   "before": "והאי מצורע כיון",
+   "after": "דכמה דלא מטהר אסור",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "כז",
+   "text": "ה מיי' פי\"ג מהל' שחיטה הל' א וע\"ש סמג עשין סה טוש\"ע י\"ד סי' רצב סעיף ו:",
+   "before": "משלח וחכמים אומרים",
+   "after": "משלח ואינו לוקה זה",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "כח",
+   "text": "ו מיי' פי\"ח מהל' סנהדרין הל' ב:",
+   "before": "לוקה זה הכלל",
+   "after": "כל מצות לא תעשה",
+   "note": "Gemara letter ו"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כה: 'הל' ה ו ז' copied as printed (three halachot)",
+  "כו 'פי\"א'/'הל' א' and כז 'הל' א' - hooked glyph read as א; כח 'פי\"ח' is a plain ח",
+  "Parenthesized (ד) before 'לה', (ה) before 'ואימא', (ח) before 'הנוטל' are Mesoret marks"
+ ]
+}

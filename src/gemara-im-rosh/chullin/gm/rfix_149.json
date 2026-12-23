@@ -1,0 +1,8 @@
+{
+ "page": 149,
+ "words_checked": 447,
+ "fixes": [],
+ "notes": [
+  "Coverage: the typed rashi_149.txt stops at '...בהמה טהורה בכלל חיה טהורה:' but on the scan (p-149) Rashi of this amud continues for 12 more wide lines, from 'חבל על בן עזאי' to 'דמכולהו איכא למילף:'. That stretch is typed at the START of rashi_150.txt (through 'איכא למילף:'). It was compared against scan p-149 and matches word for word."
+ ]
+}

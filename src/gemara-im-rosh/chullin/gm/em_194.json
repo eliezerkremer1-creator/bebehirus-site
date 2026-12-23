@@ -1,0 +1,71 @@
+{
+ "page": 194,
+ "entries": [
+  {
+   "mark": "כב",
+   "text": "א מיי' פ\"ז מהל' מאכלות אסורות הל' ז [טוש\"ע י\"ד סי' סד סעיף ד]:",
+   "before": "",
+   "after": "חלב שהבשר חופה אותו",
+   "note": "Gemara letter א at the very start of the Gemara text of this page (the preceding words are on the previous page: 'רב יהודה אמר שמואל')"
+  },
+  {
+   "mark": "כג",
+   "text": "ב מיי' שם הל' ח טוש\"ע שם סעיף ז:",
+   "before": "יהודה אמר שמואל",
+   "after": "האי תרבא דתותי מתני",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "כד",
+   "text": "ג מיי' שם הל' ו טוש\"ע שם סעיף ח:",
+   "before": "יהודה אמר שמואל",
+   "after": "חלב שעל המסס ובית",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כה",
+   "text": "ד מיי' שם הל' ז טוש\"ע שם סעיף ו:",
+   "before": "יהודה אמר שמואל",
+   "after": "האי תרבא דקליבוסתא אסור",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "כו",
+   "text": "ה מיי' שם הל' יג סמג שם טוש\"ע י\"ד סי' סה סעיף א:",
+   "before": "יהודה אמר שמואל",
+   "after": "חוטין שביד אסורין אמר",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "כז",
+   "text": "ו מיי' שם הל' ט סמג שם טוש\"ע י\"ד סי' סד סעיף טו:",
+   "before": "יהודה אמר שמואל",
+   "after": "ריש מעיא באמתא בעי",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "כח",
+   "text": "ז מיי' שם הל' יא טוש\"ע שם סעיף יג:",
+   "before": "ואמר רב יהודה",
+   "after": "חוטין שבעוקץ אסורין חמשא",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "כט",
+   "text": "ח ט מיי' שם הל' יא טוש\"ע שם סעיף י:",
+   "before": "ירמיה בר אבא",
+   "after": "לא אסרה תורה אלא",
+   "note": "Gemara letter ח here; ט before 'אלא' (before: 'אין חייבין עליו', after: 'אלא דכוליה אמר ליה')"
+  },
+  {
+   "mark": "ל",
+   "text": "י מיי' שם הלכה יב טוש\"ע שם סעיף יב:",
+   "before": "נמי לא קשיא",
+   "after": "הא בעילאה הא בתתאה",
+   "note": "Gemara letter י"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter."
+ ]
+}

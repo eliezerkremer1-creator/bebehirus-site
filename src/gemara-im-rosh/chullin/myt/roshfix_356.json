@@ -1,0 +1,36 @@
+{
+ "page": 356,
+ "perek": 3,
+ "first_words": "טעמא כיון דקרקבן מינח נייח כדקאי",
+ "last_words": "נחמן ירוקין שלא האדימו ושלקן והאדימו",
+ "words_checked": 613,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "וכניקב זה שלא כנגד בלא זה דמי",
+   "new": "וכניקב זה בלא זה דמי",
+   "why": "print: (שלא כנגד) [בלא] - rejected words kept as plain text"
+  },
+  {
+   "perek": 3,
+   "old": "דמילתא דלא שכיחאא. אלא",
+   "new": "דמילתא דלא שכיחא. אלא",
+   "why": "stray extra א"
+  },
+  {
+   "perek": 3,
+   "old": "קיימא אמתניתין בנפלה לאור",
+   "new": "קיימא אמתניתין נפלה לאור",
+   "why": "print: נפלה (footnote mark 'ד)' before it; no ב)"
+  },
+  {
+   "perek": 3,
+   "old": "אמר ליה בטריפה א\"ל ולא יהא",
+   "new": "אמר ליה טריפה ולא יהא",
+   "why": "print: טריפה ה) (א\"ל) ולא - no ב; א\"ל is in round parentheses (delete)"
+  }
+ ],
+ "notes": [
+  "Three times on pages 355-356 the typed text has an extra ב exactly where the print has a footnote mark (א) / ד) / ה)): בירוקין, בנפלה, בטריפה - possibly taken from the footnote readings; reported per the print's main text."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "page": 292,
+ "words_checked": 166,
+ "fixes": [
+  {
+   "old": "לפירות על ידו חצירו",
+   "new": "לפירות על ידי חצירו",
+   "why": "בדפוס 'על ידי חצירו' (אושר ב-4x)"
+  }
+ ],
+ "notes": [
+  "Rashi on this page is in four pieces: top-right block, right column, top-left block, left column (in that reading order); all covered. The print's Rashi ends with the heading 'הדרן עלך שלוח הקן וסליקא לה מסכת חולין', which the typed Rashi file does not include (heading only)."
+ ]
+}

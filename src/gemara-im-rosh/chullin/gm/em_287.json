@@ -1,0 +1,38 @@
+{
+ "page": 287,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ג מהל' ערכין דין יג]:",
+   "before": "המנונא הכל מודים",
+   "after": "בערכין דאע\"ג דלא אמר",
+   "note": "No bold serial mark printed (bracketed addition, continues after יא of p.286); Gemara letter א (at the start of a line)"
+  },
+  {
+   "mark": "יב",
+   "text": "ב ג ד ה מיי' פי\"ג מהל' שחיטה הל' ח סמג לאוין קכ טוש\"ע י\"ד סי' רצב סעיף ג:",
+   "before": "טהורה ולא טמאה",
+   "after": "לפניך ברשות היחיד בדרך",
+   "note": "Gemara letter ב here (at the start of a line); ג before 'בדרך' (before: 'לפניך ברשות היחיד', after: 'בדרך ברשות הרבים באילנות'); ד before 'באילנות' (before: 'בדרך ברשות הרבים', after: 'באילנות מנין ת\"ל בכל'); ה before 'בבורות' (before: 'ת\"ל בכל עץ', after: 'בבורות שיחין ומערות מנין')"
+  },
+  {
+   "mark": "יג",
+   "text": "ו מיי' שם הלכה ח טוש\"ע שם סעיף ב:",
+   "before": "יהודה אמר רב",
+   "after": "מצא קן בים חייב",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "יד",
+   "text": "ז ח מיי' שם הל' יח טוש\"ע שם סעיף ג:",
+   "before": "דמיחייב בשילוח הקן",
+   "after": "דרך נשר איקרי דרך",
+   "note": "Gemara letter ז here (a small circle mark before it ignored); ח before 'אמר' (before: 'של אדם מהו', after: 'אמר ואדמה על ראשו'); a parenthesized Mesoret mark (ג) before 'אמר' omitted"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "יב: 'הל' ח' and יד: 'הל' יח' - small Rashi-script numerals, hard to read (ח could be ד/ר; יח could be ט); read as ח and יח",
+  "יג: 'הלכה ח' - plain ח"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "page": 270,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ו מהלכות מעשר הלכה י]:",
+   "before": "דמיין תא שמע",
+   "after": "הרי שאנסו בית המלך",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "טו",
+   "text": "ב מיי' פ\"ד מהל' בכורים הל' י\"ד ופ\"א מהל' בכורות הל' ג סמג עשין קמב ריא טוש\"ע י\"ד סי' סא סעיף יג וסי' שו סעיף ו:",
+   "before": "אמרו נכסי כהן",
+   "after": "שקונה בהן עבדים וקרקעות",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "טז",
+   "text": "ג מיי' פ\"ט מהל' בכורים הל' ח טוש\"ע י\"ד סי' סא סעיף כג:",
+   "before": "עם רחמנא פטרינהו",
+   "after": "מספקא ליה אי איקרו",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "יז",
+   "text": "ד מיי' פ\"א מהלכות מתנות עניים הל' ז:",
+   "before": "לרב פפא ארבע",
+   "after": "מתנות עניים שבכרם הפרט",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before ארבע omitted)"
+  },
+  {
+   "mark": "יח",
+   "text": "ה מיי' שם הלכה ח: ו מיי' שם פ\"ו הל' י:",
+   "before": "שבאילן השכחה והפאה",
+   "after": "כולן אין בהם טובת",
+   "note": "Gemara letter ה here; ו before 'מעשר' (before: 'שבישראל מוציאין מידו', after: 'מעשר עני המתחלק בתוך')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s); before/after are given around that letter.",
+  "First entry א is bracketed and has no bold serial mark; 'mark' left empty",
+  "יח: the column prints 'ה מיי' שם הלכה ח:' and on the next line 'ו מיי' שם פ\"ו הל' י:' with no bold mark of its own; both are kept in entry יח (letter ו as an extra letter of this entry)",
+  "טו: 'הל' י\"ד' printed with gershayim; 'ריא' (סמג עשין קמב ריא) copied as printed; 'פ\"א' read as א"
+ ]
+}

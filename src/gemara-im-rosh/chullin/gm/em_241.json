@@ -1,0 +1,32 @@
+{
+ "page": 241,
+ "entries": [
+  {
+   "mark": "קיד",
+   "text": "א מיי' פ\"ד מהל' מאכלות אסורות הל' יט ועי' פ\"ט שם הל' טז ובהשגות שם ובכ\"מ:",
+   "before": "רבי אליעזר והלכתא",
+   "after": "אין מעמידין בעור קבת",
+   "note": ""
+  },
+  {
+   "mark": "קטו",
+   "text": "ב מיי' פ\"ד שם הל' יט ועיין בטוש\"ע יו\"ד סי' פז סעי' י בהג\"ה:",
+   "before": "בעור קבת נבלה",
+   "after": "אבל מעמידין בקבת נבלה",
+   "note": ""
+  },
+  {
+   "mark": "קטז",
+   "text": "ג מיי' פ\"ט שם הלט\"ו טוש\"ע יו\"ד סי' פא סעיף ו:",
+   "before": "עובד כוכבים (ובקבת",
+   "after": "כשרה שינקה מן הטרפה",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "קטז: \"סי' פא\" - Rashi-script א (with tick).",
+  "The Gemara column widens at the bottom of this page; marks א, ב, ג are in the lower lines.",
+  "Parenthesized Mesoret/Hagahot letters (e.g. before ובקבת, before חומר in the Mishna) omitted; a small י before \"דאמר סתם\" is not an EM letter."
+ ]
+}

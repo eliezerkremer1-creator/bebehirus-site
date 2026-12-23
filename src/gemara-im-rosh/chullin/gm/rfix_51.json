@@ -1,0 +1,15 @@
+{
+ "page": 51,
+ "words_checked": 635,
+ "fixes": [
+  {
+   "old": "בעולת חובה בהיקשא דוזאת התורה לעולה",
+   "new": "בעולת חובה בהיקשא דזאת התורה לעולה",
+   "why": "print: דזאת (no vav); confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage identical (אלא מן החולין ... אלא כרבנן ס\"ל:).",
+  "Typed has the reference '(ויקרא ט״ז:ל׳)' where print has '(ויקרא טז)' - reference format only, not listed as a fix."
+ ]
+}

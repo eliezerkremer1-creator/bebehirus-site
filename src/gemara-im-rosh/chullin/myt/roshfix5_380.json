@@ -1,0 +1,36 @@
+{
+ "page": 380,
+ "perek": 5,
+ "first_words": "אותו ואת בנו נוהג בארץ ובחו\"ל",
+ "last_words": "וילדה בת ואותה בת ילדה בן",
+ "words_checked": 580,
+ "fixes": [
+  {
+   "perek": 5,
+   "old": "וכתיב בנו מי שבט כרוך",
+   "new": "וכתיב בנו מי שבנו כרוך",
+   "why": "typo: שבט for שבנו"
+  },
+  {
+   "perek": 5,
+   "old": "בבכורות בסוף אלו מומין מומין אלו",
+   "new": "בבכורות בסוף מומין אלו",
+   "why": "print emends (אלו מומין) [מומין אלו]; typed keeps the deleted words"
+  },
+  {
+   "perek": 5,
+   "old": "סבר כרבי באשעיא ומתרץ",
+   "new": "סבר כרבי אושעיא ומתרץ",
+   "why": "stray ב (note marker ב) fused into name; print אושעיא"
+  },
+  {
+   "perek": 5,
+   "old": "מיהו אפילו אס הלכה",
+   "new": "מיהו אפילו אם הלכה",
+   "why": "ס for ם"
+  }
+ ],
+ "notes": [
+  "Chapter 4 end at top of page ignored. Print has אושעיא also in 'ומתרץ קראי כרבי אשעיא' (typed defective spelling, not reported)."
+ ]
+}

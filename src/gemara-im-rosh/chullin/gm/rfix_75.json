@@ -1,0 +1,14 @@
+{
+ "page": 75,
+ "words_checked": 783,
+ "fixes": [
+  {
+   "old": "דהא סתימתאה הוא ורובא",
+   "new": "דהא סתימתאה היא ורובא",
+   "why": "print reads היא (confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "Coverage mismatch: on the scan the Rashi of p-075 (לג:) ends at 'וה\"נ אמרינן לקמן (דף לד:) בשמעתין:' (catchword בחולין). The last two comments of the typed file - from 'בחולין שנעשו על טהרת תרומה כלומר האי אוכל ראשון' to the end 'אפילו בחולין שנעשו על טהרת הקדש:' - are printed at the top of p-076 (לד.). They were compared against p-076 and match the print; no differences."
+ ]
+}

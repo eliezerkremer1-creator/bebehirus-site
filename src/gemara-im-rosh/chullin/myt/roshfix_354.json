@@ -1,0 +1,36 @@
+{
+ "page": 354,
+ "perek": 3,
+ "first_words": "אבל קטנה בתולדתה כשירה. ואי משכחת",
+ "last_words": "ורבה בב\"ח. ובספרים שלנו לא נמצא",
+ "words_checked": 490,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "יוצאין תמיד ואומרה הרופאים שהשלפוחית",
+   "new": "יוצאין תמיד ואומרין הרופאים שהשלפוחית",
+   "why": "print: ואומרין (confirmed at zoom)"
+  },
+  {
+   "perek": 3,
+   "old": "רבנן איזהו חרותה שכשירה כל שצמקה",
+   "new": "רבנן איזהו חרותה כל שצמקה",
+   "why": "print has (שכשירה) in round parentheses = delete; typed keeps it as plain text"
+  },
+  {
+   "perek": 3,
+   "old": "תיקו. וספיקא דארייתא לחומרא.",
+   "new": "תיקו. וספיקא דאורייתא לחומרא.",
+   "why": "print: דאורייתא (typed lacks the ו; typo rather than a legitimate defective spelling)"
+  },
+  {
+   "perek": 3,
+   "old": "נקטינן כשמואל המחמיר טפי.",
+   "new": "נקטינן כשמואל דמחמיר טפי.",
+   "why": "print: דמחמיר (confirmed at zoom)"
+  }
+ ],
+ "notes": [
+  "Reference printed in parentheses (בסימן לב) after 'מעמידין אותה' appears in the typed text as plain words 'בסימן לב'; reference formatting, not reported as a fix."
+ ]
+}

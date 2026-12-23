@@ -1,0 +1,46 @@
+{
+ "page": 285,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "א מיי' פי\"ג מהלכות שחיטה הל' כ סמג עשין סה:",
+   "before": "ושלא בפני הבית",
+   "after": "בחולין אבל לא במוקדשין",
+   "note": "Gemara letter א (at the start of a line, first line of the Mishna of chapter 12)"
+  },
+  {
+   "mark": "ב",
+   "text": "ב מיי' שם הלכה ח וסמג שם טוש\"ע י\"ד סי' רצב סעיף ב:",
+   "before": "בעוף ואינו נוהג",
+   "after": "אלא בשאינו מזומן איזהו",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "ג",
+   "text": "ג מיי' שם טוש\"ע שם סעיף א:",
+   "before": "הרדסיאות פטור משילוח",
+   "after": "עוף טמא פטור מלשלח",
+   "note": "Gemara letter ג (at the start of a line; a parenthesized Mesoret mark (ג) before 'אווזין' is another apparatus)"
+  },
+  {
+   "mark": "ד",
+   "text": "ד ה מיי' שם הל' י טוש\"ע שם סעיף ז:",
+   "before": "טמא פטור מלשלח",
+   "after": "עוף טמא רובץ על",
+   "note": "Gemara letter ד here; ה before 'וחכמים' (before: 'רבי אליעזר מחייב', after: 'וחכמים פוטרין: גמ' רבי')"
+  },
+  {
+   "mark": "ה",
+   "text": "ו מיי' פי\"ג מהלכות שחיטה הל' כא:",
+   "before": "גזבר אמר רבינא",
+   "after": "הלכך עוף טהור שהרג",
+   "note": "Gemara letter ו"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Only chapter-12 entries (א-ה) of this amud; em_285.json (chapter 11) has none.",
+  "ג: before-words are the end of the previous line",
+  "ג (entry): 'סעיף א' and ה (entry) 'הל' כא' - hooked glyph read as א"
+ ]
+}

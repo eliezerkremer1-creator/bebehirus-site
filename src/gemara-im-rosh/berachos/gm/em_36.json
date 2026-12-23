@@ -1,0 +1,51 @@
+{
+ "page": 36,
+ "entries": [
+  {
+   "mark": "נ",
+   "text": "א מיי' פ\"ד מהלכות ק\"ש הלכה א [ג] סמג עשין יח טור שו\"ע או\"ח סימן ע סעיף ג:",
+   "before": "לחתן מכאן אמרו",
+   "after": "הכונס את הבתולה פטור",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (א), not the bold serial mark."
+  },
+  {
+   "mark": "נא",
+   "text": "ב מיי' פ\"ד מהלכות תפילין הלכה יג ופ\"ד מהלכות אבל הלכה ט סמג עשין [דרבנן] ב טוש\"ע או\"ח סימן לח סעיף ה ויו\"ד סימן שפח סעיף א:",
+   "before": "המצות האמורות בתורה",
+   "after": "חוץ מן התפילין שהרי",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ב), not the bold serial mark."
+  },
+  {
+   "mark": "",
+   "text": "ג [מיי' פ\"ב מהל' ק\"ש הל' ב טוש\"ע או\"ח סי' סג סעיף א]:",
+   "before": "קרי: ת\"ר בה\"א",
+   "after": "עומדין וקורין יושבין וקורין",
+   "note": "Entry has NO bold serial mark - only the small Ner Mitzva letter ג, in square brackets. In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ג), not the bold serial mark."
+  },
+  {
+   "mark": "נב",
+   "text": "ד (מיי') וטוש\"ע שם:",
+   "before": "רב יוסף אמר",
+   "after": "עשה כדברי ב\"ש לא",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ד), not the bold serial mark."
+  },
+  {
+   "mark": "",
+   "text": "ה [מיי' פ\"ו מהל' סוכה הל' ח טוש\"ע או\"ח סי' תרלד סעיף ד]:",
+   "before": "בתוך הבית ב\"ש",
+   "after": "פוסלין וב\"ה מכשירין אמרו",
+   "note": "Entry has NO bold serial mark - only the small Ner Mitzva letter ה, in square brackets. In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ה), not the bold serial mark."
+  },
+  {
+   "mark": "נג",
+   "text": "ו מיי' פ\"א מהלכות ק\"ש הלכה ה סמג עשין יט טוש\"ע או\"ח סימן נט וסימן רלו סעיף א:",
+   "before": "דברי ב\"ה: מתני'",
+   "after": "בשחר מברך שתים לפניה",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ו), not the bold serial mark."
+  }
+ ],
+ "uncertain": [
+  "Gemara marks on this page are the small Ner Mitzva letters א-ו, not the serial marks נ-נג; located by those letters.",
+  "Entries ג and ה have no bold serial mark (bracketed additions); 'mark' left empty."
+ ]
+}

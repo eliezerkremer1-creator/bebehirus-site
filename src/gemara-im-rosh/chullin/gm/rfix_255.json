@@ -1,0 +1,14 @@
+{
+ "page": 255,
+ "words_checked": 593,
+ "fixes": [
+  {
+   "old": "שדיבק עליו שגם הוא מחברתו",
+   "new": "שדיבק עליו שגם היא מחברתו",
+   "why": "print reads היא (the טפילה) - confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches: typed Rashi begins and ends exactly where the page's Rashi does (catchword at the foot ignored)."
+ ]
+}

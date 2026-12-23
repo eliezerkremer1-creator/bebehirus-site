@@ -1,0 +1,37 @@
+{
+ "page": 190,
+ "entries": [
+  {
+   "mark": "יג",
+   "text": "א ב מיי' פ\"ח מהל' מאכלות אסורות הל' א סמג לאוין קלט טוש\"ע י\"ד סי' סה סעיף ח:",
+   "before": "אלא לשמנו דתניא",
+   "after": "שמנו מותר וישראל קדושים",
+   "note": "Gemara letter א at the start of a line; ב before 'שני' (before: 'יהודה אמר שמואל', after: 'שני גידין הן פנימי')"
+  },
+  {
+   "mark": "יד",
+   "text": "ג מיי' פי\"ב מהל' רוצח ושמירת נפש הל' ז סמג עשין עט טוש\"ע י\"ד סי' קנג סעיף ג:",
+   "before": "לו דאמר מר",
+   "after": "ישראל שנטפל לו עובד",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "טו",
+   "text": "ד מיי' פ\"ו מהלכות ת\"ת הל' ה טוש\"ע י\"ד סי' רמב סעיף יז:",
+   "before": "לו דאמר מר",
+   "after": "המהלך לימין רבו הרי",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "טז",
+   "text": "ה מיי' פ\"ה מהל' דעות הל' ט:",
+   "before": "אמר רבי יצחק",
+   "after": "מכאן לת\"ח שלא יצא",
+   "note": "Gemara letter ה"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "טו: \"סעיף יז\" - small print, could be read \"יח\"; read as יז"
+ ]
+}

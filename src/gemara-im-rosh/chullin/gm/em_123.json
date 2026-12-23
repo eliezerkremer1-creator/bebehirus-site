@@ -1,0 +1,26 @@
+{
+ "page": 123,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א ב [מיי' פי\"א מהלכות שחיטה הלכה א סמג לאוין קלב טוש\"ע י\"ד סימן נז סעיף יח וסימן פו סעיף ט]:",
+   "before": "רב הונא סימן",
+   "after": "לטרפה י\"ב חדש מיתיבי",
+   "note": "No bold serial mark is printed before this entry (it starts directly with the letters א ב; by sequence it would be רלה-1, i.e. continuation after רלד of p.122). Two letters: א given here; ב is before 'לטרפה כל שאינה יולדת' (before: 'חדש מיתיבי סימן')."
+  },
+  {
+   "mark": "רלה",
+   "text": "ג מיי' פ\"ג מהל' מאכלות אסורות הלכה יא סמג לאוין קלב טוש\"ע י\"ד סימן פו סעיף ט:",
+   "before": "",
+   "after": "",
+   "note": "Mark ג not found in the Gemara text of this page (probably on the next amud)."
+  }
+ ],
+ "uncertain": [
+  "SMG number read as קלב in both entries; the last Rashi-script letter could also be ג (קלג)",
+  "רלה: הלכה יא (could be יח)",
+  "First entry has no bold serial printed (starts with 'א ב [מיי''); left mark empty",
+  "First entry: 'פי\"א' - small letters could be 'פ\"א'; read as פי\"א",
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (before 'בהמה שנתחכו', 'עד כאיסר', 'רבי יהודה', 'רבי אומר', 'ובגלגלת', 'משם', 'סימן') and the digit marks 1/2 (Torah Or) ignored"
+ ]
+}

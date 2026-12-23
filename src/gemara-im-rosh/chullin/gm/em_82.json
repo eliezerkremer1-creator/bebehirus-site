@@ -1,0 +1,23 @@
+{
+ "page": 82,
+ "entries": [
+  {
+   "mark": "קיב",
+   "text": "א ב מיי' פ\"ד מהל' מאכלות אסורות הל\"ד [טו] סמג לאוין קלד טוש\"ע יו\"ד סי' יז סעיף א [ב]:",
+   "before": "וכמדת ר\"א וחכ\"א",
+   "after": "עד שתפרכס או ביד",
+   "note": "One entry with two Gemara marks (א, ב). This is mark א. Mark ב: before 'הוצאת נפש בלבד', after 'במה דברים אמורים שהיתה'."
+  },
+  {
+   "mark": "קיג",
+   "text": "ג מיי' שם פ\"ו הל\"ב:",
+   "before": "הלכתא אמרה התורה",
+   "after": "יבא איסור נבלה ויחול",
+   "note": "Gemara mark printed as letter ג (at start of line)."
+  }
+ ],
+ "uncertain": [
+  "קיג: 'פ\"ו' - the small letter could possibly be ז (Rashi-type glyph); read as ו.",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

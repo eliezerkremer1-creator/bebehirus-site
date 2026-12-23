@@ -1,0 +1,32 @@
+{
+ "page": 201,
+ "entries": [
+  {
+   "mark": "ס",
+   "text": "א ב מיי' פט\"ז מהל' מאכלות אסורות הל' [ה] י סמג לאוין קלא קלט טוש\"ע יו\"ד סי' סה סעיף ט [וסימן ק סעיף ב]:",
+   "before": "כף כתיבי: מתני'",
+   "after": "ירך שנתבשל בה גיד",
+   "note": "ב before 'גיד' (before: 'אותה כבשר בלפת', after: 'גיד הנשה שנתבשל עם')"
+  },
+  {
+   "mark": "סא",
+   "text": "ג מיי' שם פט\"ז הל\"ו סמג שם טוש\"ע יו\"ד סי' ק סעי' ב: ד [טוש\"ע י\"ד סימן צב סעיף ג]:",
+   "before": "והרוטב בנותן טעם",
+   "after": "וכן חתיכה של נבלה",
+   "note": "ד before 'בזמן' (before: 'שנתבשלה עם החתיכות', after: 'בזמן שמכירן בנותן טעם')"
+  },
+  {
+   "mark": "סב",
+   "text": "ה מיי' שם פט\"ו הל' לב סמג שם טוש\"ע יו\"ד סי' קה סעיף ד וסעיף ט:",
+   "before": "אלא שנתבשל בה",
+   "after": "אבל נצלה בה קולף",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ס: chapter number read as פט\"ז (glyph similar to the one in סא; סב clearly פט\"ו); \"קלא\": letter after קל has the same shape as the Rashi-script א of \"לאוין\" (could be ח). סא: \"צב\" - Rashi-script צ resembles ל; read צ by comparison with \"[צט:]\" in Rashi.",
+  "סא: the Ner Mitzva letter ג before \"וכן חתיכה\" is a slanted small glyph; read as ג by sequence.",
+  "ס: Gemara letter א before ירך is preceded by a parenthesized Mesoret mark (ב), omitted."
+ ]
+}

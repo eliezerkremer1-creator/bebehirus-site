@@ -1,0 +1,14 @@
+{
+ "page": 85,
+ "words_checked": 604,
+ "fixes": [
+  {
+   "old": "דופן שקרעוה והוציאוה פעמים שמתה",
+   "new": "דופן שקרעוה והוציאוהו פעמים שמתה",
+   "why": "print reads והוציאוהו (final ו missing in typed text); confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Rashi of the page begins 'פרט לכלאים' and ends 'פיגול בקרבן' - same coverage as typed file."
+ ]
+}

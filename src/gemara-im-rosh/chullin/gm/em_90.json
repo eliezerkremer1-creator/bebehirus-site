@@ -1,0 +1,83 @@
+{
+ "page": 90,
+ "entries": [
+  {
+   "mark": "קמא",
+   "text": "א מיי' פ\"ב מהל' שחיטה הל' כא סמג עשין סג טוש\"ע י\"ד סי' ה סעיף ג:",
+   "before": "הכא במאי עסקינן",
+   "after": "דאית ליה שותפות בגוה",
+   "note": "Gemara mark printed as letter א (end of line)."
+  },
+  {
+   "mark": "קמב",
+   "text": "ב מיי' פ\"ז מהל' חובל ומזיק הלכה ב ג סמג עשין ע טוש\"ע ח\"מ סי' שפה סעיף א:",
+   "before": "שותפות בגוה ת\"ש",
+   "after": "המטמא והמדמע והמנסך בשוגג",
+   "note": "Gemara mark printed as letter ב (a Hagahot mark ג) beside it)."
+  },
+  {
+   "mark": "קמג",
+   "text": "ג מיי' שם הל' ו טוש\"ע שם סעיף ב:",
+   "before": "חייב הכא נמי",
+   "after": "דאית ליה שותפות בגוה",
+   "note": "Gemara mark printed as letter ג (at start of line)."
+  },
+  {
+   "mark": "קמד",
+   "text": "ד מיי' פי\"ג מהל' מאכלות אסורות סמג לאוין קמח טוש\"ע י\"ד סי' קלג סעיף א:",
+   "before": "שותפות בגוה כתנאי",
+   "after": "עובד כוכבים שניסך יינו",
+   "note": "Gemara mark printed as letter ד (a Hagahot mark ג) beside it)."
+  },
+  {
+   "mark": "קמה",
+   "text": "ה (מיי' פ\"ב מהל' שחיטה) [מיי' פ\"ז מהל' חובל ומזיק הל' ו] סמג עשין סג טוש\"ע י\"ד סי' ד סעיף ד וסי' קמה סעיף ח:",
+   "before": "דבר שאינו שלו",
+   "after": "ה\"מ כותי אבל ישראל",
+   "note": "Gemara mark printed as letter ה."
+  },
+  {
+   "mark": "קמו",
+   "text": "ו מיי' פ\"ב מהל' שחיטה הל' כא ופ\"ח מהל' ע\"ז הל' א ופ\"ז מהל' חובל הל' ו סמג שם טוש\"ע י\"ד שם וטוש\"ע ח\"מ סי' שפה סעיף ב:",
+   "before": "כותי אבל ישראל",
+   "after": "לצעוריה קא מיכוין ת\"ש",
+   "note": "Gemara mark printed as letter ו (at start of line)."
+  },
+  {
+   "mark": "קמז",
+   "text": "ז ח ט מיי' פ\"ז מהל' חובל הל' ו סמג עשין ע טוש\"ע שם:",
+   "before": "הכא במאי עסקינן",
+   "after": "בישראל מומר ת\"ש המטמא",
+   "note": "One entry with three Gemara marks (ז, ח, ט). This is mark ז. Mark ח: before 'פטור במזיד חייב', after 'והכא נמי בישראל מומר'. Mark ט: before 'מאי אמר ליה', after 'התיר עצמו למיתה קאמרת'."
+  },
+  {
+   "mark": "קמח",
+   "text": "י מיי' פ\"ב מהל' שחיטה הל' ה סמג עשין סג טוש\"ע י\"ד סי' יא סעיף ג:",
+   "before": "גדול מזה: מתני'",
+   "after": "אין שוחטין לא לתוך",
+   "note": "Gemara mark printed as letter י."
+  },
+  {
+   "mark": "קמט",
+   "text": "כ מיי' שם הל' ו טוש\"ע שם סעיף ד:",
+   "before": "עוגה של מים",
+   "after": "ובספינה על גבי כלים",
+   "note": "Gemara mark printed as letter כ (at start of line; small, looks like כ/ב). The parenthesized (ה) before 'עוגה' is a Hagahot mark."
+  },
+  {
+   "mark": "קנ",
+   "text": "ל מיי' שם הל' ה ו סמג שם טוש\"ע י\"ד סי' יב סעיף א:",
+   "before": "על גבי כלים",
+   "after": "אין שוחטין לגומא כל",
+   "note": "Gemara mark printed as letter ל."
+  }
+ ],
+ "uncertain": [
+  "Rashi-type alef vs chet: 'הל' כא' (קמא, קמו), 'סעיף א' (קמב, קמד), 'הל' א' (קמו), 'סי' יא' (קמח) read as alef; plain ח in 'פ\"ח' and 'סעיף ח' (קמה).",
+  "'פ\"ב מהל' שחיטה' - Rashi bet/gimel ambiguous (consistent with earlier pages read as ב).",
+  "קמב: 'הלכה ב ג' - first letter read as ב.",
+  "קמט: Gemara mark letter כ is tiny; read from shape.",
+  "Printed 'טוש\"ע י\"ד' (not יו\"ד).",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

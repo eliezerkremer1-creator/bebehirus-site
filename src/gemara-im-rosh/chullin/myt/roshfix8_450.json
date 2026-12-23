@@ -1,0 +1,28 @@
+{
+ "page": 450,
+ "perek": 8,
+ "first_words": "דהא כותח מנסיובי דחלבא עביד ליה",
+ "last_words": "חלב הקרוש הנמצא בקיבה ומתניתין כשירה",
+ "words_checked": 592,
+ "fixes": [
+  {
+   "perek": 8,
+   "old": "עלה לא שט אלא",
+   "new": "עלה לא שנו אלא",
+   "why": "typo שט -> שנו"
+  },
+  {
+   "perek": 8,
+   "old": "ושל בהמה נבילה אסורה",
+   "new": "ושל נבילה אסורה",
+   "why": "print has (בהמה) in round parentheses = delete; typed keeps it"
+  },
+  {
+   "perek": 8,
+   "old": "במתניתין כשירה.שינקה מן",
+   "new": "במתניתין כשירה שינקה מן",
+   "why": "two words run together (missing space after period)"
+  }
+ ],
+ "notes": []
+}

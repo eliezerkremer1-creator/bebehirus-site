@@ -1,0 +1,44 @@
+{
+ "page": 219,
+ "entries": [
+  {
+   "mark": "כא",
+   "text": "א מיי' פ\"ו מהל' ברכות הלכה טז טוש\"ע א\"ח סי' קפא סעיף ג וע\"ש:",
+   "before": "דמתני לה אסיפא",
+   "after": "אחרונים אין נוטלין אלא",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כב",
+   "text": "ב מיי' שם טוש\"ע א\"ח סי' קס סעיף ו:",
+   "before": "סולדת בהן נוטלין",
+   "after": "מכלל דראשונים אף על",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "כג",
+   "text": "ג מיי' פ\"ט מהל' מאכלות אסורות הל' כו [ופ\"ג מהלכות ברכות הלכה ג] סמג לאוין קמח טוש\"ע או\"ח סי' קעג סעיף א וי\"ד סי' פט ס\"ג:",
+   "before": "אמר רב נחמן",
+   "after": "לא שנו אלא בין",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כד",
+   "text": "ד מיי' פ\"ו מהל' ברכות הל' טו וע\"ש בכ\"מ סמג עשין כז טוש\"ע א\"ח סי' קפא סעיף ב:",
+   "before": "אמר לי מר",
+   "after": "משום דשריא רוח רעה",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before 'מר' omitted)"
+  },
+  {
+   "mark": "כה",
+   "text": "ה טוש\"ע א\"ח סי' קפ סעיף ד:",
+   "before": "אמר לי מר",
+   "after": "משום דקשי לעניותא ההוא",
+   "note": "Gemara letter ה at the start of a line"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כג: 'או\"ח' - the ligature-like print is read as או\"ח (not א\"ח as in the other entries)."
+ ]
+}

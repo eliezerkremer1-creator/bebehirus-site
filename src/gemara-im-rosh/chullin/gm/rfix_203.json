@@ -1,0 +1,15 @@
+{
+ "page": 203,
+ "words_checked": 422,
+ "fixes": [
+  {
+   "old": "כשהן משערין האיסור בששים ומשערינן אותו",
+   "new": "כשהן משערין האיסור בששים משערינן אותו",
+   "why": "print: 'בששים משערינן אותו' without vav (confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "Coverage matches: Rashi = wide top lines + inner column + block under the Gemara, ending 'כי מבשלה בהדי אחריני'. The full-width block at the bottom is Tosafot.",
+  "'שבתורה (בששים) בין בשר בחלב': print has (בששים) in parentheses = deletion; typed keeps it with the parentheses, so not listed as a fix."
+ ]
+}

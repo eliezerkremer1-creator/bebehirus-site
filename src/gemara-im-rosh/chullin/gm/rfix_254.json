@@ -1,0 +1,8 @@
+{
+ "page": 254,
+ "words_checked": 597,
+ "fixes": [],
+ "notes": [
+  "Coverage matches: typed Rashi begins and ends exactly where the page's Rashi does (catchword at the foot ignored)."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "page": 278,
+ "words_checked": 493,
+ "fixes": [
+  {
+   "old": "מתני' ראשית הגז כל",
+   "new": "ראשית הגז כל",
+   "why": "the label מתני' is not in the print; Rashi opens directly with the large dibur 'ראשית הגז'. If מתני' is a deliberate section label of this edition, ignore (same as earlier chapters)."
+  }
+ ],
+ "notes": [
+  "Rashi = 4 lines across the top, inner (right) column, and a wide block under the Gemara; coverage matches."
+ ]
+}

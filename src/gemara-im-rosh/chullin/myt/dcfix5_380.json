@@ -1,0 +1,26 @@
+{
+ "page": 380,
+ "notes": [
+  {
+   "cont": false,
+   "l": "א",
+   "dh": "אותו ואת בנו.",
+   "t": "תניא בתוספתא דפרק בהמה המקשה השוחט את הבהמה ומצא בה בן ט' חי אסור משום אותו ואת בנו דר\"מ וחכ\"א אין אסור משום אותו ואת בנו שנאמר אותו ואת בנו לא תשחטו את שטעון שחיטה אסור משום אותו ואת בנו ואת שאין טעון שחיטה מותר משום אותו ואת בנו ודברי ר\"מ שנויין במשנה דפ' דלעיל סי' ה' וז\"ל הרמב\"ם בפי\"ב מה\"ש מותר לשחוט את המעוברת עובר ירך אמו הוא ואם יצא העובר חי אחר שחיטה והפריס ע\"ג קרקע אין שוחטין אותו ביום א' ואם שחט אינו לוקה וטעמו דבהפריס ע\"ג קרקע טעון שחיטה מדרבנן כדאמר בפרק דלעיל סי' ה' ומ\"ה איסורא מדרבנן איכא ומ\"ש עובר ירך אמו עיין בפ' אלו טריפות סעיף שמ\"ו:",
+   "perek": 5
+  },
+  {
+   "cont": false,
+   "l": "ב",
+   "dh": "דהאם ידוע.",
+   "t": "כגון שכרוך אחריה כ\"כ הטור והרשב\"א:",
+   "perek": 5
+  }
+ ],
+ "uncertain": [
+  "all marks are in round parentheses ( ); lemma in square letters",
+  "chapter 5 begins on line 3 of the LEFT column, after the heading 'הדרן עלך בהמה המקשה', with bold 'פ\"ה' at the line start; earlier part (already in dc_380.json) not repeated",
+  "the band ends after note ב (end of left column); then the מעדני יו\"ט heading",
+  "proof pass: every line of the band re-read at 1.7x-2.7x against the transcription; no differences found"
+ ],
+ "changes": []
+}

@@ -1,0 +1,9 @@
+{
+ "page": 167,
+ "words_checked": 671,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'וסימנין דאורייתא' ... 'בין דאותו ואת בנו ובין דכסוי ובין דמתנות:' (top block, inner column, then 14 wide lines under the Gemara).",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "page": 66,
+ "entries": [
+  {
+   "mark": "כב",
+   "text": "א מיי' פ\"א מהל' שחיטה הלי\"א ועיין לחם משנה סמג עשין סג טוש\"ע יו\"ד סי' כא סעי' א:",
+   "before": "הויא אמר רבא",
+   "after": "שאני לענין טרפה דבעינן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "כג",
+   "text": "ב מיי' פ\"ז מהל' קרבן פסח הל\"ב:",
+   "before": "טמאים רב אמר",
+   "after": "מחצה על מחצה כרוב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "כד",
+   "text": "ג מיי' שם הל\"א [ופ\"ד מהלכות ביאת מקדש הלכה ט\"ז]:",
+   "before": "יהיה טמא לנפש",
+   "after": "איש נדחה ואין ציבור",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "כה",
+   "text": "ד ה מיי' פ\"ד מהל' מעשה קרבנות הלכה ח:",
+   "before": "הושעיא חדא בחולין",
+   "after": "וחדא בקדשים וצריכא דאי",
+   "note": "Gemara has two marks: ד (here); ה: before \"אי אמרת בקדשים\", after \"אמאי פליגי רבנן עליה\""
+  },
+  {
+   "mark": "כו",
+   "text": "ו ז מיי' פ\"א מהל' פסולי מוקדשין הל\"ד [ה]:",
+   "before": "אי אמרת בשלמא",
+   "after": "בקדשים היינו דלכתחלה לא",
+   "note": "Gemara has two marks: ו (here); ז: before \"רב יוסף תזבח\", after \"שלא יהא שנים שוחטים\""
+  },
+  {
+   "mark": "כז",
+   "text": "ח מיי' פ\"ד מהל' עבודת יוה\"כ הל\"א:",
+   "before": "בבהמה לפי ששנינו",
+   "after": "הביאו לו את התמיד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח (printed right after a Mesoret mark)"
+  }
+ ],
+ "uncertain": []
+}

@@ -1,0 +1,52 @@
+{
+ "page": 263,
+ "entries": [
+  {
+   "mark": "סח",
+   "text": "א ב ג ד מיי' פ\"ב מהל' שאר אבות הטומאות הל\"ה:",
+   "before": "במקומן וצריכין הכשר",
+   "after": "נשחטה הבהמה הוכשרו בדמיה",
+   "note": "Gemara letter א at the top of the page, after a parenthesized Mesoret mark; the 3 'before' words are from the end of the previous page (p. 262); ב before 'מתה' (before: 'אומר לא הוכשרו', after: 'מתה הבהמה הבשר צריך'); ג before 'האבר' (before: 'הבשר צריך הכשר', after: 'האבר מטמא משום אבר'); ד before 'לעולם' (before: 'נבלה נמי ליטמו', after: 'לעולם דאין מעלין ארוכה')"
+  },
+  {
+   "mark": "סט",
+   "text": "ה מיי' פ\"ב מהל' טומאת אוכלין הל\"ה:",
+   "before": "אשי אמר שמואל",
+   "after": "תאנים שצמקו באיביהן מטמאות",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "ע",
+   "text": "ו מיי' פ\"ח מהל' שבת הל\"ד:",
+   "before": "מטמאות טומאת אוכלין",
+   "after": "והתולש מהן בשבת חייב",
+   "note": "Gemara letter ו (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "עא",
+   "text": "ז ח מיי' פ\"ב מהל' טומאת אוכלין הל\"ג:",
+   "before": "לימא מסייע ליה",
+   "after": "ירקות שצמקו באיביהן כגון",
+   "note": "Gemara letter ז (a parenthesized Mesoret mark before it omitted); ח before 'בעל' (before: 'הוא וא\"ר יצחק', after: 'בעל מנת ליבשן טעמא')"
+  },
+  {
+   "mark": "עב",
+   "text": "ט מיי' שם הל\"ד:",
+   "before": "איצטריכא ליה ת\"ש",
+   "after": "אילן שנפשח ובו פירות",
+   "note": "Gemara letter ט"
+  },
+  {
+   "mark": "עג",
+   "text": "י מיי' שם הל\"ו:",
+   "before": "ומר סבר בהמה",
+   "after": "נעשית יד לאבר אביי",
+   "note": "Gemara letter י"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s); before/after are given around that letter.",
+  "סח: 'before' of letter א taken from the end of p. 262 (the mark is the first word of this page)",
+  "עג: last letter of 'הל\"ו' could be ו or ז (Rashi script); read as ו"
+ ]
+}

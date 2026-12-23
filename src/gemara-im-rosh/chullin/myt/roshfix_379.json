@@ -1,0 +1,24 @@
+{
+ "page": 379,
+ "perek": 4,
+ "first_words": "היינו עור ובשר חופין את רובו",
+ "last_words": "ושמא נימוח שליתו של שפיר זה:",
+ "words_checked": 500,
+ "fixes": [
+  {
+   "perek": 4,
+   "old": "משלימו לרוב היקף א\"ל",
+   "new": "משלימו לרוב א\"ל",
+   "why": "print has (היקף) in round parentheses = delete"
+  },
+  {
+   "perek": 4,
+   "old": "כוותיה המפלח מין בהמה",
+   "new": "כוותיה המפלת מין בהמה",
+   "why": "print המפלת"
+  }
+ ],
+ "notes": [
+  "Chapter 4 continues past this page: siman י ends on page 380."
+ ]
+}

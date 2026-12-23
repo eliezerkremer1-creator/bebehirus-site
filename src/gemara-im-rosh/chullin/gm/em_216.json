@@ -1,0 +1,37 @@
+{
+ "page": 216,
+ "entries": [
+  {
+   "mark": "ג",
+   "text": "א מיי' פ\"ט מהלכות נדרים הל' ו טוש\"ע י\"ד סי' ריח סעיף ח ודלא כהאי תנא:",
+   "before": "מבשר דגים וחגבים",
+   "after": "הנודר מן הבשר מותר",
+   "note": "Gemara letter א at the start of the amud; 'before' words are from the end of the previous amud (קג:)"
+  },
+  {
+   "mark": "ד",
+   "text": "ב מיי' שם הלכה י ועי' כ\"מ טוש\"ע שם סעיף ד:",
+   "before": "מותר בדלועין ור\"ע",
+   "after": "אוסר אמרו לו לר\"ע",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "ה",
+   "text": "ג מיי' פ\"ט מהלכות מאכלות אסורות הל' ג סמג לאוין קמח טוש\"ע י\"ד סי' פז סעיף ב:",
+   "before": "אסור לבשל בחלב",
+   "after": "מהן מדברי תורה ומהן",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "ו",
+   "text": "ד ה מיי' שם הל' ד ה טוש\"ע שם סעיף ג:",
+   "before": "מהן מדברי תורה",
+   "after": "ומהן מדברי סופרים חוץ",
+   "note": "ה before 'חוץ' (before: 'ומהן מדברי סופרים', after: 'חוץ מבשר דגים וחגבים'); Gemara letter ד here"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ג: the Gemara letter א is before the first word of the amud; 'before' words taken from the end of the previous amud (קג:)."
+ ]
+}

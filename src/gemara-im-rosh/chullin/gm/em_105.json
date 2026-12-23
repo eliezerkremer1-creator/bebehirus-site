@@ -1,0 +1,65 @@
+{
+ "page": 105,
+ "entries": [
+  {
+   "mark": "קט",
+   "text": "א מיי' פ\"ז מהלכות שחיטה הלכה י טוש\"ע יו\"ד סימן לז סעיף א:",
+   "before": "דקיימן כנדי כנדי",
+   "after": "ולא אמר להו ולא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "קי",
+   "text": "ב מיי' שם הלכה יד סמג עשין סג טוש\"ע יו\"ד סי' לו סעיף טז:",
+   "before": "לקמיה דר' אמי",
+   "after": "וטרפה אמרי ליה והא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב (a Mesoret HaShas mark stands between \"לקמיה\" and \"דר'\")"
+  },
+  {
+   "mark": "קיא",
+   "text": "ג מיי' שם הלכה ג טוש\"ע שם סעיף ו:",
+   "before": "דריאה דאינקיב טרפה",
+   "after": "ההוא לחבירו אתמר והאמר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קיב",
+   "text": "ד מיי' פ\"ו מהל' שחיטה הלכה יג טוש\"ע יו\"ד סימן מו סעיף ג:",
+   "before": "והאמר רב נחמן",
+   "after": "האי הדורא דכנתא דאינקיב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "קיג",
+   "text": "ה מיי' פ\"ז מהל' שחיטה הלכה יד סמג עשין סג טוש\"ע יו\"ד סי' לו סעיף ח:",
+   "before": "לא אמרי בה",
+   "after": "כיון דבסמפונא רבה אישתכח",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "קיד",
+   "text": "ו מיי' פ\"ו מהל' שחיטה הלכה ח סמג עשין סג טוש\"ע יו\"ד סימן מא סעיף ו:",
+   "before": "אמר רב אשי",
+   "after": "חזינא אי קופא לבר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  },
+  {
+   "mark": "קטו",
+   "text": "ז מיי' שם טוש\"ע שם סעיף ז:",
+   "before": "אי קופא לגיו",
+   "after": "סמפונא נקט ואתאי וה\"מ",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "קטז",
+   "text": "ח מיי' שם הלכה ט טוש\"ע שם סעיף ו:",
+   "before": "סמפונא נקט ואתאי",
+   "after": "וה\"מ באלימתא אבל קטינתא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  }
+ ],
+ "uncertain": [
+  "קט: 'סימן לז' (ז vs ו small type)",
+  "קטו: 'סעיף ז' small type"
+ ]
+}

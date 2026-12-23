@@ -1,0 +1,54 @@
+{
+ "page": 160,
+ "entries": [
+  {
+   "mark": "סז",
+   "text": "א מיי' פ\"ח מהל' שחיטה הלי\"א סמג עשין סג טוש\"ע יו\"ד סי' נה סעיף א:",
+   "before": "מתני'",
+   "after": "בהמה שנחתכו רגליה מן",
+   "note": "Gemara letter א at the start of the Mishna (a Mesoret mark before it omitted); only \"מתני'\" precedes it in this block"
+  },
+  {
+   "mark": "סח",
+   "text": "ב מיי' שם הלי\"ז וע' בהשגות ובכ\"מ סמג שם טוש\"ע יו\"ד סי' נו ס\"א:",
+   "before": "הארכובה ולמעלה פסולה",
+   "after": "וכן שניטל צומת הגידין",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "סט",
+   "text": "ג מיי' שם הל' יא סמג שם טוש\"ע יו\"ד סי' נה סעיף א: ד [מיי' שם הלכה טו]:",
+   "before": "אמר רבי חייא",
+   "after": "למטה מן הארכובה ומצומת",
+   "note": "Gemara letter ג here (the parenthesized ג before 'בגמל' earlier is a Mesoret mark); ד before 'שהרי' (before: 'זו דומה לזו', after: 'שהרי חותכה מכאן ומתה')"
+  },
+  {
+   "mark": "ע",
+   "text": "ה ו מיי' שם הלי\"ג סמג שם טוש\"ע יו\"ד סי' נו סעי' ב:",
+   "before": "אמר רב אשי",
+   "after": "דאגרמא ולבר רבה בר",
+   "note": "Gemara letter ה before the first 'דאגרמא' (a bracketed Hagahot mark and a parenthesized Mesoret mark before אשי omitted); ו before the second 'דאגרמא' (before: 'אמר רב אשי', after: 'דאגרמא ולגיו רבא בריה')"
+  },
+  {
+   "mark": "עא",
+   "text": "ז מיי' שם טוש\"ע שם סעיף ד: ח [טוש\"ע שם סעיף ג]:",
+   "before": "אמר רב יהודה",
+   "after": "היכא דפרעי טבחי והיינו",
+   "note": "Gemara letter ז here; ח before 'צומת הגידים' (before: 'יהודה אמר שמואל', after: 'צומת הגידים שאמרו מקום')"
+  },
+  {
+   "mark": "עב",
+   "text": "ט י מיי' שם טוש\"ע שם סעי' ה:",
+   "before": "וכמה אמר אביי",
+   "after": "ארבעה בטדי בתורא בדקה",
+   "note": "Gemara letter ט here; י before 'בליטי' (before: 'מאי אמר אביי', after: 'בליטי הוו צומת הגידים')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "On this amud the Ein Mishpat column is in the LEFT margin",
+  "Lines \"ד [מיי' שם הלכה טו]:\" and \"ח [טוש\"ע שם סעיף ג]:\" have no bold serial mark; included in the preceding entries (סט, עא)",
+  "עב: Gemara letter י before \"בליטי\" is very small - read as י",
+  "סז: \"הלי\"א\" read as printed; סח \"הלי\"ז\" read as printed (Rashi script)"
+ ]
+}

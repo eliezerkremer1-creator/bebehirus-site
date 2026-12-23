@@ -1,0 +1,14 @@
+{
+ "page": 275,
+ "words_checked": 404,
+ "fixes": [
+  {
+   "old": "מראשית הגז זה חומר בזרוע",
+   "new": "מראשית הגז וזה חומר בזרוע",
+   "why": "print has וזה (missing vav); confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches the scan."
+ ]
+}

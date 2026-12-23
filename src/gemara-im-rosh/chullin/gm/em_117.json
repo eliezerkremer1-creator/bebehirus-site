@@ -1,0 +1,45 @@
+{
+ "page": 117,
+ "entries": [
+  {
+   "mark": "קצח",
+   "text": "א מיי' פ\"י מהל' שחיטה הל\"ג ועיין השגות ובכ\"מ סמג עשין סג טוש\"ע יו\"ד סי' נה ס\"ב:",
+   "before": "ניביה טרפה והלכתא",
+   "after": "איפסיק נמי כשרה עד",
+   "note": ""
+  },
+  {
+   "mark": "קצט",
+   "text": "ב מיי' פ\"ו מהל' תלמוד תורה הל\"ב סמג עשין יג טוש\"ע יו\"ד סי' רמד סעי' ה [וברב אלפס קדושין פרק א דף רכא.]:",
+   "before": "שב בני שב",
+   "after": "אין בעלי אומניות רשאין",
+   "note": "A parenthesized Mesoret mark '(ד' stands next to the ב mark (ignored)."
+  },
+  {
+   "mark": "ר",
+   "text": "ג מיי' פ\"ד מהל' בכורים הלי\"ז:",
+   "before": "במלאכתם ולא והתנן",
+   "after": "כל בעלי אומניות עומדים",
+   "note": "Bold serial mark is faint/cut off in the scan (only a trace visible); read as ר by sequence. A parenthesized '(ה' before 'והתנן' is a different mark."
+  },
+  {
+   "mark": "רא",
+   "text": "ד ה מיי' פכ\"א מהל' כלים הלכה ז:",
+   "before": "חמשה כלמטה לא",
+   "after": "חמשה כלמעלה ת\"ש מה'",
+   "note": "Bold serial partly cut off (only א clearly visible); read as רא by sequence. Two letters: ד given here; ה is before 'עשרה' - the last word of the Gemara on this amud (before: 'עשרה כלמטה לא'; after: only 'עשרה' on this page, the text continues on the next amud)."
+  },
+  {
+   "mark": "רב",
+   "text": "ו מיי' פי\"ח שם הלכה י יב יג יד:",
+   "before": "",
+   "after": "",
+   "note": "Bold serial partly cut off (only ב clearly visible); read as רב by sequence. Mark ו not found in the Gemara text of this page (the Gemara column ends with 'לא ה עשרה'); probably on the next amud."
+  }
+ ],
+ "uncertain": [
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (before 'אמר רב מתנא', 'בוקא', 'בר נפחא', 'והתנן', 'בא וראה', 'עד ולא עד', 'חבל היוצא', 'מה'') are other marks and were ignored",
+  "serial marks ר / רא / רב are faint or cut off at the right edge of the scan",
+  "קצט: 'פ\"ו' (ו/ז unclear); ר: 'הלי\"ז' (ז/ו unclear)"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "page": 135,
+ "entries": [
+  {
+   "mark": "רס",
+   "text": "א מיי' פ\"ב מהלכות דעות הלכה ז:",
+   "before": "משום ר' מאיר",
+   "after": "לעולם ישנה אדם לתלמידו",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א."
+  },
+  {
+   "mark": "רסא",
+   "text": "ב ג ד מיי' פ\"א מהלכות מאכלות אסורות הלכה טו סמג עשין סב טוש\"ע י\"ד סי' פב ס\"ב:",
+   "before": "קצרה א\"ר יצחק",
+   "after": "עוף טהור נאכל במסורת",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב. (at the start of a Gemara line). Three letters, three places: ג before \"והוא שבקי בהן ובשמותיהן\" (before: \"רבי א\"ר יוחנן\"); ד before \"רבו צייד ש\"מ ת\"ר\" (before: \"אלא לאו ש\"מ\")."
+  },
+  {
+   "mark": "רסב",
+   "text": "ה מיי' פ\"ג מהלכות מאכלות אסורות הלכה יח [יט] ועיין במ\"מ ובל\"מ סמג לאוין קלב טוש\"ע י\"ד סי' פו ס\"א:",
+   "before": "אמר אבוה דשמואל",
+   "after": "באומר של עוף פלוני",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ה."
+  }
+ ],
+ "uncertain": [
+  "רס: \"הלכה ז\" - small letter, could be read as ו/ז (read ז)"
+ ]
+}

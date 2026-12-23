@@ -1,0 +1,23 @@
+{
+ "page": 246,
+ "entries": [
+  {
+   "mark": "טז",
+   "text": "א מיי' פ\"ה מהל' טומאת אוכלין הלט\"ז:",
+   "before": "לטומאה אחרים אומרים",
+   "after": "אפילו אין עליה אלא",
+   "note": "Gemara letter א, at the start of a line"
+  },
+  {
+   "mark": "יז",
+   "text": "ב מיי' שם הל\"ד:",
+   "before": "זרוע (אשר יזרע)",
+   "after": "כדרך שבני אדם מוציאין",
+   "note": "Gemara letter ב"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "טז: printed 'הלט\"ז' (no apostrophe/space between הל and ט\"ז) - copied as printed."
+ ]
+}

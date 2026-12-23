@@ -1,0 +1,24 @@
+{
+ "page": 355,
+ "perek": 3,
+ "first_words": "ר' ינאי אלא ר' אלעזר בר",
+ "last_words": "זה שלא כנגד זה כשר מאי",
+ "words_checked": 559,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "ואם אין גורס ר' ינא א\"כ",
+   "new": "ואם אין גורס ר' ינאי א\"כ",
+   "why": "print: ינאי"
+  },
+  {
+   "perek": 3,
+   "old": "ונחמרו בני מעיה בירוקין פסולים",
+   "new": "ונחמרו בני מעיה ירוקין פסולים",
+   "why": "print: ירוקין (a footnote mark 'א)' stands before the word; no ב)"
+  }
+ ],
+ "notes": [
+  "Not listed as fixes (plene/defective rule), but the typed spelling reads as a different word; print has the plene form each time: 'אני שונה אתה עיקר הם' -> אותה; 'מקום שעושה אתה טרפה. נקב' -> אותה; 'שיש לה אתן האיברים' -> אותן; 'מקום שעושה אתה טרפה לאשמועינן' -> אותה."
+ ]
+}

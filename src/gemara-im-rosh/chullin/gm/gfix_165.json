@@ -1,0 +1,9 @@
+{
+ "page": 165,
+ "words_checked": 288,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'זה בנה אב...' to '...יצא זכר שאין בנו כרוך אחריו' (catchword 'ולחנניה').",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

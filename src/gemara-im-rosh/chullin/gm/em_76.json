@@ -1,0 +1,30 @@
+{
+ "page": 76,
+ "entries": [
+  {
+   "mark": "פח",
+   "text": "א מיי' פ\"ח מהל' אבות הטומאה הל' י ופ\"י הל\"ד והל\"י ופ\"ז הלכה ה:",
+   "before": "תחלה הוו דתנן",
+   "after": "כל הפוסל בתרומה מטמא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "פט",
+   "text": "ב מיי' שם פ\"י הל\"ג:",
+   "before": "משקין להיות תחלה",
+   "after": "חוץ מטבול יום ועוד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "צ",
+   "text": "ג מיי' שם פי\"א הלי\"ב:",
+   "before": "אמרתי אלא בתרומה",
+   "after": "שטהרתה טומאה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג; only 2 Gemara words follow on this page (end of the Gemara on this amud)"
+  }
+ ],
+ "uncertain": [
+  "פח: 'ופ\"ז' (ז/ו)",
+  "צ: 'הלי\"ב' (ב/ג)"
+ ]
+}

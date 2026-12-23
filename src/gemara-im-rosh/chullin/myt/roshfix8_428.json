@@ -1,0 +1,18 @@
+{
+ "page": 428,
+ "perek": 8,
+ "first_words": "שאר היד שלא במקום הרטיה. ואע\"ג",
+ "last_words": "שלא יהו נוגעין זה בזה. רשב\"ג",
+ "words_checked": 214,
+ "fixes": [
+  {
+   "perek": 8,
+   "old": "יגע באוכלין ובבשרו שתחת הרטיה",
+   "new": "יגע באוכלין בבשרו שתחת הרטיה",
+   "why": "print has בבשרו (no vav)"
+  }
+ ],
+ "notes": [
+  "Print itself reads \"נכנם ויושב\" (final mem, misprint for נכנס); typed text matches the print, so not listed as a fix. Consider correcting to נכנס."
+ ]
+}

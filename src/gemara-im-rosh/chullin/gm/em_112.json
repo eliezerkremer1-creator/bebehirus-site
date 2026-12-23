@@ -1,0 +1,43 @@
+{
+ "page": 112,
+ "entries": [
+  {
+   "mark": "קנד",
+   "text": "א מיי' פ\"ט מהלכות שחיטה הלט\"ו סמג עשין סג טוש\"ע יו\"ד סימן נח סעיף ח:",
+   "before": "מצי פרח והילכתא",
+   "after": "בתרי גפי אסיר בחד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (at the start of a line)"
+  },
+  {
+   "mark": "קנה",
+   "text": "ב ג מיי' פ\"י מהל' שחיטה הנ\"א סמג עשין סג טוש\"ע יו\"ד סי' נד סעי' א:",
+   "before": "צלעותיה: תנו רבנן",
+   "after": "אלו הן רוב צלעות",
+   "note": "Gemara has two marks: ב (here) and ג: before \"מכאן אמר זעירי\", after \"ומחציין כלפי שדרה אמר\""
+  },
+  {
+   "mark": "קנו",
+   "text": "ד מיי' שם הל\"ב טוש\"ע שם סעי' ב:",
+   "before": "אמר רבי יוחנן",
+   "after": "ובצלעות גדולות שיש בהן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "קנז",
+   "text": "ה מיי' שם טוש\"ע שם סעי' א:",
+   "before": "שני צדדין אמר",
+   "after": "בין נעקרו בין נשתברו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה (at the start of a line; the preceding words end the previous line)"
+  },
+  {
+   "mark": "קנח",
+   "text": "ו ז מיי' שם טוש\"ע שם סעי' ג:",
+   "before": "צדדין אמר רב",
+   "after": "נעקרה צלע וחוליא עמה",
+   "note": "Gemara has two marks: ו (here) and ז: before \"צלע וחוליא קאמר\", after \"צלע וחצי חוליא מכלל\""
+  }
+ ],
+ "uncertain": [
+  "קנה: 'הנ\"א' printed thus (gershayim between נ and א)"
+ ]
+}

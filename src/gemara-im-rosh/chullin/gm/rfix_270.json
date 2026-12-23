@@ -1,0 +1,8 @@
+{
+ "page": 270,
+ "words_checked": 665,
+ "fixes": [],
+ "notes": [
+  "Coverage mismatch: the Rashi printed on this page (p-270, קלא.) ends at 'כל שאין לה לא כתף ולא נטף:' (catchword והשכחה). The last 172 words of rashi_270.txt, from 'והשכחה והפאה כולהו יליף לקמן' to 'והיינו שלא תטול פאה:', are printed at the top of page 271 (קלא:), before the start of rashi_271.txt ('כולהו עזיבה כתיבא בהו'). They were proofread against p-271 and match; no text is duplicated or missing between the two files."
+ ]
+}

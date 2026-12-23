@@ -1,0 +1,18 @@
+{
+ "page": 402,
+ "perek": 7,
+ "first_words": "אינו המפעפע. כדאמרינן בגדי כחוש. והאמר",
+ "last_words": "במאי דבלע קדירה. פירש רש\"י וכיון",
+ "words_checked": 236,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "אתר שיילוה",
+   "new": "אתו שיילוה",
+   "why": "print אתו"
+  }
+ ],
+ "notes": [
+  "Page ends at 'פירש רש\"י וכיון'; continuation on p403 (other agent)."
+ ]
+}

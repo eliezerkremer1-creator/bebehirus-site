@@ -1,0 +1,24 @@
+{
+ "page": 380,
+ "notes": [
+  {
+   "cont": false,
+   "l": "פ",
+   "dh": "כל דבר שיש בו משום רפואה כו'.",
+   "t": "פירש\"י כגון סם כו' על המכה וכן עיקר ודלא כמו שפירש בס\"פ במה אשה כגון לחש שאין ניכר כו' כמ\"ש רבינו שם:",
+   "perek": 4
+  },
+  {
+   "heading": true,
+   "l": "",
+   "dh": "",
+   "t": "הדרן עלך בהמה המקשה",
+   "cont": false,
+   "perek": 4
+  }
+ ],
+ "changes": [],
+ "uncertain": [
+  "chapter 4 ends on line 2 of the right column; the 'הדרן עלך בהמה המקשה' line is printed on the same line, after 'כמ\"ש רבינו שם:'; next line begins with bold 'פ\"ה' and note [א] 'אותו ואת בנו נוהג בארץ ובחו\"ל.' (chapter 5, not transcribed)"
+ ]
+}

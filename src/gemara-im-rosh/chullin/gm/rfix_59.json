@@ -1,0 +1,10 @@
+{
+ "page": 59,
+ "words_checked": 531,
+ "fixes": [],
+ "notes": [
+  "Coverage matches: begins 'לשוף בשופינא', ends 'אינו כלום' (catchword בשהחמיץ).",
+  "Dibur hamaschil reads 'לכרכר' in the print too (checked at 4x), although page 58 Rashi has 'לכרכב' - typed text follows the print on both pages.",
+  "Typed 'הכיסוי' vs print 'הכסוי' (plene/defective only, not reported). Print refs [דברים יד], [במדבר יח] absent in typed - references only."
+ ]
+}

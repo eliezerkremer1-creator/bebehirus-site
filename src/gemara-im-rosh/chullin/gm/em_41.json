@@ -1,0 +1,41 @@
+{
+ "page": 41,
+ "entries": [
+  {
+   "mark": "קכ",
+   "text": "א מיי' (פ\"א) [פ\"ב] מהל' שחיטה הל' (יט) [ח] סמג עשין סג טוש\"ע י\"ד סי' ו סעי' (ב) [ד]:",
+   "before": "מאליו ש\"מ ת\"ש",
+   "after": "נעץ סכין בכותל ושחט",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (next to Mesoret mark)"
+  },
+  {
+   "mark": "קכא",
+   "text": "ב ג מיי' שם פ\"ב הל\"ח סמג שם טוש\"ע יו\"ד סי' ו סעי' ד:",
+   "before": "שמואל לא שנו",
+   "after": "אלא שהסכין למעלה וצואר",
+   "note": "Gemara has two marks: ב (here, at the start of a line) and ג: before \"בהמה למטה במחובר\", after \"רב פפא אמר בעופא\""
+  },
+  {
+   "mark": "קכב",
+   "text": "ד מיי' שם פ\"א הלי\"ד סמג שם טוש\"ע יו\"ד סי' ו סעי' א בהג\"ה:",
+   "before": "בקרומית של קנה",
+   "after": "אין שוחטין בה ואין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד, at the start of a Gemara line"
+  },
+  {
+   "mark": "קכג",
+   "text": "ה מיי' פ\"ב מהל' מילה הל\"א סמג עשין כח טוש\"ע יו\"ד סי' רסד סעי' ב:",
+   "before": "אין שוחטין בה",
+   "after": "ואין מלין בה ואין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "קכד",
+   "text": "ו מיי' פ\"א מהל' שחיטה הל\"א סמג עשין סג טוש\"ע יו\"ד סי' יג סעי' א:",
+   "before": "שוחטין הכל בשחיטה",
+   "after": "ואפילו עוף לעולם שוחטין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  }
+ ],
+ "uncertain": []
+}

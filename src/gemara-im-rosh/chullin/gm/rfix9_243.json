@@ -1,0 +1,9 @@
+{
+ "page": "9_243",
+ "words_checked": 466,
+ "fixes": [],
+ "notes": [
+  "Typed begins with the label מתני' before the dibur העור והרוטב; the print has no מתני' label there (dibur starts directly העור והרוטב) - editorial heading, left to editor's decision.",
+  "Coverage: the print's Rashi on this amud continues past the typed end ('...ומשום הכי נקט אשר יזרע:') with two more comments, 'מאי קאמר. רישא קתני ... והדר תני דמטמא:' and 'ועורה משלימו לכזית. ואשמעינן ... לטומאת נבלות:' - these are typed at the start of rashi_244.txt (checked there against this page, no differences)."
+ ]
+}

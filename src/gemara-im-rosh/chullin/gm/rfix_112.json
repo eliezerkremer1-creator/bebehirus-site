@@ -1,0 +1,14 @@
+{
+ "page": 112,
+ "words_checked": 694,
+ "fixes": [
+  {
+   "old": "אסיתא חור שבחוליא שהצלע תחוב בו היינו בחצי חוליא: אי הכי דרב כהנא ורב אסי צלע וקצת חוליא אמרי היינו דרב הא שמעינן ליה דבחדא נמי טריף ומאי תיבעי להו בתרתי:",
+   "new": "אי הכי דרב כהנא ורב אסי צלע וקצת חוליא אמרי היינו דרב הא שמעינן ליה דבחדא נמי טריף ומאי תיבעי להו בתרתי: אסיתא חור שבחוליא שהצלע תחוב בו היינו בחצי חוליא:",
+   "why": "word order: in the print the comment 'אי הכי' comes BEFORE 'אסיתא' (print: ...צלע בלא חוליא: אי הכי. ... בתרתי: אסיתא. ... בחצי חוליא: וליבעו מיניה...). Long stretch given because it is a transposition of two whole comments."
+  }
+ ],
+ "notes": [
+  "Coverage matches. The print has Shita Mekubetzet note marks at this spot but the margin notes do not call for moving the comments; the typed order (אסיתא before אי הכי) is not the order of this print."
+ ]
+}

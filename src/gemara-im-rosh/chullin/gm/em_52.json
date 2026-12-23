@@ -1,0 +1,20 @@
+{
+ "page": 52,
+ "entries": [
+  {
+   "mark": "קנט",
+   "text": "א מיי' פ\"ה מהל' עבודת יוה\"כ הלי\"ג:",
+   "before": "החטאת אשר לו",
+   "after": "משלו ולא משל צבור",
+   "note": "Mark 'א' at the start of a Gemara line (a Mesoret HaShas letter is printed just before it). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קס",
+   "text": "ב ג מיי' פ\"ג מהל' איסורי מזבח הלכה ב:",
+   "before": "מליקה ממליקה: מתני'",
+   "after": "כשר בתורין פסול בבני",
+   "note": "Two marks: 'ב' given here; 'ג' after \"פסול: גמ' ת\"ר\" before \"תורין גדולים כשרים קטנים\" (start of a line). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": []
+}

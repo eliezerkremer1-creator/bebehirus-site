@@ -1,0 +1,22 @@
+{
+ "page": 414,
+ "perek": 7,
+ "first_words": "אחת שוב לא יתכן לומר שתאסור",
+ "last_words": "דמי טומאה לאיסור. דבטומאה יש שני",
+ "words_checked": 1054,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "ומשני כרבי דאמר כל הדם",
+   "new": "ומשני כרבי דאמר הדם",
+   "why": "print: (כל) in round parentheses = delete; typed keeps it"
+  },
+  {
+   "perek": 7,
+   "old": "עמו ואוסרת ההיתר",
+   "new": "עמו ואוסרין ההיתר",
+   "why": "print ואוסרין"
+  }
+ ],
+ "notes": []
+}

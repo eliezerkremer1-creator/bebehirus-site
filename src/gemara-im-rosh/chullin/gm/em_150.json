@@ -1,0 +1,54 @@
+{
+ "page": 150,
+ "entries": [
+  {
+   "mark": "כט",
+   "text": "א (מיי' פ\"א מהל' שחיטה הלכה א סמג עשין סג טוש\"ע י\"ד סי' יג סעיף א) [מיי' פ\"א מהל' מ\"א הל\"ב סמג עשין סב טוש\"ע י\"ד סי' עט ס\"א]:",
+   "before": "בכלל בהמה טהורה",
+   "after": "לסימנים חיה טמאה בכלל",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "ל",
+   "text": "ב מיי' פ\"ט מהלכות כלאים הלכה ח סמג שם טוש\"ע י\"ד סי' רצז ס\"א:",
+   "before": "בכלל בהמה טמאה",
+   "after": "להרבעה בהמה טמאה בכלל",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "לא",
+   "text": "ג ד מיי' פ\"י מהל' איסורי ביאה הלכה ח טוש\"ע י\"ד סי' קנד ס\"ג:",
+   "before": "טמאין בין טהורין",
+   "after": "אם זכר תשב לזכר",
+   "note": "Gemara letter ג here; ד before 'כל שאינו' (before: 'מאיר וחכמים אומרים', after: 'כל שאינו מצורת אדם')"
+  },
+  {
+   "mark": "לב",
+   "text": "ה ו מיי' פכ\"ה מהל' טומאת מת הלכה יב:",
+   "before": "הוא דאתא: מתני'",
+   "after": "האשה שמת ולדה בתוך",
+   "note": "Gemara letter ה (start of the Mishna) here; ו before 'כך טהרה' (before: 'בלועה אינה מטמאה', after: 'כך טהרה בלועה אינה')"
+  },
+  {
+   "mark": "לג",
+   "text": "ז מיי' פ\"ב מהלכות טומאת אוכלין הלכ' יח [ופ\"א מהלכות אבות הטומאה הלכה יג ועוד שם פ\"ג הלכה יא ופ\"ד הלכה יב]:",
+   "before": "לרבי יוחנן דאמר",
+   "after": "אחת זו ואחת זו",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "לד",
+   "text": "ח מיי' פ\"ז מהלכות טומאת מת הלכה ד ה:",
+   "before": "מלטמא דאמר מר",
+   "after": "טומאה רצוצה בוקעת ועולה",
+   "note": "Gemara letter ח"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ל: siman read \"רצז\" (Rashi-script letter could also be read \"רלז\"); halacha letter read ח (not א)",
+  "לא: \"פ\"י\", \"הלכה ח\" and \"סי' קנד\" are small Rashi-script letters - please verify",
+  "כט: Rashi-script letters read as א in \"פ\"א\", \"הלכה א\", \"סעיף א\", \"ס\"א\"; \"הל\"ב\"; \"עשין סג\" vs \"עשין סב\" as printed",
+  "לג: closing \"יב]\" - Rashi-script ב"
+ ]
+}

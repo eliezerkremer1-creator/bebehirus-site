@@ -1,0 +1,60 @@
+{
+ "page": 126,
+ "entries": [
+  {
+   "mark": "",
+   "text": "[א [מיי' פי\"ב מהל' רוצח ושמירת נפש הלכה א] טוש\"ע י\"ד סימן ס סעיף ג]:",
+   "before": "א\"ל מאי תקנתא",
+   "after": "נותביה בתנורא דאיהו בדיק",
+   "note": "No bold serial printed; the whole entry is in square brackets and starts with the letter א."
+  },
+  {
+   "mark": "רמו",
+   "text": "ב מיי' פ\"א מהל' מאכלות אסורות הלכה ב סמג עשין סב טוש\"ע י\"ד סי' עט סעיף א:",
+   "before": "אנס לך: מתני'",
+   "after": "סימני בהמה וחיה נאמרו",
+   "note": ""
+  },
+  {
+   "mark": "רמז",
+   "text": "ג מיי' שם הלכה יד סמג שם טוש\"ע י\"ד סימן פב סעיף א:",
+   "before": "נאמרו מן התורה",
+   "after": "וסימני העוף לא נאמרו",
+   "note": ""
+  },
+  {
+   "mark": "רמח",
+   "text": "ד ה ו מיי' שם הלכה טו [יח] והלכה כ טוש\"ע שם סעיף ב:",
+   "before": "אבל אמרו חכמים",
+   "after": "כל עוף הדורס טמא",
+   "note": "Three letters: ד given here (a parenthesized '(ה' also stands there); ה before 'כל שיש לו אצבע' (before: 'עוף הדורס טמא'); ו before 'כל עוף החולק את' (before: 'בר' צדוק אומר')."
+  },
+  {
+   "mark": "רמט",
+   "text": "ז ח מיי' שם הלכה כב טוש\"ע י\"ד סימן פה סעיף א:",
+   "before": "את רגליו טמא",
+   "after": "וכחגבים כל שיש לו",
+   "note": "Two letters: ז given here; ח before 'ושמו חגב ובדגים כל' (before: 'רבי יוסי אומר')."
+  },
+  {
+   "mark": "רנ",
+   "text": "ט מיי' שם הלכה כד סמג שם טוש\"ע י\"ד סימן פג סעיף א:",
+   "before": "אומר ושמו חגב",
+   "after": "ובדגים כל שיש לו",
+   "note": "A parenthesized '(ה' also stands there (ignored)."
+  },
+  {
+   "mark": "רנא",
+   "text": "י כ ל מ נ ס ע מיי' שם הלכה ב ג סמג שם טוש\"ע י\"ד סימן עט סעיף א:",
+   "before": "גמ' תנו רבנן",
+   "after": "אלו הן סימני בהמה",
+   "note": "Seven letters: י given here; כ before 'כל בהמה שאין לה' (before: 'אלא הכי קאמר'); ל before 'היה מהלך במדבר ומצא' (before: 'דאמר רב חסדא'); מ before 'היה מהלך בדרך ומצא' (before: 'גמל לפיכך פרט'); נ before 'היה מהלך במדבר ומצא' (before: 'ואמר רב חסדא'); ס before 'בכנפי העוקץ: סימני חיה:' (before: 'דליכא והיכא בודק'); ע before 'חיה חיה בכלל בהמה' (before: 'אלו הן סימני')."
+  }
+ ],
+ "uncertain": [
+  "רמט Gemara: the mark before 'וכחגבים' (start of line) is tiny; read as ז. The mark before 'וקרצולים' looks parenthesized and was ignored",
+  "First (unnumbered) entry: bracket placement copied as seen: '[א [מיי' ... הלכה א] ... סעיף ג]:'",
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (before 'דמרירתא', 'מר לניקורי', 'עליה', 'כל עוף הדורס', 'רבי יוסי', 'ובדגים', 'שני', 'הקבועין', 'תנו', 'אלו הן', 'חיה') and digit Torah-Or marks ignored",
+  "Serial רמו is printed both as the last entry of p.125 and the first numbered entry of p.126 (apparent duplicate in the edition; both verified in the scan)"
+ ]
+}

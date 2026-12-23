@@ -1,0 +1,87 @@
+{
+ "page": 101,
+ "entries": [
+  {
+   "mark": "סט",
+   "text": "א מיי' פ\"ז מהל' שחיטה הלכה א סמג עשין סג טוש\"ע יו\"ד סימן לו סעיף א:",
+   "before": "וחד אמר מגין",
+   "after": "והלכתא מגין כדרב יוסף",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "ע",
+   "text": "ב מיי' שם הלכה ז [ה] טוש\"ע שם סעיף ד:",
+   "before": "דאמר רב יוסף",
+   "after": "האי ריאה דאוושא אי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "עא",
+   "text": "ג מיי' שם הלכה טז יט סמג שם טוש\"ע יו\"ד סי' לח סעיף ד:",
+   "before": "מ\"ט דהדרא בריא",
+   "after": "כולה נמי הדרא בריא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "עב",
+   "text": "ד עיין בזה במ\"מ פ\"ח מהל' שבת הל\"ט ובכ\"מ שם [וע\"ש בכס\"מ ה\"ז] טוש\"ע או\"ח סי' שטו סעיף ח:",
+   "before": "מי לא תניא",
+   "after": "ושאר שקצים ורמשים עד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "עג",
+   "text": "ה מיי' שם סמג לאוין סה טוש\"ע או\"ח שם:",
+   "before": "מדמינן לה דתניא",
+   "after": "נצרר הדם אף על",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה (preceded by a Mesoret HaShas mark)"
+  },
+  {
+   "mark": "עד",
+   "text": "ו ז מיי' פ\"ח מהל' שחיטה הלכה ז סמג עשין סג טוש\"ע יו\"ד סי' לו סעיף יג:",
+   "before": "שנא ואמר רבא",
+   "after": "ריאה שיבשה מקצתה טרפה",
+   "note": "Gemara has two marks: ו (here, at the start of a line) and ז: before \"פפי משמיה דרבא\", after \"כדי שתפרך בצפורן כמאן\""
+  },
+  {
+   "mark": "עה",
+   "text": "ח מיי' פ\"ז מהל' ביאת מקדש הל\"ג [טוי\"ד סימן סט ובב\"י]:",
+   "before": "בן המשולם דתניא",
+   "after": "איזו היא יבשה שאם",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח (a Mesoret HaShas mark stands between it and \"דתניא\")"
+  },
+  {
+   "mark": "עו",
+   "text": "ט מיי' פ\"ז מהל' שחיטה הלכה יט סמג עשין סג טוש\"ע יו\"ד סי' לח סעי' ה:",
+   "before": "בריא ואמר רבא",
+   "after": "האי ריאה דקיימא גילדי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט"
+  },
+  {
+   "mark": "עז",
+   "text": "י מיי' שם טוש\"ע שם סעי' ד:",
+   "before": "דקיימא גילדי גילדי",
+   "after": "אוכמי אוכמי חזותא חזותא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י"
+  },
+  {
+   "mark": "עח",
+   "text": "כ מיי' שם הלכה יג סמג שם טוש\"ע יו\"ד סי' לז סעיף ו:",
+   "before": "אמימר משמיה דרבא",
+   "after": "אין מקיפין בבועי ואמר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter כ"
+  },
+  {
+   "mark": "עט",
+   "text": "ל מיי' שם פ\"ח הלכה ה סמג שם טוש\"ע יו\"ד סי' לט סעיף ד:",
+   "before": "בבועי ואמר רבא",
+   "after": "הני תרתי אוני דסריכן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ל"
+  }
+ ],
+ "uncertain": [
+  "עא, עו: 'סי' לח' - final letter read as ח (Rashi-script ח vs א)",
+  "עה: 'ובב\"י' - small type",
+  "עט: 'סי' לט' - small type"
+ ]
+}

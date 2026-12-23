@@ -1,0 +1,38 @@
+{
+ "page": 146,
+ "entries": [
+  {
+   "mark": "יא",
+   "text": "א מיי' פ\"ב מהלכות אבות הטומאה הל' ט:",
+   "before": "לא אמר רבא",
+   "after": "ק\"ו אם הועיל לו",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. Note: the serial mark יא is printed here although p-145 also ends with יא (duplicate serial in the print)."
+  },
+  {
+   "mark": "יב",
+   "text": "ב מיי' פ\"ה מהלכות מאכלות אסורות הל' יג סמג לאוין קלו טוש\"ע י\"ד סי' יד סעיף ה:",
+   "before": "לאיסוריה בשחיטה הכא",
+   "after": "לית ליה תקנתא לאיסוריה",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב."
+  },
+  {
+   "mark": "יג",
+   "text": "ג מיי' פ\"א מהלכות תמורה הלכה טו:",
+   "before": "ימירו בו אלמה",
+   "after": "תנן אין ממירין לא",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ג. (after the Hagahot mark (ה); not the Mesoret ג) before \"דתנן\" higher up)."
+  },
+  {
+   "mark": "יד",
+   "text": "ד מיי' פ\"ה מהלכות מאכלות אסורות הל' ז סמג לאוין קלב טוש\"ע י\"ד סי' יג סעיף ה:",
+   "before": "אמר רבי יוחנן",
+   "after": "השוחט את הבהמה ומצא",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד."
+  }
+ ],
+ "uncertain": [
+  "Serial יא is printed both at the end of p-145 and at the start of p-146 (as printed)",
+  "יג: \"הלכה טו\" - could be טז",
+  "יד: \"סמג לאוין קלב\" - last letter small"
+ ]
+}

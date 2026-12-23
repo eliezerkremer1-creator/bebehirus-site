@@ -1,0 +1,32 @@
+{
+ "page": 451,
+ "notes": [
+  {
+   "cont": true,
+   "l": "",
+   "dh": "כו'.",
+   "t": "ובגמרא לחד אוקמתא חיישינן בגדי הנלקח מן העובד כוכבים שמא ינק מן הטמאה דטמאה שכיח ואע\"ג דגבי דידן ליכא למיחש דאנן בדלינן מינייהו וכי חזינן להו מפרשינן להו מיהת כתבו התוספות דלא קי\"ל הכי דהלכה כשמואל דמשני מתני' בשינויא אחרינא ואנו מעמידין בקבת עגלים שאנו לוקחים מן עובדי כוכבים ולא חיישינן שמא ינק מן הטמאה וכ\"כ המרדכי:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "l": "רמח",
+   "dh": "וקיבה שבשלה בחלבה כו'.",
+   "t": "אבל בקרוש מותר אפילו באכילה וכן בצלול לרי\"ף והרמב\"ם וז\"ל הרמב\"ם בפ\"ט מהמ\"א קבה שבשלה בחלב שבה מותרת שאינו חלב אלא הרי הוא כטנופת שהרי נשתנה במעים ע\"כ משמע פשיטא דבאכילה מותרת קאמר ולפיכך אני תמיה על רמ\"י ז\"ל שכתב האוכלה פטור אבל אסור מדרבנן דזו מנין לו:",
+   "perek": 8
+  },
+  {
+   "cont": false,
+   "heading": true,
+   "l": "",
+   "dh": "",
+   "t": "הדרן עלך כל הבשר"
+  }
+ ],
+ "uncertain": [
+  "band on this page: chapter 8 occupies only the top 8 lines of the RIGHT column, then the centered heading 'הדרן עלך כל הבשר'; everything after it (rest of right column and the whole left column, starting 'פרק י (א) נוהגין בארץ...') is chapter 9 and was not transcribed",
+  "cont item: rest of the lemma of note (רמז) from p.450 - 'כו'.' (first letter clipped at the page edge; restored as כ by context)",
+  "scan clipped at right page edge at line starts: restored with certainty 'ואע\"ג', 'קי\"ל', 'אבל'; restored by visible remnant and context 'בחלב' (in 'בחלב שבה') and 'מותרת' (in 'מותרת קאמר'); 'עובדי כוכבים' (line 4) has a clipped remnant before it - probably ה ('העובדי'), not restored",
+  "marks in round parentheses"
+ ]
+}

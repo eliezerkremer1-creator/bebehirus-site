@@ -1,0 +1,38 @@
+{
+ "page": 171,
+ "entries": [
+  {
+   "mark": "יא",
+   "text": "א מיי' פי\"ב מהל' שחיטה הל\"ו סמג לאוין קמט:",
+   "before": "שמעון פוטר וחכמים",
+   "after": "מחייבין השוחט ונתנבלה בידו",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "יב",
+   "text": "ב מיי' שם [הל' ג] סמג שם טוש\"ע יו\"ד סי' טז סעיף ט:",
+   "before": "פוטר וחכמים מחייבין",
+   "after": "השוחט ונתנבלה בידו והנוחר",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "יג",
+   "text": "ג מיי' שם הל\"ז:",
+   "before": "שמעון בן לקיש",
+   "after": "לא שנו אלא ששחט",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "יד",
+   "text": "ד ה מיי' פ\"ג מהל' גניבה הל\"א סמג עשין ע (טוש\"ע חו\"מ סי' תכ סעיף ג): ו [מיי' פ\"א מהלכות טומאת אוכלין הל' כה]:",
+   "before": "חייבי מיתות שוגגין",
+   "after": "וחייבי מלקות שוגגין ודבר",
+   "note": "Gemara letter ד here, at the start of a line; ה before 'דהא' (before: 'יוחנן אומר חייב', after: 'דהא לא אתרו בו'); ו before 'פרה' (before: 'רבי שמעון אומר', after: 'פרה מטמאה טומאת אוכלין')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "יד: line \"ו [מיי' ...]\" has no bold serial mark of its own; included in entry יד",
+  "יד: \"הל\"א\" - last letter (Rashi script) read as א (compared with the א of \"טומאת\" in the same column)"
+ ]
+}

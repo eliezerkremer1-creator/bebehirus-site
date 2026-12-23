@@ -1,0 +1,8 @@
+{
+ "page": 287,
+ "words_checked": 572,
+ "fixes": [],
+ "notes": [
+  "Print reads 'ואמרן קירי קירי אדוני אדוני' where typed has 'קירי קרי' - spelling (yod) only, not listed; editor may wish to make it 'קירי קירי'."
+ ]
+}

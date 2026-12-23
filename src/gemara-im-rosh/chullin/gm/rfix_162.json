@@ -1,0 +1,19 @@
+{
+ "page": 162,
+ "words_checked": 673,
+ "fixes": [
+  {
+   "old": "נקלף מעל העצם אותו בשר החופה ואינו דבוק בעצם מהו. את\"ל נקלף בלא חסרון הבשר כשר: נסדק הבשר הנותר לכסוי מהו:",
+   "new": "נסדק הבשר הנותר לכסוי מהו: נקלף מעל העצם אותו בשר החופה ואינו דבוק בעצם מהו. את\"ל נקלף בלא חסרון הבשר כשר:",
+   "why": "word order: in the print ד\"ה נסדק comes BEFORE ד\"ה נקלף (no correction mark in the print); typed has them the other way round. Stretch is longer than 7 words because two whole comments change places."
+  },
+  {
+   "old": "שגם היא ניתר בשחיטת האם",
+   "new": "שגם היא ניתרת בשחיטת האם",
+   "why": "print: ניתרת (checked at 5x) - ד\"ה תאכלנה"
+  }
+ ],
+ "notes": [
+  "Whole amud read; coverage matches. The typed order נקלף-נסדק follows the order of the Gemara's questions; the print's Rashi has נסדק first - decide whether to follow the print."
+ ]
+}

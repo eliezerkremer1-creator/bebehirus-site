@@ -1,0 +1,22 @@
+{
+ "page": 413,
+ "perek": 7,
+ "first_words": "כאחד קאכיל חדא מתערובת הראשון והוי",
+ "last_words": "כולו מותר ויכול לאוכלן אפילו ב",
+ "words_checked": 557,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "הותרו כולן כאחת שם ופר\"י",
+   "new": "הותרו כולן שם ופר\"י",
+   "why": "print: (כאחת) in round parentheses = delete; typed keeps it"
+  },
+  {
+   "perek": 7,
+   "old": "כולן כאחת. לא לישתמיט הש\"ס",
+   "new": "כולן כאחת. דא\"כ לא לישתמיט הש\"ס",
+   "why": "print adds [דא\"כ]"
+  }
+ ],
+ "notes": []
+}

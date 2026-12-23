@@ -1,0 +1,14 @@
+{
+ "page": 136,
+ "words_checked": 265,
+ "fixes": [
+  {
+   "old": "אין מוכרין ביצת של תרנגולת",
+   "new": "אין מוכרין ביצה של תרנגולת",
+   "why": "print: ביצה"
+  }
+ ],
+ "notes": [
+  "Coverage: in the print the Rashi of this page (64a) continues after \"לא לקי:\" with d\"h מדרבנן (\"הא דרבי אליעזר בן יעקב ... דלאו שרץ הוא:\", 27 words). The typed file puts that comment at the start of rashi_137. Its wording was compared with the print here and is identical."
+ ]
+}

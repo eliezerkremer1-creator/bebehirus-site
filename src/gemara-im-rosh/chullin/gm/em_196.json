@@ -1,0 +1,52 @@
+{
+ "page": 196,
+ "entries": [
+  {
+   "mark": "מ",
+   "text": "א מיי' פ\"ח מהלכות מאכלות אסורות הל' יד ועי' במ\"מ טוש\"ע יו\"ד סימן סה סעיף יא:",
+   "before": "שאין מכריזין גזירה",
+   "after": "שמא יתננה לו בפני",
+   "note": "Gemara letter א at the start of a line"
+  },
+  {
+   "mark": "מא",
+   "text": "ב ג ד מיי' פ\"ב מהל' דעות הל' ו ופי\"ח מהל' מכירה הל' א ג סמג לאוין קנה טוש\"ע ח\"מ סימן רכח סעיף ו:",
+   "before": "לדעתיה דאמר שמואל",
+   "after": "אסור לגנוב דעת הבריות",
+   "note": "Gemara letter ב here; ג before 'תרנגולת' (before: 'איקפד אמר אביי', after: 'תרנגולת טרפה הואי ויהבה'); ד before 'אל' (before: 'ר' מאיר אומר', after: 'אל יסרהב אדם לחבירו'; a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מב",
+   "text": "ה ו טוש\"ע שם ס\"ז:",
+   "before": "לחנוני אא\"כ הודיעו",
+   "after": "ולא יאמר לו סוך",
+   "note": "Gemara letter ה here; ו before 'לא ילך' (before: 'מפתח ליה ת\"ר', after: 'לא ילך אדם לבית')"
+  },
+  {
+   "mark": "מג",
+   "text": "ז מיי' פ\"ב מהל' דעות הל' ו טוש\"ע שם סעיף ח:",
+   "before": "עיר מותר ת\"ר",
+   "after": "לא ימכור אדם לחבירו",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "מד",
+   "text": "ח מיי' פ\"ז מהל' ברכות הל' י טוש\"ע א\"ח סי' קע סעיף יט:",
+   "before": "וחנק את עצמו",
+   "after": "ואין האורחין רשאין ליתן",
+   "note": "Gemara letter ח (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מה",
+   "text": "ט מיי' פ\"ח מהל' מאכלות אסורות הל' יד וע\"ש סמג לאוין קלט קמא טור ש\"ע י\"ד סימן סה סעיף יא:",
+   "before": "הימנה גיד הנשה",
+   "after": "ובעובד כוכבים בין חתוכה",
+   "note": "Gemara letter ט"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מא: \"הל' א ג\" (after מכירה) - printed 'הל' א' at line end and 'ג' at the start of the next line; could be one number split by the line break (e.g. הל' א-ג); copied as printed",
+  "מג: the small letter before 'לא ימכור' is thin; read as ז by sequence. The parenthesized Mesoret mark (ד) before 'ולא ישגר' is not an Ein Mishpat mark."
+ ]
+}

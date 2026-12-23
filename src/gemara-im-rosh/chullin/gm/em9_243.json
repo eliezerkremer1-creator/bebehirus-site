@@ -1,0 +1,37 @@
+{
+ "page": 243,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "ה מיי' פ\"ד מהל' טומאת אוכלין הל\"ד:",
+   "before": "והקרנים והטלפים מצטרפין",
+   "after": "לטמא טומאת אוכלין אבל",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "ב",
+   "text": "ו מיי' פ\"א מהל' שאר אבות הטומאה הל\"ז:",
+   "before": "לטמא טומאת אוכלין אבל",
+   "after": "לא טומאת נבלות כיוצא",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "ג",
+   "text": "ז מיי' פ\"ב מהל' טומאת אוכלין הל\"ו ופ\"ג הל\"ד:",
+   "before": "לעובד כוכבים ומפרכסת",
+   "after": "מטמאה טומאת אוכלין אבל",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "ד",
+   "text": "ח מיי' פ\"ב מהלכות שאר אבות הטומאה הל\"א:",
+   "before": "אוכלין אבל לא",
+   "after": "טומאת נבלות עד שתמות",
+   "note": "Gemara letter ח"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Only chapter-9 entries (א-ד) transcribed; entries קכג-קכו on this page belong to chapter 8."
+ ]
+}

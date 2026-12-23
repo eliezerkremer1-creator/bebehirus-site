@@ -1,0 +1,46 @@
+{
+ "page": 265,
+ "entries": [
+  {
+   "mark": "עז",
+   "text": "א ב מיי' פ\"ב מהל' טומאת אוכלין הלכ' ג:",
+   "before": "מטהר וחכמים אומרים",
+   "after": "אם יכול לחיות טהור",
+   "note": "Gemara letter א; ב before 'מהו' (before: 'בעי רב פפא', after: 'מהו שיעשה יד לחבירו')"
+  },
+  {
+   "mark": "עח",
+   "text": "ג ד מיי' פט\"ו מהל' טומאת צרעת הלכה ה:",
+   "before": "זירא הרי אמרו",
+   "after": "אבן שבזוית כשהוא חולץ",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before it omitted); ד before 'שתעשה' (before: 'רבי זירא מהו', after: 'שתעשה יד לחברתה תיקו')"
+  },
+  {
+   "mark": "עט",
+   "text": "ה מיי' פ\"ב מהל' אבות הטומאה הלכה ה:",
+   "before": "הנבלה איכא בינייהו",
+   "after": "בשר הפורש ממנו מאבר",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "פ",
+   "text": "ו מיי' שם הלכה ג:",
+   "before": "לא ס\"ד דתניא",
+   "after": "יכול יהא בשר הפורש",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "פא",
+   "text": "ז מיי' פ\"ד שם הלכה ה:",
+   "before": "שרצים כהאי גוונא",
+   "after": "יכול בשר הפורש מן",
+   "note": "Gemara letter ז at the start of a line"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s); before/after are given around that letter.",
+  "עז: 'הלכ'' printed with apostrophe (abbreviated)",
+  "עט: printed 'אבות הטומאה' (singular), copied as printed",
+  "The small '1'-like mark before 'וכי ימות מן הבהמה' is a Torah Or mark, not Ein Mishpat ו"
+ ]
+}

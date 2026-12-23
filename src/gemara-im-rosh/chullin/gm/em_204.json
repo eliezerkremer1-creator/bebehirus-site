@@ -1,0 +1,46 @@
+{
+ "page": 204,
+ "entries": [
+  {
+   "mark": "עט",
+   "text": "א ב מיי' פט\"ו מהל' מאכלות אסורות הל' יט [כ] סמג לאוין קמא טוש\"ע יו\"ד סי' פו סעיף ה ו:",
+   "before": "",
+   "after": "בביצת אפרוח אבל טמאה",
+   "note": "ב before 'טמאה' (before: 'בביצת אפרוח אבל', after: 'טמאה לא איתיביה ביצים'); Gemara letter א at the very start of the page (no Gemara words before it on this page)"
+  },
+  {
+   "mark": "פ",
+   "text": "ג מיי' פ\"ט מהל' מאכלות אסורות הל' ט' [ופט\"ו הלכה כד] סמג לאוין קמא טוש\"ע יו\"ד סי' צ סעיף א וסי' צט ס\"ד:",
+   "before": "רבנן לרב אשי",
+   "after": "אטו דהיתרא בלע דאיסורא",
+   "note": ""
+  },
+  {
+   "mark": "פא",
+   "text": "ד [מיי' פט\"ו שם הלכה יז] טוש\"ע יו\"ד סי' צח סעיף ו:",
+   "before": "לאו אמינא לך",
+   "after": "לא תזלזל בשיעורין דרבנן",
+   "note": ""
+  },
+  {
+   "mark": "פב",
+   "text": "ה מיי' פי\"ד מהל' מאכלות אסורות הל\"ב ופ\"ב מהל' שביתת עשור הלכה ג:",
+   "before": "האמר ר' יוחנן",
+   "after": "חצי שיעור אסור מן",
+   "note": ""
+  },
+  {
+   "mark": "פג",
+   "text": "ו מיי' פט\"ו מהל' מאכלות אסורות הלי\"ט סמג לאוין קלג קמא טוש\"ע יו\"ד סי' פו סעי' ה וסי' צח סעיף ז:",
+   "before": "אמר רב הונא",
+   "after": "ביצה בס' והיא אסורה",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "EM is in Rashi script (א/ח, צ/ל, ב/ג look alike): \"קמא\" (open glyph like the א of לאוין), \"סי' צ סעיף א\", \"צח\", \"צט\" read by shape and context.",
+  "פב: \"ופ\"ב מהל' שביתת עשור\" - the letter after פ\" read ב (could be ג). פג: \"קלג\" - last letter read ג (has a foot; Rashi-script ב/ג similar).",
+  "Parenthesized letters before ביצים, האמר, אסי etc. (Mesoret/Hagahot) omitted."
+ ]
+}

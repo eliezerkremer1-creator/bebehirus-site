@@ -1,0 +1,81 @@
+{
+ "page": 278,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "א מיי' פ\"י מהלכות בכורים הל' א סמג עשין קמג טוש\"ע י\"ד סי' שלג [סעיף א]:",
+   "before": "נוהג בארץ ובחו\"ל",
+   "after": "בפני הבית ושלא בפני",
+   "note": "Gemara letter א (start of chapter 11)"
+  },
+  {
+   "mark": "ב",
+   "text": "ב מיי' שם הל' א:",
+   "before": "ושלא בפני הבית",
+   "after": "בחולין אבל לא במוקדשים",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "ג",
+   "text": "ג מיי' שם הלכה ד טוש\"ע שם סעיף ב:",
+   "before": "ובצאן במרובה ובמועט",
+   "after": "וראשית הגז אינו נוהג",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "ד",
+   "text": "ד מיי' שם הל' יג טוש\"ע שם סעיף ט:",
+   "before": "צאן וב\"ה אומרים",
+   "after": "[חמש שנאמר חמש צאן",
+   "note": "Gemara letter ד, right before the opening square bracket (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "ה",
+   "text": "ה מיי' שם הלכה טו טוש\"ע שם סעיף יג:",
+   "before": "וכמה נותנין לו",
+   "after": "משקל חמש סלעים ביהודה",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "ו",
+   "text": "ו מיי' שם הלכה ו טוש\"ע שם סעיף ג:",
+   "before": "בו כדי מתנה",
+   "after": "לא הספיק ליתנו לו",
+   "note": "Gemara letter ו (a parenthesized Mesoret mark and a small circle near 'עד שצבעו' in the next line are other marks)"
+  },
+  {
+   "mark": "ז",
+   "text": "ז מיי' שם הלכה ט טוש\"ע שם סעיף ז:",
+   "before": "ולא צבעו חייב",
+   "after": "הלוקח גז צאנו של",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "ח",
+   "text": "ח ט מיי' שם הל' י יא טוש\"ע שם סעיף ח:",
+   "before": "פטור מראשית הגז",
+   "after": "הלוקח גז צאנו של",
+   "note": "Gemara letter ח here (before 'הלוקח גז צאנו של חבירו'); ט before 'היו' (before: 'לא שייר הלוקח חייב', after: 'היו לו שני מינים')"
+  },
+  {
+   "mark": "",
+   "text": "י [מיי' פ\"א מהלכות מעילה הלכה יב]:",
+   "before": "הבית והאמר ר\"א",
+   "after": "קדשי בדק הבית אסורים",
+   "note": "No bold serial mark printed (bracketed addition between ח and ט); Gemara letter י"
+  },
+  {
+   "mark": "ט",
+   "text": "כ מיי' פ\"י מהלכות בכורים הלכה יד [ופ\"ט הלכה ז] טוש\"ע שם סעיף י:",
+   "before": "למאי אתא לכדתניא",
+   "after": "בהמת השותפים חייב בראשית",
+   "note": "Gemara letter כ (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "א, ב: 'הל' א' / 'סעיף א' - hooked glyph read as א; unmarked י: 'פ\"א' same glyph",
+  "ט: '[ופ\"ט הלכה ז]' copied as printed",
+  "ו: the small mark before לא הספיק is partly faint; identified as ו by sequence and position"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "page": 85,
+ "entries": [
+  {
+   "mark": "קיח",
+   "text": "א מיי' פ\"ג מהל' איסורי מזבח הל\"ד:",
+   "before": "או כשב או",
+   "after": "פרט לכלאים או עז",
+   "note": "Gemara mark printed as letter א (a Hagahot mark (ה) stands right before it)."
+  },
+  {
+   "mark": "קיט",
+   "text": "ב מיי' שם הל\"ה:",
+   "before": "לכלאים או עז",
+   "after": "פרט לנדמה כי יולד",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "קכ",
+   "text": "ג ד ה מיי' שם הלכה ד:",
+   "before": "לנדמה כי יולד",
+   "after": "פרט ליוצא דופן שבעת",
+   "note": "One entry with three Gemara marks (ג, ד, ה). This is mark ג. Mark ד: before 'דופן שבעת ימים', after 'פרט למחוסר זמן תחת'. Mark ה: before 'זמן תחת אמו', after 'פרט ליתום האי יתום'."
+  },
+  {
+   "mark": "קכא",
+   "text": "ו מיי' פ\"ד מהל' מאכלות אסורות הל\"ד סמג לאוין קלג טוש\"ע יו\"ד סי' יז סעי' א:",
+   "before": "נפקא אמר רבא",
+   "after": "הלכתא כי הא מתניתא",
+   "note": "Gemara mark printed as letter ו (at start of line)."
+  },
+  {
+   "mark": "קכב",
+   "text": "ז מיי' פ\"ב מהל' שחיטה הל' כב סמג עשין סג טוש\"ע יו\"ד סי' ד סעיף ג:",
+   "before": "לא תנן: מתני'",
+   "after": "השוחט לעובד כוכבי' שחיטתו",
+   "note": "Gemara mark printed as letter ז (a Mesoret mark ו) stands beside it)."
+  },
+  {
+   "mark": "קכג",
+   "text": "ח מיי' פי\"ד מהל' פסולי מוקדשין הלכה א:",
+   "before": "שהמחשבה פוסלת במוקדשין",
+   "after": "אין הכל הולך אלא",
+   "note": "Gemara mark printed as letter ח."
+  },
+  {
+   "mark": "קכד",
+   "text": "ט מיי' פ\"ב מהל' שחיטה הל' כב סמג עשין סג טוש\"ע יו\"ד סי' ד סעיף ג:",
+   "before": "למימר אע\"ג דשמעיניה",
+   "after": "דחשיב זה מחשב וזה",
+   "note": "Gemara mark printed as letter ט (at start of line)."
+  }
+ ],
+ "uncertain": [
+  "קכג: 'פי\"ד' and 'הלכה א' - Rashi-type letters; read פי\"ד / א.",
+  "קכב/קכד: 'פ\"ב' (Rashi bet, could be confused with ג) and 'הל' כב'.",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

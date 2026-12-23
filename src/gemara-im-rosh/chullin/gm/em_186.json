@@ -1,0 +1,23 @@
+{
+ "page": 186,
+ "entries": [
+  {
+   "mark": "מב",
+   "text": "א מיי' פ\"א מהלכות שופר הלכה ג ועיין בהשגות ובמ\"מ ובכ\"מ סמג עשין מב טוש\"ע א\"ח סי' תקפו סעיף ג:",
+   "before": "רב רחומי לרבינא",
+   "after": "שופר של עבודת כוכבים",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מג",
+   "text": "ב מיי' פ\"ח מהלכות לולב הלכה א ועיין בהשגות ובמ\"מ ובכ\"מ סמג עשין מד טוש\"ע א\"ח סימן תרמט סעי' ג:",
+   "before": "אם תקע יצא",
+   "after": "לולב של עבודת כוכבים",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מב: \"פ\"א\" - Rashi-script aleph (with ascender), distinct from the ח in \"פ\"ח\" of entry מג; \"הלכה א\" in מג is the same Rashi-script aleph"
+ ]
+}

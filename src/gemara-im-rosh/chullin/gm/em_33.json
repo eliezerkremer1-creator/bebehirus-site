@@ -1,0 +1,34 @@
+{
+ "page": 33,
+ "entries": [
+  {
+   "mark": "פז",
+   "text": "א מיי' פ\"ד מהלכות שחיטה הלכה (ד) [ה] סמג עשין סג טוש\"ע י\"ד סימן א סעיף ה:",
+   "before": "יקלקלו אמר רבא",
+   "after": "זאת אומרת אין מוסרין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "פח",
+   "text": "ב ג ד מיי' פ\"ב שם הלכה יא [יב] סמג שם טוש\"ע י\"ד סימן ג:",
+   "before": "כשרה: מאן תנא",
+   "after": "דלא בעינן כוונה לשחיטה",
+   "note": "Gemara has three marks: ב (here, at the start of a line); ג: before \"והוא אמר לה\", after \"הלכה כרבי נתן והא\"; ד: before \"בעינן מוליך ומביא\", after \"שהלכה ובאה כדרכה: א\"ר\""
+  },
+  {
+   "mark": "פט",
+   "text": "ה מיי' פ\"א מהלכות פסולי מוקדשין הלכה ו:",
+   "before": "תיבעי ליה דתנן",
+   "after": "אין להן מחשבה דתנן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "צ",
+   "text": "ו מיי' פ\"ג מהלכות כלים הלכה א:",
+   "before": "להן מחשבה דתנן",
+   "after": "האלון והרמון והאגוז שחקקום",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו (next to Mesoret mark)"
+  }
+ ],
+ "uncertain": []
+}

@@ -1,0 +1,25 @@
+{
+ "page": 233,
+ "entries": [
+  {
+   "mark": "צא",
+   "text": "א מיי' פ\"ו מהל' מאכלות אסורות הל' טז סמג לאוין קלז קמא טוש\"ע י\"ד סי' ע סעיף א:",
+   "before": "אמר רב נחמן",
+   "after": "דגים ועופות שמלחן זה",
+   "note": ""
+  },
+  {
+   "mark": "צב",
+   "text": "ב מיי' שם פט\"ו הל' לד יע\"ש בכ\"מ טוש\"ע שם סעיף ג:",
+   "before": "אמר ליה הטמאים",
+   "after": "לאסור צירן ורוטבן וקיפה",
+   "note": "The typed text has a verse reference \"(ויקרא יא, כו)\" before הטמאים; it is not printed in the Gemara of the scan (only a Torah Or mark), so it is left out of before."
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "צב: \"יע\"ש\" - the first letter is printed short like a yod (probably for וע\"ש); copied as printed.",
+  "צא: \"קמא\" and \"סעיף א\" - Rashi-script א (with upper tick) vs ח; \"קמא\" uncertain.",
+  "Parenthesized Mesoret/Hagahot letters (before טרפה, הטמאים, צירן) and Rashi circles omitted."
+ ]
+}

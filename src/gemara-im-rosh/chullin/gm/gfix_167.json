@@ -1,0 +1,9 @@
+{
+ "page": 167,
+ "words_checked": 341,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'וסימנין דאורייתא...' to '...ולרבי אליעזר מספקא ליה במאי פליגי' (catchword 'בשה'). The last 6 Gemara lines are set wide across the page.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

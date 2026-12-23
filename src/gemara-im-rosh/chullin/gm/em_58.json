@@ -1,0 +1,71 @@
+{
+ "page": 58,
+ "entries": [
+  {
+   "mark": "קפ",
+   "text": "א מיי' פי\"ד מהל' כלים הל\"א [ופכ\"א מהל' טומאת מת הל\"א]:",
+   "before": "עליו הוא דטמא",
+   "after": "הא יש צמיד פתיל",
+   "note": "Mark 'א' (a Mesoret HaShas letter is printed just before it). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפא",
+   "text": "ב מיי' פי\"ד מהל' כלים הל\"ח ט:",
+   "before": "של אחר וחד",
+   "after": "תוכו ולא תוך תוכו",
+   "note": "Mark 'ב'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפב",
+   "text": "ג מיי' שם פ\"א הל\"ט י ופ\"ה ה\"א ופ\"ח ה\"א [ה]:",
+   "before": "עליהם מיטמאין: מתני'",
+   "after": "טהור בכלי עץ טמא",
+   "note": "Mark 'ג' at the start of a Gemara line. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפג",
+   "text": "ד מיי' שם פ\"ה הל\"א [ופ\"ח הלכה ה]:",
+   "before": "גמ' תנו רבנן",
+   "after": "גולמי כלי עץ טמאין",
+   "note": "Mark 'ד' (a Mesoret HaShas letter is printed just before it). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפד",
+   "text": "ה מיי' שם פ\"א הלכה י [ופ\"ח הלכה ה]:",
+   "before": "כלי עץ טמאין",
+   "after": "פשוטיהן טהורין גולמי כלי",
+   "note": "Mark 'ה'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפה",
+   "text": "ו מיי' שם פ\"ח הל\"א [ה]:",
+   "before": "טמאין פשוטיהן טהורין",
+   "after": "גולמי כלי מתכות טהורין",
+   "note": "Mark 'ו'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפו",
+   "text": "ז מיי' שם פ\"א הל\"ט [ופ\"ח ה\"ה]:",
+   "before": "כלי מתכות טהורין",
+   "after": "פשוטיהן טמאין נמצא טהור",
+   "note": "Mark 'ז' at the start of a Gemara line. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפז",
+   "text": "ח מיי' שם פ\"ה הל\"א:",
+   "before": "טמא בכלי עץ",
+   "after": "ואלו הן גולמי כלי",
+   "note": "Mark 'ח'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קפח",
+   "text": "ט מיי' שם פ\"ח הלכה ב:",
+   "before": "דחק קפיזא בקבא",
+   "after": "ואלו הן גולמי כלי",
+   "note": "Mark 'ט' at the start of a Gemara line. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": [
+  "קפא: text ends 'הל\"ח ט:' as printed (looks like two halachot ח ט)."
+ ]
+}

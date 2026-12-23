@@ -1,0 +1,22 @@
+{
+ "page": 443,
+ "perek": 8,
+ "first_words": "ליתן כלי תחת הצלי עד שימלחנו",
+ "last_words": "צד האור ולא אמרינן שבלע מן",
+ "words_checked": 436,
+ "fixes": [
+  {
+   "perek": 8,
+   "old": "שמלחם זה עם זה אסורים ואפילו",
+   "new": "שמלחם זה עם זה אסורין ואפילו",
+   "why": "print: אסורין (minor ending variant)"
+  },
+  {
+   "perek": 8,
+   "old": "ולא שייד למימר מישרק",
+   "new": "ולא שייך למימר מישרק",
+   "why": "wrong letter ד for ך"
+  }
+ ],
+ "notes": []
+}

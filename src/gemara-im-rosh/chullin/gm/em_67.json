@@ -1,0 +1,62 @@
+{
+ "page": 67,
+ "entries": [
+  {
+   "mark": "כח",
+   "text": "א מיי' פ\"א מהל' עבודת יוה\"כ הל\"ב:",
+   "before": "עבודה באחר ותניא",
+   "after": "כל עבודת יוה\"כ אינן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (a Mesoret mark stands before ותניא)"
+  },
+  {
+   "mark": "כט",
+   "text": "ב מיי' פ\"ד מהל' שחיטה הלי\"ג ופ\"א מהל' פסולי המוקדשין הלכה יח:",
+   "before": "ורבי יוחנן אמר",
+   "after": "ישנה לשחיטה מתחלה ועד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "ל",
+   "text": "ג מיי' פ\"ד מהל' שחיטה הלי\"ג סמג עשין סג טוש\"ע יו\"ד סי' ב סעיף י:",
+   "before": "סוף אמר רבא",
+   "after": "הכל מודים היכא דשחט",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "לא",
+   "text": "ד מיי' פ\"ו מהל' פסולי המוקדשין הל\"ו:",
+   "before": "ביד עובד כוכבים",
+   "after": "בעולת העוף נמי היכא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "לב",
+   "text": "ה ו מיי' פ\"א שם הלכה יח:",
+   "before": "לא נחלקו אלא",
+   "after": "כגון ששחט מיעוט סימנין",
+   "note": "Gemara has two marks: ה (here); ו: before \"מתחלה ועד סוף\", after \"מיחייב למ\"ד אינה לשחיטה\""
+  },
+  {
+   "mark": "לג",
+   "text": "ז מיי' פ\"ה מהל' פרה אדומה הל\"א:",
+   "before": "מתיב רבי זירא",
+   "after": "כל העוסקין בפרה מתחלה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "לד",
+   "text": "ח מיי' שם פ\"ד הלכה יז:",
+   "before": "סוף מטמאין בגדים",
+   "after": "ופוסלין אותה במלאכה אחרת",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "לה",
+   "text": "ט מיי' שם פ\"ה הלכה ג:",
+   "before": "אותה במלאכה אחרת",
+   "after": "אירע בה פסול בשחיטתה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט"
+  }
+ ],
+ "uncertain": []
+}

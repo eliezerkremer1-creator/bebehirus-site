@@ -1,0 +1,17 @@
+{
+ "page": 267,
+ "entries": [
+  {
+   "mark": "פב",
+   "text": "א ב ג ד מיי' פ\"ב מהלכות טומאת מת הלכה ו:",
+   "before": "קרוי אוכל: מתני'",
+   "after": "האבר והבשר המדולדלין באדם",
+   "note": "Gemara letter א; ב before 'כזית' (before: 'איכא בינייהו דתנן', after: 'כזית בשר הפורש מאבר'); ג before 'מטהרין' (before: 'הקנה ור' יהושע', after: 'מטהרין עצם כשעורה הפורש'); ד before 'מטהרין' (before: 'אליעזר ור' יהושע', after: 'מטהרין השתא דאתית להכי')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letters; before/after are given around each letter.",
+  "פב: 'הלכה ו' - last letter read as ו (Rashi script, could be ז)",
+  "A parenthesized Mesoret mark before 'דתנן' (before Gemara letter ב) omitted"
+ ]
+}

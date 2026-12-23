@@ -1,0 +1,16 @@
+{
+ "page": 403,
+ "perek": 7,
+ "first_words": "דאיפליגו תרי לישני ואיסורא דאורייתא הוא",
+ "last_words": "איבעיא לן כי משערינן בדידיה משערינן",
+ "words_checked": 209,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "אמר רב נחמן יצחק בריה",
+   "new": "אמר רב יצחק בריה",
+   "why": "print: רב (נחמן) [יצחק] - rejected word kept as plain text"
+  }
+ ],
+ "notes": []
+}

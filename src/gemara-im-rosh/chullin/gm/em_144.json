@@ -1,0 +1,51 @@
+{
+ "page": 144,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "א מיי' פ\"ה מהלכות מאכלות אסורות הל' טו סמג לאוין קלו טוש\"ע י\"ד סימן יד סעיף א:",
+   "before": "והחזירו מותר באכילה",
+   "after": "הוציא את ראשו אע\"פ",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. (after the Mesoret mark (א))."
+  },
+  {
+   "mark": "ב",
+   "text": "ב ג מיי' שם הל' ט טוש\"ע שם סעיף ו [וסימן סב סעיף ב]:",
+   "before": "הרי זה כילוד",
+   "after": "חותך מעובר שבמעיה מותר",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב. (start of a Gemara line, after a Mesoret mark (ג)). Two letters, two places: ג before \"מן הטחול ומן הכליות\" (before: \"שבמעיה מותר באכילה\")."
+  },
+  {
+   "mark": "ג",
+   "text": "ד מיי' שם טוש\"ע שם סעיף ב:",
+   "before": "אמר רב יהודה",
+   "after": "ואבר עצמו אסור מאי",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד."
+  },
+  {
+   "mark": "ד",
+   "text": "ה מיי' פ\"ב מהלכות נחלות הל' י טוש\"ע ח\"מ סי' רעז סעיף ו:",
+   "before": "תנינא איזהו בכור",
+   "after": "לנחלה ואינו בכור לכהנים",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ה. (start of a Gemara line)."
+  },
+  {
+   "mark": "ה",
+   "text": "ו מיי' פי\"א מהלכות בכורים הל' טו סמג עשין קמד טוש\"ע י\"ד סי' שה סעיף כב:",
+   "before": "לנחלה ואינו בכור",
+   "after": "לכהנים הבא אחר נפלים",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ו."
+  },
+  {
+   "mark": "ו",
+   "text": "ז ח מיי' פ\"ה מהל' מאכלות אסורות הל' יא ועי' בהשגות ובמ\"מ ובפ\"ב מהל' שאר אבות הטומאה הלכה ט סמג לאוין קלו טוש\"ע י\"ד סי' יד סעיף ב:",
+   "before": "אלא למקום חתך",
+   "after": "הכא נמי לא נצרכה",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ז. (start of a Gemara line). Two letters, two places: ח before \"הוציא את ידו וחתכו\" (before: \"החזירה אסור באכילה\")."
+  }
+ ],
+ "uncertain": [
+  "Page 144 starts perek 4 (בהמה המקשה): serial marks restart at א",
+  "entry ה text \"פי\"א\" - read as פי\"א (could be פ\"א)"
+ ]
+}

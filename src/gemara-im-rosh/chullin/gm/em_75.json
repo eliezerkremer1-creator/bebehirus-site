@@ -1,0 +1,52 @@
+{
+ "page": 75,
+ "entries": [
+  {
+   "mark": "פב",
+   "text": "א מיי' פ\"ח מהל' אבות הטומאה הל\"ב ופ\"ט הל\"א ופ\"י הל\"ב וע\"ש בכ\"מ ופי\"א הלכה ב ג ד:",
+   "before": "",
+   "after": "כל הטוען ביאת מים",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (printed right after a Mesoret mark); it is at the start of the Gemara on this amud, so no preceding words on the page"
+  },
+  {
+   "mark": "פג",
+   "text": "ב מיי' פ\"ג מהל' מעשר שני הל\"ד ופט\"ז מהל' טומאת אוכלין הלכה ח:",
+   "before": "דברי ר\"מ וחכמים",
+   "after": "אוסרים במעשר מתקיף לה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "פד",
+   "text": "ג מיי' פ\"ח מהל' אבות הטומאה הל' ב:",
+   "before": "עקיבא וחכמים אומרים",
+   "after": "ידיו שניות דכולי עלמא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (the ג marks with parentheses elsewhere on the page are Mesoret marks)"
+  },
+  {
+   "mark": "פה",
+   "text": "ד מיי' שם הלכה י:",
+   "before": "רבי יהושע אומר",
+   "after": "האוכל אוכל ראשון ושני",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "פו",
+   "text": "ה מיי' שם פי\"א הלי\"ב:",
+   "before": "ראשון ושני שני",
+   "after": "שלישי שני לקדש ואין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "פז",
+   "text": "ו ז מיי' שם הל\"ט:",
+   "before": "ואין שני לתרומה",
+   "after": "בחולין שנעשו על טהרת",
+   "note": "Gemara mark found only as ו (before בחולין); no separate ז mark found on this page"
+  }
+ ],
+ "uncertain": [
+  "פג: 'ופט\"ז' read as printed",
+  "פו: 'פי\"א הלי\"ב' (ב/ג)",
+  "פז: ז mark not found"
+ ]
+}

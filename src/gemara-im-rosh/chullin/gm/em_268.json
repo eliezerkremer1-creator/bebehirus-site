@@ -1,0 +1,88 @@
+{
+ "page": 268,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "א מיי' פ\"ט מהל' בכורים הל' א סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף כא:",
+   "before": "הזרוע והלחיים",
+   "after": "והקבה נוהגין בארץ ובחוצה",
+   "note": "Gemara letter א; only 2 Gemara words precede it (first words of the new chapter)"
+  },
+  {
+   "mark": "ב",
+   "text": "ב מיי' שם טור ש\"ע שם סעיף יט:",
+   "before": "ושלא בפני הבית",
+   "after": "בחולין אבל לא במוקדשין",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "ג",
+   "text": "ג מיי' פ\"ה מהלכות בכורות הל' ח:",
+   "before": "להקדשן ונפדו חייבין",
+   "after": "בבכורה ובמתנות ויוצאין לחולין",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "ד",
+   "text": "ד מיי' פ\"ט מהלכות בכורים הל' ג:",
+   "before": "ונפדו חייבין בבכורה",
+   "after": "ובמתנות ויוצאין לחולין להגזז",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "ה",
+   "text": "ה מיי' פ\"א מהלכות מעילה הל' ט:",
+   "before": "חייבין בבכורה ובמתנות",
+   "after": "ויוצאין לחולין להגזז ולהעבד",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "ו",
+   "text": "ו מיי' פ\"א מהלכות איסורי מזבח הל' יא:",
+   "before": "לחולין להגזז ולהעבד",
+   "after": "וולדן וחלבן מותר לאחר",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "ז",
+   "text": "ז מיי' פי\"ח מהלכות מעשה קרבנות הל' ו:",
+   "before": "מותר לאחר פדיונן",
+   "after": "והשוחטן בחוץ פטור ואין",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "ח",
+   "text": "ח מיי' פ\"א מהלכות תמורה הל' יג:",
+   "before": "והשוחטן בחוץ פטור",
+   "after": "ואין עושין תמורה ואם",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "ט",
+   "text": "ט מיי' פ\"א מהלכות איסורי מזבח הל' יא:",
+   "before": "ואין עושין תמורה",
+   "after": "ואם מתו יפדו חוץ",
+   "note": "Gemara letter ט"
+  },
+  {
+   "mark": "י",
+   "text": "י מיי' פ\"א מהלכות מעילה הל' ט:",
+   "before": "ואם מתו יפדו",
+   "after": "חוץ מן הבכור ומן",
+   "note": "Gemara letter י"
+  },
+  {
+   "mark": "",
+   "text": "כ [פ\"ה מהלכות בכורות הלכה ח]:",
+   "before": "הבכור ומן המעשר",
+   "after": "כל שקדם הקדשן את",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter כ"
+  }
+ ],
+ "uncertain": [
+  "New chapter (הזרוע והלחיים): the serial marks restart at א; in the Gemara the small Ner Mitzva letter is printed, before/after are given around it.",
+  "א: 'before' has only 2 words, since the mark follows the first two words of the chapter (the preceding text on p. 267 is the Hadran)",
+  "Last entry כ is bracketed and has no bold serial mark; 'mark' left empty",
+  "Rashi-script א read in 'הל' א', 'סי' סא סעיף כא', 'פ\"א', 'הל' יא'; ח read in 'הל' ח' (ג) and 'פי\"ח' (ז)"
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "page": 148,
+ "header": "רבינו | מאימתי פרק ראשון ברכות | אשר (עמוד א; ב ע\"א)",
+ "first_siman_on_page": "א",
+ "marks": [
+  {
+   "l": "א",
+   "before": "שמע שעל מטתנו",
+   "after": "פרק ראשון. ומה שאנו",
+   "siman": "א",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ב",
+   "before": "והרי\"ץ גיאת ז\"ל",
+   "after": "וכן כתב רב עמרם",
+   "siman": "א",
+   "col": "R",
+   "note": "mark at end of line; the 'after' words open the next line"
+  },
+  {
+   "l": "ג",
+   "before": "ומחמת זה כתב",
+   "after": "שצריך לברך אקב\"ו על",
+   "siman": "א",
+   "col": "R",
+   "note": "the 3 words before are the end of a square-bracketed variant printed in the text: [נ\"א ומחמת זה כתב]; before that: וכן כתב רב עמרם ז\"ל. A Divrei Chamudot mark (א) stands between [ג] and שצריך"
+  },
+  {
+   "l": "ד",
+   "before": "אין אנו קורין",
+   "after": "כי אם פרשה ראשונה",
+   "siman": "א",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ה",
+   "before": "אותה כולה בברכותיה",
+   "after": "בלא זמנה ועוד דקאמר",
+   "siman": "א",
+   "col": "R",
+   "note": "mark at start of line"
+  },
+  {
+   "l": "ו",
+   "before": "בברכותיה בלא זמנה",
+   "after": "ועוד דקאמר בגמרא אם",
+   "siman": "א",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ז",
+   "before": "ואילך הוי לילה",
+   "after": "לענין (תפלת המנחה) והוא",
+   "siman": "א",
+   "col": "R",
+   "note": "(תפלת המנחה) is printed in round parentheses as part of the text"
+  },
+  {
+   "l": "ח",
+   "before": "דהוא יום גדול",
+   "after": "וי\"ל דהכי קאמר ליה",
+   "siman": "א",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ט",
+   "before": "יום לענין ק\"ש",
+   "after": "ומה שאמר בירושלמי שהיו",
+   "siman": "א",
+   "col": "R",
+   "note": "a Divrei Chamudot mark (ג) stands between לענין and ק\"ש"
+  },
+  {
+   "l": "י",
+   "before": "קורין אותה בברכותיה",
+   "after": "אלא שהיו קורין פרשה",
+   "siman": "א",
+   "col": "R",
+   "note": "last line of right column; 4th 'after' word (פרשה) is the first word of the left column"
+  },
+  {
+   "l": "כ",
+   "before": "אותה בברכותיה אלא",
+   "after": "שהיו קורין פרשה שמע",
+   "siman": "א",
+   "col": "R",
+   "note": "last line of right column; שהיו קורין end the right column, פרשה שמע open the left column (mark [ל] stands between פרשה and שמע)"
+  },
+  {
+   "l": "ל",
+   "before": "שהיו קורין פרשה",
+   "after": "שמע כמו שאנו רגילים",
+   "siman": "א",
+   "col": "L",
+   "note": "first line of left column (the narrow lines beside the הגה\"ה inset); שהיו קורין are the last words of the right column"
+  },
+  {
+   "l": "מ",
+   "before": "שניהם וי\"ל דלענין",
+   "after": "תפלה הקלו ולא נהירא",
+   "siman": "א",
+   "col": "L",
+   "note": "a Divrei Chamudot mark (ב) stands between שניהם and וי\"ל"
+  },
+  {
+   "l": "נ",
+   "before": "פלג המנחה. דתפלות",
+   "after": "כנגד תמידים תקנום ותמיד",
+   "siman": "א",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ס",
+   "before": "היה קרב והולך",
+   "after": "עד פלג המנחה אבל",
+   "siman": "א",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ע",
+   "before": "זמן שכיבה הוא",
+   "after": "ומרב דצלי של שבת",
+   "siman": "א",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "פ",
+   "before": "שבת אינה ראיה",
+   "after": "דלמא כריב\"ל ס\"ל דאמר",
+   "siman": "א",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "צ",
+   "before": "המנהג שאנו סוברים",
+   "after": "כשאר התנאים שמקדימין שעת",
+   "siman": "א",
+   "col": "L",
+   "note": "a Divrei Chamudot mark (ד) stands between שמקדימין and שעת"
+  },
+  {
+   "l": "ק",
+   "before": "לגבי רבי יהודה",
+   "after": "מכל מקום בתפלה הקלו",
+   "siman": "א",
+   "col": "L",
+   "note": "mark at start of line"
+  },
+  {
+   "l": "ר",
+   "before": "יהודה מכל מקום",
+   "after": "בתפלה הקלו וגם מתוך",
+   "siman": "א",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ש",
+   "before": "העם לקרות שמע",
+   "after": "ולהתפלל קודם צאת הכוכבים",
+   "siman": "א",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ת",
+   "before": "הכוכבים כסתמא דמתני'",
+   "after": "וכר' יהושע דפליג אדר'",
+   "siman": "א",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "א",
+   "before": "דבהדי צבורא רשות",
+   "after": "ושניה חובה שפיר דמי.",
+   "siman": "א",
+   "col": "L",
+   "note": "SECOND cycle of the alphabet: after [ת] the marks restart at [א] (last line of the page). A Divrei Chamudot mark (ו) stands between חובה and שפיר"
+  }
+ ],
+ "uncertain": [
+  "Letter sequence on this page is א-י then כ ל מ נ ס ע פ צ ק ר ש ת (no יא, יב...), then restarts at א on the last line of the left column - this is how it is printed (all letters confirmed at 4x), not a gap.",
+  "The top of the left column has an inset הגה\"ה (small type, right half of the column, 5 lines) - not Rosh text, not transcribed; it contains no [x] marks."
+ ]
+}

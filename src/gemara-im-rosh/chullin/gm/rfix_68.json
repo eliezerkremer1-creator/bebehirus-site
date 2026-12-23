@@ -1,0 +1,14 @@
+{
+ "page": 68,
+ "words_checked": 522,
+ "fixes": [
+  {
+   "old": "(דף עג:): א\"ר חייא בר גמדא",
+   "new": "(דף עג:): וא\"ר חייא בר גמדא",
+   "why": "print dibur hamaschil reads וא\"ר (with vav); confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches (סתימתאה ... לשון קושיא הוא)."
+ ]
+}

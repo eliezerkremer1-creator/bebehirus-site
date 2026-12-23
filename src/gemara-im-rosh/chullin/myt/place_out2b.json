@@ -1,0 +1,252 @@
+[
+ {
+  "page": 354,
+  "found_on": 354,
+  "l": "ג",
+  "lemma": "ה\"ג בדפוס ישן לא יועילו לו לדחות דברי שמואל.",
+  "before": "את ר' יוחנן ורב",
+  "after": "לא יועילו לו לדחות דברי",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 355,
+  "found_on": 355,
+  "l": "ח",
+  "lemma": "אם הוריקו כו'.",
+  "before": "לאור ונתמרו בני מעיה",
+  "after": "ירוקין פסולים אדומים כשרים. דרסה",
+  "found": true,
+  "note": "mark followed by footnote mark א) (omitted); Rosh text there reads \"ירוקין\" not \"הוריקו\""
+ },
+ {
+  "page": 355,
+  "found_on": 355,
+  "l": "ט",
+  "lemma": "אדומין.",
+  "before": "בני מעיה ירוקין פסולים",
+  "after": "אדומים כשרים. דרסה וטרפה בכותל",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 355,
+  "found_on": 355,
+  "l": "נ",
+  "lemma": "ה\"ג בפירש\"י והר\"ן נקובת וושט משום פסוקת הגרגרת וההיא איצטריך דלא כו'",
+  "before": "שיש בהם טעם כגון",
+  "after": "נקובת וושט ופסוקת הגרגרת דלא",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 356,
+  "found_on": 356,
+  "l": "ב",
+  "lemma": "נ\"ל דה\"ג",
+  "before": "בעינן שיעור נקיבתה דהיינו",
+  "after": "על שתעבור הירוקה עד חלל",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 357,
+  "found_on": 357,
+  "l": "ס",
+  "lemma": "לא ליכול איניש.",
+  "before": "אמר רב אשי הלכך",
+  "after": "לא ניכול איניש אלא בשלוק",
+  "found": true,
+  "note": "printed \"ניכול\" (lemma: ליכול)"
+ },
+ {
+  "page": 359,
+  "found_on": 359,
+  "l": "י",
+  "lemma": "דמבעיא לן.",
+  "before": "או על גב הפרי.",
+  "after": "דמבעי לן לקמן אם פירשו",
+  "found": true,
+  "note": "mark at start of line; printed \"דמבעי\"; (דף סז:) omitted from after"
+ },
+ {
+  "page": 359,
+  "found_on": 359,
+  "l": "כ",
+  "lemma": "שמצויין בהן",
+  "before": "יפה כל אלו עדשים",
+  "after": "שמוצאים בהן הכנימה בתוך י\"ב",
+  "found": true,
+  "note": "printed \"שמוצאים\"; footnote mark א) after הכנימה omitted"
+ },
+ {
+  "page": 361,
+  "found_on": 361,
+  "l": "ח",
+  "lemma": "ונפל תלחי.",
+  "before": "נפשיה. אותביה בתנורא תלא",
+  "after": "ונפל תילחי חילחי. קרא שמואל",
+  "found": true,
+  "note": "mark at start of line; first letters of the two words after ונפל are ת/ח-ambiguous in the print (read תילחי חילחי)"
+ },
+ {
+  "page": 362,
+  "found_on": 362,
+  "l": "ד",
+  "lemma": "גרסי' בגמרא בעי רבינא הרכיב ב' דשאים כו'.",
+  "before": "קרש טביא דבי עילאי",
+  "after": "מתני' וסימני העוף לא נאמרו.",
+  "found": true,
+  "note": "mark at very end of Rosh paragraph, right before the colon (\"עילאי [ד]:\"); \"after\" skips siman numeral נח and [דף נט ע\"א]"
+ },
+ {
+  "page": 363,
+  "found_on": 363,
+  "l": "ע",
+  "lemma": "בי\"ט עופות.",
+  "before": "משום דתלת סימנים הדרי",
+  "after": "בתשע עשרה עופות מעופות הכתובים",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 365,
+  "found_on": 365,
+  "l": "ז",
+  "lemma": "א\"ר יצחק גרסינן:",
+  "before": "אדם לתלמידו דרך קצרה.",
+  "after": "אמר רב נחמן עוף טהור",
+  "found": true,
+  "note": "Rosh reads \"אמר רב נחמן\" (lemma: א\"ר יצחק)"
+ },
+ {
+  "page": 366,
+  "found_on": 366,
+  "l": "ת",
+  "lemma": "סומכים על זה כו'.",
+  "before": "עוף פלוני טהור הוא.",
+  "after": "סומכין על זה שאין ביצי",
+  "found": true,
+  "note": "printed \"סומכין\"; (שלג) after mark omitted"
+ },
+ {
+  "page": 366,
+  "found_on": 366,
+  "l": "ד",
+  "lemma": "בה",
+  "before": "יכול לבדוק אם יש",
+  "after": "בהן דם. ור\"ת ז\"ל היה",
+  "found": true,
+  "note": "printed \"בהן\""
+ },
+ {
+  "page": 366,
+  "found_on": 366,
+  "l": "מ",
+  "lemma": "ביצים מוזרות.",
+  "before": "מן התרנגולת קודם זמנם",
+  "after": "ביצים מוזרות נפש היפה תאכלם:",
+  "found": true,
+  "note": "last line of the paragraph; (שלו), (שלז) and [נ] omitted"
+ },
+ {
+  "page": 367,
+  "found_on": 367,
+  "l": "א",
+  "lemma": "נ\"ל דהכי גרסינן.",
+  "before": "מותר. ורב אלפס ז\"ל",
+  "after": "לא הזכיר קשר ורוצה לומר",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 368,
+  "found_on": 368,
+  "l": "י",
+  "lemma": "הרי\"ף כתב לדתניא לעיל דף ס\"ג עורב זה עורב שחור את כל העורב זה עורב העמקי כו'.",
+  "before": "רבנן בשוכן ונדמה קאמרינן",
+  "after": "מתני' ובחגבים כל שיש לו",
+  "found": true,
+  "note": "mark at end of paragraph before colon (\"קאמרינן [י] :\"); \"after\" skips siman numeral סו and marks"
+ },
+ {
+  "page": 369,
+  "found_on": 369,
+  "l": "ו",
+  "lemma": "את שאין לו.",
+  "before": "שומע אני אל תאכל",
+  "after": "שאין לו. וממשמע שנאמר אל",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 371,
+  "found_on": 371,
+  "l": "ז",
+  "lemma": "ה\"ג בד\"י וכך הוא בגמרא א\"ל רב משרשיא בריה דרב אחא לרבינא מאי שנא",
+  "before": "אבלע לי ואנא אכיל",
+  "after": "אמר רב משרשיא בריה דרב",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 371,
+  "found_on": 371,
+  "l": "ט",
+  "lemma": "והני כי קא גבלן בהיתרא קא גבלן.",
+  "before": "דגים באסיפה בעלמא משתרו",
+  "after": "וכי גבלי בהיתירא קא גבלי.",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 371,
+  "found_on": 371,
+  "l": "י",
+  "lemma": "ואע\"ג דפירשו כו'.",
+  "before": "בדגים או בגבינה מותרין.",
+  "after": "ואע\"ג דפירשו ע\"ג תמרה אסירי",
+  "found": true,
+  "note": "an asterisk (to the הגה\"ה box) follows the mark, omitted"
+ },
+ {
+  "page": 372,
+  "found_on": 372,
+  "l": "כ",
+  "lemma": "גרס ברי\"ף ת\"ר אבר מן החי וכו'.",
+  "before": "ליה תקנתא בשחיטה. תיקו.",
+  "after": "חותך מן העובר שבמיעיה מותר",
+  "found": true,
+  "note": "a (ה) mark between בשחיטה. and תיקו. omitted; only [כ] on the page"
+ },
+ {
+  "page": 372,
+  "found_on": 372,
+  "l": "ל",
+  "lemma": "ה\"ג ברי\"ף.",
+  "before": "בהמה מפרסת פרסה וגו'",
+  "after": "בבהמה אותה תאכלו לרבות את",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 373,
+  "found_on": 373,
+  "l": "ק",
+  "lemma": "גרסינן בגמרא יצא שליש דרך דופן כו'.",
+  "before": "כילא רובו בבת אחת",
+  "after": "בעי רבא הלכו באיברים אחר",
+  "found": true,
+  "note": "mark is followed by \"(י) :\" (end of the sentence) and then [דף ע ע\"א]; both omitted from \"after\""
+ },
+ {
+  "page": 379,
+  "found_on": 379,
+  "l": "ו",
+  "lemma": "וה\"ה כל עוף כו'.",
+  "before": "שאני בר גוזלא דרכיך",
+  "after": "והוא הדין כל עוף שכן",
+  "found": true,
+  "note": ""
+ }
+]

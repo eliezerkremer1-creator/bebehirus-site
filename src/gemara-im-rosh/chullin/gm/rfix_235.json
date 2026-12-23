@@ -1,0 +1,14 @@
+{
+ "page": 235,
+ "words_checked": 722,
+ "fixes": [
+  {
+   "old": "קאמר (והם) התרו בו משום",
+   "new": "קאמר והם התרו בו משום",
+   "why": "print has no parentheses around והם (only a hagahot marker after it); confirmed 4x"
+  }
+ ],
+ "notes": [
+  "Fix: print reads 'והם' followed only by a hagahot letter-marker (י), with no parentheses; typed '(והם)' marks it as deleted. Reported so the text matches the print - drop it if the emendation is intended. Catchword 'ומר' at the bottom = next page."
+ ]
+}

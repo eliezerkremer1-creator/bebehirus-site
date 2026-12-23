@@ -1,0 +1,73 @@
+{
+ "page": 74,
+ "entries": [
+  {
+   "mark": "עג",
+   "text": "א מיי' פ\"ב מהל' אבות הטומאה הל\"ט:",
+   "before": "מי",
+   "after": "מצטרף סימן ראשון לסימן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א; mark is in the first line of the amud, only one Gemara word (מי) precedes it on this page"
+  },
+  {
+   "mark": "עד",
+   "text": "ב מיי' פ\"ז מהל' שחיטה הל\"ב סמג עשין סג טוש\"ע יו\"ד סי' כו סעיף ב (סמג שם טוש\"ע יו\"ד סי' כו ועיין בטור):",
+   "before": "לטהרה מידי נבלה",
+   "after": "אבל באכילה אסורה א\"ל",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "עה",
+   "text": "ג עיי' במיי' פ\"ט מהל' מלכים ומה שכתב בזה הכ\"מ בהלי\"ג ועי' בטור יו\"ד סי' כו:",
+   "before": "אחא בר יעקב",
+   "after": "שמע מינה מדר' שמעון",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "עו",
+   "text": "ד מיי' פ\"א מהל' שחיטה הל\"ב טוש\"ע יו\"ד סי' כו ועיין בטור:",
+   "before": "אחא בר יעקב",
+   "after": "הרוצה לאכול מבהמה קודם",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "עז",
+   "text": "ה מיי' פ\"ד מהל' מאכלות אסורות הלי\"ג סמג שם טוש\"ע יו\"ד סי' כח סעיף כב:",
+   "before": "מותרין בו: מתני'",
+   "after": "השוחט בהמה חיה ועוף",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "עח",
+   "text": "ו מיי' פ\"ח מהל' אבות הטומאה הל\"ב:",
+   "before": "דם הא אמאי",
+   "after": "ידים שניות הן ואין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  },
+  {
+   "mark": "עט",
+   "text": "ז מיי' שם פרק יא הלכה ב:",
+   "before": "ידים שניות הן",
+   "after": "ואין שני עושה שלישי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "פ",
+   "text": "ח מיי' פ\"י מהל' טומאת אוכלין הלט\"ז [ופ\"א מהלכות פסולי המוקדשין הלכה לו ועי\"ש]:",
+   "before": "רבי יוחנן מנין",
+   "after": "לדם קדשים שאינו מכשיר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "פא",
+   "text": "ט מיי' פ\"י מהל' טומאת אוכלין הלי\"ז ופי\"ב מהל' אבות הטומאה הלי\"ג:",
+   "before": "ליתכשרי בחיבת הקדש",
+   "after": "דקיי\"ל חיבת הקדש מכשרתן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט"
+  }
+ ],
+ "uncertain": [
+  "עד: 'פ\"ז' (ז vs ו) and 'הל\"ב'; the parenthesis contents as printed",
+  "פא: 'ופי\"ב' (ב/ג)",
+  "פ: 'הלט\"ז'"
+ ]
+}

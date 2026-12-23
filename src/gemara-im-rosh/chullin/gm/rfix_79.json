@@ -1,0 +1,9 @@
+{
+ "page": 79,
+ "words_checked": 335,
+ "fixes": [],
+ "notes": [
+  "Coverage identical: 'שמא תשב' ... 'מוקמינן ליה בספרי:' (catchword הואיל).",
+  "Typed has references '(חולין דף לד.)' and '(תהילים צ״א:י״ב)' where print has '(דף לד.)' and '(תהלים צא)' - reference format only, not reported."
+ ]
+}

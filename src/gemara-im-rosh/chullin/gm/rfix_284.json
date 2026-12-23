@@ -1,0 +1,9 @@
+{
+ "page": 284,
+ "words_checked": 973,
+ "fixes": [],
+ "notes": [
+  "COVERAGE MISMATCH: rashi_284.txt runs past the end of p.284. The print's p.284 Rashi ends '...מתנה דכהן גבך היא וכי' (catchword); the remaining ~110 words ('לא שייר חייב הלוקח ... ולאו מילתא היא:') are printed at the top of p.285 (left/inner column, before 'הדרן עלך ראשית הגז'). That tail was checked against p.285 and matches.",
+  "'ונותן פאה בקרקע בזרעים לעניים': the print reads בזורעים (with vav, 4x). Treated as plene spelling and not listed; change if the print's exact spelling is wanted."
+ ]
+}

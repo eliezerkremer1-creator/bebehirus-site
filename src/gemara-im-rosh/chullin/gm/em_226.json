@@ -1,0 +1,30 @@
+{
+ "page": 226,
+ "entries": [
+  {
+   "mark": "ס",
+   "text": "א מיי' פ\"ט מהלכות מאכלות אסורות הל' יב סמג לאוין קמח טוש\"ע י\"ד סי' צ סעיף א:",
+   "before": "לא מידי: מתני'",
+   "after": "הכחל קורעו ומוציא את",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "סא",
+   "text": "ב מיי' פ\"ו מהל' מ\"א הלכה ו ועי' בהשגות ובמ\"מ סמג לאוין קלז טוש\"ע י\"ד סי' עב ס\"א:",
+   "before": "אינו עובר עליו",
+   "after": "הלב קורעו ומוציא את",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "סב",
+   "text": "ג מיי' שם הל' ו ז:",
+   "before": "ומוציא את דמו",
+   "after": "לא קרעו אינו עובר",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ס: 'סי' צ' - Rashi-script צ (YD 90)."
+ ]
+}

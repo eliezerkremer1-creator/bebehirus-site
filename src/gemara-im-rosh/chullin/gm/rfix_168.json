@@ -1,0 +1,15 @@
+{
+ "page": 168,
+ "words_checked": 542,
+ "fixes": [
+  {
+   "old": "כדרבנן. ולעלין מתנות נמי",
+   "new": "כדרבנן. ולענין מתנות נמי",
+   "why": "typo: print has ולענין (נ, not ל); confirmed at 4x and against the same word 'ולענין מתנות' in the first lines of Rashi on this amud"
+  }
+ ],
+ "notes": [
+  "Coverage exact: 'בשה ואפי' מקצת שה' ... 'ר' שמעון פוטר בשוחט שור הנסקל:'.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

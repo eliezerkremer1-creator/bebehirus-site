@@ -1,0 +1,37 @@
+{
+ "page": 248,
+ "entries": [
+  {
+   "mark": "כג",
+   "text": "א מיי' פ\"ב מהל' שביתת עשור הל' ז סמג לאוין סט טוש\"ע א\"ח סי' תריב סעיף ב:",
+   "before": "נמי דאמר ריש לקיש",
+   "after": "ציר שעל גבי ירק",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כד",
+   "text": "ב מיי' פ\"א מהל' חמץ הל' א [ופי\"ד מהלכות מאכלות אסורות הלכה ט] סמג לאוין עו:",
+   "before": "כה\"ג המחהו וגמעו",
+   "after": "אם חמץ הוא ענוש",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "כה",
+   "text": "ג מיי' פ\"ו מהל' חמץ ומצה הל' ו טוש\"ע א\"ח סי' תסא סעיף ד:",
+   "before": "הוא ענוש כרת",
+   "after": "אם מצה היא אין",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כו",
+   "text": "ד מיי' פ\"ג מהל' שאר אבות הטומאות הלכה י:",
+   "before": "עוף טהור כה\"ג",
+   "after": "המחהו באור טמא בחמה",
+   "note": "Gemara letter ד (a Mesoret mark preceding it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כד: 'הל' א' - Rashi-script א (could be mistaken for ח)."
+ ]
+}

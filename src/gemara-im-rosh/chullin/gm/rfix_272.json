@@ -1,0 +1,14 @@
+{
+ "page": 272,
+ "words_checked": 568,
+ "fixes": [
+  {
+   "old": "פטורים בפ\"ב דבכורות",
+   "new": "פטורים בפ\"ק דבכורות",
+   "why": "print reads בפ\"ק (Bechorot 3b is perek 1); confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches the scan."
+ ]
+}

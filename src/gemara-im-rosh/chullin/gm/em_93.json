@@ -1,0 +1,54 @@
+{
+ "page": 93,
+ "entries": [
+  {
+   "mark": "יז",
+   "text": "א מיי' פ\"ב מהל' טומאת מת הל\"ח:",
+   "before": "חוליות וב\"ה אומרים",
+   "after": "חוליא אחת ואמר רב",
+   "note": "Gemara mark printed as letter א."
+  },
+  {
+   "mark": "יח",
+   "text": "ב מיי' פ\"י מהל' שחיטה הל\"ב סמג עשין סג טוש\"ע יו\"ד סי' נג סעי' ד:",
+   "before": "יהודה אמר שמואל",
+   "after": "וכן לטרפה המסס ובית",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "יט",
+   "text": "ג מיי' שם פ\"ט הל' כא סמג שם טוש\"ע יו\"ד סי' כד סעי' טו וסי' לג סעי' י:",
+   "before": "חנה אמר שמואל",
+   "after": "סימנים שנדלדלו ברובן טרפה",
+   "note": "Gemara mark printed as letter ג (at start of line)."
+  },
+  {
+   "mark": "כ",
+   "text": "ד מיי' שם פ\"י הלכה ב סמג שם טוש\"ע יו\"ד סי' נד סעיף ג:",
+   "before": "מתנא אמר שמואל",
+   "after": "נעקרה צלע מעיקרה טרפה",
+   "note": "Gemara mark printed as letter ד (at start of line)."
+  },
+  {
+   "mark": "כא",
+   "text": "ה מיי' שם הלכה ט סמג שם טוש\"ע שם סי' ל סעי' א:",
+   "before": "צלע מעיקרה טרפה",
+   "after": "וגולגולת שנחבסה ברובה ובשר",
+   "note": "Gemara mark printed as letter ה (a Mesoret mark ו) stands before 'טרפה')."
+  },
+  {
+   "mark": "כב",
+   "text": "ו מיי' שם פ\"ט הלכה ה סמג שם טוש\"ע יו\"ד סי' מח סעיף ג:",
+   "before": "וגולגולת שנחבסה ברובה",
+   "after": "ובשר החופה את רוב",
+   "note": "Gemara mark printed as letter ו."
+  }
+ ],
+ "uncertain": [
+  "כא: 'סי' ל' - there may be a geresh after ל (\"ל'\"); and 'סעי' א' Rashi alef.",
+  "יט: 'הל' כא' Rashi alef (vs chet); 'סי' כד' read כד.",
+  "יח: 'סי' נג' - Rashi gimel.",
+  "Many half-paren marks in the Gemara (ג) ד) ה) י) ז) ט) מ) ו) ח)) are Mesoret HaShas marks and were skipped.",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

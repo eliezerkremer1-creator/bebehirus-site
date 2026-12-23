@@ -1,0 +1,24 @@
+{
+ "page": 185,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [ש\"ע י\"ד סימן כח סעיף כא בהג\"ה]:",
+   "before": "מתניתא אמריתה ניהליה",
+   "after": "היה מהלך במדבר ואין",
+   "note": "No bold serial mark: this bracketed line stands at the top of the column before entry מא (it continues the series of entry מ on p.184 / is an added reference); Gemara letter א"
+  },
+  {
+   "mark": "מא",
+   "text": "ב ג ד מיי' פי\"ד מהלכות שחיטה הלכה יב יג סמג עשין סד טוש\"ע י\"ד סימן כח סעיף כג:",
+   "before": "אמר ר' זירא",
+   "after": "ועפרות זהב לו תנו",
+   "note": "Gemara letter ב here (a Torah Or numeral 1 beside it omitted); ג before 'מצינו' (before: 'ובית הלל אומרים', after: 'מצינו אפר שקרוי עפר'; a parenthesized Mesoret mark beside it omitted); ד before 'השחור' (before: 'תנא הוסיפו עליהן', after: 'השחור והכחול ונקרת פיסולין')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "First line of the column \"א [ש\"ע ...]\" has no bold serial mark; given as an entry with an empty \"mark\" (it may be meant as part of entry מ of p.184, or of מא)",
+  "מא: \"הלכה יב יג\" - the first number could be read יא"
+ ]
+}

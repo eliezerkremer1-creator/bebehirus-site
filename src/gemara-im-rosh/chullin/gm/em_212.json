@@ -1,0 +1,24 @@
+{
+ "page": 212,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ט מהלכות מלכים הל' יג]:",
+   "before": "רב מחלוקת בישראל",
+   "after": "אבל בבן נח דברי",
+   "note": "Entry printed at the top of the column with no bold serial mark (only the Ner Mitzva letter א); Gemara letter א"
+  },
+  {
+   "mark": "ק",
+   "text": "ב ג מיי' פ\"ה מהל' מאכלות אסורות הל' ג סמג לאוין קלג קלד [טור י\"ד סי' סב ע\"ש בב\"י]:",
+   "before": "נח אמר רב",
+   "after": "אבר מן החי צריך",
+   "note": "ג before 'במשהו' (before: 'כדאמר רב נחמן', after: 'במשהו בשר גידין ועצמות')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "First entry (א) has no bold serial mark printed; \"mark\" left empty. \"הל' יג\" - last letter read ג.",
+  "Parenthesized letters (ה) before שכן, (ג) before אכל, (א) before רב are not Ner Mitzva letters; omitted."
+ ]
+}

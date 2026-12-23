@@ -1,0 +1,38 @@
+{
+ "page": 282,
+ "entries": [
+  {
+   "mark": "לב",
+   "text": "א מיי' פ\"י מהל' בכורים הל' ד סמג עשין קמג טוש\"ע י\"ד סי' שלג סעיף ב:",
+   "before": "במידי דאורחיה אלא",
+   "after": "כדאמר ר' יהושע בן",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "לג",
+   "text": "ב מיי' שם טוש\"ע שם:",
+   "before": "דבי ר' ישמעאל",
+   "after": "כבשים שצמרן קשה פטורים",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "לד",
+   "text": "ג מיי' פ\"ד מהל' מתנות עניים הל\"ב:",
+   "before": "דתניא לקט קצירך",
+   "after": "ולא לקט קיטוף ר'",
+   "note": "Gemara letter ג (a small circle mark before it ignored)"
+  },
+  {
+   "mark": "לה",
+   "text": "ד מיי' פ\"ג שם הלכה י:",
+   "before": "ואחד וחכמים אומרים",
+   "after": "מאחת על הכל: וכמה",
+   "note": "Gemara letter ד"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לד: 'הל\"ב' printed with gershayim between ל and ב (as it appears)",
+  "לב: 'פ\"י' - small yod after פ"
+ ]
+}

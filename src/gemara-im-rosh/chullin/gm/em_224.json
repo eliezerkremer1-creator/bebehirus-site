@@ -1,0 +1,22 @@
+{
+ "page": 224,
+ "entries": [
+  {
+   "mark": "נה",
+   "text": "א ב מיי' פ\"ט מהל' מאכלות אסורות הל' ח י סמג לאוין קמח טוש\"ע י\"ד סי' צב סעיף ב:",
+   "before": "מוכיח עליו: מתני'",
+   "after": "טיפת חלב שנפלה על",
+   "note": "ב before 'ניער' (before: 'באותה חתיכה אסור', after: 'ניער את הקדרה אם'); Gemara letter א here"
+  },
+  {
+   "mark": "נו",
+   "text": "ג מיי' שם הלכה ח טוש\"ע שם סעיף א:",
+   "before": "חלב אמר רב",
+   "after": "בשר אסור וחלב מותר",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter."
+ ]
+}

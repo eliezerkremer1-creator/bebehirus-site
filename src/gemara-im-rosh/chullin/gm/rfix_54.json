@@ -1,0 +1,14 @@
+{
+ "page": 54,
+ "words_checked": 304,
+ "fixes": [
+  {
+   "old": "ואע\"ג דתני אין מתנדבין",
+   "new": "ואע\"ג דתנן אין מתנדבין",
+   "why": "print reads דתנן (final nun), confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches exactly (ends בהדי אחריני קרבי; catchword מייתי)."
+ ]
+}

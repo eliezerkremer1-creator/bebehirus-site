@@ -1,0 +1,24 @@
+{
+ "page": 184,
+ "entries": [
+  {
+   "mark": "לט",
+   "text": "א מיי' פ\"י מהלכות שאר אבות הטומאה הלכה ד: ב [מיי' פ\"ג מהלכות טומאת מת הלכה ג]:",
+   "before": "וזב וחמורין מת",
+   "after": "לא קלין שרץ וחמורין",
+   "note": "Gemara letter א here; ב before 'מת' (before: 'גזרו ביה רבנן', after: 'מת דבדילי אינשי מיניה')"
+  },
+  {
+   "mark": "מ",
+   "text": "ג ד ה מיי' פי\"ד מהלכות שחיטה הלכה יא יב סמג עשין סד טוש\"ע י\"ד סימן כח סעיף כג:",
+   "before": "ובמה אין מכסין",
+   "after": "מכסין בזבל הדק ובחול",
+   "note": "Gemara letter ג here; ד before 'דבר' (before: 'כלל אמר רשב\"ג', after: 'דבר שמגדל בו צמחים'); ה before 'ושחיקת' (before: 'הדק וחול הדק', after: 'ושחיקת אבנים ושחיקת חרסית')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לט: line \"ב [מיי' ...]\" has no bold serial mark of its own; included in entry לט",
+  "לט: \"פ\"י\" - printed as פ with only gershayim-like strokes after it (פ\"י), as on p.183 entry לח (פרק י)"
+ ]
+}

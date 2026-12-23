@@ -1,0 +1,44 @@
+{
+ "page": 65,
+ "entries": [
+  {
+   "mark": "יז",
+   "text": "א מיי' פ\"ג מהל' שחיטה הל\"ח [והל' כב] ועיין בכ\"מ סמג עשין סג טוש\"ע יו\"ד סימן לג סעיף ו ז ח:",
+   "before": "נשחטיה האמר רבה",
+   "after": "וושט אין לו בדיקה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "יח",
+   "text": "ב מיי' שם הל' ח טוש\"ע שם סעי' ו:",
+   "before": "רב יוסף בריה",
+   "after": "נבדקיה לקנה ונשחטיה לקנה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "יט",
+   "text": "ג ד ה טוש\"ע יו\"ד סימן כב סעיף א [ב]:",
+   "before": "אמר רב חסדא",
+   "after": "לא א\"ר יהודה אלא",
+   "note": "Gemara has three marks: ג (here); ד: before \"הוורידין אימא עד\", after \"שינקב את הוורידין ומאי\"; ה: before \"שחיטה והוא סבר\", after \"בשעת שחיטה אתי דם\""
+  },
+  {
+   "mark": "כ",
+   "text": "ו ז מיי' שם פ\"א הל' יא סמג שם טוש\"ע יו\"ד סי' כא סעי' ב:",
+   "before": "כוותיה דרב חסדא",
+   "after": "שחט שני חצאי סימנין",
+   "note": "Gemara has two marks: ו (here); ז: before \"מחצה על מחצה\", after \"אינו כרוב רב אמר\""
+  },
+  {
+   "mark": "כא",
+   "text": "ח מיי' פט\"ז מהל' כלים הל\"ג:",
+   "before": "א\"ר קטינא ת\"ש",
+   "after": "חלקו לשנים והן שוין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח (printed right after a Mesoret mark)"
+  }
+ ],
+ "uncertain": [
+  "כא: 'פט\"ז' - second letter blurred, could be read פע\"ז",
+  "יט: 'סימן כב' (could be כנ in the scan)"
+ ]
+}

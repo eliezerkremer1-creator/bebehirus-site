@@ -1,0 +1,16 @@
+{
+ "page": 170,
+ "entries": [
+  {
+   "mark": "י",
+   "text": "א מיי' פ\"ג מהל' איסורי מזבח הל\"א:",
+   "before": "השמיני והלאה ירצה",
+   "after": "מיום השמיני אין מעיקרא",
+   "note": "Gemara letter א"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "י: \"הל\"א\" - last letter (Rashi script) read as א (left leg curves left at the foot, like the Rashi א in \"טומאת\" on p. 171; Rashi ח has two straight legs)"
+ ]
+}

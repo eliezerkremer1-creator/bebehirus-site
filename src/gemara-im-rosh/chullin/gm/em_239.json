@@ -1,0 +1,16 @@
+{
+ "page": 239,
+ "entries": [
+  {
+   "mark": "קיא",
+   "text": "א מיי' פ\"ט מהל' מאכלות אסורות הלכה א טוש\"ע י\"ד סי' פז סעיף א:",
+   "before": "רבי ישמעאל תנא",
+   "after": "לא תבשל גדי בחלב",
+   "note": "Gemara letter א, preceded by a parenthesized Mesoret letter and a Torah Or mark (omitted). The typed text has the verse reference \"(שמות כג, יט)\" here, not printed in the Gemara of the scan; left out of before."
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "קיא: \"הלכה א\" and \"סעיף א\" - Rashi-script letter with upper-left tick read as א (same shape as the א in \"מאכלות\"); not ח."
+ ]
+}

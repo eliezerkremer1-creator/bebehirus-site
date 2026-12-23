@@ -1,0 +1,16 @@
+{
+ "page": 332,
+ "perek": 3,
+ "first_words": "אלא בריאה נפוחה. וכן מצאתי אחר",
+ "last_words": "דמשמע דלא מכשר אלא כסדרן ממש",
+ "words_checked": 442,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "היא פסולה כגון בצימוק דהיינו אדומה חרותא",
+   "new": "היא פסולה בצימוק דהיינו חרותא",
+   "why": "print: (כגון) and (אדומה) in round parentheses = delete; [חרותא] added"
+  }
+ ],
+ "notes": []
+}

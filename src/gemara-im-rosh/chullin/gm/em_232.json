@@ -1,0 +1,69 @@
+{
+ "page": 232,
+ "entries": [
+  {
+   "mark": "פג",
+   "text": "א ב מיי' פ\"ט מהל' מאכלות אסורות הל' כד טוש\"ע י\"ד סי' צו סעיף ה:",
+   "before": "דאגב חורפיה בלע",
+   "after": "אבל קישות גריר לבי",
+   "note": "ב before 'קילחי' (before: 'לבי פסקיה ואכיל', after: 'קילחי דליפתא שרי דסילקא')"
+  },
+  {
+   "mark": "פד",
+   "text": "ג (מיי' שם) ע\"ש בכ\"מ טוש\"ע שם סעיף א:",
+   "before": "קילחי דליפתא שרי",
+   "after": "דסילקא אסירי ואי פתך",
+   "note": ""
+  },
+  {
+   "mark": "פה",
+   "text": "ד (מיי' שם) ע\"ש בכ\"מ טוש\"ע שם סעיף ה:",
+   "before": "שרי דסילקא אסירי",
+   "after": "ואי פתך בהו דליפתא",
+   "note": ""
+  },
+  {
+   "mark": "פו",
+   "text": "ה ו מיי' שם הל' כה וע\"ש בהשגות ובכ\"מ סמג לאוין קמא טוש\"ע י\"ד סי' צה סעיף ה:",
+   "before": "דכמכא אמר ליה",
+   "after": "אסור דחלא מאי אמר",
+   "note": "ו before 'שרי' (before: 'מאי אמר ליה', after: 'שרי ומאי שנא לכי')"
+  },
+  {
+   "mark": "פז",
+   "text": "ז מיי' שם הל' יח וע\"ש בהשגות ובכ\"מ סמג שם טוש\"ע י\"ד סי' צא סעיף ה:",
+   "before": "דרבא מפשרוניא קסבר",
+   "after": "כי אמר שמואל מליח",
+   "note": ""
+  },
+  {
+   "mark": "פח",
+   "text": "ח ט י מיי' שם הל' יט טור ש\"ע שם סעיף ז:",
+   "before": "מלחו והני מילי",
+   "after": "חי אבל צלי בעי",
+   "note": "ט before 'ואי' (before: 'צלי בעי קליפה', after: 'ואי אית ביה פילי'); י before 'ואי' (before: 'פילי כוליה אסור', after: 'ואי מתבל בתבלין כוליה')"
+  },
+  {
+   "mark": "פט",
+   "text": "כ מיי' פ\"ו שם הל' טו סמג לאוין קל טוש\"ע י\"ד סי' עו סעיף ה:",
+   "before": "דאנינא דעתיה רבא",
+   "after": "אכיל ליה וקרי ליה",
+   "note": ""
+  },
+  {
+   "mark": "צ",
+   "text": "ל מיי' שם הל' טו טוש\"ע שם סעיף ו:",
+   "before": "נחמן אמר שמואל",
+   "after": "אין מניחין כלי תחת",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "פט: \"סמג לאוין קל\" - printed so at line end (no third letter visible; perhaps קלז with the ז missing).",
+  "פג \"סי' צו\", פו \"סי' צה\", פז \"סי' צא\" - Rashi-script צ (looks like נ).",
+  "פד: \"סעיף א\" - Rashi-script א (with tick) vs ח.",
+  "פח: \"טור ש\"ע\" as printed.",
+  "Parenthesized Mesoret/Hagahot letters (before לכי, ההוא, כי אמר) omitted."
+ ]
+}

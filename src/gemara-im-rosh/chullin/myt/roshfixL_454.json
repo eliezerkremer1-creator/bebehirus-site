@@ -1,0 +1,37 @@
+{
+ "page": 454,
+ "fixes": [
+  {
+   "perek": 10,
+   "old": "וכן אס נולד לו",
+   "new": "וכן אם נולד לו",
+   "why": "ס for final ם"
+  },
+  {
+   "perek": 10,
+   "old": "יהודה אומר דמן הפרק",
+   "new": "יהודה אומר מן הפרק",
+   "why": "stray ד (note marker א) in print)"
+  },
+  {
+   "perek": 10,
+   "old": "פסולה והתניא העיד רבי",
+   "new": "פסולה העיד רבי",
+   "why": "print has (והתניא) in round parentheses = delete"
+  },
+  {
+   "perek": 10,
+   "old": "ועוד צ\"ל דליכא דאיכא פלוגתא",
+   "new": "ועוד דאיכא פלוגתא",
+   "why": "print text reads 'ועוד ב) דאיכא פלוגתא'; typed 'צ\"ל דליכא' is not in the Rosh text (apparently imported from gloss ב)); if the gloss reading is preferred, use 'ועוד דליכא פלוגתא'"
+  },
+  {
+   "perek": 11,
+   "old": "קאמר לעילדף קלב: דקניס",
+   "new": "קאמר לעיל דף קלב: דקניס",
+   "why": "word merged with reference"
+  }
+ ],
+ "words_checked": 592,
+ "notes": []
+}

@@ -1,0 +1,58 @@
+{
+ "page": 40,
+ "entries": [
+  {
+   "mark": "קיג",
+   "text": "א מיי' פ\"א מהל' שחיטה הלי\"ט כ' סמג עשין סג טוש\"ע יו\"ד סי' ו סעי' ב:",
+   "before": "אלא לאו ש\"מ",
+   "after": "שאני בין מחובר מעיקרו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "קיד",
+   "text": "ב מיי' שם פ\"ב הלי\"ג סמג שם טוש\"ע יו\"ד סי' ז:",
+   "before": "ולא קשיא הא",
+   "after": "בכח ראשון הא בכח",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "קטו",
+   "text": "ג מיי' פ\"ג מהל' רוצח (הל\"ט) [הל\"ג]:",
+   "before": "דאמר רב פפא",
+   "after": "האי מאן דכפתיה לחבריה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קטז",
+   "text": "ד מיי' פ\"א מהל' שחיטה הלי\"ט סמג עשין סג טוש\"ע יו\"ד סי' ו סעי' ב:",
+   "before": "וקאמר מנין לשחיטה",
+   "after": "שהוא בתלוש שנאמר ויקח",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד (Torah Or mark before ויקח omitted)"
+  },
+  {
+   "mark": "קיז",
+   "text": "ה מיי' פ\"ח מהל' ע\"ז הל\"ד סמג עשין סג טוש\"ע יו\"ד סי' קמה סעיף ג:",
+   "before": "תלוש דאמר מר",
+   "after": "המשתחוה לבית שלו אסרו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "קיח",
+   "text": "ו מיי' שם הל\"א טוש\"ע שם סעי' א:",
+   "before": "אלהיהם על ההרים",
+   "after": "ולא ההרים אלהיהם לענין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו (Torah Or mark before אלהיהם omitted)"
+  },
+  {
+   "mark": "קיט",
+   "text": "ז ח מיי' פי\"ב מהל' טומאת אוכלין הלכה ג:",
+   "before": "תנאי היא דתנן",
+   "after": "הכופה קערה על הכותל",
+   "note": "Gemara has two marks: ז (here, next to Mesoret mark) and ח: before \"זה בכי יותן\", after \"כד\"א בכותל מערה אבל\""
+  }
+ ],
+ "uncertain": [
+  "קטו: Gemara mark ג read before 'האי מאן' (line: 'דאמר רב פפא ג האי מאן') - before/after given accordingly",
+  "קיח and קיט second mark (ח): small marks read at ~1.8x; ו and ח identification moderately certain"
+ ]
+}

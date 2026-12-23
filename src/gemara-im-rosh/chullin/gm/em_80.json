@@ -1,0 +1,37 @@
+{
+ "page": 80,
+ "entries": [
+  {
+   "mark": "קד",
+   "text": "א מיי' פ\"א מהל' מעילה הל\"ט:",
+   "before": "ס\"ד אמינא הואיל",
+   "after": "ואסירי בגיזה ועבודה דמן",
+   "note": "In the Gemara the mark is printed as the Ner Mitzva letter א (not the serial קד). Mark is at the 3rd word of the Gemara on this page; 'before' = the first 3 Gemara words on the page."
+  },
+  {
+   "mark": "קה",
+   "text": "ב ג ד מיי' פ\"י מהל' טומאת אוכלין הל\"ג:",
+   "before": "ודם חללים ישתה",
+   "after": "פרט לדם קילוח שאינו",
+   "note": "One entry with three Gemara marks (ב, ג, ד). This is mark ב. Others: ג before 'בנתקנה' (before: 'דמכשיר כי פליגי', after: 'בנתקנה הדם בין סימן'); ד before 'תולין' (before: 'רב אשי אמר', after: 'תולין לעולם משמע ונתקנה')."
+  },
+  {
+   "mark": "קו",
+   "text": "ה מיי' פ\"ח מהל' אבות הטומאה הל\"ג ופי\"ב הל\"ד ועיין בכ\"מ:",
+   "before": "צריד של מנחות",
+   "after": "מונין בו ראשון ושני",
+   "note": "Gemara mark printed as letter ה."
+  },
+  {
+   "mark": "קז",
+   "text": "ו מיי' פ\"א מהל' טומאת אוכלין הל\"א:",
+   "before": "אשר יאכל וגו'",
+   "after": "אוכל הבא במים הוכשר",
+   "note": "Gemara mark printed as letter ו."
+  }
+ ],
+ "uncertain": [
+  "קד: the letter after פ\" and after הל\" read as א (Rashi-script alef, could be confused with ח); קז: both 'פ\"א' and 'הל\"א' read the same way (alef vs chet).",
+  "In this scan the Gemara marks are the small Ner Mitzva letters (א, ב...), not the bold serial numbers; entries were matched by these letters."
+ ]
+}

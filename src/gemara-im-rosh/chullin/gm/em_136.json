@@ -1,0 +1,37 @@
+{
+ "page": 136,
+ "entries": [
+  {
+   "mark": "רסג",
+   "text": "א מיי' פ\"ג מהלכות מאכלות אסורות הלכה כ סמג לאוין קלב טוש\"ע י\"ד סי' פג סעי' ח:",
+   "before": "אימא כך סימני",
+   "after": "עוברי דגים ותניא גבי",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. It stands before the first Gemara word of the page; the 'before' words are the end of the Gemara on p-135 (catchword עוברי omitted)."
+  },
+  {
+   "mark": "רסד",
+   "text": "ב מיי' שם הלכה יט טוש\"ע שם סי' פו סעיף י וע\"ש בהגה\"ה:",
+   "before": "טרופה בקערה לפיכך",
+   "after": "אין לוקחין מהם ביצים",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ב. (at the start of a Gemara line)."
+  },
+  {
+   "mark": "רסה",
+   "text": "ג מיי' שם הלכה יח ועיין בהשגות ובמ\"מ וסמג שם טוש\"ע י\"ד סימן פו סעיף א:",
+   "before": "לה הכי קאמר",
+   "after": "ב' ראשה כדין או",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ג."
+  },
+  {
+   "mark": "רסו",
+   "text": "ד מיי' שם הלכה ח טוש\"ע שם סעיף ח:",
+   "before": "אלא אמר רבא",
+   "after": "שאם ריקמה ואכלה לוקה",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד."
+  }
+ ],
+ "uncertain": [
+  "רסג: \"סי' פג\" - read פג (could be פו)",
+  "רסו: \"הלכה ח\" - small letter, ח or ה"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "page": 214,
+ "words_checked": 416,
+ "fixes": [],
+ "notes": [
+  "Coverage matches; print catchword 'מכללו' not in typed (correct)."
+ ]
+}

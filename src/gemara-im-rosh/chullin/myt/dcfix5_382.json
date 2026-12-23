@@ -1,0 +1,35 @@
+{
+ "page": 382,
+ "notes": [
+  {
+   "cont": true,
+   "l": "",
+   "dh": "",
+   "t": "כההוא דשבת אלא שחכמים רצו להחמיר ולגדור גדר לאסרה באכילה בו ביום ומעתה פשיטא שאין לחלק בהו כהנהו גוונא דבמעשה שבת:"
+  },
+  {
+   "cont": false,
+   "l": "יא",
+   "dh": "ונתערבה באחרות.",
+   "t": "עיין בדיני התערובות בפרק גיד הנשה סימן כ'.",
+   "perek": 5
+  },
+  {
+   "cont": false,
+   "l": "יב",
+   "dh": "במוכר את האם לחתן כו'.",
+   "t": "בגמרא דמלתא אגב אורחיה קמ\"ל דאורח ארעא למטרח בי חתנא טפי כו' כמו שהעתקתי במ\"י ומלישנא דקמ\"ל נ\"ל לדקדק שיכולים קרובי הכלה לכוף לחתן לעשות סעודה גדולה מהם ומיהו הכל לפי תואר הענין שאם הם יפזרו יותר מדאי ודאי שאין לכוף בכי הא:",
+   "perek": 5
+  }
+ ],
+ "uncertain": [
+  "all marks are in round parentheses ( ); lemma in square letters",
+  "on this page the דברי חמודות band is a single FULL-WIDTH block of 3 lines (not two columns), read across",
+  "cont item continues note (י) from p.381",
+  "note (יא) ends with a period ('סימן כ'.'), not a colon, as printed",
+  "note (יב): bracket letter looks like Rashi ב (could be misread as ג); sequence יא, יב fits",
+  "no 'הדרן' heading and no chapter-6 material in this band",
+  "proof pass: the 3 full-width lines re-read in four overlapping segments at 2.8x; no differences found"
+ ],
+ "changes": []
+}

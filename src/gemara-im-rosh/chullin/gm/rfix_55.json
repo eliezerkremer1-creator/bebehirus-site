@@ -1,0 +1,16 @@
+{
+ "page": 55,
+ "words_checked": 563,
+ "fixes": [
+  {
+   "old": "לר\"מ שיאור בהכספת פנים ואפילו",
+   "new": "לר\"מ הוי שיאור בהכספת פנים ואפילו",
+   "why": "word הוי missing in typed text; print: לר\"מ הוי שיאור, confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches exactly (ends כדיליף לקמן (דף כד.); catchword ושחט).",
+  "Spelling only, not listed as a fix: in ד\"ה חמץ הוא the print has 'ואע\"ג דכרת לא מיחייב משום' (with yod, confirmed at 4x); typed has 'מחייב'. The other 'לא מחייב עליה מלקות' is without yod in the print too.",
+  "Reference only: print '(דף צא:)' vs typed '(מנחות דף צא:)'; print '(דף כד.)' vs typed '(חולין דף כד.)'."
+ ]
+}

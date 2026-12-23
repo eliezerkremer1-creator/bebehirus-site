@@ -1,0 +1,68 @@
+{
+ "page": 71,
+ "entries": [
+  {
+   "mark": "נח",
+   "text": "א מיי' פ\"ט מהל' מקואות הלי\"ח ועיין בכ\"מ סמג עשין רמח טוש\"ע יו\"ד סי' רא סעיף ה:",
+   "before": "דלא מטבלינן בכיפין",
+   "after": "דתנן מטבילין בראשין ואין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "נט",
+   "text": "ב מיי' פ\"ב מהל' טומאת אוכלין הל\"י סמג עשין רמז:",
+   "before": "מיהא מנלן דתנן",
+   "after": "פירות שנפלו לתוך אמת",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "ס",
+   "text": "ג מיי' פ\"ג מהל' שאר אבות הטומאות הל\"ג:",
+   "before": "רבא לרב נחמן",
+   "after": "טבל לחולין והוחזק לחולין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "סא",
+   "text": "ד מיי' שם ופ\"א מהל' מקואות הל\"ח ופי\"א הלי\"ג:",
+   "before": "אסור למעשר איתיביה",
+   "after": "טבל ולא הוחזק כאילו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "סב",
+   "text": "ה מיי' פי\"ג מהל' שאר אבות הטומאות הל\"ג:",
+   "before": "דק ואשכח דתניא",
+   "after": "טבל ולא הוחזק מותר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "סג",
+   "text": "ו מיי' פ\"ח מהל' איסורי ביאה הלט\"ו ופ\"ז מהל' תרומות הל\"ה [ופ\"ד מהלכות מטמאי משכב ומושב ה\"ט] טוש\"ע יו\"ד סימן קצו סעיף ח:",
+   "before": "נמי אכלה דתנן",
+   "after": "החרשת והשוטה והסומא ושנטרפה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו (a Mesoret mark stands before דתנן)"
+  },
+  {
+   "mark": "סד",
+   "text": "ז מיי' פ\"א מהל' מקואות הל\"ח סמג עשין רמח טוש\"ע יו\"ד סימן קצח סעי' מח:",
+   "before": "בתרומה א\"ר פפא",
+   "after": "לר' נתן שנפלה מן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "סה",
+   "text": "ח מיי' פ\"ד מהל' פרה הלי\"ז [ועי\"ש]:",
+   "before": "להקר: אמר רבא",
+   "after": "שחט פרה ושחט בהמה",
+   "note": "Gemara mark printed as ח (looks like ה at small size); 'before' given as 3 words: להקר: אמר רבא (שירדה precedes)"
+  }
+ ],
+ "uncertain": [
+  "סג: 'סימן קצו' - the second letter looks like ל in the scan (קלו); read as Rashi-script צ",
+  "נח: 'בכ\"מ' first letter looks like נ",
+  "סא: 'ופי\"א הלי\"ג' - last letter ג/ב unclear",
+  "סב: 'פי\"ג' small type",
+  "סה: Gemara mark letter ח vs ה unclear"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "page": 247,
+ "entries": [
+  {
+   "mark": "יח",
+   "text": "א מיי' פ\"ה מהל' טומאת אוכלין הל\"י:",
+   "before": "על גב זה",
+   "after": "ומי איכא שומר על",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "יט",
+   "text": "ב מיי' שם הל' יא:",
+   "before": "רבי יהודה אומר",
+   "after": "שלש קליפות בבצל פנימית",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "כ",
+   "text": "ג מיי' שם הל\"ג:",
+   "before": "לא מגין אהאי",
+   "after": "לא מצטרפת או דלמא",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כא",
+   "text": "ד ה מיי' פ\"א מהל' תפילין הל' כ סמג עשין כב טוש\"ע או\"ח סי' לב סעיף יג:",
+   "before": "תפילין היכי כתבינן",
+   "after": "הא בעינן כתיבה תמה",
+   "note": "Gemara letter ד here; ה before 'כל' (before: 'הא דאמרי במערבא', after: 'כל נקב שהדיו עובר')"
+  },
+  {
+   "mark": "כב",
+   "text": "ו מיי' פ\"ה מהל' טומאת אוכלין הל\"כ:",
+   "before": "אלעאי אהא דתנן",
+   "after": "המלאי שבשבלים מיטמאין ומטמאין",
+   "note": "Gemara letter ו (a Mesoret mark preceding it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כא: 'פ\"א מהל' תפילין' - the letter after פ\" is the Rashi-script form read as א (not ח/ג).",
+  "יח: 'הל\"י' - small print, read as הל\"י."
+ ]
+}

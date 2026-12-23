@@ -1,0 +1,10 @@
+{
+ "page": 138,
+ "words_checked": 260,
+ "fixes": [],
+ "notes": [
+  "Every Gemara line read from enlarged tiles and compared word by word; in addition the word count of every printed line was checked mechanically (word blobs per line vs. the typed words), all lines agree.",
+  "Print has 'קאמרי'' with an abbreviation stroke where typed has 'קאמרי' (apostrophe only, not a fix).",
+  "'למינו למינהו למינהו למינהו' - three times למינהו in the print (checked at zoom), typed text is right."
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "page": 88,
+ "entries": [
+  {
+   "mark": "קלו",
+   "text": "א מיי' פ\"ב מהל' שחיטה הלכה כא סמג עשין סג טוש\"ע י\"ד סי' ה סעיף ג:",
+   "before": "",
+   "after": "שנים אוחזין בסכין ושוחטין",
+   "note": "Gemara mark printed as letter א, at the very beginning of the Gemara text on this page (a Hagahot mark (ה) beside it) - no Gemara words before it on this page."
+  },
+  {
+   "mark": "קלז",
+   "text": "ב ג מיי' שם הל' יד סמג שם טוש\"ע י\"ד סי' ד סעיף [ה] ו:",
+   "before": "מתים לא ורמינהי",
+   "after": "השוחט לשום הרים לשום",
+   "note": "One entry with two Gemara marks (ב, ג). This is mark ב (a Hagahot mark ג) stands beside it). Mark ג: before 'אביי לא קשיא', after 'הא דאמר להר הא'."
+  },
+  {
+   "mark": "קלח",
+   "text": "ד ה מיי' פ\"ד מהל' שגגות הל' א [ופ\"ט מהל' ע\"ז הל' א עי' בהשגות ובכ\"מ טוש\"ע י\"ד סי' קמה סעיף ח]:",
+   "before": "אמר רב הונא",
+   "after": "היתה בהמת חבירו רבוצה",
+   "note": "One entry with two Gemara marks (ד, ה). This is mark ד (at start of line). Mark ה: before 'נחמן לרב הונא', after 'השוחט חטאת בשבת בחוץ' (Hagahot mark (ה) beside it). Parenthesized ג) and ד) marks on this page are Hagahot marks."
+  }
+ ],
+ "uncertain": [
+  "Printed 'טוש\"ע י\"ד' (not יו\"ד) - copied as printed.",
+  "קלו: 'הלכה כא' - last letter Rashi alef vs chet (כח).",
+  "קלח: 'הל' א' twice (Rashi alef, could be ח); 'ופ\"ט' - letter could be ג (ופ\"ג); final 'סעיף ח' looks like a real chet.",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

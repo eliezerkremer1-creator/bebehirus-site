@@ -1,0 +1,8 @@
+{
+ "page": 209,
+ "words_checked": 276,
+ "fixes": [],
+ "notes": [
+  "Coverage matches: gemara amud ק: from 'אפילו תימא לא קדם' to 'מחייב שתים'; print catchword 'ורבי' not in typed (correct)."
+ ]
+}

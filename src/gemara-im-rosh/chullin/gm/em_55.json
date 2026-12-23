@@ -1,0 +1,27 @@
+{
+ "page": 55,
+ "entries": [
+  {
+   "mark": "קסז",
+   "text": "א ב מיי' פי\"ז מהל' מעשה הקרבנו' הלכה יא:",
+   "before": "והאמר רב הונא",
+   "after": "האומר הרי עלי לחמי",
+   "note": "Two marks: 'א' given here; 'ב' after \"חמץ לא צריכא\" before \"דאמר הרי עלי חלה\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קסח",
+   "text": "ג מיי' פ\"א מהל' פרה אדומה הל\"ט:",
+   "before": "גמ' תנו רבנן",
+   "after": "פרה בשחיטה כשרה בעריפה",
+   "note": "Mark 'ג'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קסט",
+   "text": "ד מיי' פ\"ט מהל' רוצח הל\"ג:",
+   "before": "כשרה בעריפה פסולה",
+   "after": "עגלה בעריפה כשרה בשחיטה",
+   "note": "Mark 'ד'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": []
+}

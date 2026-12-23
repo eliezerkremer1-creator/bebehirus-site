@@ -1,0 +1,18 @@
+{
+ "page": 397,
+ "perek": 7,
+ "first_words": "והחתיכות שניכר בהן ניקור ישראל כגון",
+ "last_words": "אדם לחבירו סנדל של מתה בכלל",
+ "words_checked": 354,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "שמא יחננה לו",
+   "new": "שמא יתננה לו",
+   "why": "print יתננה"
+  }
+ ],
+ "notes": [
+  "Print: 'דפייסיה (למבוריא). [ק] (לא) כמין מכר היה' - (למבוריא) is in round parentheses (possibly a deletion mark, possibly just a gloss); typed has 'למבורי'. Not listed as a fix - check by eye."
+ ]
+}

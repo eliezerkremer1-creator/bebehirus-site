@@ -1,0 +1,124 @@
+{
+ "page": 150,
+ "header": "רבינו | מאימתי פרק ראשון ברכות | אשר (עמוד ג; ה ע\"א - ו ע\"א)",
+ "first_siman_on_page": "ו",
+ "marks": [
+  {
+   "l": "ז",
+   "before": "ואנחנו נברך יה",
+   "after": "כדי שיסיים בהללויה. אמר",
+   "siman": "ו",
+   "col": "R",
+   "note": "mark near end of line; שיסיים opens the next line"
+  },
+  {
+   "l": "ח",
+   "before": "שמע בבית הכנסת",
+   "after": "מצוה לקרותה על מטתו.",
+   "siman": "ו",
+   "col": "R",
+   "note": "mark at end of line; a Divrei Chamudot mark (יג) stands between לקרותה and על"
+  },
+  {
+   "l": "ט",
+   "before": "בידך אפקיד וגו'",
+   "after": "אמר רבי אלעזר כל",
+   "siman": "ו",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "י",
+   "before": "היכי עביד הכי",
+   "after": "והא אמר ריב\"ל אסור",
+   "siman": "ו",
+   "col": "R",
+   "note": "mark at start of the (short, centred) last line of the paragraph; mark [כ] stands between ריב\"ל and אסור"
+  },
+  {
+   "l": "כ",
+   "before": "והא אמר ריב\"ל",
+   "after": "אסור להתרפאות בדברי תורה.",
+   "siman": "ו",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ל",
+   "before": "שתהא סמוכה למטתי",
+   "after": "פירוש שלא יעשה מלאכה",
+   "siman": "ז",
+   "col": "R",
+   "note": "mark at end of a short line, preceded by a small sign א (הגהות הב\"ח); the 'after' words open the next (narrow) line beside the הגה\"ה inset"
+  },
+  {
+   "l": "מ",
+   "before": "שלא יעשה מלאכה",
+   "after": "בעמדו ממטתו עד שיתפלל",
+   "siman": "ז",
+   "col": "R",
+   "note": "narrow lines beside the הגה\"ה inset"
+  },
+  {
+   "l": "נ",
+   "before": "ואיתימא רבי יצחק",
+   "after": "כל הנותן מטתו בין",
+   "siman": "ז",
+   "col": "L",
+   "note": "a Divrei Chamudot mark (יח) stands before [נ], and an asterisk before כל"
+  },
+  {
+   "l": "ס",
+   "before": "להתפלל וקדם אחד",
+   "after": "מהם והתפלל ולא המתין",
+   "siman": "ז",
+   "col": "L",
+   "note": "mark at start of line; (כ) and [ע] stand between והתפלל and ולא"
+  },
+  {
+   "l": "ע",
+   "before": "אחד מהם והתפלל",
+   "after": "ולא המתין לחבירו ויצא",
+   "siman": "ז",
+   "col": "L",
+   "note": "a Divrei Chamudot mark (כ) stands just before [ע]"
+  },
+  {
+   "l": "פ",
+   "before": "דמי דאמרינן בירושלמי",
+   "after": "פרק תפלת השחר אמר",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "צ",
+   "before": "תנחום ברבי חייא",
+   "after": "צריך אדם ליחד לו",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ק",
+   "before": "ישתחוה שם לאלהים",
+   "after": "השתחוה לא נאמר אלא",
+   "siman": "ז",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ר",
+   "before": "גסה. אמר אביי",
+   "after": "לא אמרן אלא בדנפיק.",
+   "siman": "ז",
+   "col": "L",
+   "note": "last line of the page"
+  }
+ ],
+ "uncertain": [
+  "No gaps: continues the third cycle from page 149 ([ז] [ח] [ט] [י] then כ ל מ נ ס ע פ צ ק ר). All letters confirmed at 4x.",
+  "Siman: the only large siman letter on this page is ז (תניא אבא בנימין, right column). The paragraphs אמר רב נחמן [דף ה ע\"א] (right col.) and אבא בנימין אומר אין תפלתו [דף ו ע\"א] / אמר רבי חלבו [שם ע\"ב] (left col.) have daf references in brackets but NO siman letter, so marks there are given to the running siman (ו and ז respectively).",
+  "Two הגה\"ה insets (bottom-left of the right column and top-right of the left column) are not Rosh text; no [x] marks in them."
+ ]
+}

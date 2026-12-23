@@ -1,0 +1,12 @@
+{
+ "page": 72,
+ "words_checked": 590,
+ "fixes": [
+  {
+   "old": "אפילו כל היום כולו ומאריך ושוהה",
+   "new": "אפילו כל היום כולו מאריך ושוהה",
+   "why": "extra vav: print reads מאריך (confirmed at 4x)"
+  }
+ ],
+ "notes": []
+}

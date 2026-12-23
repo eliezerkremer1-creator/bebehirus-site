@@ -1,0 +1,12 @@
+{
+ "page": 73,
+ "words_checked": 546,
+ "fixes": [
+  {
+   "old": "התנאים ולא .עקרוה ממשנתם",
+   "new": "התנאים ולא עקרוה ממשנתם",
+   "why": "stray period before עקרוה, not in the print"
+  }
+ ],
+ "notes": []
+}

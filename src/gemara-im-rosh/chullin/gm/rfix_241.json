@@ -1,0 +1,14 @@
+{
+ "page": 241,
+ "words_checked": 732,
+ "fixes": [
+  {
+   "old": "בנפח כשהבמה נראת שמנה",
+   "new": "בנפח כשהבהמה נראת שמנה",
+   "why": "missing ה: print reads כשהבהמה (confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "'(הטמאה)' is in round parentheses in the print, and the typed text keeps the parentheses."
+ ]
+}

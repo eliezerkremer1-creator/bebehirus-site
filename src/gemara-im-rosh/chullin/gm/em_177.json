@@ -1,0 +1,23 @@
+{
+ "page": 177,
+ "entries": [
+  {
+   "mark": "יב",
+   "text": "א מיי' פ\"ה מהל' דעות הלכה י:",
+   "before": "יכלכל דבריו במשפט",
+   "after": "לעולם יאכל אדם וישתה",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "יג",
+   "text": "ב מיי' פי\"ד מהלכות שחיטה הל' ד סמג עשין סד טוש\"ע י\"ד סי' כח סעיף טז:",
+   "before": "דלא דחי שבת",
+   "after": "לאו השוחט לחולה בשבת",
+   "note": "Gemara letter ב"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "יג: \"סעיף טז\" - the second letter is small; read as ז (could be ו, \"טו\")"
+ ]
+}

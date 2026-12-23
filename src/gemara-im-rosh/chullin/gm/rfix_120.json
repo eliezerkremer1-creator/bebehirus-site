@@ -1,0 +1,14 @@
+{
+ "page": 120,
+ "words_checked": 503,
+ "fixes": [
+  {
+   "old": "מים וחוזר ומוציאו ורואה אם",
+   "new": "מים וחוזר ומוציאן ורואה אם",
+   "why": "print reads ומוציאן (final nun), confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "The last comment of the typed file (במיא מוציא ... שנתערב המוח בהם:) is not on scan p-120 (page ends 'שהאור יפה לבדיקה:' with catchword במיא); it is printed at the top of scan p-121 and was compared there."
+ ]
+}

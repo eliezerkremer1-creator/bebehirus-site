@@ -1,0 +1,9 @@
+{
+ "page": 168,
+ "words_checked": 465,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'בשה ואפי' מקצת שה...' to '...לא שמה שחיטה' (catchword 'קמא'). The lower Gemara is set wide.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

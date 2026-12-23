@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:FrankX;src:url(file:///home/claude/fonts/frank-ruhl-libre/files/frank-ruhl-libre-hebrew-500-normal.woff2);font-weight:400}
+@font-face{font-family:FrankX;src:url(file:///home/claude/fonts/frank-ruhl-libre/files/frank-ruhl-libre-hebrew-700-normal.woff2);font-weight:700}
+@font-face{font-family:RashiX;src:url(file:///home/claude/fonts/noto-rashi-hebrew/files/noto-rashi-hebrew-hebrew-400-normal.woff2);font-weight:400}
+@font-face{font-family:RashiX;src:url(file:///home/claude/fonts/noto-rashi-hebrew/files/noto-rashi-hebrew-hebrew-500-normal.woff2);font-weight:700}
+@font-face{font-family:DavidX;src:url(file:///home/claude/fonts/david-libre/files/david-libre-hebrew-700-normal.woff2);font-weight:700}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#000}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:7mm 7mm 7mm 7mm}
+.row{display:flex;flex-direction:row;gap:2.6mm}
+.marg{width:17mm;flex:none;font-family:RashiX;font-size:6.2pt;line-height:1.2;text-align:justify}
+.mhead{font-family:FrankX;font-weight:700;font-size:7.4pt;text-align:center;border-bottom:.4pt solid #000;margin-bottom:.6mm}
+.mitem{margin-bottom:.8mm}
+.tref{font-family:FrankX;font-size:.95em}
+sup.tom{font-size:.55em;vertical-align:.7em;font-weight:700;margin-left:.3mm}
+.hdr{height:10mm;position:relative;font-family:FrankX;font-weight:700}
+.hdr .mid{position:absolute;left:0;right:0;bottom:2mm;text-align:center;font-size:15pt;letter-spacing:.3pt}
+.hdr .daf{position:absolute;bottom:1mm;font-size:21pt}
+.hdr .daf.r{right:0}.hdr .daf.l{left:0}
+.body{position:relative;width:__W__mm;height:__P__mm;flex:none}
+.blk{position:absolute;top:0;text-align:justify;hyphens:none}
+.gem{font-family:FrankX;font-size:calc(10.9pt * var(--s));line-height:1.27}
+.com{font-family:RashiX;font-size:calc(7.8pt * var(--s));line-height:1.2}
+.sp{height:1px}
+.spr{float:right}.spl{float:left}
+.chead{display:block;text-align:center;font-family:FrankX;font-weight:700;font-size:1.3em;line-height:1.15;margin-bottom:.3mm}
+gb{font-weight:700;font-size:1.15em}
+ref{font-size:.6em;color:#333}
+.pword{display:flow-root;text-align:center;font-weight:700;font-size:3.2em;line-height:1.25;border:3.5pt double #000;margin:.8mm 1mm 2mm;padding:.8mm 0}
+.hadran{display:block;text-align:center;font-weight:700;margin:.8mm 0}
+.dh{font-family:DavidX;font-weight:700;font-size:1.02em}
+.siman{font-family:DavidX;font-weight:700;font-size:1.3em}
+.rfirst{font-family:DavidX;font-weight:700}
+.rptitle{display:block;text-align:center;font-family:FrankX;font-weight:700;font-size:1.1em;margin:.5mm 0}
+.paren{font-size:.85em}
+.endm{display:inline-block;width:0;height:1em}
+</style>
+</head>
+<body>
+<div id="book"></div>
+<script>
+const PAGES = __DATA__;
+const OPT = __OPT__;
+</script>
+<script src="file:///home/claude/build/daf.js"></script>
+</body>
+</html>

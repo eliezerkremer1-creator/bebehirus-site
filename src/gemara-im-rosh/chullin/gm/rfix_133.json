@@ -1,0 +1,19 @@
+{
+ "page": 133,
+ "words_checked": 370,
+ "fixes": [
+  {
+   "old": "מלאכה דקי\"ל בסמכת גיטין",
+   "new": "מלאכה דקי\"ל במסכת גיטין",
+   "why": "typo: letters transposed; print במסכת"
+  },
+  {
+   "old": "פרואה אמגושא שם מכשף והוא עשה לשכת בית הפרוה במסכת יומא (דף לה.): מרדו זגיד ואכיל שם עוף אחד וכן כולם שם עופות הן:",
+   "new": "מרדו זגיד ואכיל שם עוף אחד וכן כולם שם עופות הן: פרואה אמגושא שם מכשף והוא עשה לשכת בית הפרוה במסכת יומא (דף לה.):",
+   "why": "order of comments: in the print d\"h מרדו זגיד ואכיל comes BEFORE d\"h פרואה אמגושא (which is the last comment of the amud)"
+  }
+ ],
+ "notes": [
+  "Order fix is longer than 7 words (two whole comments swapped). The typed order follows the order of the Gemara; the print has מרדו זגיד first. Wording itself is identical."
+ ]
+}

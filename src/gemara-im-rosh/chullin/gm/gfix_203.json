@@ -1,0 +1,14 @@
+{
+ "page": 203,
+ "words_checked": 266,
+ "fixes": [
+  {
+   "old": "אמר רבי חנינא כשהן משערין משערין ברוטב",
+   "new": "אמר רבי חנינא כשהן משערין ברוטב",
+   "why": "print has משערין only once ('כשהן משערין ברוטב ובקיפה'); typed doubles it (confirmed at 3x and 4x)"
+  }
+ ],
+ "notes": [
+  "Coverage matches ('ואמור רבנן בששים' ... 'הכא במאי עסקינן'; catchword בביצת)."
+ ]
+}

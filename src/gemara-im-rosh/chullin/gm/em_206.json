@@ -1,0 +1,25 @@
+{
+ "page": 206,
+ "entries": [
+  {
+   "mark": "פה",
+   "text": "א מיי' פ\"ח מהל' מעה\"ק הלט\"ו:",
+   "before": "יגע בבשרה יקדש",
+   "after": "להיות כמוה שאם פסולה",
+   "note": "Gemara letter א (a parenthesized mark (ה) before it omitted)"
+  },
+  {
+   "mark": "פו",
+   "text": "ב מיי' פי\"ג מהל' תרומות הל\"ב:",
+   "before": "ושאינו מינו כיצד",
+   "after": "גריסין שנתבשלו עם העדשים",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "פה: \"פ\"ח\" read ח (closed glyph; in this Rashi-script font א and ח are similar).",
+  "פו: \"הל\"ב\" - last letter read ב (could be ג).",
+  "A bracketed small letter [א] before \"גלי רחמנא\" (first line) is not the Ner Mitzva letter; omitted."
+ ]
+}

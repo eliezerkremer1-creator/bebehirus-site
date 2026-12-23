@@ -1,0 +1,90 @@
+{
+ "page": 277,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ג מהלכות מתנות עניים ה\"ד]:",
+   "before": "ליה לוי זרע",
+   "after": "בכישר ולא הוו עניים",
+   "note": "No bold serial mark printed (bracketed addition, continues after נב of p.276); Gemara letter א (a parenthesized Mesoret mark before 'לוי' omitted)"
+  },
+  {
+   "mark": "נג",
+   "text": "ב מיי' פ\"א מהל' מתנות עניים הל' י טוש\"ע י\"ד סי' שלג:",
+   "before": "ולגר תעזוב אותם",
+   "after": "ולא לעורבים ולא לעטלפים",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "נד",
+   "text": "ג מיי' פי\"ב מהל' תרומות הל' יז:",
+   "before": "ולא לעטלפים מיתיבי",
+   "after": "אין מביאין תרומה לא",
+   "note": "Gemara letter ג (another small ג before 'שאני מתנות כהונה' belongs to another apparatus)"
+  },
+  {
+   "mark": "",
+   "text": "ד [מיי' פ\"ט מהל' בכורים הל' טז טוש\"ע י\"ד סימן סא סעיף י]:",
+   "before": "יפשיט את הלחי",
+   "after": "ואם אין שם כהן",
+   "note": "No bold serial mark printed (bracketed addition between נד and נה); Gemara letter ד"
+  },
+  {
+   "mark": "נה",
+   "text": "ה מיי' פ\"ה מהל' מתנות עניים הל' ט:",
+   "before": "יתירא למה לי לכדתניא",
+   "after": "המפקיר את כרמו ולשחר",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "נו",
+   "text": "ו ז מיי' פ\"ה מהל' כלי המקדש הל' א:",
+   "before": "והכהן הגדול מאחיו",
+   "after": "שיהא גדול מאחיו בנוי",
+   "note": "Gemara letter ו here; ז before 'שאחיו' (before: 'אין לו', after: 'שאחיו הכהנים מגדלין אותו')"
+  },
+  {
+   "mark": "נז",
+   "text": "ח מיי' פ\"ט מהלכות בכורים הל' יח ופ\"ט מהל' מעשה קרבנות הל' י סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף ב:",
+   "before": "משל אחיו: מתני'",
+   "after": "איזהו הזרוע מן הפרק",
+   "note": "Gemara letter ח (a bracketed Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "נח",
+   "text": "ט מיי' פ\"ט מהל' בכורים הלכה יח טוש\"ע שם סעיף ג:",
+   "before": "סובך של רגל",
+   "after": "אי זהו לחי מן",
+   "note": "Gemara letter ט"
+  },
+  {
+   "mark": "נט",
+   "text": "י מיי' שם טוש\"ע שם סעיף ב:",
+   "before": "הזרוע זה",
+   "after": "זרוע ימין אתה אומר",
+   "note": "Gemara letter י"
+  },
+  {
+   "mark": "ס",
+   "text": "כ מיי' שם הלכה יט טוש\"ע שם סעיף ג:",
+   "before": "ת\"ל הזרוע מאי תלמודא",
+   "after": "כדאמר רבא הירך המיומנת",
+   "note": "Gemara letter כ (a parenthesized Mesoret mark next to it omitted)"
+  },
+  {
+   "mark": "סא",
+   "text": "ל מ מיי' שם טוש\"ע שם סעיף ד:",
+   "before": "והקבה למאי אתא",
+   "after": "להביא חלב שעל גבי",
+   "note": "Gemara letter ל here; מ before 'כהנים' (before: 'דאמר ר' יהושע', after: 'כהנים נהגו בו עין')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "first entry (no serial): 'ה\"ד' copied as printed (gershayim between ה and ד)",
+  "נה: 'הל' ט' - the single letter is the open-bottomed glyph (ט, not final ם)",
+  "נח: 'הלכה יח' - last letter the hooked glyph (ח/א); read יח",
+  "נו: Gemara letters ו and ז are tiny; ו before 'שיהא', ז (with a top stroke) before 'שאחיו'",
+  "before/after for this page taken around the marks as identified in the scan; some line-end words checked against the typed Gemara"
+ ]
+}

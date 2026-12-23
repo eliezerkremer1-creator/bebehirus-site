@@ -1,0 +1,69 @@
+{
+ "page": 125,
+ "entries": [
+  {
+   "mark": "רלט",
+   "text": "א מיי' פ\"ב מהלכות מאכלות אסורות הלכה טו סמג לאוין קלב טוש\"ע י\"ד סימן פד ס\"ח:",
+   "before": "",
+   "after": "הני תמרי דכדא לבתר",
+   "note": "The mark stands at the very beginning of the first Gemara line of this amud; the preceding words are on the previous amud."
+  },
+  {
+   "mark": "רמ",
+   "text": "ב מיי' פ\"ב מהלכות איסורי מזבח הל' ה [טויו\"ד סימן סט]:",
+   "before": "דידהו תנן התם",
+   "after": "בהמה בעלת ה' רגלים",
+   "note": "A parenthesized '(ד' before 'תנן' is a different mark."
+  },
+  {
+   "mark": "רמא",
+   "text": "ג מיי' פ\"ח מהלכו' שחיטה הלכה יח סמג עשין סג טוש\"ע י\"ד סימן נה סעיף ד [וסימן נג ס\"א]:",
+   "before": "ויתר ביד אבל",
+   "after": "חסר ויתר ברגל טרפה",
+   "note": ""
+  },
+  {
+   "mark": "רמב",
+   "text": "ד ה מיי' פ\"ו מהלכות שחיטה הלכה כ טוש\"ע י\"ד סי' מו ס\"ד:",
+   "before": "דיבי אייתוה לרבינא",
+   "after": "וטרפה מדרב הונא ואי",
+   "note": "Two letters: ד given here; ה is before 'ואי שפכן להדדי כשרה' (before: 'וטרפה מדרב הונא')."
+  },
+  {
+   "mark": "רמג",
+   "text": "ו ז מיי' שם הלכה כא טוש\"ע שם סעיף א [כ]:",
+   "before": "דציפורי לפני רבי",
+   "after": "על שני בני מעים",
+   "note": "Two letters: ו given here; ז is before 'הוא דהדרי וערבי וחד' (before: 'אסי חד אמר')."
+  },
+  {
+   "mark": "רמד",
+   "text": "ח מיי' פ\"י מהל' שחיטה הלכה ח סמג שם טוש\"ע י\"ד סי' ס סעיף א:",
+   "before": "לא מגין: מתני'",
+   "after": "אחוזת הדם והמעושנת והמצוננת",
+   "note": ""
+  },
+  {
+   "mark": "רמה",
+   "text": "ט מיי' שם [ופי\"ב מהלכות רוצח ושמירת נפש הלכה א] טוש\"ע שם ס\"ב:",
+   "before": "מים הרעים כשרה",
+   "after": "אכלה סם המות או",
+   "note": ""
+  },
+  {
+   "mark": "רמו",
+   "text": "י מיי' פ\"ו מהלכות שחיטה הלכה יג וע\"ש סמג שם טוש\"ע י\"ד סי' נא סעי' ד:",
+   "before": "גמ' אמר שמואל",
+   "after": "הלעיטה חלתית טרפה מ\"ט",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (before 'שיתין', 'בקורנסיה', 'תנן', 'חיוי', 'כולהו', 'דתנן רבי ישמעאל') ignored",
+  "רמ: printed '[טויו\"ד סימן סט]' copied as printed",
+  "רלט: 'סימן פד ס\"ח' - last letter small, read as ח",
+  "רמג: 'סעיף א [כ]' small letters read as א and כ",
+  "SMG 'קלב' (last letter could be ג)",
+  "Serial רמו is printed both as the last entry of p.125 and the first numbered entry of p.126 (apparent duplicate in the edition; both verified in the scan)"
+ ]
+}

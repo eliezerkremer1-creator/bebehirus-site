@@ -1,0 +1,14 @@
+{
+ "page": "8_215",
+ "words_checked": 46,
+ "fixes": [
+  {
+   "old": "מתני' כל הבשר אסור",
+   "new": "כל הבשר אסור",
+   "why": "the label מתני' is not in the print: after 'הדרן עלך גיד הנשה' Rashi opens directly with the dibur 'כל הבשר' (large initial word), confirmed at 4x. If מתני' is a deliberate section label of this edition, ignore (as on earlier chapter openings)."
+  }
+ ],
+ "notes": [
+  "Compared only the chapter-8 Rashi (2 wide lines under the Gemara, after 'הדרן עלך גיד הנשה'). Coverage matches. Print has (קיג.) and [קה.] references - not reported."
+ ]
+}

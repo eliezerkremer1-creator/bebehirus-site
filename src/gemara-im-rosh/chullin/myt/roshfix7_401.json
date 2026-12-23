@@ -1,0 +1,18 @@
+{
+ "page": 401,
+ "perek": 7,
+ "first_words": "הילכך לצלי בעי נטילה כיון שלא",
+ "last_words": "וצ\"ל לדבריהם דשומנו של גיד הנשה",
+ "words_checked": 347,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "הדם שבמלת אינו",
+   "new": "הדם שבמלח אינו",
+   "why": "print שבמלח"
+  }
+ ],
+ "notes": [
+  "Print '[וצ\"ל] לדבריהם' bracketed - typed has וצ\"ל, OK. Print 'לא החמירו [בו] יותר מבגיד' - typed matches."
+ ]
+}

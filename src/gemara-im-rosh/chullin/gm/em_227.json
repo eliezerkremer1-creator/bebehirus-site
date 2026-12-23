@@ -1,0 +1,37 @@
+{
+ "page": 227,
+ "entries": [
+  {
+   "mark": "סג",
+   "text": "א מיי' פ\"ט מהל' מאכלות אסורות הל' יב סמג לאוין קמח טוש\"ע י\"ד סי' צ סעיף א:",
+   "before": "זירא אמר רב",
+   "after": "אינו עובר עליו ומותר",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "סד",
+   "text": "ב מיי' פ\"ו שם הל' ו סמג לאוין קלז ובש\"ע שם סי' עב ס\"ב לא פסק כן:",
+   "before": "דמו לא קרעו",
+   "after": "קורעו לאחר בשולו ומותר",
+   "note": "Gemara letter ב (first occurrence of this phrase, after 'לימא מסייע ליה')"
+  },
+  {
+   "mark": "סה",
+   "text": "ג עי' מ\"ש הרי\"ף דהיא נשנית קודם חזרה וכן פסקו המיי' פ\"ט שם הלכה טו וע\"ש וסמג לאוין קמח וטוש\"ע י\"ד סי' פז סעיף ט:",
+   "before": "שבשלו בחלבו מותר",
+   "after": "קבה שבשלה בחלבה אסור",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "סו",
+   "text": "ד ה מיי' שם הלכה יב סמג שם טוש\"ע י\"ד סי' צ סעיף א:",
+   "before": "אמר רב יהודה",
+   "after": "קורעו שתי וערב וטחו",
+   "note": "ה before 'הא' (before: 'קמ\"ל מתניתין היא', after: 'הא קמ\"ל דלא בעינן'); Gemara letter ד here"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "סד: the Gemara letter ב is before the first of two identical phrases 'לא קרעו קורעו לאחר בשולו ומותר' (in the first version, after 'לימא מסייע ליה')."
+ ]
+}

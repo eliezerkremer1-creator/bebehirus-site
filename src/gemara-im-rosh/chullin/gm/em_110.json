@@ -1,0 +1,65 @@
+{
+ "page": 110,
+ "entries": [
+  {
+   "mark": "קלח",
+   "text": "א מיי' פ\"כ מהל' מכירה הלט\"ו סמג עשין פב טוש\"ע חו\"מ סי' רלב סעי' יח [וברב אלפס עוד בב\"ב פרק ו דף רא:]:",
+   "before": "בידוע שלאחר שחיטה",
+   "after": "הגליד פי המכה בידוע",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "קלט",
+   "text": "ב ג מיי' פ\"ט מהל' שחיטה הלכה ט סמג עשין סג טוש\"ע יו\"ד סי' נח סעיף יא:",
+   "before": "אמר רב הונא",
+   "after": "הניח בהמה למעלה ובא",
+   "note": "Gemara has two marks: ב (here, at the start of a line) and ג: before \"נפשה אמר ליה\", after \"משום דאמדה נפשה והאי\""
+  },
+  {
+   "mark": "קמ",
+   "text": "ד מיי' שם הל\"י סמג שם טוש\"ע יו\"ד סי' לג סעיף ז [ח]:",
+   "before": "אשכחוה כרבינא ואפ\"ה",
+   "after": "הלכתא כרב יימר שגרונא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד (at the start of a line)"
+  },
+  {
+   "mark": "קמא",
+   "text": "ה ו מיי' שם סמג שם טוש\"ע יו\"ד סי' נח סעי' ט:",
+   "before": "אמר רב הונא",
+   "after": "זכרים המנגחין זה את",
+   "note": "Gemara has two marks: ה (here) and ו: before \"הוא דנקט להו\", after \"אי נפול לארעא ודאי\""
+  },
+  {
+   "mark": "קמב",
+   "text": "ז מיי' שם הלי\"א טוש\"ע שם סעי' יב:",
+   "before": "אמר רב מנשי",
+   "after": "הני דכרי דגנבי גנבי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז (a Mesoret HaShas mark stands before \"מנשי\")"
+  },
+  {
+   "mark": "קמג",
+   "text": "ח מיי' שם הלי\"ג סמג שם טוש\"ע יו\"ד סי' לג סעי' ו:",
+   "before": "יהודה אמר רב",
+   "after": "הכה על ראשה והלכה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "קמד",
+   "text": "ט מיי' שם הלי\"ז וע\"ש סמג שם טוש\"ע יו\"ד [סי' טו סעי' ג] וסימן נח סעי' ג:",
+   "before": "חיישינן אמר ר\"נ",
+   "after": "בית הרחם אין בו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט"
+  },
+  {
+   "mark": "קמה",
+   "text": "י מיי' פ\"א מהל' מו\"מ הלכה ד:",
+   "before": "תניא דמסייע לך",
+   "after": "תינוק בן יום אחד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י (a Mesoret HaShas mark stands just before it)"
+  }
+ ],
+ "uncertain": [
+  "קלח: 'סי' רלב' small type",
+  "קמ: 'סי' לג סעיף ז [ח]' small type"
+ ]
+}

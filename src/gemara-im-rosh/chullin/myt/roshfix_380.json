@@ -1,0 +1,11 @@
+{
+ "page": 380,
+ "perek": 4,
+ "first_words": "ואין תולין אותו באילן וכו'. אביי",
+ "last_words": "עליו רחמים: הדרן עלך בהמה המקשה",
+ "words_checked": 59,
+ "fixes": [],
+ "notes": [
+  "Chapter 4 ends at the top of the RIGHT column of page 380: siman י (ואין תולין אותו באילן ... ורבים מבקשים עליו רחמים:) followed by the centered heading 'הדרן עלך בהמה המקשה', then chapter 5 'אותו ואת בנו' begins (siman א) in the same right column. The last words of rosh_p4_text.txt ('...ורבים מבקשים עליו רחמים: הדרן עלך בהמה המקשה') match the print exactly."
+ ]
+}

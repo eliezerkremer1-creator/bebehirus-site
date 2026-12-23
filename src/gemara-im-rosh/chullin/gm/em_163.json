@@ -1,0 +1,31 @@
+{
+ "page": 163,
+ "entries": [
+  {
+   "mark": "צ",
+   "text": "א מיי' פ\"ג מהל' טומאת אוכלין הלט\"ו: ב [מיי' פ\"א מהל' אבות הטומאה הלכה ז]:",
+   "before": "טומאת אוכלין דתניא",
+   "after": "העור והשליא אין מטמאין",
+   "note": "Gemara letter א here (a parenthesized Mesoret mark before דתניא omitted); ב before 'ולא בעור' (before: 'נמי תנינא בנבלתה', after: 'ולא בעור ולא בעצמות')"
+  },
+  {
+   "mark": "צא",
+   "text": "ג מיי' פ\"ה מהל' מאכלות אסורות הלכה יג:",
+   "before": "אתמר א\"ר אלעזר",
+   "after": "לא שנו אלא שאינה",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "צב",
+   "text": "ד מיי' פרק י' מהל' איסורי ביאה הלכה ט\"ז טוש\"ע יו\"ד סי' קלד ס\"ז:",
+   "before": "כוותיה דר' אלעזר",
+   "after": "המפלת מין בהמה חיה",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "צ: line \"ב [מיי' ...]\" has no bold serial mark of its own; included in entry צ",
+  "צב: \"פרק י'\" printed with a single geresh-like mark after י; \"ס\"ז\" Rashi script"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "page": 235,
+ "entries": [
+  {
+   "mark": "קב",
+   "text": "א מיי' פ\"ט מהל' מאכלות אסורות הל' ג טוש\"ע י\"ד סי' פז סעיף ב:",
+   "before": "שנאמר גדי סתם",
+   "after": "אפילו פרה ורחל במשמע",
+   "note": ""
+  },
+  {
+   "mark": "קג",
+   "text": "ב ג ד ה ו מיי' שם הל' ו ז טור ש\"ע שם סעיף ו ז:",
+   "before": "את המתה גדי",
+   "after": "לרבות את השליל גדי",
+   "note": "ג before 'להוציא' (before: 'את השליל גדי', after: 'להוציא את הדם גדי'); ד before 'להוציא' (before: 'את הדם גדי', after: 'להוציא את השליא גדי'); ה before 'ולא' (before: 'הטמאה בחלב אמו', after: 'ולא בחלב זכר בחלב'); ו before 'ולא' (before: 'זכר בחלב אמו', after: 'ולא בחלב שחוטה בחלב')"
+  },
+  {
+   "mark": "קד",
+   "text": "ז מיי' פ\"ז מהלכות תרומות הל' א:",
+   "before": "משום ר' אלעזר",
+   "after": "מנין לכהן טמא שאכל",
+   "note": ""
+  },
+  {
+   "mark": "קה",
+   "text": "ח ט מיי' פ\"ט מהל' מאכלות אסורות הלכה ו:",
+   "before": "חל על איסור",
+   "after": "אאכילה דכ\"ע לא פליגי",
+   "note": "ט before 'לוקה' (before: 'בהא קמיפלגי דמ\"ד', after: 'לוקה קסבר איסור חל')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "קב: Gemara letter א is in the second line, before the first of two occurrences of \"אפילו פרה ורחל במשמע\" on this page.",
+  "קד: \"הל' א\" - Rashi-script א (with upper tick).",
+  "קג: \"טור ש\"ע\" as printed.",
+  "A small \"1\"-like sign before \"ואת עורות\" and \"2\"-like sign before \"ומתו בו\" are Torah Or marks, not EM; omitted. Parenthesized Mesoret letters (before גדי, והאמר, אלעזר, אין איסור, המבשל) omitted."
+ ]
+}

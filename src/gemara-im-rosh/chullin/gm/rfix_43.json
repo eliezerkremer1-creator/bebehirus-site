@@ -1,0 +1,15 @@
+{
+ "page": 43,
+ "words_checked": 823,
+ "fixes": [
+  {
+   "old": "וזבחת אליו את עולותיך",
+   "new": "וזבחת עליו את עולותיך",
+   "why": "print has עליו (ע, not א) - confirmed at 4x; also fits the continuation 'וכי עליו אתה זובח'"
+  }
+ ],
+ "notes": [
+  "Rashi here = 4 wide lines at top, the inner (left) column, then 25 wide lines under the Gemara; coverage matches the typed text exactly.",
+  "Not reported (reference only): typed (ישעיהו יט) vs print (ישעיה יט)."
+ ]
+}

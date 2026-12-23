@@ -1,0 +1,38 @@
+{
+ "page": 81,
+ "entries": [
+  {
+   "mark": "קח",
+   "text": "א מיי' פ\"א מהל' טומאת אוכלין הל\"א:",
+   "before": "ת\"ש הבוצר לגת",
+   "after": "שמאי אומר הוכשר הלל",
+   "note": "Gemara mark printed as letter א."
+  },
+  {
+   "mark": "קט",
+   "text": "ב מיי' שם פ\"י הלכה טו:",
+   "before": "יוסי ברבי חנינא",
+   "after": "משקי בית מטבחיא לא",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "קי",
+   "text": "ג מיי' שם הלכה יז:",
+   "before": "אמר שמואל כגון",
+   "after": "שהיתה לו פרה של",
+   "note": "Gemara mark printed as letter ג."
+  },
+  {
+   "mark": "קיא",
+   "text": "ד מיי' פ\"ו מהל' איסורי מזבח הלכה ח:",
+   "before": "אלא מסיפא והבשר",
+   "after": "לרבות עצים ולבונה עצים",
+   "note": "Gemara mark printed as letter ד."
+  }
+ ],
+ "uncertain": [
+  "קי: 'הלכה יז' - last letter could be read ז or ח (small Rashi-type glyph).",
+  "קט: 'הלכה טו' (ט + ו, joined).",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

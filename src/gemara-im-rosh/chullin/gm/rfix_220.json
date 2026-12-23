@@ -1,0 +1,8 @@
+{
+ "page": 220,
+ "words_checked": 472,
+ "fixes": [],
+ "notes": [
+  "COVERAGE MISMATCH: on page 220 Rashi ends with '...הואיל ואין כאן שלשה:' (catchword עד). The last 31 typed words 'עד הפרק השני שבאמצע אצבעות ... לתרומה עד הפרק פרק השלישי והוא בגב היד:' are printed at the top of page 221 (106b). They were compared against p-221 and match the print exactly (no fixes); they are counted in words_checked here. Rest of the page compared word by word."
+ ]
+}

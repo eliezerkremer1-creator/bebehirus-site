@@ -1,0 +1,49 @@
+{
+ "page": 174,
+ "entries": [
+  {
+   "mark": "כג",
+   "text": "א מיי' פ\"י מהלכות קרבן פסח הל' יא ופי\"ח מהלכות פסולי המוקדשין הלכה ט:",
+   "before": "בא",
+   "after": "הכתוב ליתן עשה אחר",
+   "note": "Gemara letter א after the first word of the amud (בא), so only one word precedes it on this page"
+  },
+  {
+   "mark": "כד",
+   "text": "ב ג מיי' פ\"ח מהל' מאכלות אסורות הלכה ג:",
+   "before": "לוקין עליו ת\"ש",
+   "after": "אכל שני גידין משתי",
+   "note": "Gemara letter ב here (a parenthesized Mesoret mark before it omitted); ג before 'דלית' (before: 'דרבי יהודה כגון', after: 'דלית ביה כזית דתניא')"
+  },
+  {
+   "mark": "כה",
+   "text": "ד ה ו מיי' פי\"ב מהל' שחיטה הל' יד טו טז ועי' בהשגות ובכ\"מ ובל\"מ סמג לאוין קמט טוש\"ע י\"ד סי' טז ס\"ו:",
+   "before": "בו כזית: מתני'",
+   "after": "בארבעה פרקים בשנה המוכר",
+   "note": "Gemara letter ד here (a parenthesized Mesoret mark before it omitted); ה before 'אימתי' (before: 'אמר רבי יהודה', after: 'אימתי בזמן שאין לו'); ו before 'ומודה' (before: 'אין צריך להודיעו', after: 'ומודה רבי יהודה במוכר')"
+  },
+  {
+   "mark": "כו",
+   "text": "ז מיי' פ\"ט מהל' מכירה הל' ז סמג עשין פב טוש\"ע ח\"מ סי' קצט סעיף ג: ח [מיי' פ\"ד מהלכות זכיה ומתנה ה\"ב ופ\"ה מהלכות עבדים ה\"ב ופ\"ו ה\"א טוש\"ע ח\"מ סימן רמג סעיף א]: ט מיי' פ\"ט מהלכות מכירה ה\"ז סמג עשין פב טוש\"ע ח\"מ סימן קצט סעיף ג: י [מיי' שם פ\"ג הלכה א סמג שם טוש\"ע ח\"מ סימן קצח סעיף א]: כ [מיי' שם הלכה ה טוש\"ע שם סעיף ה]:",
+   "before": "שוחטין ביום אחד",
+   "after": "בארבעה פרקים אלו משחיטין",
+   "note": "Gemara letter ז here (a parenthesized Mesoret mark before it omitted); ח before 'זכין' (before: 'דזכות הוא לו', after: 'זכין לאדם שלא בפניו'; a parenthesized Mesoret mark before it omitted); ט before the second 'בארבעה' (before: 'אמר רבי יוחנן', after: 'בארבעה פרקים אלו העמידו'); י before 'דבר' (before: 'דאמר רבי יוחנן', after: 'דבר תורה מעות קונות'); כ before 'שמא' (before: 'משיכה קונה גזירה', after: 'שמא יאמר לו נשרפו')"
+  },
+  {
+   "mark": "כז",
+   "text": "ל מיי' פי\"ב מהל' שחיטה הל' יז סמג לאוין קמט טוש\"ע י\"ד סי' טז סעיף ד: מ [מיי' פ\"ד מהלכות מעשה הקרבנות ה\"ב]:",
+   "before": "חטיך בעליה: מתני'",
+   "after": "יום אחד האמור באותו",
+   "note": "Gemara letter ל here (a Torah Or mark beside it omitted); מ before 'ובקדשים' (before: 'מדבר אלא בקדשים', after: 'ובקדשים לילה הולך אחר'; a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Page 174 (daf פג.): the whole Gemara text on this amud is still chapter 5 (the chapter ends at the bottom of the amud with \"...היום הולך אחר הלילה\"); the words \"הדרן עלך אותו ואת בנו\" printed on this amud stand in the commentary column, not in the Gemara block. So all entries כג-כז belong to chapter 5",
+  "כג: \"יא\" after \"הל'\" - the yod is short; read as יא",
+  "כו: lines ח, ט, י, כ have no bold serial mark of their own; included in entry כו (ח, י, כ bracketed in the print; ט not bracketed)",
+  "כו: \"קצט\" (twice) and \"קצח\" - the middle letter has a tall ascender and could be read as ל (\"קלט\", \"קלח\"); transcribed as צ (ח\"מ 199/198 = meshicha), same ambiguous glyph as in \"רצז\" on pp. 166, 173",
+  "כז: line \"מ [מיי' ...]\" has no bold serial mark of its own; included in entry כז",
+  "כה: \"ו\" before \"ומודה\" is very small in the scan"
+ ]
+}

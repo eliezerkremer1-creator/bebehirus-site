@@ -1,0 +1,61 @@
+{
+ "page": 120,
+ "entries": [
+  {
+   "mark": "ריג",
+   "text": "א ב מבואר לעיל דף מג:",
+   "before": "ואלו טרפות בעוף",
+   "after": "נקובת הוושט ופסוקת הגרגרת",
+   "note": "Bold serial cut off at the edge (only ר clearly visible); read as ריג by sequence. Two letters: א given here; ב is before 'ופסוקת הגרגרת הכתה חולדה' (before: 'בעוף נקובת הוושט')."
+  },
+  {
+   "mark": "ריד",
+   "text": "ג מיי' פ\"י מהלכות שחיטה הלכה ז סמג עשין סג טור ש\"ע י\"ד סי' ל סעיף ב:",
+   "before": "הוושט ופסוקת הגרגרת",
+   "after": "הכתה חולדה על ראשה",
+   "note": ""
+  },
+  {
+   "mark": "רטו",
+   "text": "ד ה מבואר לעיל דף מג:",
+   "before": "שעושה אותה טרפה",
+   "after": "ניקב הקורקבן ניקבו הדקין",
+   "note": "Two letters: ד given here; ה is before 'ניקבו הדקין נפלה לאור' (before: 'טרפה ניקב הקורקבן')."
+  },
+  {
+   "mark": "רטז",
+   "text": "ו מיי' פ\"ז מהל' שחיטה הלכה כ ופ\"י שם הלכה יא סמג שם טוש\"ע י\"ד סימן נג סעיף א:",
+   "before": "הקורקבן ניקבו הדקין",
+   "after": "נפלה לאור ונחמרו בני",
+   "note": ""
+  },
+  {
+   "mark": "ריז",
+   "text": "ז מיי' פ\"ט שם הלכה כ סמג שם טוש\"ע י\"ד סימן נח סעיף ב:",
+   "before": "אם אדומים כשרים",
+   "after": "דרסה וטרפה בכותל או",
+   "note": "A parenthesized Mesoret mark '(ג' stands next to the ז mark (ignored)."
+  },
+  {
+   "mark": "ריח",
+   "text": "ח ט מיי' פ\"י שם הלכה ז סמג שם טוש\"ע י\"ד סימן ל סעיף ב:",
+   "before": "ושמואל ולוי דאמרי",
+   "after": "מכנים ידו לפנים ובודק",
+   "note": "Two letters: ח given here; ט is before 'לעוף של מים הואיל' (before: 'בדיקותא סיפא אתאן')."
+  },
+  {
+   "mark": "ריט",
+   "text": "י מיי' פ\"ז שם הלכה יז ופ\"י שם הלכה י [יא]:",
+   "before": "ומכשר והתני לוי",
+   "after": "טרפות שמנו חכמים בבהמה",
+   "note": "A parenthesized '(ה' stands before 'והתני' (ignored)."
+  }
+ ],
+ "uncertain": [
+  "Bold serials ריג/ריז partly cut off at the scan edge; assigned by sequence",
+  "ריד: printed 'טור ש\"ע' (copied as printed)",
+  "ריז Gemara mark before 'דרסה' read as ז (small letter; could be י)",
+  "רטז: final 'סעיף א' - small Rashi-type letter read as א",
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters (before 'ירוקים', 'עד דמנקיב', 'דברים', 'עד מתי' (x2), 'רבי שמעון', 'והתני') ignored"
+ ]
+}

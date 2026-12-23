@@ -1,0 +1,59 @@
+{
+ "page": 108,
+ "entries": [
+  {
+   "mark": "קכז",
+   "text": "א ב מיי' פ\"ז מהל' מאכלות אסורות הל' ו וע\"ש בכ\"מ סמג עשין סג טוש\"ע יו\"ד סי' סד סעיף יד [וסימן מח סעיף א]:",
+   "before": "נמי לא סתים",
+   "after": "דאקשתא כולי עלמא לא",
+   "note": "Gemara has two marks: א (here, first Gemara line of the page) and ב: before \"קמחסם אמר ליה\", after \"בכבלאה את גום שדי\""
+  },
+  {
+   "mark": "קכח",
+   "text": "ג מיי' פ\"ו מהל' שחיטה הלי\"ד סמג שם טוש\"ע יו\"ד סימן מו סעיף א:",
+   "before": "אמר אין הלכה",
+   "after": "ואין הלכה כרבן שמעון",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קכט",
+   "text": "ד מיי' פ\"ז מהל' אבל הל\"ד סמג עשין כ טוש\"ע יו\"ד סי' שעה סעיף ח:",
+   "before": "בן גמליאל בטרפה",
+   "after": "והלכה כרבי שמעון באבל",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "קל",
+   "text": "ה ו מיי' פ\"ו מהל' שחיטה הלי\"ד טוש\"ע יו\"ד סי' נ סעיף א:",
+   "before": "שימי בר חייא",
+   "after": "המקיפים בבני מעיים הנהו",
+   "note": "Gemara has two marks: ה (here) and ו: before \"רב משרשיא בריה\", after \"ממשמש בהו ואידמו אמר\" (a bracketed [א] stands just before the ו)"
+  },
+  {
+   "mark": "קלא",
+   "text": "ז ח מיי' פ\"ז מהל' שחיטה הלי\"ב יג סמג עשין סג טוש\"ע יו\"ד סימן לו סעיף ה:",
+   "before": "אלעזר דאמרי תרוייהו",
+   "after": "מקיפים בריאה אמר רבא",
+   "note": "Gemara has two marks: ז (here) and ח: before \"לערוגה לא והלכתא\", after \"אפילו מערוגה לערוגה מדקה\""
+  },
+  {
+   "mark": "קלב",
+   "text": "ט י מיי' פ\"ג מהל' שחיטה הלכה כה טוש\"ע יו\"ד סי' לד סעיף ט:",
+   "before": "ורבא דאמרי תרוייהו",
+   "after": "מקיפין בקנה אמר רב",
+   "note": "Gemara has two marks: ט (here, at the start of a line) and י: before \"לחוליא לא והלכתא\", after \"אפילו מחוליא לחוליא ומבר\""
+  },
+  {
+   "mark": "קלג",
+   "text": "כ מיי' פ\"ו מהל' שחיטה הלט\"ז סמג עשין סג טוש\"ע יו\"ד סי' מו סעיף ה:",
+   "before": "מקום הדבק ברובו",
+   "after": "שלא במקום הדבק במשהו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter כ"
+  }
+ ],
+ "uncertain": [
+  "קכז: the bold mark read as קכז (follows קכו on the previous amud)",
+  "קלג: 'הלט\"ז' printed thus (gershayim between ט and ז)",
+  "קל: Gemara mark ו is very small; read as ו"
+ ]
+}

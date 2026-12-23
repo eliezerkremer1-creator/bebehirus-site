@@ -1,0 +1,23 @@
+{
+ "page": 143,
+ "entries": [
+  {
+   "mark": "רפד",
+   "text": "א ב ג מיי' פ\"ב מהלכות מאכלות אסורות הל' יד טו טז טוש\"ע י\"ד סי' פד סעיף ד:",
+   "before": "חדא על הארץ",
+   "after": "להוציא את הזיזין שבעדשים",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter א. (start of a Gemara line). Three letters, three places: ב before \"תיקו בעי רב אשי\" (before: \"לאויר העולם מהו\", start of line); ג before \"תיקו אמר רב ששת\" (before: \"מתמרה לתמרה מהו\")."
+  },
+  {
+   "mark": "רפה",
+   "text": "ד ה ו מיי' שם הלכה יז ועיין בהשגות ובמ\"מ טוש\"ע שם סעיף טז:",
+   "before": "בית הריעי והלכתא",
+   "after": "קוקיאני אסירי מ\"ט מינם",
+   "note": "Mark in the Gemara is the small square Ner Mitzva letter ד. Three letters, three places: ה before \"דרני דבשרא אסירי דכוורי\" (before: \"ליה באוסייה תולעים\", start of line); ו before \"דכוורי שריין אמר לה\" (before: \"דרני דבשרא אסירי\")."
+  }
+ ],
+ "uncertain": [
+  "רפה: Gemara mark ו before \"דכוורי\" is faint/broken - read as ו",
+  "רפה text \"הלכה יז\" - ז small, could be ו"
+ ]
+}

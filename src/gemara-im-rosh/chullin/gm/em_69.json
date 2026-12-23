@@ -1,0 +1,102 @@
+{
+ "page": 69,
+ "entries": [
+  {
+   "mark": "מ",
+   "text": "א מיי' פ\"ב מהל' שחיטה הל' י סמג עשין סג טוש\"ע יו\"ד סי' כא ס\"ד:",
+   "before": "והוא מפרק לה",
+   "after": "בשחיטה העשויה כקולמוס ההוא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "מא",
+   "text": "ב מיי' פ\"ג שם הל\"ט סמג שם טוש\"ע יו\"ד סימן כד סעיף ז:",
+   "before": "יהודה אמר רב",
+   "after": "החליד את הסכין בין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "מב",
+   "text": "ג מיי' שם ועי\"ש ופ\"א מהל' שאר אבות הטומאות הל' ב טור יו\"ד סי' כז:",
+   "before": "רבי ישבב אומר",
+   "after": "נבלה ר\"ע אומר טרפה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "מג",
+   "text": "ד מיי' פ\"ג מהל' שחיטה הל\"ט סמג עשין סג טוש\"ע יו\"ד סי' כד סעיף ז:",
+   "before": "אימא שפיר דמי",
+   "after": "קמ\"ל תחת העור כשרה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "מד",
+   "text": "ה ו מיי' שם הל\"י טוש\"ע שם סעי' ח:",
+   "before": "אמרי תחת העור",
+   "after": "איני יודע איבעיא להו",
+   "note": "Gemara mark ה here; ו not clearly found - the only candidate is a small round mark before \"תחת צמר מסובך\" (before: \"תחת מטלית מהו\" [line: 'מטלית מהו'], after: \"תחת צמר מסובך מהו\"), which looks like a circle, not ו"
+  },
+  {
+   "mark": "מה",
+   "text": "ז מיי' שם ועיין בכ\"מ ובל\"מ טוש\"ע שם סעי' י:",
+   "before": "צמר מסובך מהו",
+   "after": "תיקו: מתני' השוחט ב'",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "מו",
+   "text": "ח מיי' פ\"ב שם הל\"ט [ופ\"א מהל' פסולי המוקדשין הלכה ד] סמג שם טוש\"ע יו\"ד סי' כד סעי' ג:",
+   "before": "מהו תיקו: מתני'",
+   "after": "השוחט ב' ראשין כאחד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "מז",
+   "text": "ט מיי' פ\"ב מהלכות שחיטה הל\"י סמג שם טוש\"ע יו\"ד (סי' כא סעי' ג) [סי' כד סעיף ד]:",
+   "before": "כאחד שחיטתו כשרה",
+   "after": "שנים אוחזין בסכין ושוחטים",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט"
+  },
+  {
+   "mark": "מח",
+   "text": "י מיי' שם הל\"ט ופ\"ג הלי\"א סמג שם טוש\"ע יו\"ד שם סעיף א:",
+   "before": "למטה שחיטתו כשרה",
+   "after": "התיז את הראש בבת",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י"
+  },
+  {
+   "mark": "מט",
+   "text": "כ מיי' שם פ\"ב הל\"ט טוש\"ע שם סעיף ב:",
+   "before": "בבת אחת פסולה",
+   "after": "היה שוחט והתיז את",
+   "note": "mark in Gemara printed as the Ner Mitzva letter כ"
+  },
+  {
+   "mark": "נ",
+   "text": "ל מיי' שם הל\"ט טוש\"ע שם סעי' ג:",
+   "before": "מלא צואר כשרה",
+   "after": "היה שוחט והתיז ב'",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ל"
+  },
+  {
+   "mark": "נא",
+   "text": "מ מיי' שם ועיין בכ\"מ [ופ\"א הלכה ט] טוש\"ע שם סעיף ב [וסימן ח סעיף א]:",
+   "before": "הביא ולא הוליך",
+   "after": "אבל אם הוליך והביא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter מ"
+  },
+  {
+   "mark": "",
+   "text": "נ [מיי' שם פ\"א הלכה י\"ב טוש\"ע י\"ד סימן ג סעיף א]:",
+   "before": "ודלמא עביד חלדה",
+   "after": "חזינן גידפי",
+   "note": "entry has no bold serial mark (only Ner Mitzva letter נ, bracketed text); Gemara mark printed as נ; only 2 Gemara words follow on this page (continues on next amud)"
+  }
+ ],
+ "uncertain": [
+  "מ, מט, מו, מז: 'פ\"ב' vs מא, מג: 'פ\"ג' - Rashi-script ב/ג distinguished by shape, small type",
+  "מב: 'הל' ב טור' - letter could be ג",
+  "מ: 'סי' כא ס\"ד'",
+  "מד: location of the ו mark in the Gemara uncertain (see note)"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "page": 289,
+ "entries": [
+  {
+   "mark": "יז",
+   "text": "א מיי' פי\"ג מהלכות שחיטה הל' יב טוש\"ע י\"ד סי' רצב סעיף י:",
+   "before": "בעי רב הושעיא",
+   "after": "הושיט ידו לקן ושחט",
+   "note": "Gemara letter א (a bracketed hagahah mark [א] stands just before it, omitted)"
+  },
+  {
+   "mark": "יח",
+   "text": "ב מיי' שם הל' יג יד ועי' בכ\"מ טוש\"ע שם סעיף ט:",
+   "before": "גבי זכר מהו",
+   "after": "תיקו בעי ר' זירא",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "יט",
+   "text": "ג מיי' שם הל' יא טוש\"ע שם סעיף ח:",
+   "before": "טמא פטור משילוח",
+   "after": "הא טהור וטהור חייב",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "כ",
+   "text": "ד מיי' שם הלכה י טוש\"ע שם סעיף ז:",
+   "before": "בקורא זכר אבל",
+   "after": "בזכר דעלמא דברי הכל",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "כא",
+   "text": "ה מיי' שם הל' יג טוש\"ע שם סעיף יא:",
+   "before": "וחכמים פוטרין: מתני'",
+   "after": "היתה מעופפת בזמן שכנפיה",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "כב",
+   "text": "ו מיי' שם הל' יח טוש\"ע שם סעיף א:",
+   "before": "בקן פטור מלשלח",
+   "after": "אין שם אלא אפרוח",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "כג",
+   "text": "ז מיי' שם הלכה ט טוש\"ע שם סעיף ז:",
+   "before": "קן מכל מקום",
+   "after": "היו שם אפרוחים מפריחים",
+   "note": "Gemara letter ז (the scan seems to read 'יהיו'; typed text 'היו')"
+  },
+  {
+   "mark": "כד",
+   "text": "ח מיי' שם הל' טז טוש\"ע שם סעיף יג:",
+   "before": "יהודה אמר רב",
+   "after": "היתה יושבת בין שני",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "",
+   "text": "ט [מיי' שם הלכה טו טוש\"ע שם סעיף יב]:",
+   "before": "ואם לאו פטור",
+   "after": "מיתיבי היתה יושבת ביניהן",
+   "note": "No bold serial mark printed (bracketed addition after כד); Gemara letter ט (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "יט 'הל' יא', כב 'סעיף א' - hooked glyph read as א",
+  "כב: 'הל' יח' and כד: 'הל' טז' - small Rashi numerals, slightly uncertain",
+  "כ: 'סעיף ז' and כא: 'סעיף יא' read from small type"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "page": 107,
+ "entries": [
+  {
+   "mark": "קכא",
+   "text": "א מיי' פ\"ז מהל' מאכלות אסורות הל' ט סמג לאוין קלח טוש\"ע יו\"ד סימן סד סעיף טו:",
+   "before": "וגו'",
+   "after": "להביא חלב שעל גבי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א; it is in the first Gemara line of the page, so only one Gemara word (\"וגו'\") precedes it here"
+  },
+  {
+   "mark": "קכב",
+   "text": "ב מיי' שם הלכה ו טוש\"ע שם סעיף יד:",
+   "before": "ר' עקיבא אומר",
+   "after": "להביא חלב שע\"ג הקבה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "קכג",
+   "text": "ג טוש\"ע שם סעיף ד:",
+   "before": "ונקלף ר\"ע אומר",
+   "after": "מה חלב המכסה את",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (the parenthesized ג before \"ר\"ש אומר\" two lines above is the Mesoret HaShas mark)"
+  },
+  {
+   "mark": "קכד",
+   "text": "ד ה מיי' פ\"ו מהל' שחיטה הל\"י סמג עשין סג טוש\"ע יו\"ד סי' מ [מו] סעיף א:",
+   "before": "ס\"ל אמר רב",
+   "after": "חלב טהור סותם טמא",
+   "note": "Gemara has two marks: ד (here) and ה: before \"נהי דשרי באכילה\", after \"אהדוקי לא מהדק ההוא\""
+  },
+  {
+   "mark": "קכה",
+   "text": "ו ז ח מיי' פי\"א מהל' רוצח הל\"ז סמג עשין סג טור יו\"ד סימן קטז:",
+   "before": "לה חדא דתנן",
+   "after": "שלשה משקים אסורים משום",
+   "note": "Gemara has three marks: ו (here); ז: before \"ראיתי נחש ששתה\", after \"ציר בצידן אמרו לו\"; ח: before \"בן אלעזר אוסר\", after \"בדבש אמר רב נחמן\""
+  },
+  {
+   "mark": "קכו",
+   "text": "ט י מיי' פ\"ו מהל' שחיטה הל' י סמג עשין סג טוש\"ע יו\"ד סי' מו סעיף א [וסימן מ סעיף א]:",
+   "before": "היכא אמרי לה",
+   "after": "חוטי דכרכשא ואמרי לה",
+   "note": "Gemara has two marks: ט (here) and י: before \"דכרכשא ואמרי לה\", after \"טרפשא דליבא אמר רבא\""
+  }
+ ],
+ "uncertain": [
+  "קכה: 'מהל' רוצח' - the Rambam's hilchot rotzeach, printed as read",
+  "קכד: 'סי' מ [מו]' as printed"
+ ]
+}

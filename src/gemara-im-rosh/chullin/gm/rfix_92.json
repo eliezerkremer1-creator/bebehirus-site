@@ -1,0 +1,21 @@
+{
+ "page": 92,
+ "words_checked": 521,
+ "fixes": [
+  {
+   "old": "בעוף הדק צפרנים ויונים",
+   "new": "בעוף הדק צפרים ויונים",
+   "why": "print reads צפרים (birds), no nun; confirmed at 4x"
+  },
+  {
+   "old": "ניחוש לה: מתני' אלו טריפות",
+   "new": "ניחוש לה: אלו טריפות",
+   "why": "print has no מתני' label before the chapter-3 opening dibur אלו טריפות (only the heading הדרן עלך השוחט between the chapters); extra word in typed text - keep it if the label is wanted editorially"
+  }
+ ],
+ "notes": [
+  "Coverage: the typed file begins 20 words earlier than this printed page: its opening comment 'מהו דתימא כלומר ואיצטריך ... לעיל גבי תמורה:' is printed as the last line of the previous page (p-091, daf מא:); checked there, identical. The Rashi on p-092 itself starts 'מהו דתימא אם איתא דילדה'.",
+  "Between the chapters the print has the heading 'הדרן עלך השוחט' inside the Rashi column; it is not in the typed text (not Rashi wording).",
+  "Print has [שור] in square brackets (addition) - typed has it too. The Old-French glosses (צינפויי\"ל, פנצ\"א, אשפרוי\"ר, אוסטויי\"ר) match the print."
+ ]
+}

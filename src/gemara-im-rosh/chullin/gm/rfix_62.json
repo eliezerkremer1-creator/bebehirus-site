@@ -1,0 +1,20 @@
+{
+ "page": 62,
+ "words_checked": 531,
+ "fixes": [
+  {
+   "old": "מתני' השוחט. שחיטתו כשרה",
+   "new": "השוחט. שחיטתו כשרה",
+   "why": "the word מתני' is not in the print; Rashi opens directly with the dibur hamaschil השוחט (large initial word). The later גמ' IS in the print."
+  },
+  {
+   "old": "לישנא אחרינא דלא לשוויה גיסטרא",
+   "new": "לישנא אחרינא דלא לשוייה גיסטרא",
+   "why": "print reads לשוייה (vav + two yods), as in the other two occurrences on the page; confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "If מתני' is a deliberate section label of the typed edition, ignore the first fix.",
+  "Rashi on this page: 5 wide lines at top, inner column, then 8 wide lines under the Gemara; typed text covers it exactly (first word השוחט ... last word למתניתין)."
+ ]
+}

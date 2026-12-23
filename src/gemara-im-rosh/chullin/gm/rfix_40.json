@@ -1,0 +1,8 @@
+{
+ "page": 40,
+ "words_checked": 701,
+ "fixes": [],
+ "notes": [
+  "COVERAGE: the print's Rashi on this page contains, between 'דאי רבי חייא אפילו לכתחלה מכשיר:' and 'בסרנא דפחרא', the dibur 'צור יוצא מן הכותל. היינו מחובר מעיקרו ... קנה עומד מאליו שלא נטעו אדם שם אלא מעצמו עלה:' (58 words) which the typed text has at the end of rashi_39.txt instead. Wording identical; only the placement differs."
+ ]
+}

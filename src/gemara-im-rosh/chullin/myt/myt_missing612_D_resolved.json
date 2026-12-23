@@ -1,0 +1,90 @@
+[
+ {
+  "idx": 1258,
+  "pg": 389,
+  "l": "ע",
+  "dh": "וגם רבי יוחנן אית ליה כו'.",
+  "found": true,
+  "kb": "הכליות ולא חלב שבתוך הכליות",
+  "ka": "וגם ר' יוחנן אית ליה",
+  "confidence": "high",
+  "note": "scan: [ע] before \"וגם ר' יוחנן אית ליה\""
+ },
+ {
+  "idx": 1279,
+  "pg": 390,
+  "l": "ס",
+  "dh": "וזהו חלב שעל גבי הקרב.",
+  "found": true,
+  "kb": "ובית הכוסות אסור וענוש כרת",
+  "ka": "וזהו חלב שעל גבי הקרב:",
+  "confidence": "high",
+  "note": "scan: [ס] (then (טו)) before first \"וזהו חלב שעל גבי הקרב\" (siman ה end)"
+ },
+ {
+  "idx": 1377,
+  "pg": 399,
+  "l": "ג",
+  "dh": "וקיימא לן כוותיה דרב.",
+  "found": true,
+  "kb": "לה אתלת קרנתא",
+  "ka": "וקי\"ל כוותיה דרב",
+  "confidence": "high",
+  "note": "scan: [ג] before \"וקי\"ל כוותיה דרב\""
+ },
+ {
+  "idx": 1404,
+  "pg": 401,
+  "l": "ח",
+  "dh": "כרותח דמליחה.",
+  "found": true,
+  "kb": "ומיהו יראה שאין צריך להחמיר",
+  "ka": "ברותח דמליחה ודי בקליפה.",
+  "confidence": "high",
+  "note": "scan: [ח] before \"ברותח דמליחה\" (lemma has כ, print/typed ב)"
+ },
+ {
+  "idx": 1512,
+  "pg": 408,
+  "l": "ג",
+  "dh": "אין מכירו",
+  "found": true,
+  "kb": "יש ששים הכל מותר. ואם",
+  "ka": "אין מכירו כולן אסורות",
+  "confidence": "high",
+  "note": "scan: [ג] after \"ואם\", before \"אין מכירו\" in the Mishna quote (siman לג), not the later Gemara repetition"
+ },
+ {
+  "idx": 1651,
+  "pg": 419,
+  "l": "ל",
+  "dh": "ע\"י קינוח ונטילה קאמר.",
+  "found": true,
+  "kb": "אכל גבינה מותר לאכול בשר",
+  "ka": "על ידי קינוח ונטילה קאמר",
+  "confidence": "high",
+  "note": "scan: [ל] before \"על ידי קינוח ונטילה קאמר\""
+ },
+ {
+  "idx": 1702,
+  "pg": 424,
+  "l": "ק",
+  "dh": "בכונס משקה.",
+  "found": true,
+  "kb": "נוטלין ממנו. ואי בזע דוולא",
+  "ka": "ככונס משקה כיון דמשקה",
+  "confidence": "high",
+  "note": "scan: [ק] before first \"ככונס משקה כיון\" (not the Rif girsa after it)"
+ },
+ {
+  "idx": 1730,
+  "pg": 426,
+  "l": "ג",
+  "dh": "פירוש",
+  "found": true,
+  "kb": "נטל הראשונים והשניים חוץ לפרק טמאה.",
+  "ka": "דין נט\"י שאדם שופך",
+  "confidence": "high",
+  "note": "scan: \"(פ) [ג] ב) דין נט\"י\" - the (פ) = פירוש is not in typed text; mark goes right before \"דין נט\"י\""
+ }
+]

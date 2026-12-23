@@ -1,0 +1,67 @@
+{
+ "page": 220,
+ "entries": [
+  {
+   "mark": "כו",
+   "text": "א מיי' פ\"ו מהלכות ברכות הלכה טז וע\"ש סמג עשין כז טוש\"ע א\"ח סי' קס סעיף ו [וברב אלפס ברכות פ\"ח דף מד:]",
+   "before": "ורבי יוחנן אמר",
+   "after": "נוטלין מהם לידים אמר",
+   "note": "Gemara letter א at the start of a line"
+  },
+  {
+   "mark": "כז",
+   "text": "ב מיי' שם הלכה ט וע\"ש טוש\"ע שם סעיף ז [וברב אלפס שם]:",
+   "before": "טבריא חזקיה אמר",
+   "after": "אין נוטלין מהם לידים",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "כח",
+   "text": "ג מיי' שם טוש\"ע שם סעיף ט: ד [מיי' שם ה\"ב]:",
+   "before": "לא גזרינן כתנאי",
+   "after": "מים שנפסלו משתיית בהמה",
+   "note": "ד before 'מצוה' (before: 'מצוה אמר אביי', after: 'מצוה לשמוע דברי חכמים'); Gemara letter ג here (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "כט",
+   "text": "ה מיי' שם הלכה ג וע\"ש סמג שם טוש\"ע א\"ח סי' קנח סעיף ה:",
+   "before": "דאמר רב נחמן",
+   "after": "הנוטל ידיו לפירות אינו",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "ל",
+   "text": "ו טוש\"ע א\"ח סי' ריג סעיף א:",
+   "before": "ידים לפירות וש\"מ",
+   "after": "אין מזמנין על הפירות",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "לא",
+   "text": "ז ח מיי' פ\"ה מהל' ברכות הלכה טו סמג עשין כז טוש\"ע א\"ח סי' קצג סעיף א [וברב אלפס שם מה.]:",
+   "before": "הפירות ושמע מינה",
+   "after": "שנים שאכלו מצוה ליחלק",
+   "note": "ח before 'במה' (before: 'שאכלו מצוה ליחלק', after: 'במה דברים אמורים שהיו'); Gemara letter ז here"
+  },
+  {
+   "mark": "לב",
+   "text": "ט מיי' פ\"ו מהלכות ברכות הלכה ד סמג עשין כז טור ש\"ע א\"ח סי' קסא סעיף ד:",
+   "before": "יוצא תנו רבנן",
+   "after": "נטילת ידים לחולין עד",
+   "note": "Gemara letter ט"
+  },
+  {
+   "mark": "לג",
+   "text": "י מיי' פי\"א מהלכות תרומות הלכה ז ופי\"א מהלכות מקואות הלכה יא:",
+   "before": "לחולין עד הפרק",
+   "after": "לתרומה עד הפרק קידוש",
+   "note": "Gemara letter י before the last word of the amud; only 'לתרומה' is on this amud - the other 'after' words are from the next amud (קו:)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כח: the line 'ד [מיי' שם ה\"ב]:' has no bold serial mark of its own - it is part of entry כח (extra Ner Mitzva letter ד).",
+  "לא: 'סי' קצג' - the middle letter is small/blurred and lacks the tall ascender of ל; read as צ (קצג), could be misread as קלג.",
+  "לג: the Gemara letter י is before the last word of the amud ('לתרומה'); 'after' words continue on the next amud (קו:)."
+ ]
+}

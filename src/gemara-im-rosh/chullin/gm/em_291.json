@@ -1,0 +1,45 @@
+{
+ "page": 291,
+ "entries": [
+  {
+   "mark": "כט",
+   "text": "א ב מיי' פי\"ג מהל' שחיטה הל' ד סמג עשין סה טוש\"ע י\"ד סי' רצב סעיף ד:",
+   "before": "אמר רב יהודה",
+   "after": "כדי שתצא מתחת ידו",
+   "note": "Gemara letter א here; ב before 'ההוא' (before: 'דהא כנפיה נינהו', after: 'ההוא דגזינהו לגפה ושלחה')"
+  },
+  {
+   "mark": "ל",
+   "text": "ג מיי' שם הל' ח טוש\"ע שם סעיף ב:",
+   "before": "שובך ויוני עלייה",
+   "after": "חייבות בשלוח ואסורות משום",
+   "note": "Gemara letter ג (at the start of a line)"
+  },
+  {
+   "mark": "לא",
+   "text": "ד מיי' פ\"ו מהלכות גזילה הל' ז סמג עשין פט טוש\"ע ח\"מ סי' שע סעיף א:",
+   "before": "עלייה חייבות בשלוח",
+   "after": "ואסורות משום גזל מפני",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "",
+   "text": "ה [מיי' פי\"ג מהלכות שחיטה הלכה ח סמג לאוין קכ טוש\"ע י\"ד סימן רצב סעיף ב]:",
+   "before": "כאן כי יקרא",
+   "after": "פרט למזומן אמר רב",
+   "note": "No bold serial mark printed (bracketed addition after לא); Gemara letter ה (at the start of a line)"
+  },
+  {
+   "mark": "",
+   "text": "ו ז [מיי' שם הלכה יח]:",
+   "before": "יהודה אמר רב",
+   "after": "אסור לזכות בביצים שהאם",
+   "note": "No bold serial mark printed (bracketed addition); Gemara letter ו here; ז before 'כל' (before: 'אע\"ג דנפל לחצרו', after: 'כל היכא דאיהו מצי')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לא: 'סעיף א' - hooked glyph read as א; 'סי' שע' (370)",
+  "Parenthesized (ב) before 'באגפיה', (ט) before 'ת\"ר', (ט) before 'ר' יוסי', (ו) before 'רב ביצה' are Mesoret marks"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "page": 184,
+ "words_checked": 325,
+ "fixes": [
+  {
+   "old": "וחלב האשה: הכי גרסינן מאי לאו קלין שרץ וזב וחמורין מת מת חמור הוא שהוא אבי אבות הטומאה: שרץ כגון מימי רגליו של שרץ הנמצאים בשלפוחית שלו: לא קלין",
+   "new": "וחלב האשה: שרץ כגון מימי רגליו של שרץ הנמצאים בשלפוחית שלו: הכי גרסינן מאי לאו קלין שרץ וזב וחמורין מת מת חמור הוא שהוא אבי אבות הטומאה: לא קלין",
+   "why": "word order: in the print (confirmed at 3.5x) the comment 'שרץ כגון מימי רגליו של שרץ הנמצאים בשלפוחית שלו' comes right after 'וחלב האשה:' and BEFORE 'הכי גרסינן מאי לאו...'. The typed text has it after 'אבי אבות הטומאה:'. The 'old' stretch is longer than 7 words because the whole moved comment has to be covered"
+  }
+ ],
+ "notes": [
+  "Coverage matches: begins 'ואלו ואלו אין מטמאין', ends 'שמנערין מן הפשתן:' (catchword נסורת).",
+  "In the print a small note mark (א) stands before 'שרץ' (probably a hagahah; it may be the source of the typed order). The print itself has the order given in the fix."
+ ]
+}

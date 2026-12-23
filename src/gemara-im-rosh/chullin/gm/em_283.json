@@ -1,0 +1,60 @@
+{
+ "page": 283,
+ "entries": [
+  {
+   "mark": "לו",
+   "text": "א ב מיי' פ\"י מהל' בכורים הל' א סמג עשין קמג טוש\"ע י\"ד סי' שלג סעיף ט:",
+   "before": "אמר רב מנה ופרס",
+   "after": "ובלבד שיהו מחומשות ושמואל",
+   "note": "Gemara letter א here (at the start of a line); ב before 'ששים' (before: 'מחומשות ושמואל אמר', after: 'ששים ונותן סלע אחת')"
+  },
+  {
+   "mark": "לז",
+   "text": "ג מיי' פ\"ג מהלכות תרומות הל' ב:",
+   "before": "והא אנן תנן תרומה",
+   "after": "עין יפה אחד מארבעים",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before 'תרומה' omitted)"
+  },
+  {
+   "mark": "לח",
+   "text": "ד מיי' שם הל' א טוש\"ע י\"ד סי' שלא סעיף יט:",
+   "before": "בששים והאמר שמואל",
+   "after": "חטה אחת פוטרת את",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before 'והאמר' omitted)"
+  },
+  {
+   "mark": "לט",
+   "text": "ה מיי' שם הל' ג:",
+   "before": "בדאורייתא אחת מארבעים",
+   "after": "דרבנן בדרבנן בששים פאה",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "מ",
+   "text": "ו ז מיי' פ\"א מהל' מתנות עניים הל' טו:",
+   "before": "דרבנן בדרבנן בששים",
+   "after": "פאה בששים והתנן אלו",
+   "note": "Gemara letter ו here; ז before 'הפאה' (before: 'שאין להן שיעור', after: 'הפאה והבכורים והראיון דאורייתא')"
+  },
+  {
+   "mark": "מא",
+   "text": "ח מיי' פ\"ב מהל' בכורים הל' יז:",
+   "before": "להן שיעור הפאה",
+   "after": "והבכורים והראיון דאורייתא אין",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "מב",
+   "text": "ט מיי' פ\"א מהל' חגיגה הל' ב:",
+   "before": "שיעור הפאה והבכורים",
+   "after": "והראיון דאורייתא אין לה",
+   "note": "Gemara letter ט"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לו, לח, מ (פ\"א), מב (פ\"א): hooked glyph read as א",
+  "לח: 'סעיף יט' - second letter could be ט/ע; read יט",
+  "A parenthesized (י) before 'אין פוחתין לפאה' is a Mesoret mark, not ז"
+ ]
+}

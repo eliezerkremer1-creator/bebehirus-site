@@ -1,0 +1,22 @@
+{
+ "p20_gemara": {
+  "words_checked": 453,
+  "diffs": []
+ },
+ "p20_rashi": {
+  "words_checked": 634,
+  "diffs": [
+   "ours: אם בעל נפש אתה ומתאות לשאול | print: ומתאוה לשאול (real letter error: ת instead of ה)",
+   "ours: בהדר את העובד כוכבי' (דף סט:) | print: (עירובין סט:) (reference only: 'דף' instead of 'עירובין'; minor, not counted as a text error)"
+  ]
+ },
+ "p61_gemara": {
+  "words_checked": 372,
+  "diffs": []
+ },
+ "p61_rashi": {
+  "words_checked": 595,
+  "diffs": []
+ },
+ "notes": "All four blocks read in full from 2x/3x tiles of the scan (no OCR). p61 rashi: typed text keeps the print's parenthesised '(ליה)' in parentheses, same as print; print's square-bracketed verse references ([דברים כה], [יבמות קה:], [ויקרא י] etc.) are absent in typed text - not counted. Spelling-only variation: p61 gemara second 'ולית הלכתא כותיה' (ours) vs 'כוותיה' (print) - plene/defective, not counted."
+}

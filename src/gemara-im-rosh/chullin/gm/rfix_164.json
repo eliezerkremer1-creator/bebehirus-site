@@ -1,0 +1,16 @@
+{
+ "page": 164,
+ "words_checked": 406,
+ "fixes": [
+  {
+   "old": "מתני' אותו ואת בנו משום",
+   "new": "אותו ואת בנו משום",
+   "why": "the label מתני' is not in the print: after the heading 'הדרן עלך בהמה המקשה' Rashi opens directly with the dibur 'אותו ואת בנו' (large initial word). If מתני' is a deliberate section label of this edition, ignore this fix."
+  }
+ ],
+ "notes": [
+  "COVERAGE: the last dibur of the typed file, 'ועוד קשיא לי עלה דהא דקתני נוהג בכלאים האמר רבא כו':' (11 words), is NOT on this amud in the print - here only the catchword 'ועוד' stands under the Rashi; the dibur itself opens the Rashi of the next amud (p.165, עח:). It was checked there against the scan and matches word for word. Decide whether to move it to rashi_165 (the typed rashi_165 starts with 'אינו אלא להוציא את הכלאים'). Not listed as a fix.",
+  "Compared from 'אותו ואת בנו' (perek 5) to '...רחל שילדה מן התייש שחטה ואת בנה:' (end of Rashi on this amud). Rashi: inner column, then 8 wide lines under the Gemara.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "page": 279,
+ "words_checked": 271,
+ "fixes": [
+  {
+   "old": "וצאנכם אלא וצאנך למה לי",
+   "new": "וצאנכם אלא בקרך וצאנך למה לי",
+   "why": "missing word: print reads 'אלא בקרך וצאנך למה לי' (בקרך at line start, followed by a bracket note-mark [א); confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage matches. The added word בקרך carries a bracket note-mark '[א' in the print (Hagahot reference); if that note deletes the word, ignore the fix."
+ ]
+}

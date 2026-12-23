@@ -1,0 +1,32 @@
+{
+ "page": 83,
+ "entries": [
+  {
+   "mark": "קיד",
+   "text": "א מיי' פכ\"א מהל' אסורי ביאה הל' כא סמג לאוין קמ טוש\"ע אה\"ע סי' כג סעיף ג:",
+   "before": "נפשי לא מטומאה",
+   "after": "שלא הרהרתי ביום לבא",
+   "note": "Gemara mark printed as letter א."
+  },
+  {
+   "mark": "קטו",
+   "text": "ב מיי' פ\"ד מהל' מאכלות אסורות הל\"ב סמג לאוין קלג טוש\"ע יו\"ד סי' יז סעי' ג:",
+   "before": "לא אכלתי מנעורי",
+   "after": "שלא אכלתי בשר כוס",
+   "note": "Gemara mark printed as letter ב."
+  },
+  {
+   "mark": "קטז",
+   "text": "ג ד מיי' שם הל\"ג סמג שם טוש\"ע יו\"ד שם סעיף א:",
+   "before": "יהודה אמר רב",
+   "after": "כל שמעמידין אותה ואינה",
+   "note": "One entry with two Gemara marks (ג, ד). This is mark ג. Mark ד: before 'משמיה דרב אמר', after 'אפילו אוכלת בקעיות רמי' (a bracketed Hagahot mark [א] stands just before it)."
+  }
+ ],
+ "uncertain": [
+  "קיד: 'סמג לאוין קמ' - read as ק + מ; small glyph, verify.",
+  "קיד: 'פכ\"א' and 'הל' כא' - last letter Rashi-type alef (not chet).",
+  "קטו: 'סי' יז' - Rashi-type ז (could be confused with ח).",
+  "Marks in the Gemara are the Ner Mitzva letters, not the serial numbers."
+ ]
+}

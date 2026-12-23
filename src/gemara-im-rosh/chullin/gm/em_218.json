@@ -1,0 +1,85 @@
+{
+ "page": 218,
+ "entries": [
+  {
+   "mark": "י",
+   "text": "א ב מיי' פ\"ט מהל' מאכלות אסורות הל' כו טוש\"ע י\"ד סימן פט ס\"ב:",
+   "before": "למדיח וב\"ה אומרים",
+   "after": "מדיח והוא הדין למקנח",
+   "note": "ב before 'בכל' (before: 'באקושא לא והלכתא', after: 'בכל מילי הוי קינוח'); Gemara letter א here"
+  },
+  {
+   "mark": "יא",
+   "text": "ג מיי' שם הל' כח טור ש\"ע י\"ד סי' פט סעיף א:",
+   "before": "אמר רב חסדא",
+   "after": "אכל בשר אסור לאכול",
+   "note": "Gemara letter ג (first occurrence, after 'והא אמר רב חסדא')"
+  },
+  {
+   "mark": "יב",
+   "text": "ד מיי' שם הל' כו טוש\"ע שם סעיף ב:",
+   "before": "אסור לאכול גבינה",
+   "after": "גבינה מותר לאכול בשר",
+   "note": "Gemara letter ד (first occurrence)"
+  },
+  {
+   "mark": "יג",
+   "text": "ה ו מיי' שם הל' כח טוש\"ע שם סעיף א:",
+   "before": "שבין השינים מהו",
+   "after": "קרי עליה הבשר עודנו",
+   "note": "ו before 'לסעודתא' (before: 'הוא דלא אכילנא', after: 'לסעודתא אחריתא אכילנא אמר'); Gemara letter ה here (the typed text has the verse reference '(במדבר יא, לג)' after 'עליה'; it is not printed in the Gemara and is left out)"
+  },
+  {
+   "mark": "יד",
+   "text": "ז מיי' פ\"ו מהלכות ברכות הל' ב סמג עשין כז טור ש\"ע א\"ח סי' קנח סעיף א [וברב אלפס עוד ברכות פ\"ח דף מד.]:",
+   "before": "יצחק בר אשיין",
+   "after": "מים ראשונים מצוה ואחרונים",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "טו",
+   "text": "ח מיי' שם וע\"ש בהשגות ובכ\"מ סמג שם טוש\"ע א\"ח סי' קפא סעיף א:",
+   "before": "מים ראשונים מצוה",
+   "after": "ואחרונים חובה מיתיבי מים",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "טז",
+   "text": "ט מיי' שם הל' ג סמג שם טוש\"ע א\"ח סי' קעג סעיף א:",
+   "before": "ראשונים ואחרונים חובה",
+   "after": "אמצעיים רשות מצוה לגבי",
+   "note": "Gemara letter ט at the start of a line"
+  },
+  {
+   "mark": "יז",
+   "text": "י מיי' שם הל' טז:",
+   "before": "חובה אמצעיים רשות",
+   "after": "ראשונים נוטלין בין בכלי",
+   "note": "Gemara letter י"
+  },
+  {
+   "mark": "יח",
+   "text": "כ ל מיי' שם סמג שם טוש\"ע א\"ח סי' קפא סעיף ב:",
+   "before": "בכלי ואמרי לה",
+   "after": "אין נוטלין על גבי",
+   "note": "ל before 'קינסא' (before: 'בינייהו איכא בינייהו', after: 'קינסא מים ראשונים נוטלין'); Gemara letter כ here"
+  },
+  {
+   "mark": "יט",
+   "text": "מ מיי' שם סמג שם טוש\"ע א\"ח סי' קס ס\"ו:",
+   "before": "איכא בינייהו קינסא",
+   "after": "מים ראשונים נוטלין בין",
+   "note": "Gemara letter מ"
+  },
+  {
+   "mark": "כ",
+   "text": "נ מיי' שם טוש\"ע א\"ח סי' קפא סעיף ג:",
+   "before": "בין בצונן אחרונים",
+   "after": "אין נוטלין אלא בצונן",
+   "note": "Gemara letter נ"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter."
+ ]
+}

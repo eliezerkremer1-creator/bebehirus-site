@@ -1,0 +1,9 @@
+{
+ "page": 34,
+ "words_checked": 644,
+ "fixes": [],
+ "notes": [
+  "Rashi = 4 wide lines at top right, right column, right half-width block, then full-width lines at the foot (ends 'ספר תורה שכתבו מין ישרף', catchword בניו). Coverage exact; no differences found.",
+  "Checked at 8x: the la'az reads כוצונ\"ש (third letter is tsadi, not lamed) and print has 'הוא דאמור רבנן' in ד\"ה או דרבנן (but 'דאחמור רבנן' in ד\"ה או דלמא דרבנן) - both as typed."
+ ]
+}

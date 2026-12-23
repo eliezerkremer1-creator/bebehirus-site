@@ -1,0 +1,36 @@
+{
+ "page": 330,
+ "perek": 3,
+ "first_words": "לבית חלל סתמא ולא קאמר לבית",
+ "last_words": "מאגפיים. כתב רבינו שמשון דיש להסתפק",
+ "words_checked": 358,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "דריאה כרואה. דכבדא ככבדא",
+   "new": "דריאה כריאה. דכבדא ככבדא",
+   "why": "print: כריאה"
+  },
+  {
+   "perek": 3,
+   "old": "וכמה רובו. רב אמר לו רוב עורו",
+   "new": "וכמה רובו. רב אמר רוב עורו",
+   "why": "stray note marker (לו) left in typed text"
+  },
+  {
+   "perek": 3,
+   "old": "יכולה לעמוד פסול ואם אינו יכול",
+   "new": "יכולה לעמוד ואם אינו יכול",
+   "why": "print has (פסול) in round parentheses = delete"
+  },
+  {
+   "perek": 3,
+   "old": "אומר עד בין הגפיים",
+   "new": "אומר עד בין האגפיים",
+   "why": "print: האגפיים"
+  }
+ ],
+ "notes": [
+  "Typed \"אינו יכולה לעמוד\" matches the print as is (print: אינו יכולה)."
+ ]
+}

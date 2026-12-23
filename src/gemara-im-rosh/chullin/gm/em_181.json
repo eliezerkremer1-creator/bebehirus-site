@@ -1,0 +1,24 @@
+{
+ "page": 181,
+ "entries": [
+  {
+   "mark": "כג",
+   "text": "א מיי' פי\"ד מהל' שחיטה הל' ה טוש\"ע י\"ד סי' כח סעיף ט [וברב אלפס עוד בפ' ערבי פסחים קנז.]:",
+   "before": "דאחריתא ש\"מ: מתני'",
+   "after": "שחט מאה חיות במקום",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "כד",
+   "text": "ב מיי' פ\"ד מהל' ברכות הל' ח ועיין בהשגות ובכ\"מ סמג עשין כז טוש\"ע א\"ח סי' קעט סעיף א:",
+   "before": "הכי אמר רב",
+   "after": "כיון דאמר הב ליבריך",
+   "note": "Gemara letter ב"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "כג: \"קנז.\" - last letter small, could be ו (\"קנו.\")",
+  "כד: \"הל' ח\" and \"סעיף א\" - small Rashi-script letters; ח could be ה"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "page": 264,
+ "entries": [
+  {
+   "mark": "עד",
+   "text": "א מיי' פ\"ו מהלכות טומאת אוכלין הלכה ט ופסק כחכמים:",
+   "before": "רבי מאיר אומר",
+   "after": "אם אוחז בקטן וגדול",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "עה",
+   "text": "ב מיי' פ\"ג שם הלכה ג [ופי\"ד הלכה ח]:",
+   "before": "עקיבא להיות שונה",
+   "after": "כרבי יהודה מר סבר",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "",
+   "text": "ג [מיי' שם פ\"ב הל\"ו]:",
+   "before": "קמיפלגי בעי רבה",
+   "after": "בהמה בחייה מהו שתעשה",
+   "note": "No bold serial mark printed for this (bracketed) entry; Gemara letter ג"
+  },
+  {
+   "mark": "עו",
+   "text": "ד מיי' פ\"ב שם הלכה ט:",
+   "before": "אביי הרי אמרו",
+   "after": "קישות שנטעה בעציץ והגדילה",
+   "note": "Gemara letter ד (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter; before/after are given around that letter.",
+  "Entry ג is bracketed and has no bold serial mark; 'mark' left empty",
+  "עה: 'הלכה ח]' - read as ח",
+  "Gemara letter ג before 'בהמה בחייה' is small and partly faint"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "page": 133,
+ "entries": [
+  {
+   "mark": "רנו",
+   "text": "א מיי' פ\"ט מהלכות פרה אדומה הלכה יב סמג עשין רלג:",
+   "before": "קטינא כל העופות",
+   "after": "פוסלין מי חטאת חוץ",
+   "note": "In this edition the mark printed in the Gemara is the small square Ner Mitzva letter (א), not the serial number. The mark stands before the first Gemara word of the page; the 3 'before' words are the end of the Gemara on the previous page (p-132), the catchword פוסלין there omitted."
+  },
+  {
+   "mark": "רנז",
+   "text": "ב מיי' פי\"א מהל' פרה הלכה ה:",
+   "before": "רחבה מיתיבי אזוב",
+   "after": "ולא אזוב יון ולא",
+   "note": "In this edition the mark printed in the Gemara is the small square Ner Mitzva letter (ב), not the serial number."
+  },
+  {
+   "mark": "רנח",
+   "text": "ג ד מיי' פ\"א מהלכות מאכלות אסורות הלכה יח סמג עשין סב טוש\"ע י\"ד סי' פב ס\"ב:",
+   "before": "נפחא מאי ספיקייהו",
+   "after": "עופות טהורים קורקבן נקלף",
+   "note": "Two letters, two places in the Gemara: ג is before \"עופות טהורים\" (given here); ד is before \"כי רפי איקליף בידא\" (before: \"דרפי איקליף התם\", after: \"כי רפי איקליף בידא\")."
+  }
+ ],
+ "uncertain": [
+  "רנו: chapter number read \"פ\"ט\" - glyph after פ\" is small/blurred, could be read as ע (פ\"ט fits Rambam Parah Adumah)"
+ ]
+}

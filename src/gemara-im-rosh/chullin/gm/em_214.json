@@ -1,0 +1,18 @@
+{
+ "page": 214,
+ "entries": [
+  {
+   "mark": "קו",
+   "text": "א ב מיי' פ\"ה מהל' מאכלות אסורות הלכה ה: ג [מיי' שם פ\"ז הלכה ב ופ\"ח הלכה ו]:",
+   "before": "וחייל רבא אמר",
+   "after": "כגון שתלש ממנה אבר",
+   "note": "ב before 'אכל' (before: 'אבהו א\"ר יוחנן', after: 'אכל חלב מן החי'); ג before 'יבא' (before: 'מר התורה אמרה', after: 'יבא איסור נבלה יחול')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "קו: Gemara letter ב is before the second \"אכל חלב מן החי\" (R. Abahu in the name of R. Yochanan, \"חייב שלש\"); the first occurrence (R. Chiya bar Abba) has no mark.",
+  "קו: \"פ\"ז הלכה ב\" - last letter read ב (Rashi-script ב/ג similar).",
+  "Parenthesized letters (ה) before בהמה, (ג) before התורה, and a bracketed (ז) are not Ner Mitzva letters; omitted."
+ ]
+}

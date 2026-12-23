@@ -1,0 +1,21 @@
+{
+ "page": 25,
+ "words_checked": 468,
+ "fixes": [
+  {
+   "old": "מדיח במים: צונן כלומר אין",
+   "new": "מדיח במים: בית השחיטה רותח ובלע: צונן כלומר אין",
+   "why": "word order: in the print the comment 'בית השחיטה רותח. ובלע:' stands right after 'מדיח. במים:' and BEFORE 'צונן. כלומר אין חום...' (confirmed at 4x). Apply together with the next fix."
+  },
+  {
+   "old": "בלא שמנונית: בית השחיטה רותח ובלע: טרידי",
+   "new": "בלא שמנונית: טרידי",
+   "why": "second half of the same order fix: 'בית השחיטה רותח ובלע:' does not stand here in the print; 'טרידי סימנים' follows directly after '...לדופני הסכין בלא שמנונית:'"
+  }
+ ],
+ "notes": [
+  "Coverage matches (catchword 'מעילאי' not counted).",
+  "The two fixes are one change (a moved comment); after fix 1 the phrase 'בית השחיטה רותח ובלע:' occurs twice until fix 2 is applied - each 'old' is unique in the original file.",
+  "Not reported (plene/defective only): print 'שישחוט בלא בדיקה' vs typed 'שישחט'; print 'בלע\"ז' vs typed 'בלעז'."
+ ]
+}

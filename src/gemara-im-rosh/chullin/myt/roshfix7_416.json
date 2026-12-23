@@ -1,0 +1,16 @@
+{
+ "page": 416,
+ "perek": 7,
+ "first_words": "נתינת טעם ועוד ניחא לפירושו הא",
+ "last_words": "מן הטריפה: הדרן עלך גיד הנשה",
+ "words_checked": 393,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "לאסור גם הוא עצמו את הבא",
+   "new": "לאסור גם את הבא",
+   "why": "print: (הוא עצמו) in round parentheses = delete; typed keeps it"
+  }
+ ],
+ "notes": []
+}

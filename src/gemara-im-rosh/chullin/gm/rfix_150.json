@@ -1,0 +1,14 @@
+{
+ "page": 150,
+ "words_checked": 900,
+ "fixes": [
+  {
+   "old": "בפרשת (אמור אל הכהנים) ונפש כי",
+   "new": "בפרשת (אמור אל הכהנים) [צו] ונפש כי",
+   "why": "print emends: (אמור אל הכהנים) [צו]; typed has the rejected reading without the bracketed correction (confirmed at 4x)"
+  }
+ ],
+ "notes": [
+  "Coverage: the first stretch of rashi_150.txt ('חבל על בן עזאי ... דמכולהו איכא למילף:', about 222 words) is printed on scan p-149 (amud ע:), not on p-150; Rashi of p-150 itself begins 'בהמה טמאה בכלל חיה טמאה לכדרבי גרסינן'. That stretch was compared against p-149 and matches. The rest was compared against p-150."
+ ]
+}

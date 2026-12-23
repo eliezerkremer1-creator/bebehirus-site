@@ -1,0 +1,17 @@
+{
+ "page": 125,
+ "words_checked": 490,
+ "fixes": [
+  {
+   "old": "הני תמרי דכדא שהתליעו",
+   "new": "שמע מינה מדרב הונא: הני תמרי דכדא שהתליעו",
+   "why": "print opens this amud's Rashi with 'שמע מינה. מדרב הונא:' (typed has it on the previous amud, before קישות)"
+  },
+  {
+   "old": "צינה: הרדופני - סם המות לבהמה:",
+   "new": "צינה: הרדופני סם המות לבהמה:",
+   "why": "stray dash not in print"
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,23 @@
+{
+ "page": 197,
+ "entries": [
+  {
+   "mark": "מו",
+   "text": "א מיי' פ\"ח מהל' מאכלות אסורות הל' יד וע\"ש סמג לאוין קלט קמא טוש\"ע יו\"ד סי' סה סעיף יא:",
+   "before": "שאין מכריזין ומציעתא",
+   "after": "גזירה שמא ימכרנה בפני",
+   "note": "Gemara letter א at the start of a line"
+  },
+  {
+   "mark": "מז",
+   "text": "ב (מיי' פ\"ד מהל' מכירה) טוש\"ע ח\"מ סי' רכח סעיף ו:",
+   "before": "והא קמטעי להו",
+   "after": "אינהו הוא דקמטעו נפשייהו",
+   "note": "Gemara letter ב"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מז: \"טוש\"ע\" - the ו is faint/broken in the scan"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "page": 441,
+ "perek": 8,
+ "first_words": "אטמהתא לעיל (חולין דף צז.) דאימליחו",
+ "last_words": "חם לתוך חם וכן צונן לתוך",
+ "words_checked": 278,
+ "fixes": [
+  {
+   "perek": 8,
+   "old": "הקומץ רבה דף כא. טעמא דמעטיה",
+   "new": "הקומץ רבה דף כא. דקאמר טעמא דמעטיה",
+   "why": "print has [דקאמר] (bracketed addition) before טעמא; missing in typed"
+  }
+ ],
+ "notes": [
+  "(שם) reference before וכן רב מרי ignored"
+ ]
+}

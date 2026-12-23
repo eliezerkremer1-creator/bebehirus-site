@@ -1,0 +1,19 @@
+{
+ "page": 91,
+ "words_checked": 691,
+ "fixes": [
+  {
+   "old": "דמשקר ולא נפיק חורבה מיניה",
+   "new": "דמשקר ולא נפיק חורבא מיניה",
+   "why": "print reads חורבא (final alef), confirmed at 4x"
+  },
+  {
+   "old": "דתימא ליכא למיחש לחורבה דמידע",
+   "new": "דתימא ליכא למיחש לחורבא דמידע",
+   "why": "print reads לחורבא (final alef), confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Coverage: the printed page's Rashi continues one line past the typed file: the last print line 'מהו דתימא. כלומר ואיצטריך רבי אלעזר לאשמועינן דכי יש לו אשה פסולה אף על גב דאמרה רבי אלעזר לעיל גבי תמורה:' (catchword מהו) stands in rashi_92.txt (its first 20 words). It was compared there and matches the print exactly."
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "page": 271,
+ "words_checked": 541,
+ "fixes": [
+  {
+   "old": "שהן מתנה לכהן בזו קאמר",
+   "new": "שהן מתנה לכהן כזו קאמר",
+   "why": "print: כזו (rounded kaf, same shape as in לכהן; not bet), confirmed at 6x"
+  },
+  {
+   "old": "ראשון לוי כתיבא ביה",
+   "new": "ראשון לוי כתיב ביה",
+   "why": "print: כתיב, confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Rashi of this page begins with the dibur 'והשכחה והפאה כולהו יליף לקמן...'; those opening words are typed at the end of rashi_270.txt (see note there). rashi_271.txt covers the rest of the page exactly, ending 'כליל תהיה:'."
+ ]
+}

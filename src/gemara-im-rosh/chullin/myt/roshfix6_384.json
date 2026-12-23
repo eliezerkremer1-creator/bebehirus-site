@@ -1,0 +1,18 @@
+{
+ "page": 384,
+ "perek": 6,
+ "first_words": "דרש רב עינא אפיתחא דריש גלותא",
+ "last_words": "דלא מצינו שיש חשש הפסק בין",
+ "words_checked": 624,
+ "fixes": [
+  {
+   "perek": 6,
+   "old": "אמר רבה אישתעה קאמר",
+   "new": "אמר רבה אישתמה קאמר",
+   "why": "print: אישתמה"
+  }
+ ],
+ "notes": [
+  "'רואין אתן חייבין' - print 'אותן' (defective spelling, not listed as fix)"
+ ]
+}

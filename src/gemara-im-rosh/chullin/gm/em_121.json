@@ -1,0 +1,82 @@
+{
+ "page": 121,
+ "entries": [
+  {
+   "mark": "רכ",
+   "text": "א ב ג מיי' פ\"ו מהלכות שחיטה הלכה כ סמג עשין סג טוש\"ע י\"ד סימן נג סעיף א:",
+   "before": "יוסי בן יהושע",
+   "after": "שיעור ירוקתן כשיעור נקובתן",
+   "note": "Three letters: א given here; ב before 'טרפה ולא יהא אלא' (before: 'מהו אמר ליה'); ג before 'אדומין שהוריקו וירוקין שהאדימו' (before: 'כשרים אמר ליה')."
+  },
+  {
+   "mark": "רכא",
+   "text": "ד מיי' שם הלכה כא טוש\"ע שם סעיף ב:",
+   "before": "אמר רבי מני",
+   "after": "אדומין שהוריקו ושלקן וחזרו",
+   "note": ""
+  },
+  {
+   "mark": "רכב",
+   "text": "ה מיי' שם טוש\"ע שם סעיף ג:",
+   "before": "אף אנן נאמר",
+   "after": "אדומין שלא הוריקו ושלקן",
+   "note": ""
+  },
+  {
+   "mark": "רכג",
+   "text": "ו מיי' פ\"ט מהלכות שחיטה הלכה כ סמג שם טוש\"ע י\"ד סי' נח סעיף ב ג:",
+   "before": "אלעזר בר' ינאי",
+   "after": "אחת זו ואחת זו",
+   "note": "A parenthesized '(א' before 'א\"ר אלעזר' on the previous line is a different mark."
+  },
+  {
+   "mark": "רכד",
+   "text": "ז מיי' פ\"ו מהלכות שחיטה הלכה יז סמג שם טוש\"ע י\"ד סי' נג סעיף יא:",
+   "before": "עושה אותה טרפה",
+   "after": "ניקב הזפק רבי אומר",
+   "note": ""
+  },
+  {
+   "mark": "רכה",
+   "text": "ח מיי' פ\"ח מהל' שחיטה הלכה כ סמג שם טוש\"ע י\"ד סי' נג סעיף ב:",
+   "before": "מעיה ולא ניקבו",
+   "after": "נשתברו גפיה נשתברו רגליה",
+   "note": ""
+  },
+  {
+   "mark": "רכו",
+   "text": "ט טוש\"ע י\"ד סי' נט סעיף ב:",
+   "before": "גפיה נשתברו רגליה",
+   "after": "נמרטו כנפיה רבי יהודה",
+   "note": ""
+  },
+  {
+   "mark": "רכז",
+   "text": "י טוש\"ע י\"ד סי' לג סעיף יא בהג\"ה:",
+   "before": "בזפק לא סבירא",
+   "after": "להו תיקו אמר רבה",
+   "note": ""
+  },
+  {
+   "mark": "רכח",
+   "text": "כ ל מיי' פ\"ו שם הלכה יז סמג שם טוש\"ע שם:",
+   "before": "יהושע בן לוי",
+   "after": "גגו של זפק נידון",
+   "note": "Two letters: כ given here; ל before 'כל שנמתח עמו: יצאו' (before: 'ביבי בר אביי')."
+  },
+  {
+   "mark": "רכט",
+   "text": "מ נ מיי' שם הלכה טו סמג שם טוש\"ע י\"ד סימן מו סעיף ב:",
+   "before": "כל שנמתח עמו:",
+   "after": "יצאו בני מעיה: אמר",
+   "note": "Two letters: מ given here; נ before 'לא שנו אלא שלא' (before: 'בר רב יצחק')."
+  }
+ ],
+ "uncertain": [
+  "Gemara marks are the small Ner Mitzva letters; parenthesized letters ignored",
+  "רכג Gemara: the small ו before 'אחת זו' is faint",
+  "רכד Gemara mark before 'ניקב הזפק' read as ז",
+  "רכ: 'סעיף א' final small letter read as א (could be ח)",
+  "A small digit-like mark '1' before 'הוא עשך' (lower Gemara) is not an Ein Mishpat mark"
+ ]
+}

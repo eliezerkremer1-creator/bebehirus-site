@@ -1,0 +1,18 @@
+{
+ "page": 376,
+ "perek": 4,
+ "first_words": "ואזלינן לחומרא. וכן פרש\"י לעיל בפ'",
+ "last_words": "בדיק ואשכח חמיסר. הוה חד דהוה",
+ "words_checked": 391,
+ "fixes": [
+  {
+   "perek": 4,
+   "old": "קטיני לא הוו צומת הגידים חוורי",
+   "new": "קטיני לא הוו צומת הגידין חוורי",
+   "why": "print הגידין (ם/ן)"
+  }
+ ],
+ "notes": [
+  "Typed text contains, as plain text after 'וכן פירש\"י ז\"ל לעיל', the words '(חולין דף נב) אמנם לפנינו ברש\"י איתא בטדי אצבע ועיין היטב בהרא\"ש לעיל פרק א\"ט סימן לב'. In the print this whole stretch is a small-type editorial note inside round parentheses '(דף נב אמנם ... סימן לב)', not Rosh text; not listed as a fix (reference note), but it should be kept in parentheses / small type or dropped, not printed as running Rosh text."
+ ]
+}

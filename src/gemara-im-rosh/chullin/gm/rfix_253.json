@@ -1,0 +1,20 @@
+{
+ "page": 253,
+ "words_checked": 526,
+ "fixes": [
+  {
+   "old": "ואפילו לאחר שנתן דבהנקה נמי",
+   "new": "ואפילו לאחר שנתו דבהנקה נמי",
+   "why": "print reads שנתו (final letter ו, not ן) - confirmed at 4x"
+  },
+  {
+   "old": "עולה היא ומועל לפגל את",
+   "new": "עולה היא ומועיל לפגל את",
+   "why": "print reads ומועיל (with yod) - confirmed at 4x; ומועל is a different word"
+  }
+ ],
+ "notes": [
+  "Coverage matches: typed Rashi begins and ends exactly where the page's Rashi does (catchword at the foot ignored).",
+  "In 'אבל הנקה לא הוזכר לפחות' the print's letters in הוזכר are cramped (could look like החכר) but הוזכר is the evident reading; left unchanged."
+ ]
+}

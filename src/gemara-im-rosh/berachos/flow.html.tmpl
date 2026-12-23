@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:FrankX;src:url(file:///home/claude/fonts/frank-ruhl-libre/files/frank-ruhl-libre-hebrew-600-normal.woff2);font-weight:400;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:FrankX;src:url(file:///home/claude/fonts/frank-ruhl-libre/files/frank-ruhl-libre-latin-600-normal.woff2);font-weight:400;unicode-range:U+0000-024F,U+2000-206F}
+@font-face{font-family:FrankX;src:url(file:///home/claude/fonts/frank-ruhl-libre/files/frank-ruhl-libre-hebrew-800-normal.woff2);font-weight:700;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:FrankX;src:url(file:///home/claude/fonts/frank-ruhl-libre/files/frank-ruhl-libre-latin-800-normal.woff2);font-weight:700;unicode-range:U+0000-024F,U+2000-206F}
+@font-face{font-family:RashiX;src:url(file:///home/claude/fonts/noto-rashi-hebrew/files/noto-rashi-hebrew-hebrew-500-normal.woff2);font-weight:400;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:RashiX;src:url(file:///home/claude/fonts/noto-rashi-hebrew/files/noto-rashi-hebrew-latin-500-normal.woff2);font-weight:400;unicode-range:U+0000-024F,U+2000-206F}
+@font-face{font-family:RashiX;src:url(file:///home/claude/fonts/noto-rashi-hebrew/files/noto-rashi-hebrew-hebrew-700-normal.woff2);font-weight:700;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:RashiX;src:url(file:///home/claude/fonts/noto-rashi-hebrew/files/noto-rashi-hebrew-latin-700-normal.woff2);font-weight:700;unicode-range:U+0000-024F,U+2000-206F}
+@font-face{font-family:DavidX;src:url(file:///home/claude/fonts/david-libre/files/david-libre-hebrew-700-normal.woff2);font-weight:700;unicode-range:U+0590-05FF,U+FB1D-FB4F}
+@font-face{font-family:DavidX;src:url(file:///home/claude/fonts/david-libre/files/david-libre-latin-700-normal.woff2);font-weight:700;unicode-range:U+0000-024F,U+2000-206F}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#000;text-rendering:geometricPrecision;-webkit-font-smoothing:antialiased}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:7mm __PADX__mm 7mm __PADX__mm}
+.row{display:flex;flex-direction:row;gap:2.6mm}
+.marg{width:__MW__mm;flex:none;font-family:RashiX;font-size:6.2pt;line-height:1.2;text-align:justify}
+.mhead{font-family:FrankX;font-weight:700;font-size:7.4pt;text-align:center;border-bottom:.4pt solid #000;margin-bottom:.6mm}
+.mitem{margin-bottom:.8mm}
+sup.mym{display:inline-block;font-family:FrankX;font-size:.6em;vertical-align:.55em;line-height:1;font-weight:700;margin-left:.15em}
+.dref{font-family:FrankX;font-size:.72em;font-weight:400}
+sup.emm{display:inline-block;font-family:FrankX;font-weight:700;font-size:.6em;vertical-align:.6em;line-height:1;margin-left:.15em}
+sup.emh{display:none}
+.eml{font-family:FrankX;font-weight:700;font-size:1.05em}
+.emb{margin-bottom:1.6mm}
+.emb .mitem{margin-bottom:.4mm}
+.myt{margin-bottom:1.6mm}
+.mytb{margin-top:1.6mm;margin-bottom:0;font-family:RashiX;font-size:6.2pt;line-height:1.2}
+.myt .mitem{margin-bottom:.4mm}
+.tref{font-family:FrankX;font-size:.95em}
+sup.tom{display:inline-block;width:.9em;text-align:center;font-size:.55em;vertical-align:.7em;font-weight:700;overflow:visible}
+.hdr{height:12mm;position:relative;font-family:FrankX;font-weight:700}
+.hdr .mid{position:absolute;left:0;right:0;bottom:4.2mm;text-align:center;font-size:15pt;letter-spacing:.3pt}
+.hdr .lab{position:absolute;bottom:.6mm;font-family:FrankX;font-weight:700;font-size:9pt}
+.amk{display:inline-block;font-size:.6em;font-weight:700;border:.5pt solid #000;padding:0 .8mm;line-height:1;vertical-align:.12em}
+.hdr .daf{position:absolute;bottom:1mm;font-size:21pt}
+.hdr .daf.r{right:0}.hdr .daf.l{left:0}
+.body{position:relative;width:__W__mm;height:__P__mm;flex:none}
+.blk{position:absolute;top:0;text-align:justify;hyphens:none}
+.blk.jl{text-align-last:justify}
+.gem{font-family:FrankX;font-size:__GPT__pt;line-height:__GLH__}
+.com{font-family:RashiX;font-size:__CPT__pt;line-height:__CLH__}
+.sp{height:1px}
+.spr{float:right}.spl{float:left}
+.chead{display:block;text-align:center;text-align-last:center;font-family:FrankX;font-weight:700;font-size:1.3em;line-height:1.15;margin-bottom:.3mm}
+gb{font-weight:700;font-size:1.15em}
+ref{font-size:.6em;color:#333}
+.pword{display:flow-root;text-align:center;text-align-last:center;font-weight:700;font-size:3.2em;line-height:1.25;border:3.5pt double #000;margin:.8mm 1mm 2mm;padding:.8mm 0}
+.hadran{display:block;text-align:center;text-align-last:center;font-weight:700;margin:.8mm 0}
+.dh{font-family:DavidX;font-weight:700;font-size:1.02em}
+.sec{font-family:FrankX;font-weight:700;font-size:1.4em;line-height:0}
+.siman{font-family:DavidX;font-weight:700;font-size:1.3em}
+.rfirst{font-family:DavidX;font-weight:700}
+.rptitle{display:block;text-align:center;font-family:FrankX;font-weight:700;font-size:1.1em;margin:.5mm 0}
+.paren{font-size:.85em}
+.clab{position:absolute;top:-3.3mm;font-family:FrankX;font-weight:700;font-size:9.5pt;line-height:1;text-align:center;text-align-last:center}
+.gem b,.gem gb,.gem sup,.gem ref,.gem .paren,.com b,.com .dh,.com .siman,.com .rfirst{line-height:0}
+.endm{display:inline}
+.pfill{display:inline-block;height:1px;width:0}
+.cw{position:absolute;line-height:1;white-space:nowrap}
+.cwg{font-family:FrankX;font-size:8.6pt}
+.cwc{font-family:RashiX;font-size:6.6pt}
+</style>
+</head>
+<body>
+<div id="book"></div>
+<script>
+const DATA = __DATA__;
+const OPT = __OPT__;
+</script>
+<script src="file:///home/claude/br/flow.js"></script>
+</body>
+</html>

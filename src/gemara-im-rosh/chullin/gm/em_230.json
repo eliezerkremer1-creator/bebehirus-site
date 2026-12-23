@@ -1,0 +1,39 @@
+{
+ "page": 230,
+ "entries": [
+  {
+   "mark": "עג",
+   "text": "א ב מיי' פ\"ו מהל' מאכלות אסורות הל' ז סמג לאוין קלז טוש\"ע י\"ד סי' עג סעיף ב:",
+   "before": "הוה אי נמי",
+   "after": "מיחלט הוה חליט ליה",
+   "note": "ב before 'ברותחין' (before: 'נחמן חלטי ליה', after: 'ברותחין וסבר רב פפא')"
+  },
+  {
+   "mark": "עד",
+   "text": "ג טוש\"ע שם סעיף א:",
+   "before": "נעביד אמר להו",
+   "after": "קרעו שתי וערב וחיתוכא",
+   "note": ""
+  },
+  {
+   "mark": "עה",
+   "text": "ד מיי' שם הל' ט וסמג שם טוש\"ע י\"ד סי' עד:",
+   "before": "וה\"מ כבדא אבל",
+   "after": "טחלא שומנא בעלמא הוא",
+   "note": ""
+  },
+  {
+   "mark": "עו",
+   "text": "ה מיי' שם הלכה ח [ופ\"ט הלכה יד] טוש\"ע י\"ד סי' עג סעיף ד וסי' ל סעיף ד:",
+   "before": "דאורייתא דרש מרימר",
+   "after": "הלכתא בין כבדא בין",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "עו: \"וסי' ל סעיף ד\" - the letter has an ascender, read ל (not Rashi-script צ); Rashi-script ל/צ look alike.",
+  "עד: \"סעיף א\" - Rashi-script א (with upper tick) vs ח.",
+  "Parenthesized Mesoret/Hagahot letters (e.g. before רבה, שלוקה, דשמואל, משרק) omitted."
+ ]
+}

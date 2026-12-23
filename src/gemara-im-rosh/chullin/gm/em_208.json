@@ -1,0 +1,30 @@
+{
+ "page": 208,
+ "entries": [
+  {
+   "mark": "צ",
+   "text": "א מיי' פט\"ז מהל' מאכלות אסורות הלכה [ה] ו סמג לאוין קמא טוש\"ע י\"ד סי' ק סעיף א:",
+   "before": "",
+   "after": "בריה שאני: וכן חתיכה",
+   "note": "Gemara letter א at the very start of the page (no Gemara words before it on this page; a parenthesized mark (ה) before it omitted)"
+  },
+  {
+   "mark": "צא",
+   "text": "ב ג מיי' שם הלכה ה סמג שם טוש\"ע י\"ד סי' צב סעיף ג וסי' קא ס\"א:",
+   "before": "בריה שאני:",
+   "after": "וכן חתיכה של נבלה",
+   "note": "ג before 'חתיכה' (before: 'איכא למימר שאני', after: 'חתיכה הואיל וראויה להתכבד'); only two Gemara words before it on this page"
+  },
+  {
+   "mark": "צב",
+   "text": "ד טוש\"ע שם סי' צב סעיף ד וע\"ש:",
+   "before": "בר בר חנה",
+   "after": "חתיכה של נבלה ושל",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "EM in Rashi script: \"פט\"ז\" (last letter could be ו), \"קמא\", \"סעיף א\", \"קא ס\"א\" (open glyph = א), \"צב\" (צ/ל similar) read by shape and context."
+ ]
+}

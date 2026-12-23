@@ -1,0 +1,46 @@
+{
+ "page": 176,
+ "entries": [
+  {
+   "mark": "ז",
+   "text": "א מיי' פ\"ה מהלכות ערכין הלכה יג:",
+   "before": "וליפרקינהו וליכסינהו",
+   "after": "בעינן העמדה והערכה וכמאן",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before it omitted); it stands after the second word of the amud, so only two words precede it on this page"
+  },
+  {
+   "mark": "ח",
+   "text": "ב מיי' פי\"ד מהל' שחיטה הלכה ב:",
+   "before": "להכי אפילו תימא",
+   "after": "קדשי מזבח מי שאינו",
+   "note": "Gemara letter ב at the start of a line"
+  },
+  {
+   "mark": "ט",
+   "text": "ג מיי' פ\"ד מהלכות מקואות הל' ב סמג עשין רמח טוש\"ע י\"ד סי' רא סעיף א:",
+   "before": "מים יהיה טהור",
+   "after": "הני אין מידי אחרינא",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "י",
+   "text": "ד מיי' פי\"ד מהלכות שחיטה הלכה ב סמג לאוין סד טוש\"ע י\"ד סי' כח סעיף א:",
+   "before": "כגון אווזין ותרנגולים",
+   "after": "ת\"ל ציד מ\"מ א\"כ",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "יא",
+   "text": "ה ו מיי' פ\"ה מהל' דעות הלכה י:",
+   "before": "ת\"ל אשר יצוד",
+   "after": "למדה תורה דרך ארץ",
+   "note": "Gemara letter ה here; ו before 'מי' (before: 'אלעזר בן עזריה', after: 'מי שיש לו מנה')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter. On this amud the Ner Mitzva letters start again from א (bold marks continue ז-יא).",
+  "ט: \"פ\"ד\" (only two strokes after פ, no yod) - Hilchos Mikvaos ch. 4",
+  "י: \"סמג לאוין סד\" printed so (on p.175 entry א has \"סמג עשין סד\"); copied as printed",
+  "יא: ו before \"מי שיש לו מנה\" is at the start of a line; the small marks before \"מכאן\" and \"לפסו\" on the neighbouring lines are parenthesized Mesoret marks (ו), (ז), not Ein Mishpat"
+ ]
+}

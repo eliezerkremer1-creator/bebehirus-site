@@ -1,0 +1,50 @@
+{
+ "page": 37,
+ "entries": [
+  {
+   "mark": "נד",
+   "text": "א מיי' פ\"א מהלכות ק\"ש הלכה ו טוש\"ע או\"ח סימן נט סעיף א:",
+   "before": "אלא אמר רבא",
+   "after": "כדי להזכיר מדת יום",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (א), not the bold serial mark."
+  },
+  {
+   "mark": "נה",
+   "text": "ב מיי' שם סמג עשין יט טור שו\"ע או\"ח סימן ס סעיף א:",
+   "before": "תניא נמי הכי",
+   "after": "אין אומרים אהבת עולם",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ב), not the bold serial mark."
+  },
+  {
+   "mark": "נו",
+   "text": "ג מיי' פ\"ז מהלכות תפלה הלכה י טור שו\"ע או\"ח סימן מז סעיף ז:",
+   "before": "יהודה אמר שמואל",
+   "after": "השכים לשנות עד שלא",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ג), not the bold serial mark."
+  },
+  {
+   "mark": "נז",
+   "text": "ד מיי' שם טוש\"ע שם סעיף ב:",
+   "before": "לברך] ורבא אמר",
+   "after": "אף לתלמוד צריך (לחזור",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ד), not the bold serial mark. Brackets/parentheses copied as printed: '[אבל לתלמוד א\"צ לברך] ורבא אמר' ... 'אף לתלמוד צריך (לחזור ו) לברך'."
+  },
+  {
+   "mark": "נח",
+   "text": "ה מיי' שם טוש\"ע שם סעיף ה:",
+   "before": "היא מעולה שבברכות",
+   "after": "הלכך לימרינהו לכולהו: תנן",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ה), not the bold serial mark."
+  },
+  {
+   "mark": "נט",
+   "text": "ו מיי' פ\"ו מהלכות תמידין הלכה ד:",
+   "before": "לכולהו: תנן התם",
+   "after": "אמר להם הממונה ברכו",
+   "note": "In this edition the mark printed inside the Gemara is the small Ner Mitzva letter (ו), not the bold serial mark. (A Mesoret HaShas mark ז) stands just before it - left out.)"
+  }
+ ],
+ "uncertain": [
+  "Gemara marks on this page are the small Ner Mitzva letters א-ו, not the serial marks נד-נט; located by those letters."
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "page": 35,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ג מהלכות מעה\"ק הלכה ד]:",
+   "before": "מכם ולא כולכם",
+   "after": "להוציא את המומר מכם",
+   "note": "entry has no bold serial mark (begins directly with the Ner Mitzva letter א). mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "",
+   "text": "ב ג [מיי' שם הלכה ב]:",
+   "before": "מכם בכם חלקתי",
+   "after": "ולא בעובדי כוכבים ממאי",
+   "note": "entry has no bold serial mark (begins directly with the Ner Mitzva letters ב ג). Gemara has two marks: ב (here) and ג: before \"לרבות העובדי כוכבים\", after \"שנודרים נדרים ונדבות כישראל:\""
+  },
+  {
+   "mark": "צו",
+   "text": "ד מיי' פ\"ו מהלכות אבות הטומאה הלכה ז:",
+   "before": "מטמאה באהל ואיזו",
+   "after": "זו תקרובת עבודת כוכבים",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "צז",
+   "text": "ה מיי' פ\"א מהלכות שחיטה הלכה כח סמג עשין סג טוש\"ע י\"ד סי' יא סעיף א:",
+   "before": "מטמאה באהל: מתני'",
+   "after": "השוחט בלילה וכן הסומא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "צח",
+   "text": "ו מיי' פ\"ד שם הלכה י סמג שם טוש\"ע י\"ד סימן א סעיף ט:",
+   "before": "מתני' השוחט בלילה",
+   "after": "וכן הסומא ששחט שחיטתו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  },
+  {
+   "mark": "צט",
+   "text": "ז מיי' פ\"א מהלכות שחיטה הלכה כח סמג שם טוש\"ע י\"ד סי' יא סעיף א:",
+   "before": "בראש הספינה אר\"פ",
+   "after": "כשאבוקה כנגדו אמר רב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  }
+ ],
+ "uncertain": [
+  "first two entries: no serial mark printed - 'mark' left empty"
+ ]
+}

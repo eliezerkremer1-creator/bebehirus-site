@@ -1,0 +1,16 @@
+{
+ "page": 417,
+ "perek": 8,
+ "first_words": "כל הבשר אסור לבשלו בחלב חוץ",
+ "last_words": "ו. השוחט את התרנגולת ומצא בה",
+ "words_checked": 299,
+ "fixes": [
+  {
+   "perek": 8,
+   "old": "מוקי לה בפ' הנודר את מן הירק",
+   "new": "מוקי לה בפ' הנודר מן הירק",
+   "why": "print has (את) [מן]: rejected (את) kept in typed text"
+  }
+ ],
+ "notes": []
+}

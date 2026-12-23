@@ -1,0 +1,41 @@
+{
+ "page": 34,
+ "entries": [
+  {
+   "mark": "צא",
+   "text": "א מיי' פ\"א מהלכות פסולי מוקדשין הלכה ו:",
+   "before": "ניכרת מתוך מעשיו",
+   "after": "כגון דהוה קיימא עולה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "צב",
+   "text": "ב ג מיי' פי\"ד מהלכות טומאת אוכלין הלכה ב:",
+   "before": "חדא זימנא דתנן",
+   "after": "המעלה פירותיו לגג מפני",
+   "note": "Gemara has two marks: ב (here, next to a Mesoret mark) and ג: before \"מחשבה וא\"ר יוחנן\", after \"ל\"ש אלא שלא היפך\""
+  },
+  {
+   "mark": "צג",
+   "text": "ד ה ו מיי' שם ופ\"א מהלכות פסולי מוקדשין הלכה ו:",
+   "before": "או דרבנן ופשיט",
+   "after": "יש להן מעשה ואפילו",
+   "note": "Gemara has three marks: ד (here); ה: before \"מעשה ואפילו מדאורייתא\", after \"אין להן מחשבה ואפי'\"; ו: before \"מדאורייתא אין לו\", after \"מדרבנן יש לו בעא\""
+  },
+  {
+   "mark": "צד",
+   "text": "ז מיי' פ\"א מהלכות פסולי מוקדשין הלכה ג:",
+   "before": "שמואל מרב הונא",
+   "after": "מנין למתעסק בקדשים שהוא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז (next to Mesoret mark)"
+  },
+  {
+   "mark": "צה",
+   "text": "ח מיי' פ\"ב מהלכות שאר אבות הטומאה הלכה י ופ\"ד מהלכות שחיטה הלכה יא טוש\"ע י\"ד סימן ב סעיף א:",
+   "before": "לדעתכם זבוחו: מתני'",
+   "after": "שחיטת עובד כוכבים נבלה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  }
+ ],
+ "uncertain": []
+}

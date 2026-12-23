@@ -1,0 +1,14 @@
+{
+ "page": 247,
+ "words_checked": 361,
+ "fixes": [
+  {
+   "old": "לעיליתא בחד דראומי איכא כביצה",
+   "new": "לעיליתא בחד דרא ומי איכא כביצה",
+   "why": "two words run together; print: בחד דרא ומי איכא"
+  }
+ ],
+ "notes": [
+  "The print's last line of this amud is the single word 'אמתניתין' (after 'ואיכא דמתני לה'); the typed file places it at the start of gemara_248.txt - coverage boundary only, no text missing."
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "page": 128,
+ "words_checked": 266,
+ "fixes": [
+  {
+   "old": "קאי: מקרין תרתי משמע שכן סתם שוורים: קרניו",
+   "new": "קאי: קרניו",
+   "why": "word order: in the print the comment 'מקרין תרתי משמע. שכן סתם שוורים:' stands later, after '...קיימא לן בן שלש (פרה פ\"א משנה ב):'"
+  },
+  {
+   "old": "משנה ב): לדעתם שהודיעם",
+   "new": "משנה ב): מקרין תרתי משמע שכן סתם שוורים: לדעתם שהודיעם",
+   "why": "word order: print has this comment here, before לדעתם"
+  }
+ ],
+ "notes": []
+}

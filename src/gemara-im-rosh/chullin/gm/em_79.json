@@ -1,0 +1,38 @@
+{
+ "page": 79,
+ "entries": [
+  {
+   "mark": "ק",
+   "text": "א מיי' פי\"א מהל' משכב ומושב הל\"ד:",
+   "before": "אמרינן בפירי והתנן",
+   "after": "אם אמר הפרשתי לתוכה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "קא",
+   "text": "ב מיי' פי\"א מהל' אבות הטומאה הל\"ז:",
+   "before": "רב הונא בר נתן",
+   "after": "השני שבחולין מטמא משקה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "קב",
+   "text": "ג מיי' שם הל\"ט ופי\"ב הלכה טו:",
+   "before": "על טהרת קדש",
+   "after": "הרי הן כחולין ר\"א",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קג",
+   "text": "ד מיי' פ\"י מהל' טומאת אוכלין הל\"ג:",
+   "before": "מכשיר מאי לאו",
+   "after": "הא דם שחיטה מכשיר",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד (the ד with a parenthesis before ר\"ש on the previous line is a Mesoret mark)"
+  }
+ ],
+ "uncertain": [
+  "קא: 'הל\"ז' (ז/ו)",
+  "קב: 'ופי\"ב' (ב/ג)",
+  "קג: 'הל\"ג' (ג/ב)"
+ ]
+}

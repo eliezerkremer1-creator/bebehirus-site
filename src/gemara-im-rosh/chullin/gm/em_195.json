@@ -1,0 +1,72 @@
+{
+ "page": 195,
+ "entries": [
+  {
+   "mark": "לא",
+   "text": "א מיי' פ\"ה מהלכות מאכלות אסורות הל' ז סמג לאוין קלו טוש\"ע י\"ד סי' סב סעיף ד:",
+   "before": "שמן בר אבא",
+   "after": "הני ביעי חשילתא שריין",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "לב",
+   "text": "ב מיי' פ\"ו שם הל' יד סמג שם טוש\"ע י\"ד סי' סה סעיף ד:",
+   "before": "בר רב אשי",
+   "after": "הני ביעי דגדיא עד",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "לג",
+   "text": "ג מיי' פ\"ו שם הל' יג סמג שם טוש\"ע י\"ד סי' סז סעיף ד:",
+   "before": "כרב אחא לקולא",
+   "after": "אומצא דאסמיק חתכה ומלחה",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "לד",
+   "text": "ד מיי' שם טוש\"ע שם וסי' סה סעיף א:",
+   "before": "ורבינא חד אמר",
+   "after": "משאב שאיבי ליה וחד",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "לה",
+   "text": "ה מיי' שם טוש\"ע שם סי' סה סעיף ד:",
+   "before": "צמתי ליה וכן",
+   "after": "ביעי וכן מזרקי רישא",
+   "note": "Gemara letter ה"
+  },
+  {
+   "mark": "לו",
+   "text": "ו מיי' שם הל' יד סמג שם טוש\"ע י\"ד סי' סח סעיף א:",
+   "before": "ביעי וכן מזרקי",
+   "after": "רישא בכיבשא אותביה אבית",
+   "note": "Gemara letter ו"
+  },
+  {
+   "mark": "לז",
+   "text": "ז מיי' שם טוש\"ע שם סעיף ב:",
+   "before": "מיקפא קפי ואסור",
+   "after": "אותביה אנחיריה דץ ביה",
+   "note": "Gemara letter ז"
+  },
+  {
+   "mark": "לח",
+   "text": "ח מיי' פ\"ז שם הל' כא סמג לאוין קלט טוש\"ע י\"ד סי' סד סעיף כא:",
+   "before": "ובג' מקומות והלכתא",
+   "after": "להלקותו בכזית לעברו בכשעורה:",
+   "note": "Gemara letter ח"
+  },
+  {
+   "mark": "לט",
+   "text": "ט מיי' פ\"ח שם הל' יד ועי' במ\"מ ובכ\"מ ובל\"מ סמג שם טוש\"ע י\"ד סי' סה סעיף יא:",
+   "before": "ועל החלב: מתני'",
+   "after": "שולח אדם ירך לעובד",
+   "note": "Gemara letter ט (a parenthesized Mesoret mark before it omitted); this line of the Gemara runs the full width of the page"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לט: \"ובל\"מ\" read from small print (ו-ב-ל with gershayim before מ)"
+ ]
+}

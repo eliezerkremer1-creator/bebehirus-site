@@ -1,0 +1,37 @@
+{
+ "page": 168,
+ "entries": [
+  {
+   "mark": "ו",
+   "text": "א מיי' פ\"ט מהל' בכורים הל\"ה ועיין בכ\"מ סמג עשין קמב טוש\"ע יו\"ד סי' סא סעי' יח:",
+   "before": "לענין כסוי הדם",
+   "after": "ומתנות לא משכחת אלא",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before לענין omitted)"
+  },
+  {
+   "mark": "ז",
+   "text": "ב ג מיי' פי\"ב מהל' שחיטה הל' ח סמג לאוין קמט טוש\"ע יו\"ד סי' טז סעי' ח:",
+   "before": "הבא על הצבייה",
+   "after": "ולאיסורא דרבנן סברי דילמא",
+   "note": "Gemara letter ב here; ג before 'ולמלקות' (before: 'הבא על התיישה', after: 'ולמלקות רבנן סברי נהי')"
+  },
+  {
+   "mark": "ח",
+   "text": "ד מיי' פ\"א מהל' מאכלות אסורות הלכה יג:",
+   "before": "איל הבר וי\"א",
+   "after": "זה הבא מן התייש",
+   "note": "Gemara letter ד at the start of a line"
+  },
+  {
+   "mark": "ט",
+   "text": "ה מיי' שם הלכה ח: ו מיי' שם [והלכה יב טוש\"ע י\"ד סימן כח סעיף ד וסימן פ סעיף ג]:",
+   "before": "דאמר ר' יצחק",
+   "after": "עשר בהמות מנה הכתוב",
+   "note": "Gemara letter ה here; ו before 'שור הבר' (before: 'בשור הבר דתנן', after: 'שור הבר מין בהמה'; a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ט: line \"ו מיי' שם [...]\" has no bold serial mark of its own; included in entry ט"
+ ]
+}

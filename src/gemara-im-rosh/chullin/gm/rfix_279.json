@@ -1,0 +1,19 @@
+{
+ "page": 279,
+ "words_checked": 833,
+ "fixes": [
+  {
+   "old": "ובלבד שאוכל לקרוא בה",
+   "new": "ובלבד שאוכל לקרות בה",
+   "why": "print: לקרות (ending ות, not וא); confirmed at 4x - same meaning, spelling variant"
+  },
+  {
+   "old": "אדרבה לילף מתרומה לחיובא",
+   "new": "אדרבה נילף מתרומה לחיובא",
+   "why": "dibur in print: נילף (nun), not לילף; confirmed at 4x"
+  }
+ ],
+ "notes": [
+  "Rashi = top lines (left/inner side), inner column, wide block under the Gemara; coverage matches."
+ ]
+}

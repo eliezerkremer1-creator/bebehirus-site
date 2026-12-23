@@ -1,0 +1,46 @@
+{
+ "page": 274,
+ "entries": [
+  {
+   "mark": "לט",
+   "text": "א מיי' פ\"א מהל' בכורים הל' א:",
+   "before": "האמורה לבני אהרן",
+   "after": "וכל כהן שאינו מודה",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "מ",
+   "text": "ב מיי' פ\"ז מהלכות מאכלות אסורות הל' יג סמג לאוין קלז קלח טוש\"ע י\"ד סי' סה סעי' א:",
+   "before": "הונא אמר רב",
+   "after": "חוטין שבלחי אסורים וכל",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "מא",
+   "text": "ג ד ה מיי' פ\"ט מהל' בכורים הל' כב [ופי\"ב מהלכות תרומות הלכה יט] סמג עשין קמב טוש\"ע י\"ד סי' סא סעיף יא:",
+   "before": "ופשטנא ליה ונתן",
+   "after": "ולא שיטול מעצמו אמר",
+   "note": "Gemara letter ג here (a parenthesized Mesoret mark (ג) before it omitted); ד before 'הצנועים' (before: 'להא דתניא', after: 'הצנועים מושכין את ידיהם'); ה before 'לאחזוקי' (before: 'יומא דכיפורי', after: 'לאחזוקי נפשאי בכהני ולפרוס')"
+  },
+  {
+   "mark": "מב",
+   "text": "ו ז מיי' פ\"ט מהלכות בכורים הל' כא טוש\"ע שם סעיף יד:",
+   "before": "אמר רב יוסף",
+   "after": "האי כהנא דאית ליה",
+   "note": "Gemara letter ו here; ז before 'כי' (before: 'הכי אמר ליה', after: 'כי אמרי אנא באחר')"
+  },
+  {
+   "mark": "מג",
+   "text": "ח מיי' פ\"ד מהל' ת\"ת הל' א טוש\"ע י\"ד סי' רמו סעיף ז:",
+   "before": "במאי כתיב א\"ל",
+   "after": "בשונה לתלמיד שאינו הגון",
+   "note": "Gemara letter ח"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לט: 'פ\"א ... הל' א' - both letters are the hooked glyph that this font uses for א (it resembles ח); read as א",
+  "מ, מא: final seif letters are the same hooked glyph (read סעי' א, סעיף יא)",
+  "מב: 'הל' כא' - last letter the same hooked glyph, read as א"
+ ]
+}

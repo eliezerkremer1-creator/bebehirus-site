@@ -1,0 +1,27 @@
+{
+ "page": 60,
+ "entries": [
+  {
+   "mark": "קצו",
+   "text": "א מיי' פ\"ז מהל' מעשר שני ונטע רבעי הל\"ו:",
+   "before": "רבה בר אבוה",
+   "after": "תמד שלקחו בכסף מעשר",
+   "note": "Mark 'א'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קצז",
+   "text": "ב ג מיי' פ\"ז מהל' מקואות הל\"י והלי\"א סמג עשין רמח טוש\"ע יו\"ד סי' רא סעיף כג:",
+   "before": "נורי היא דתנן",
+   "after": "ג' לוגין מים חסר",
+   "note": "Two marks: 'ב' given here (a Mesoret HaShas letter is printed before \"דתנן\"); 'ג' after \"למקוה לא פסלוהו\" before \"ג' לוגין מים חסר\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "קצח",
+   "text": "ד מיי' פ\"ב מהל' טומאת אוכלין הלכה כד:",
+   "before": "החיוב: ת\"ר",
+   "after": "התמד עד שלא החמיץ",
+   "note": "Mark 'ד'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": []
+}

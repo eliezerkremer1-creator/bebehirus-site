@@ -1,0 +1,30 @@
+{
+ "page": 154,
+ "entries": [
+  {
+   "mark": "מה",
+   "text": "א מיי' פ\"ג מהל' מקואות הל' כה [טוש\"ע י\"ד סימן רב סעיף ט]:",
+   "before": "כרבי מאיר דתנן",
+   "after": "כל ידות הכלים שהן",
+   "note": "Gemara letter א (a Mesoret HaShas mark precedes it, omitted)"
+  },
+  {
+   "mark": "מו",
+   "text": "ב מיי' פ\"ו מהל' טומאת אוכלין הלכה יד:",
+   "before": "אפילו תימא רבנן",
+   "after": "חבורי אוכלין כמאן דמפרתי",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "מז",
+   "text": "ג מיי' פ\"ב מהלכות אבות הטומאה הלכה ח:",
+   "before": "דאמר אבוה דשמואל",
+   "after": "טרפה ששחטה מטמאה במוקדשין:",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מה: \"סימן רב\" - Rashi-script second letter read as ב (could be mistaken for נ)"
+ ]
+}

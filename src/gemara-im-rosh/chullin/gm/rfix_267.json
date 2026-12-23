@@ -1,0 +1,12 @@
+{
+ "page": 267,
+ "words_checked": 631,
+ "fixes": [
+  {
+   "old": "לאחרים לעובד כוכבים: קרוי",
+   "new": "לאחרים לעובדי כוכבים: קרוי",
+   "why": "print reads לעובדי (with yod), confirmed at 4x"
+  }
+ ],
+ "notes": []
+}

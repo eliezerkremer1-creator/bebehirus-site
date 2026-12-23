@@ -1,0 +1,41 @@
+{
+ "page": 30,
+ "entries": [
+  {
+   "mark": "עה",
+   "text": "א מיי' פ\"ו מהלכות מעשה קרבנות הלכה יט:",
+   "before": "לנתחיה אותה לנתחיה",
+   "after": "ולא נתחיה לנתחים וניחוש",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "עו",
+   "text": "ב מיי' פ\"י מהלכות ק\"פ הלכה ה:",
+   "before": "בגידים והשורף בעצמות",
+   "after": "אין בו משום שבירת",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "עז",
+   "text": "ג מיי' פ\"א מהלכות מעשה קרבנות הלכה יח:",
+   "before": "העצה אמר רחמנא",
+   "after": "מקום שהכליות יועצות ממאי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "עח",
+   "text": "ד מיי' פ\"י מהלכות רוצח הלכה ב:",
+   "before": "דבי רבי ינאי",
+   "after": "כפרה כתיב בה כקדשים",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "עט",
+   "text": "ה מיי' פ\"ה מהלכות עבודת יוה\"כ הלכה יד:",
+   "before": "את שני השעירים",
+   "after": "שיהו שניהם שוים וליחוש",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  }
+ ],
+ "uncertain": []
+}

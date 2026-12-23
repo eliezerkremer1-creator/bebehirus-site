@@ -1,0 +1,65 @@
+{
+ "page": 111,
+ "entries": [
+  {
+   "mark": "קמו",
+   "text": "א מיי' פ\"ב מהל' יו\"ט הל\"א סמג לאוין עה טוש\"ע או\"ח סי' תלח סעי' ה:",
+   "before": "דרך דופן ת\"ש",
+   "after": "עגל שנולד בי\"ט שוחטין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א (at the start of a line; a Mesoret HaShas mark stands just before it)"
+  },
+  {
+   "mark": "קמז",
+   "text": "ב מיי' פ\"ג מהל' אסורי מזבח הל\"ד והלכה יח:",
+   "before": "והא א\"ר יוחנן",
+   "after": "מודה היה ר\"ש לענין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "קמח",
+   "text": "ג ד מיי' פ\"ט מהל' שחיטה הלי\"ב סמג עשין סג טוש\"ע יו\"ד סימן נח סעי' י:",
+   "before": "קרקע ואמר ר\"נ",
+   "after": "בית המטבחים אין בו",
+   "note": "Gemara has two marks: ג (here, at the start of a line) and ד: before \"משום ריסוקי אברים\", after \"ההוא תורא דנפל ואישתמע\" (at the start of a line)"
+  },
+  {
+   "mark": "קמט",
+   "text": "ה מיי' שם הל\"ט טוש\"ע שם סעי' ד:",
+   "before": "יהודה אמר רב",
+   "after": "עמדה אינה צריכה מעת",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "קנ",
+   "text": "ו מיי' שם טוש\"ע שם סעי' ו:",
+   "before": "בדיקה ודאי בעיא",
+   "after": "הלכה אינה צריכה בדיקה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  },
+  {
+   "mark": "קנא",
+   "text": "ז ח מיי' שם הלי\"ז והלכה יח טוש\"ע שם ס\"ג:",
+   "before": "משמיה דרב פפא",
+   "after": "צריכה א\"ל הונא מר",
+   "note": "Gemara has two marks: ז (here) and ח: before \"סימנין מאי א\"ל\", after \"סימנין קשין הן אצל\""
+  },
+  {
+   "mark": "קנב",
+   "text": "ט י כ מיי' שם הלט\"ז טוש\"ע שם סעי' ז:",
+   "before": "יהודה אמר שמואל",
+   "after": "עוף שנחבט על פני",
+   "note": "Gemara has three marks: ט (here); י: before \"מלא קומתו דיו\", after \"ולא אמרן אלא ממטה\"; כ: before \"לית לן בה\", after \"ואי שדא ציבי וקדמיה\""
+  },
+  {
+   "mark": "קנג",
+   "text": "ל מיי' שם פ\"ט הל' יד טור שם:",
+   "before": "וקדמיה הא קדמיה",
+   "after": "גלימא מתיח חיישינן דלא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ל"
+  }
+ ],
+ "uncertain": [
+  "קמו: 'סי' תלח' - clearly printed ת-ל-ח (perhaps a misprint for תצח); copied as printed",
+  "קנא: 'הלי\"ז' small type"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "page": 72,
+ "entries": [
+  {
+   "mark": "סו",
+   "text": "א מיי' פ\"ד מהל' פרה אדומה הלי\"ח ועיין בכ\"מ:",
+   "before": "",
+   "after": "נשחטה בהמה אחרת עמה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א; it stands before the first word of the Gemara on this amud, so there are no preceding words on the page"
+  },
+  {
+   "mark": "סז",
+   "text": "ב מיי' שם הלי\"ח:",
+   "before": "אימא לא קמ\"ל",
+   "after": "חתך דלעת עמה דברי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "סח",
+   "text": "ג מיי' שם הלי\"ח:",
+   "before": "דברי הכל פסולה",
+   "after": "נחתכה דלעת עמה דברי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "סט",
+   "text": "ד ה ו מיי' פ\"ג מהל' שחיטה הל' ב ג ועיין בכ\"מ סמג עשין סג טוש\"ע יו\"ד סי' כג ס\"ב:",
+   "before": "בא חבירו ושחט",
+   "after": "אם שהה כדי שחיטה",
+   "note": "Gemara has three marks: ד (here); ה: before \"אתמר אמר רב\", after \"כדי שחיטת בהמה לבהמה\"; ו: before \"יוסי ברבי חנינא\", after \"כדי שיגביהנה וירביצנה וישחוט\""
+  },
+  {
+   "mark": "ע",
+   "text": "ז מיי' שם פ\"א הלי\"ז סמג שם טוש\"ע יו\"ד סימן יח סעי' ז:",
+   "before": "לגסה אמר רבא",
+   "after": "השוחט בסכין רעה אפילו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "עא",
+   "text": "ח מיי' שם פ\"ג הל\"ד ועיין בהשגות ובכ\"מ ובל\"מ סמג שם טוש\"ע יו\"ד סי' כג סעי' ג:",
+   "before": "רבא שהיות מהו",
+   "after": "שיצטרפו ותפשוט לה מדידיה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "עב",
+   "text": "ט מיי' שם טוש\"ע שם סעי' ד וסעיף ו בהג\"ה:",
+   "before": "בריה דרב נתן",
+   "after": "שהה במיעוט סימנים מהו",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט (printed right after a Mesoret mark)"
+  },
+  {
+   "mark": "עג",
+   "text": "י מיי' פ\"ג מהל' שחיטה הלי\"ח ופ\"א מהל' אבות הטומאות הל\"ב טוי\"ד סימן כ:",
+   "before": "משום רבי יהושע",
+   "after": "כל שנפסלה בשחיטתה נבלה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י"
+  }
+ ],
+ "uncertain": [
+  "עג: 'סימן כ' - letter could be ס (סימן ס)",
+  "סט: 'הל' ב ג'",
+  "עב: 'סעי' ד' vs ר small type"
+ ]
+}

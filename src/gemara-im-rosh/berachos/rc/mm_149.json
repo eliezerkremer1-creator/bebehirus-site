@@ -1,0 +1,228 @@
+{
+ "page": 149,
+ "header": "רבינו | מאימתי פרק ראשון ברכות | אשר (עמוד ב; ג ע\"א)",
+ "first_siman_on_page": "א",
+ "marks": [
+  {
+   "l": "ב",
+   "before": "האי גאון ז\"ל.",
+   "after": "משום שנראה לו שיותר",
+   "siman": "א",
+   "col": "R",
+   "note": "mark is the very first thing on the page (start of right column); the 'before' words are the last words of page 148 (…כך השיב רב האי גאון ז\"ל.)"
+  },
+  {
+   "l": "ג",
+   "before": "ויסמוך גאולה לתפלה",
+   "after": "וכל שכן לדידן שאין",
+   "siman": "א",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ד",
+   "before": "מפלג המנחה ולמעלה.",
+   "after": "כיון דחשיב ליה לילה",
+   "siman": "א",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ה",
+   "before": "אגב אורחיה קמ\"ל",
+   "after": "דאיכא משמרות ברקיע כי",
+   "siman": "ב",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ו",
+   "before": "וגו' שאוג ישאג",
+   "after": "על נוהו ואיתמר נמי",
+   "siman": "ב",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ז",
+   "before": "ואיתמר נמי אמר",
+   "after": "רב שמואל בר מרתא",
+   "siman": "ב",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ח",
+   "before": "שלום עליך רבי.",
+   "after": "אמרתי לו שלום עליך",
+   "siman": "ג",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ט",
+   "before": "ממנו ג' דברים",
+   "after": "למדתי שמתפללין בדרך. ולמדתי",
+   "siman": "ג",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "י",
+   "before": "שאין נכנסין לחורבה.",
+   "after": "והתפלה הקצרה היינו הביננו.",
+   "siman": "ג",
+   "col": "R",
+   "note": "a small footnote sign א) stands between the mark and והתפלה"
+  },
+  {
+   "l": "כ",
+   "before": "אדם תפלה קצרה",
+   "after": "ואומר הושע ה' את",
+   "siman": "ג",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "ל",
+   "before": "את עמך וגו'",
+   "after": "היינו דוקא במקום גדודי",
+   "siman": "ג",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "מ",
+   "before": "גדודי חיות וליסטים",
+   "after": "אבל בדרך שלא במקום",
+   "siman": "ג",
+   "col": "R",
+   "note": ""
+  },
+  {
+   "l": "נ",
+   "before": "מפולת. ומפני מזיקים",
+   "after": "",
+   "siman": "ג",
+   "col": "R",
+   "note": "mark stands at the very END of siman ג and of the right column (מזיקים [נ]:) - no Rosh words follow it in the siman; the left column then opens siman ד with: וחכמים אומרים עד חצות."
+  },
+  {
+   "l": "ס",
+   "before": "קורא לשנות שונה",
+   "after": "ואח\"כ קורא ק\"ש ומתפלל.",
+   "siman": "ד",
+   "col": "L",
+   "note": "mark at start of line"
+  },
+  {
+   "l": "ע",
+   "before": "קורא ק\"ש ומתפלל.",
+   "after": "וכל העובר על דברי",
+   "siman": "ד",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "פ",
+   "before": "ליה לר' יוחנן",
+   "after": "דאמר איזהו בן העולם",
+   "siman": "ה",
+   "col": "L",
+   "note": "mark [צ] stands between דאמר and איזהו"
+  },
+  {
+   "l": "צ",
+   "before": "לר' יוחנן דאמר",
+   "after": "איזהו בן העולם הבא",
+   "siman": "ה",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ק",
+   "before": "לאו הפסק הוא",
+   "after": "דכיון דתקנו רבנן השכיבנו",
+   "siman": "ה",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ר",
+   "before": "רבנן למימר בתפלה",
+   "after": "כתפלה אריכתא דמיא. ותימא",
+   "siman": "ה",
+   "col": "L",
+   "note": "mark [ש] stands between דמיא. and ותימא"
+  },
+  {
+   "l": "ש",
+   "before": "כתפלה אריכתא דמיא.",
+   "after": "ותימא על מנהגינו שאנו",
+   "siman": "ה",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ת",
+   "before": "לומר דסבירא לן",
+   "after": "כרב דאמר לקמן בפרק",
+   "siman": "ה",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "א",
+   "before": "ליה דהוא חובה.",
+   "after": "ורב ורבי יוחנן הלכה",
+   "siman": "ה",
+   "col": "L",
+   "note": "THIRD cycle of the alphabet starts here (after [ת]); mark at start of line"
+  },
+  {
+   "l": "ב",
+   "before": "הלכה כרבי יוחנן.",
+   "after": "ושמא גם ר' יוחנן",
+   "siman": "ה",
+   "col": "L",
+   "note": ""
+  },
+  {
+   "l": "ג",
+   "before": "שמונה עשרה אזכרות",
+   "after": "כנגד י\"ח ברכות של",
+   "siman": "ה",
+   "col": "L",
+   "note": "a Divrei Chamudot mark (י) stands just before [ג]"
+  },
+  {
+   "l": "ד",
+   "before": "וקדיש. והשתא נמי",
+   "after": "שמתפללין ערבית בבית הכנסת",
+   "siman": "ה",
+   "col": "L",
+   "note": "mark at end of line; 'after' words open the next line"
+  },
+  {
+   "l": "ה",
+   "before": "אמר ר' אלעזר",
+   "after": "כל האומר תהלה לדוד",
+   "siman": "ו",
+   "col": "L",
+   "note": "a Divrei Chamudot mark (ו) stands between כל and האומר"
+  },
+  {
+   "l": "ו",
+   "before": "לדוד בכל יום",
+   "after": "מובטח לו שהוא בן",
+   "siman": "ו",
+   "col": "L",
+   "note": "last line of the page"
+  }
+ ],
+ "uncertain": [
+  "No gaps: the page continues the second alphabet cycle from page 148 ([ב]…[י], then כ ל מ נ ס ע פ צ ק ר ש ת with no יא/יב), then a third cycle starts at [א] in siman ה. All letters confirmed at 4x.",
+  "[נ] closes siman ג with no following words - 'after' left empty (see note).",
+  "The top of the left column has an inset הגה\"ה (small type, 5 lines) - not Rosh text; no [x] marks in it."
+ ]
+}

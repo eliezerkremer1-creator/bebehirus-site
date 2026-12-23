@@ -1,0 +1,53 @@
+{
+ "page": 273,
+ "entries": [
+  {
+   "mark": "לג",
+   "text": "א טוש\"ע י\"ד סי' סא סעיף כ:",
+   "before": "אמר רב אושעיא",
+   "after": "בבא לידי כהן ומכרו",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "לד",
+   "text": "ב מיי' פ\"ט מהל' בכורים הל' י טוש\"ע שם סעיף כח:",
+   "before": "רבא זאת אומרת",
+   "after": "הדין עם הטבח דרש",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "לה",
+   "text": "ג ד מיי' שם הל' ט טוש\"ע שם סעיף כד:",
+   "before": "זקני דרום אמרו",
+   "after": "כהן טבח שתים ושלש",
+   "note": "Gemara letter ג here (at the start of a line); ד before 'הני' (before: 'בר חנינא א\"ל', after: 'הני מילי דלא קבע')"
+  },
+  {
+   "mark": "לו",
+   "text": "ה ו מיי' שם הל' יז טוש\"ע שם סעיף ט:",
+   "before": "ואמר רב חסדא",
+   "after": "זרוע לאחד וקבה לאחד",
+   "note": "Gemara letter ה here; ו before 'גרמא' (before: 'במערבא פלגינן להו', after: 'גרמא גרמא התם בדתורא')"
+  },
+  {
+   "mark": "לז",
+   "text": "ז מיי' שם הל' יד טוש\"ע שם סעיף ה:",
+   "before": "כאילו אוכל טבלים",
+   "after": "ולית הלכתא כוותיה אמר",
+   "note": "Gemara letter ז (a small circle mark next to it ignored)"
+  },
+  {
+   "mark": "לח",
+   "text": "ח מיי' שם הל' כב טוש\"ע שם סעיף יב:",
+   "before": "אין נאכלות אלא",
+   "after": "צלי ואין נאכלות אלא",
+   "note": "Gemara letter ח"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "לו: 'הל' יז' - the second letter is small and could be read ח; read as יז",
+  "לח: 'סעיף יב' - last letter slightly blurred (ב/ג); read as יב",
+  "לה: Gemara letter ג stands before 'כהן' at the start of a line; a parenthesized Mesoret mark before 'שתים' omitted"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "page": 70,
+ "words_checked": 362,
+ "fixes": [
+  {
+   "old": "שהלכה כרבי נתן: והא אמרה רבא",
+   "new": "שהלכה כרבי נתן: וכולן ששחטו חרש שוטה וקטן: והא אמרה רבא",
+   "why": "ORDER: in the print the comment \"וכולן ששחטו. חרש שוטה וקטן:\" stands here, before \"והא אמרה רבא חדא זימנא\" (apply together with next fix)"
+  },
+  {
+   "old": "וכולן ששחטו חרש שוטה וקטן: צריכא ליה",
+   "new": "צריכא ליה",
+   "why": "ORDER: in the print \"וכולן ששחטו...\" is not here (it stands earlier, after \"שהלכה כרבי נתן:\"); second half of the same move"
+  }
+ ],
+ "notes": [
+  "The two fixes are one transposition; apply fix 1 first, then fix 2 (after fix 1 the old of fix 2 is still unique because it includes 'צריכא ליה').",
+  "The print has a note marker ט) before 'וכולן ששחטו' (margin apparatus, probably remarking on the order, which follows the Gemara's order in the typed text). The typed order may be a deliberate correction - editor to decide; the print itself has the comment before 'והא אמרה רבא'.",
+  "Coverage matches (גידפי ... דהא לית להו דעת); print then has catchword ה\"ג. The small line under the Gemara at the page bottom (דהא חרש שוטה וקטן לחתיכה בעלמא מכווני...) is a footnote apparatus, not Rashi."
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "page": 244,
+ "entries": [
+  {
+   "mark": "ה",
+   "text": "א מיי' פ\"א מהל' שאר אבות הטומאה הל' ז:",
+   "before": "והכי קתני בנבלתה",
+   "after": "ולא בעור שאין עליו",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "ו",
+   "text": "ב מיי' שם הלי\"א:",
+   "before": "נמי לא עביד",
+   "after": "תלמוד לומר יטמא תנן",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "ז",
+   "text": "ג מיי' פ\"ה מהל' טומאת אוכלין הל\"ה:",
+   "before": "יטמא תנן התם",
+   "after": "כל שהוא יד ולא",
+   "note": "Gemara letter ג (a Mesoret mark preceding תנן omitted)"
+  },
+  {
+   "mark": "ח",
+   "text": "ד מיי' שם הל\"ה:",
+   "before": "עליו טמא הוא",
+   "after": "לכם לכל שבצרכיכם לרבות",
+   "note": "Gemara letter ד; the scan prints 'לכם' once here (typed text has 'לכם לכם')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "ה/ו/ז: the letter after פ\" read as א (Rashi-script א)."
+ ]
+}

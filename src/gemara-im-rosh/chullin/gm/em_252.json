@@ -1,0 +1,17 @@
+{
+ "page": 252,
+ "entries": [
+  {
+   "mark": "מג",
+   "text": "א ב מיי' פ\"א מהל' שאר אבות הטומאות הלכה ט ופ\"ד מהלכות מאכלות אסורות הלכה כא א] [ופ\"ג מהלכות טומאת אוכלין הלכה יא]:",
+   "before": "שהעור מבטלן: מתני'",
+   "after": "אלו שעורותיהן כבשרן עור",
+   "note": "Gemara letter א (a Mesoret mark preceding it omitted); ב before 'וכולן' (before: 'אומר הלטאה כחולדה', after: 'וכולן שעבדן או שהילך')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "מג: the column prints a bold 'א]' at the start of a line, right before '[ופ\"ג מהלכות טומאת אוכלין הלכה יא]' (apparently a hagahot reference); copied as printed.",
+  "מג: 'הלכה כא' and 'הלכה יא' - final letter read as Rashi-script א."
+ ]
+}

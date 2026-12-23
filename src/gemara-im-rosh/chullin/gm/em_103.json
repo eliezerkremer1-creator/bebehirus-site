@@ -1,0 +1,143 @@
+{
+ "page": 103,
+ "entries": [
+  {
+   "mark": "פג",
+   "text": "א מיי' פ\"ח מהל' שחיטה הלכה ד סמג עשין סג טוש\"ע יו\"ד סי' לה סעיף ג:",
+   "before": "",
+   "after": "אבל אגבה אפילו כטרפא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א; it stands before the first Gemara word of the page (\"אבל\"), so no Gemara words precede it on this page"
+  },
+  {
+   "mark": "פד",
+   "text": "ב מיי' פ\"ז שם הלי\"ח סמג שם טוש\"ע יו\"ד סימן לח סעיף א:",
+   "before": "טרפה איכא דאמרי",
+   "after": "בחזותא ואיכא דאמרי בגישתא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "פה",
+   "text": "ג (מיי' שם) טוש\"ע יו\"ד סי' לו סעי' י:",
+   "before": "בחזותא ואיכא דאמרי",
+   "after": "בגישתא איכא דאמרי דנפיחה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "פו",
+   "text": "ד מיי' שם פ\"ח הל\"ח סמג שם טוש\"ע יו\"ד סימן לו סעיף יג:",
+   "before": "בגישתא איכא דאמרי",
+   "after": "דנפיחה ואיכא דאמרי דפחיזא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "פז",
+   "text": "ה מיי' שם הלכה ז סמג שם טוש\"ע יו\"ד סי' לה סעיף ח:",
+   "before": "דפחיזא ואיכא דאמרי",
+   "after": "דשיעא דלית לה חיתוכא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "פח",
+   "text": "ו מיי' שם פ\"ז הלי\"ט סמג שם טוש\"ע יו\"ד סימן לח סעיף ד:",
+   "before": "דאוני אמר רבא",
+   "after": "כוחלא כשרה כדיותא טרפה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ו"
+  },
+  {
+   "mark": "פט",
+   "text": "ז מיי' שם הל' יז טוש\"ע שם סעיף א:",
+   "before": "רבא כוחלא כשרה",
+   "after": "כדיותא טרפה דא\"ר חנינא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ז"
+  },
+  {
+   "mark": "צ",
+   "text": "ח ט מיי' שם הלכה יט טוש\"ע שם סעיף ד:",
+   "before": "הוא אלא שלקה",
+   "after": "ירוקה כשרה מדרבי נתן",
+   "note": "Gemara has two marks: ח (here) and ט: before \"כשרה מדרבי נתן\", after \"אדומה כשרה מדרבי נתן\""
+  },
+  {
+   "mark": "צא",
+   "text": "י כ מיי' פרק א מהל' מילה הלי\"ז סמג עשין כח טוש\"ע יו\"ד סימן רסג סעי' א:",
+   "before": "אמרתי לה בתי",
+   "after": "המתיני לו עד שיבלע",
+   "note": "Gemara has two marks: י (here) and כ: before \"אמרתי לה בתי\" (second occurrence), after \"המתיני לו עד שיפול\""
+  },
+  {
+   "mark": "צב",
+   "text": "ל מיי' פ\"ז מהל' שחיטה הלי\"ט סמג עשין סג טוש\"ע יו\"ד סי' לח סעיף ד:",
+   "before": "אמר רב כהנא",
+   "after": "ככבדא כשרה ככשרא טרפה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ל"
+  },
+  {
+   "mark": "צג",
+   "text": "מ נ מיי' שם הלי\"ז טוש\"ע שם סעי' א:",
+   "before": "כהנא ככבדא כשרה",
+   "after": "ככשרא טרפה וסימניך ובשר",
+   "note": "Gemara has two marks: מ (here) and נ: before \"סמא בריה דרבא\", after \"האי ריאה דדמיא ככשותא\""
+  },
+  {
+   "mark": "צד",
+   "text": "ס מיי' שם הלכה יט טוש\"ע שם סעיף ד:",
+   "before": "דכשרה היכי דמיא",
+   "after": "ככרתי אמר רבינא אטום",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ס"
+  },
+  {
+   "mark": "צה",
+   "text": "ע מיי' שם הל\"ו סמג שם טוש\"ע יו\"ד סי' לו סעיף ט:",
+   "before": "ככרתי אמר רבינא",
+   "after": "אטום בריאה מייתינן סכינא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ע"
+  },
+  {
+   "mark": "צו",
+   "text": "פ מיי' שם הל\"ג סמג שם טוש\"ע שם סעיף ג:",
+   "before": "אמר רב יוסף",
+   "after": "קרום שעלה מחמת מכה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter פ (preceded by a Mesoret HaShas mark)"
+  },
+  {
+   "mark": "צז",
+   "text": "צ מיי' שם הל\"ז טוש\"ע שם סעיף ד:",
+   "before": "ואמר רב יוסף",
+   "after": "האי ריאה דאוושא אי",
+   "note": "mark in Gemara printed as the Ner Mitzva letter צ"
+  },
+  {
+   "mark": "צח",
+   "text": "ק מיי' שם הל\"ט טוש\"ע שם סעיף ז:",
+   "before": "עולא א\"ר יוחנן",
+   "after": "ריאה שנשפכה כקיתון כשרה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ק"
+  },
+  {
+   "mark": "צט",
+   "text": "ר מיי' שם טוש\"ע שם סעיף ח:",
+   "before": "שנשפכה כקיתון כשרה",
+   "after": "אלמא קסבר חסרון מבפנים",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ר"
+  },
+  {
+   "mark": "ק",
+   "text": "ש ת מיי' שם טוש\"ע שם סעיף ז:",
+   "before": "ואכשרה אמר רבא",
+   "after": "והוא דקיימי סמפונות אמר",
+   "note": "Gemara has two marks: ש (here) and ת: before \"ידעינן אמר ליה\", after \"מייתינן צעא דקוניא ושפכינן\""
+  },
+  {
+   "mark": "קא",
+   "text": "א טוש\"ע שם סעיף ח בהג\"ה:",
+   "before": "וקרום שלה קיים",
+   "after": "אפילו מחזקת רביעית כשרה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  }
+ ],
+ "uncertain": [
+  "פה: parentheses around 'מיי' שם' as printed",
+  "צא: 'פרק א' (looks like א)",
+  "צב: 'סי' לח' - final letter ח vs א small type"
+ ]
+}

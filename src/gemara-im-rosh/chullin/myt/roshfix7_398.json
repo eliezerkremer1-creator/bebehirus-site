@@ -1,0 +1,16 @@
+{
+ "page": 398,
+ "perek": 7,
+ "first_words": "שחוטה. מפני שני דברים. אחד מפני",
+ "last_words": "ולא נגע באחרים היה מתיר כל",
+ "words_checked": 674,
+ "fixes": [
+  {
+   "perek": 7,
+   "old": "הלכך אמר רב רוב המתעסקין",
+   "new": "הלכך רוב המתעסקין",
+   "why": "print has (אמר רב) in round parentheses = deleted; typed keeps it"
+  }
+ ],
+ "notes": []
+}

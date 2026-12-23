@@ -1,0 +1,45 @@
+{
+ "page": 193,
+ "entries": [
+  {
+   "mark": "יז",
+   "text": "א מיי' פ\"ח מהלכות מאכלות אסורות הל' ד סמג לאוין קלט טוש\"ע י\"ד סי' סה סעיף ה: ב [מיי' שם הלכה א טוש\"ע שם סעיף ח]:",
+   "before": "בתר מיניה אזלינן",
+   "after": "תיקו: ונוהג בשליל: אמר",
+   "note": "Gemara letter א; ב before 'ושמנו' (before: 'מדרבנן אסור דתניא', after: 'ושמנו מותר וישראל קדושים'; a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "יח",
+   "text": "ג מיי' שם הל' ז טוש\"ע שם סעיף ח:",
+   "before": "לא ס\"ד דתניא",
+   "after": "גיד הנשה מחטט אחריו",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "יט",
+   "text": "ד מיי' שם פט\"ו הל' ח ופט\"ז הל' ו טוש\"ע שם סעיף ט וסי' ק סעיף ב:",
+   "before": "שבו עולא אמר",
+   "after": "עץ הוא והתורה חייבה",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "כ",
+   "text": "ה מיי' פ\"ז מהלכות מאכלות אסורות הל' ו [טז] סמג לאוין קלז קלח טוש\"ע י\"ד סי' סד ס\"י:",
+   "before": "אמר רב אסי",
+   "after": "חוטין שבחלב אסורין ואין",
+   "note": "Gemara letter ה (the second occurrence, after 'גופא אמר רב ששת')"
+  },
+  {
+   "mark": "כא",
+   "text": "ו ז מיי' שם הל' ז טוש\"ע שם סעיף יב:",
+   "before": "ואין חייבין עליהן",
+   "after": "שבכוליא אסורין ואין חייבין",
+   "note": "Gemara letter ו here; ז before 'רבה' (before: 'אסר וחד שרי', after: 'רבה ממרטט ליה ר'')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "יז: the line 'ב [מיי' שם הלכה א טוש\"ע שם סעיף ח]:' has no bold serial mark of its own (marks run יז, יח without a gap) - taken as part of entry יז",
+  "יט: \"הל' ח\" - the ח is small and partly broken (could be יח); \"ופט\"ז\" vs first \"פט\"ו\" read from letter shapes"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "page": 169,
+ "words_checked": 224,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'קמא מיקטל קטליה...' to '...רבי זירא אמר הנח למחוסר זמן דהכתוב' (catchword 'נתקן').",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

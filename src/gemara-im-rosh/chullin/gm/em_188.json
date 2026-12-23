@@ -1,0 +1,29 @@
+{
+ "page": 188,
+ "entries": [
+  {
+   "mark": "ז",
+   "text": "א מיי' פ\"ח מהלכות מאכלות אסורות הל' א:",
+   "before": "ורבי יוחנן אמר",
+   "after": "אחד קדשים הנאכלין ואחד",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "ח",
+   "text": "ב מיי' פ\"ג מהלכות פסולי המוקדשין הל' טו ופ\"ו מהלכות מעשה הקרבנות הלכה ב סמג עשין קפ:",
+   "before": "את הכל המזבחה",
+   "after": "לרבות העצמות והגידין והקרנים",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "ט",
+   "text": "ג מיי' פ\"ו מהלכות מעשה הקרבנות הל' ג:",
+   "before": "בפוקעין הא כיצד",
+   "after": "עיכולי בשר אתה מחזיר",
+   "note": "Gemara letter ג"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s) (here restarting at א), not as the bold serial mark; before/after are given around that letter."
+ ]
+}

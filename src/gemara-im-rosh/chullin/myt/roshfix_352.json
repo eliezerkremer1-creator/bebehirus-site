@@ -1,0 +1,16 @@
+{
+ "page": 352,
+ "perek": 3,
+ "first_words": "והגלודה רבי מאיר מכשיר. וחכמים פוסלין.",
+ "last_words": "חוץ מכגרי' של כתמים שהוא להקל:",
+ "words_checked": 262,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "אמר רב נחמן רבו כסלע כיתר",
+   "new": "אמר רב נחמן כסלע כיתר",
+   "why": "'רבו' is a leftover of note marker (רכז), not in the Rosh"
+  }
+ ],
+ "notes": []
+}

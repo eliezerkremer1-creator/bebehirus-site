@@ -1,0 +1,24 @@
+{
+ "page": 237,
+ "entries": [
+  {
+   "mark": "קט",
+   "text": "א מיי' פ\"ח מהל' מאכלות אסורות הלכה טו סמג לאוין קלט:",
+   "before": "אבהו א\"ר אלעזר",
+   "after": "כל מקום שנאמר לא",
+   "note": ""
+  },
+  {
+   "mark": "קי",
+   "text": "ב מיי' פ\"י מהלכות עבודת כוכבים הלכה ד:",
+   "before": "רבי יהודה אומר",
+   "after": "דברים ככתבן לגר בנתינה",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "קט: \"פ\"ח\" - Rashi-script ח read by shape (closed, no tick).",
+  "Parenthesized Mesoret letter (נ) before the Gemara letter א, and other parenthesized letters, omitted."
+ ]
+}

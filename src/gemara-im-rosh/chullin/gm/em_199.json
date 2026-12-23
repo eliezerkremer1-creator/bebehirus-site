@@ -1,0 +1,45 @@
+{
+ "page": 199,
+ "entries": [
+  {
+   "mark": "נא",
+   "text": "א ב מיי' פ\"ח מהל' מאכלות אסורות הל' יב סמג לאוין קמח טוש\"ע יו\"ד סימן סג סעיף א:",
+   "before": "מיניה איבעית אימא",
+   "after": "בציירא וחתומא ואי נמי",
+   "note": "Gemara letter א here; ב before 'בסימנא' (before: 'וחתומא ואי נמי', after: 'בסימנא כי הא דרבה'; at the start of a line)"
+  },
+  {
+   "mark": "נב",
+   "text": "ג מיי' פי\"א מהלכות עבודת כוכבים הל' ד יעי' השגות וכ\"מ סמג לאוין נא טוש\"ע י\"ד סי' קעט סעיף ד בהג\"ה:",
+   "before": "דנחיש והאמר רב",
+   "after": "כל נחש שאינו כאליעזר",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "נג",
+   "text": "ד מיי' פ\"ה מהלכות דעות הלכה ב:",
+   "before": "הרשות הואי ורב",
+   "after": "לא מתהני מסעודת הרשות",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "נד",
+   "text": "ה ו מיי' פי\"א מהל' ע\"ז הלכה ה טוש\"ע שם:",
+   "before": "בספרא רבי יוחנן",
+   "after": "בדיק בינוקא כולהו שני",
+   "note": "Gemara letter ה here; ו before 'בית' (before: 'בן אלעזר אומר', after: 'בית תינוק ואשה אף')"
+  },
+  {
+   "mark": "נה",
+   "text": "ז מיי' פ\"ח מהלכות מאכלות אסורות הל' יג סמג לאוין קמח טוש\"ע י\"ד סי' סג סעי' א:",
+   "before": "בגויה א\"ל לא",
+   "after": "אית לך טביעות עינא",
+   "note": "Gemara letter ז"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "נב: \"יעי'\" - printed so (apparently for ועי'); copied as printed",
+  "Small unparenthesized marks before 'ושמואל מת' and 'יוסף איננו' are Torah Or marks (pesukim), and a small mark before 'תליסר גמלי' is not an Ein Mishpat letter; all left out."
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "page": 169,
+ "words_checked": 191,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'קמא מיקטל קטליה' ... 'ומשום בל תקטירו מקצתו:'. The wide block under the Gemara on this amud is Tosafot, not Rashi.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

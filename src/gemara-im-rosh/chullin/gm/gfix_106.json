@@ -1,0 +1,10 @@
+{
+ "page": 106,
+ "words_checked": 430,
+ "fixes": [],
+ "notes": [
+  "'מואברכה מברכיך' checked at 3x: the print itself reads 'מואברכה' (full-size מ after a Torah-Or mark), so the typed reading is correct, not a stray marker.",
+  "Typed text carries source references in parentheses ((במדבר ו, כג), (בראשית יב, ג), (ויקרא ג, ג)) that are not in the print - not reported per the rules.",
+  "Print has small bracketed marks '(א)' after 'אמרוה' and '(כ)' after 'את' - margin-note markers, ignored."
+ ]
+}

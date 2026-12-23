@@ -1,0 +1,50 @@
+{
+ "page": 100,
+ "entries": [
+  {
+   "mark": "סג",
+   "text": "א ב ג ד מיי' פ\"ט מהל' שחיטה הל' ג ד סמג עשין סג טוש\"ע יו\"ד סימן לג סעיף ה ועיין בהג\"ה:",
+   "before": "רבי ירמיה את\"ל",
+   "after": "עד ועד בכלל פרשה",
+   "note": "Gemara has four marks: א (here); ב: before \"עצמה מהו ת\"ש\", after \"הפרשה תידון כבשר מאי\"; ג: before \"ראשונה ושניה לא\", after \"שלישית בעופא ר' ינאי\"; ד: before \"האגפים ור\"ל אמר\", after \"עד בין אגפים אמר\""
+  },
+  {
+   "mark": "סד",
+   "text": "ה מיי' שם פ\"ח הל' כא סמג שם טוש\"ע יו\"ד סי' מא סעיף א:",
+   "before": "אמר רב פפא",
+   "after": "הלכך בעינן כזית במקום",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  },
+  {
+   "mark": "סה",
+   "text": "ו ז מיי' שם הל' כב ולחומרא ועיין בכ\"מ ובל\"מ:",
+   "before": "במקום שהיא חיה",
+   "after": "בעי ר' ירמיה מתלקט",
+   "note": "Gemara has two marks: ו (here) and ז: before \"כזית מרודד מהו\", after \"תיקו בעא מיניה ר'\""
+  },
+  {
+   "mark": "סו",
+   "text": "ח מיי' שם הל' כא טוש\"ע שם סעי' ה:",
+   "before": "מהו אמר ליה",
+   "after": "דלדול זה איני יודע",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ח"
+  },
+  {
+   "mark": "סז",
+   "text": "ט מיי' שם פ\"ז הלכה א סמג שם טוש\"ע יו\"ד סי' לו סעיף א:",
+   "before": "דמנחא ביה ריאה",
+   "after": "פשיטא אי אינקיב עילאה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ט"
+  },
+  {
+   "mark": "סח",
+   "text": "י מיי' שם טוש\"ע שם סעיף ב:",
+   "before": "כדרבה דאמר רבה",
+   "after": "האי ריאה דאגליד כאהינא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter י"
+  }
+ ],
+ "uncertain": [
+  "סד, סו: 'הל' כא' - small type, read as כא"
+ ]
+}

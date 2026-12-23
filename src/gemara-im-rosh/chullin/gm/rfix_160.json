@@ -1,0 +1,20 @@
+{
+ "page": 160,
+ "words_checked": 793,
+ "fixes": [
+  {
+   "old": "שהוא בשיפולי של עצם אמצעי",
+   "new": "שהוא בשיפולו של עצם אמצעי",
+   "why": "print: בשיפולו (final ו, checked at 5x) - ד\"ה למטה מן הארכובה"
+  },
+  {
+   "old": "דנחתך בשיפולי במקום צומת",
+   "new": "דנחתך בשיפולו במקום צומת",
+   "why": "print: בשיפולו (final ו, checked at 5x) - ד\"ה היינו דקתני וכן שניטל"
+  }
+ ],
+ "notes": [
+  "Whole amud read; coverage matches.",
+  "Order of the first comments: in the body of the print ד\"ה 'צומת הגידין. למעלה מארכובה ... צינקרו\"ן' stands BEFORE ד\"ה 'וכן שניטל. אפילו לא נחתך העצם', with a marginal note (מסורת הש\"ס אות ט) '[צ\"ל אחר ד\"ה וכן]'. The typed text already has the corrected order (וכן שניטל first), so it is not listed as a fix."
+ ]
+}

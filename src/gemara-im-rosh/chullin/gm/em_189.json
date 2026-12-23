@@ -1,0 +1,31 @@
+{
+ "page": 189,
+ "entries": [
+  {
+   "mark": "י",
+   "text": "א מיי' פ\"ו מהלכות מעשה הקרבנות הל' ד:",
+   "before": "אמר רב הונא",
+   "after": "גיד הנשה של עולה",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "יא",
+   "text": "ב מיי' פ\"ו מהלכות כלי המקדש הל' טז:",
+   "before": "רבי שמעון הסגן",
+   "after": "פרוכת עוביה טפח ועל",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "יב",
+   "text": "ג מיי' פי\"ט מהלכות פסולי המוקדשין הל' ה:",
+   "before": "דעת דעת נוטה",
+   "after": "ת\"ש העצמות והגידים והנותר",
+   "note": "Gemara letter ג (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "יא: halacha number printed tiny and fused - read as \"טז\" (could be \"טו\"); chapter clearly printed פ\"ו",
+  "יא: the bold mark יא and the first mark י are partly at the column edge but legible"
+ ]
+}

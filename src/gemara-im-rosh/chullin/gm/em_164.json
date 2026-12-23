@@ -1,0 +1,24 @@
+{
+ "page": 164,
+ "entries": [
+  {
+   "mark": "צג",
+   "text": "א מיי' פ\"י מהל' טומאת צרעת הל\"ו סמג עשין רלה:",
+   "before": "וטמא טמא יקרא",
+   "after": "צריך להודיע לרבים ורבים",
+   "note": "Gemara letter א (a Torah Or mark before וטמא omitted)"
+  },
+  {
+   "mark": "א",
+   "text": "ב מיי' פי\"ב מהל' שחיטה הל\"ב סמג לאוין קמט: ג [מיי' שם הלכה א סמג לאוין קמט טוש\"ע י\"ד סימן טז סעיף ג]:",
+   "before": "אותו",
+   "after": "ואת בנו נוהג בין",
+   "note": "Gemara letter ב right after the bold opening word of the Mishna (אותו), which follows \"הדרן עלך בהמה המקשה\" - so only one word precedes it in chapter 5; ג before 'שניהם' (before: 'בנו חולין בחוץ', after: 'שניהם כשרים והשני סופג')"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Page 164 (daf עח.) - צג (chapter 4) kept from the earlier pass; from א on = chapter 5",
+  "א: line \"ג [מיי' שם ...]\" has no bold serial mark of its own; included in entry א"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "page": 29,
+ "entries": [
+  {
+   "mark": "סט",
+   "text": "א מיי' פ\"א מהלכות שחיטה הלכה כה סמג עשין סג טוש\"ע י\"ד סימן יח סעיף טו:",
+   "before": "בהמה לא איתרעאי",
+   "after": "והילכתא כוותיה דרב הונא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "ע",
+   "text": "ב מיי' שם הלכה כד ועיין בהשגות ובכ\"מ ובל\"מ סמג שם טוש\"ע שם סעיף יא:",
+   "before": "כמאן כרב הונא",
+   "after": "ואפילו בקמייתא לא כרב",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "עא",
+   "text": "ג מיי' פי\"א מהלכות עדות הלכה ז טוש\"ע י\"ד סימן קכז סעיף ג ובהג\"ה:",
+   "before": "נמי בדיקת חכם",
+   "after": "עד אחד נאמן באיסורין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (next to Mesoret mark)"
+  },
+  {
+   "mark": "עב",
+   "text": "ד מיי' פי\"ד מהלכות טומאת צרעת הלכה ה:",
+   "before": "ביה כוותא והתנן",
+   "after": "בית אפל אין פותחין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "עג",
+   "text": "ה מיי' פ\"ד מהלכות עבודת יוה\"כ הלכה א:",
+   "before": "ביה יציאה ותנן",
+   "after": "יצא ובא לו דרך",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה (next to Mesoret mark ד)"
+  },
+  {
+   "mark": "עד",
+   "text": "ו ז מיי' פי\"ד מהלכות טומאת צרעת הלכה ה:",
+   "before": "כולו הא כיצד",
+   "after": "עומד בצד המשקוף ומסגיר",
+   "note": "Gemara has two marks: ו (here) and ז: before \"המשקוף ומסגיר ומנין\", after \"שאם הלך לתוך ביתו\""
+  }
+ ],
+ "uncertain": []
+}

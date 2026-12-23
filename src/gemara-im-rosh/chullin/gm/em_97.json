@@ -1,0 +1,22 @@
+{
+ "page": 97,
+ "entries": [
+  {
+   "mark": "מב",
+   "text": "א מיי' פ\"ג מהל' שחיטה הל' כג סמג עשין סג טוש\"ע יו\"ד סי' לד סעי' א: ב [ש\"ע יו\"ד סי' רמג סעי' לא בהג\"ה]: ג [ש\"ע יו\"ד סוף סימן קנח בהג\"ה]: ד [ש\"ע שם]:",
+   "before": "עוביה ואמרי לה",
+   "after": "רוב חללה ההיא פסוקת",
+   "note": "In the Gemara the marks are the Ner Mitzva letters: א here; ב before \"אסר\" (before: \"חבירו רשאי לטהר\", after: \"אסר אין חבירו רשאי\"); ג before \"שהורה\" (before: \"שלא אכלתי מבהמה\", after: \"שהורה בה חכם משום\"); ד before \"דתליא\" (before: \"הני מילי מילתא\", after: \"דתליא בסברא רבה בר\")"
+  },
+  {
+   "mark": "מג",
+   "text": "ה מיי' פי\"ב מהל' זכייה הל' יז סמג עשין פב טוש\"ע חו\"מ סי' רמט סעי' ה:",
+   "before": "יחיה רבי זירא",
+   "after": "כי משדרי ליה לא",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה"
+  }
+ ],
+ "uncertain": [
+  "מב ב: 'סי' רמג' - last letter looks like ג (possibly ב, i.e. רמב); copied as seen"
+ ]
+}

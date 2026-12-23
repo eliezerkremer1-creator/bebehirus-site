@@ -1,0 +1,36 @@
+{
+ "page": 68,
+ "entries": [
+  {
+   "mark": "לו",
+   "text": "א מיי' פ\"א מהל' פסולי המוקדשין הל\"ה:",
+   "before": "אבל חכמים אומרים",
+   "after": "ב' שוחטים זבח אחד",
+   "note": "mark in Gemara printed as the Ner Mitzva letter א"
+  },
+  {
+   "mark": "לז",
+   "text": "ב מיי' פ\"ה מהל' ערכין וחרמין הלי\"ב סמג עשין קלא:",
+   "before": "אידחי וכי תימא",
+   "after": "בעי העמדה והערכה והתנן",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב"
+  },
+  {
+   "mark": "לח",
+   "text": "ג מיי' שם הלי\"ג ופ\"ב מהל' שאר אבות הטומאה הל\"א:",
+   "before": "העמדה והערכה והתנן",
+   "after": "שחט בה שנים או",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג (a Mesoret mark stands before והתנן)"
+  },
+  {
+   "mark": "לט",
+   "text": "ד ה ו ז מיי' פ\"ג מהל' שחיטה הל\"י סמג עשין סג טוש\"ע יו\"ד סי' כא סעי' ג:",
+   "before": "יהודה אמר רב",
+   "after": "השוחט בשנים ושלשה מקומות",
+   "note": "Gemara has four marks: ד (here); ה: before \"מתיב רבי אלעזר\", after \"ב' אוחזין בסכין ושוחטין\" (right after a Mesoret mark); ו: before \"היינו דתני עלה\", after \"אין חוששין שמא יטרפו\"; ז: before \"רבי אבין תני\", after \"אין חוששין שמא\" (only 3 words left on the page - the Gemara continues on the next amud)"
+  }
+ ],
+ "uncertain": [
+  "לט: 'הל\"י' - gershayim placement small/unclear (could be read הלי\")"
+ ]
+}

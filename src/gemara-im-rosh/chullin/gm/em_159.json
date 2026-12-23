@@ -1,0 +1,53 @@
+{
+ "page": 159,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ב מהלכות אבות הטומאה ה\"ז]:",
+   "before": "והקבה ואם מת",
+   "after": "טהור מלטמא במשא א\"ל",
+   "note": "No bold serial mark printed at the start of this entry in the column (it opens with the Ner Mitzva letter א alone - apparently a continuation of the previous amud's last entry סא). Gemara letter א found"
+  },
+  {
+   "mark": "סב",
+   "text": "ב מיי' פ\"ה מהל' מאכלות אסורות הל' יד סמג לאוין קלו טוש\"ע י\"ד סי' יג סעיף ב וסי' סד סעיף ב:",
+   "before": "",
+   "after": "",
+   "note": "Gemara letter ב not found on this page (the small ב before 'רבי חייא' is a parenthesized Mesoret HaShas mark)"
+  },
+  {
+   "mark": "סג",
+   "text": "ג טוש\"ע שם סי' יג סעיף ד:",
+   "before": "חוששין לזרע האב",
+   "after": "בן פקועה הבא על",
+   "note": "Gemara letter ג"
+  },
+  {
+   "mark": "סד",
+   "text": "ד ה טוש\"ע שם סעיף ב:",
+   "before": "תקנה אמר אביי",
+   "after": "הכל מודים בקלוט בן",
+   "note": "Gemara letter ד here (a bracketed Hagahot mark after מודים omitted); ה before 'בבנו' (before: 'ר\"ש שזורי מתיר', after: 'בבנו ובן בנו עד')"
+  },
+  {
+   "mark": "סה",
+   "text": "ו ז ח מיי' פ\"ב מהל' גירושין הל' יב סמג עשין נ טוש\"ע אה\"ע סי' קמא סעיף טז:",
+   "before": "בראשונה היו אומרים",
+   "after": "היוצא בקולר ואמר כתבו",
+   "note": "Gemara letter ו here; ז before 'אף המפרש' (before: 'ויתנו חזרו לומר', after: 'אף המפרש והיוצא בשיירא'); ח before 'אף המסוכן' (before: '(בן) שזורי אומר', after: 'אף המסוכן תרומת מעשר')"
+  },
+  {
+   "mark": "סו",
+   "text": "ט מיי' פי\"ב מהל' מעשר הלכה ד:",
+   "before": "של דמאי דתנן",
+   "after": "תרומת מעשר של דמאי",
+   "note": "Gemara letter ט (a parenthesized Mesoret mark before it omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "First entry (Ner Mitzva א) has no bold serial mark on this amud; \"mark\" left empty",
+  "סב: Ner Mitzva letter ב not found in the Gemara",
+  "סב: \"סעיף ב\" (twice) and \"פי\"ב\"/\"סי' קמא\" are Rashi-script letters - verify"
+ ]
+}

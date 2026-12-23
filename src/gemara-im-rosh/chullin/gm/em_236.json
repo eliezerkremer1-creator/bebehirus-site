@@ -1,0 +1,31 @@
+{
+ "page": 236,
+ "entries": [
+  {
+   "mark": "קו",
+   "text": "א ב ג מיי' פ\"ט מהל' מאכלות אסורות הלכה ו ז סמג לאוין קמא טוש\"ע י\"ד סימן פז סעיף ו [ז]:",
+   "before": "פליגי מיתיבי המבשל",
+   "after": "במי חלב פטור דם",
+   "note": "ב before 'דם' (before: 'במי חלב פטור', after: 'דם שבשלו בחלב פטור'); ג before 'העצמות' (before: 'שבשלו בחלב פטור', after: 'העצמות והגידים והקרנים והטלפים')"
+  },
+  {
+   "mark": "קז",
+   "text": "ד מיי' פ\"י מהלכות טומאת אוכלין הלכה ד:",
+   "before": "לריש לקיש דתנן",
+   "after": "מי חלב הרי הן",
+   "note": ""
+  },
+  {
+   "mark": "קח",
+   "text": "ה מיי' שם הלכה יג:",
+   "before": "הרי הן כחלב",
+   "after": "והמוחל הרי הוא כשמן",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "קו: \"קמא\" - Rashi-script א (with upper tick).",
+  "Parenthesized Mesoret letters (before המבשל, איסור, דמי) omitted."
+ ]
+}

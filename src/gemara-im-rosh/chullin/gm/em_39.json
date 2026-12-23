@@ -1,0 +1,73 @@
+{
+ "page": 39,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ב מהל' שבת הל' ט טוש\"ע א\"ח סי' שיח סעיף ב]:",
+   "before": "הלכתא השוחט לחולה",
+   "after": "בשבת מותר לבריא באומצא",
+   "note": "entry has no bold serial mark (begins directly with the Ner Mitzva letter א). mark in Gemara printed as the Ner Mitzva letter א, at the start of a Gemara line"
+  },
+  {
+   "mark": "קה",
+   "text": "ב מיי' פ\"א מהל' שחיטה הל' [יד] כב סמג עשין סג טוש\"ע י\"ד סי' ו סעיף א:",
+   "before": "ירבה בשבילו: מתני'",
+   "after": "השוחט במגל יד בצור",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ב (next to Mesoret mark)"
+  },
+  {
+   "mark": "קו",
+   "text": "ג מיי' שם הל' כח סמג שם טוש\"ע י\"ד סימן יא סעיף א:",
+   "before": "כשרה הכל שוחטין",
+   "after": "ולעולם שוחטין ובכל שוחטין",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ג"
+  },
+  {
+   "mark": "קז",
+   "text": "ד מיי' שם הל' יד סמג שם טוש\"ע י\"ד סימן ו סעיף א:",
+   "before": "שוחטין ולעולם שוחטין",
+   "after": "ובכל שוחטין חוץ ממגל",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ד"
+  },
+  {
+   "mark": "קח",
+   "text": "ה מיי' שם והל' יט ועי' בכ\"מ טוש\"ע שם סעיף ב:",
+   "before": "שוחטין ובכל שוחטין",
+   "after": "חוץ ממגל קציר והמגירה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ה (next to Mesoret mark)"
+  },
+  {
+   "mark": "קט",
+   "text": "ו ז ח מיי' שם הל' יד כב טוש\"ע שם סעי' א:",
+   "before": "שהם חונקין: גמ'",
+   "after": "השוחט דיעבד אין לכתחלה",
+   "note": "Gemara has three marks: ו (here); ז: before \"בשלמא במגל יד\", after \"דלמא אתי למעבד באידך\"; ח: before \"לכתחלה לא ורמינהי\", after \"בכל שוחטין בין בצור\" (next to Mesoret mark)"
+  },
+  {
+   "mark": "קי",
+   "text": "ט י מיי' שם הלכה יט כ טוש\"ע שם סעיף ב:",
+   "before": "השוחט במחובר לקרקע",
+   "after": "רבי פוסל ור' חייא",
+   "note": "Gemara has two marks: ט (here) and י: before \"בתלוש בין במחובר\", after \"בין שהסכין למעלה וצואר\""
+  },
+  {
+   "mark": "קיא",
+   "text": "כ מיי' פ\"ב שם הל' יג סמג שם טוש\"ע י\"ד סי' ז:",
+   "before": "ולבסוף חיברו דתניא",
+   "after": "השוחט במוכני שחיטתו כשרה",
+   "note": "mark in Gemara printed as the Ner Mitzva letter כ"
+  },
+  {
+   "mark": "קיב",
+   "text": "ל מיי' שם הל' ח סמג שם טוש\"ע שם סימן ו סעיף ד:",
+   "before": "לקרקע שחיטתו כשרה",
+   "after": "נעץ סכין בכותל ושחט",
+   "note": "mark in Gemara printed as the Ner Mitzva letter ל (next to Mesoret mark)"
+  }
+ ],
+ "uncertain": [
+  "first entry: no serial mark printed - 'mark' left empty",
+  "a tiny apostrophe-like mark stands before 'כאן במחובר מעיקרו' (Gemara line ~y2580 of the scan); not matched to any Ein Mishpat entry - probably a Mesoret/other sign",
+  "קיא: 'פ\"ב שם' - the digit after פ read as ב"
+ ]
+}

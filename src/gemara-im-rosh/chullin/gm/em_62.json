@@ -1,0 +1,55 @@
+{
+ "page": 62,
+ "entries": [
+  {
+   "mark": "א",
+   "text": "א מיי' פ\"א מהל' שחיטה הל\"ט סמג עשין סג טוש\"ע יו\"ד סי' כא סעי' א:",
+   "before": "השוחט",
+   "after": "אחד בעוף ושנים בבהמה",
+   "note": "Mark 'א'. Only one Gemara word (the opening word of the perek, השוחט) precedes it. New perek: serial numbering restarts at א. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "ב",
+   "text": "ב טוש\"ע יו\"ד סי' כב סעיף א:",
+   "before": "רבי יהודה אומר",
+   "after": "עד שישחוט את הוורידין",
+   "note": "Mark 'ב'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "ג",
+   "text": "ג מיי' שם הל\"י סמג שם טוש\"ע יו\"ד סי' כא סעיף ב:",
+   "before": "שישחוט את הוורידין",
+   "after": "חצי אחד בעוף ואחד",
+   "note": "Mark 'ג' (a Mesoret HaShas letter is printed just before it). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "ד",
+   "text": "ד מיי' שם הל\"ט טוש\"ע שם סעיף א:",
+   "before": "בבהמה שחיטתו פסולה",
+   "after": "רוב אחד בעוף ורוב",
+   "note": "Mark 'ד'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "ה",
+   "text": "ה מיי' שם הל\"ה וע\"ש סמג שם טוש\"ע שם סי' כ סעי' א:",
+   "before": "כהנא מנין לשחיטה",
+   "after": "שהיא מן הצואר שנאמר",
+   "note": "Mark 'ה'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "ו",
+   "text": "ו ז מיי' שם הל\"ד טוי\"ד סי' א:",
+   "before": "ועיקור מנלן אלא",
+   "after": "גמרא שחיטה מן הצואר",
+   "note": "Two marks: 'ו' given here; 'ז' after \"מן הצואר נמי\" before \"גמרא וקרא למאי אתא\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "ז",
+   "text": "ח מיי' פ\"ו מהל' מעשה קרבנות הלי\"א:",
+   "before": "מנין לראש ופדר",
+   "after": "שקודמין לכל הנתחים ת\"ל",
+   "note": "Mark 'ח' (a Mesoret HaShas letter is printed before \"מנין\"). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": []
+}

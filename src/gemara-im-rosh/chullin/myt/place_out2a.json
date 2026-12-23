@@ -1,0 +1,272 @@
+[
+ {
+  "page": 327,
+  "found_on": 327,
+  "l": "א",
+  "lemma": "יונה.",
+  "before": "וכוון זהו וושט עצמו.",
+  "after": "יונה א\"ר זירא מבלעתא. וכמה.",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 329,
+  "found_on": 329,
+  "l": "כ",
+  "lemma": "הא",
+  "before": "ומניחו על פי הקנה",
+  "after": ". נסדקה להרבה א\"ר יוחנן אפילו",
+  "found": true,
+  "note": "the mark stands before a period: \"הקנה [כ] . נסדקה\" (the period counted with the following words)"
+ },
+ {
+  "page": 329,
+  "found_on": 329,
+  "l": "מ",
+  "lemma": "ולוי.",
+  "before": "של מוח רב ושמואל",
+  "after": "ולוי דאמרי קרמא עילאה ואמרי",
+  "found": true,
+  "note": "in siman יא (opener \"ניקב קרום של מוח\")"
+ },
+ {
+  "page": 331,
+  "found_on": 331,
+  "l": "ש",
+  "lemma": "אי מבקבקה.",
+  "before": "או רוקא ונפחינן לה",
+  "after": "אי מבקבקא טריפה ואם לאו",
+  "found": true,
+  "note": "last word printed with final א (מבקבקא); ב/כ there as in the lemma"
+ },
+ {
+  "page": 333,
+  "found_on": 333,
+  "l": "י",
+  "lemma": "אם ימעך",
+  "before": "מלאות הריאה וכשירה. והסירכא",
+  "after": "אם יפרוך אדם אותה כל",
+  "found": true,
+  "note": "mark is in the last Rosh line of p.333 (\"והסירכא [י] אם יפרוך\"); \"אדם אותה כל\" are the first words of p.334 right column. Print reads יפרוך (the note: \"אם ימעך גרס בד\"י וז\"ל הטור אם יפרוך\")"
+ },
+ {
+  "page": 336,
+  "found_on": 336,
+  "l": "ז",
+  "lemma": "בגמרא גרס תו איכא דאמרי דנפיחא ואיכא דאמרי דפחיזא.",
+  "before": "ריאה דדמי לאופתא טריפה",
+  "after": "איכא דאמרי בחזותא ואיכא דאמרי",
+  "found": true,
+  "note": "siman יז (\"ואמר רבא האי ריאה דדמי לאופתא טריפה (פג) [ז] איכא דאמרי בחזותא (פד) ואיכא דאמרי בגישתא\")"
+ },
+ {
+  "page": 337,
+  "found_on": 337,
+  "l": "ש",
+  "lemma": "כאיזה מראה",
+  "before": "מתהפכת למראה בשר הריאה",
+  "after": "באיזה מראה עושין כמראה ראשון",
+  "found": true,
+  "note": "first letter of \"באיזה\" looks like ב in print; lemma has כאיזה"
+ },
+ {
+  "page": 337,
+  "found_on": 337,
+  "l": "ג",
+  "lemma": "או גרפא.",
+  "before": "לא מותבינן עלה גילא",
+  "after": "או גרפא או רוקא אי",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 337,
+  "found_on": 337,
+  "l": "ו",
+  "lemma": "הא דגרס בגמרא ואמר רב יוסף האי ריאה דאוושא וכו'.",
+  "before": "מכה בריאה אינו קרום",
+  "after": ": אמר עולא אמר ר' יוחנן",
+  "found": true,
+  "note": "mark at the very end of siman כא (\"קרום שעלה מחמת מכה בריאה [ה] אינו קרום [ו] :\"); after it the colon and siman כב (numeral כב omitted)"
+ },
+ {
+  "page": 338,
+  "found_on": 338,
+  "l": "מ",
+  "lemma": "וה\"ה סרוכה.",
+  "before": "לדופן אין חוששין לה.",
+  "after": "והוא הדין סרוכה. דתלינן ריעותא",
+  "found": true,
+  "note": "print has \"והוא הדין\" in full (lemma וה\"ה)"
+ },
+ {
+  "page": 338,
+  "found_on": 338,
+  "l": "ת",
+  "lemma": "א\"נ כו' נסרך.",
+  "before": "שירגיש בנקב כל דהו",
+  "after": "אי נמי מתוך שהריאה סמוכה",
+  "found": true,
+  "note": "left column"
+ },
+ {
+  "page": 338,
+  "found_on": 338,
+  "l": "א",
+  "lemma": "וי\"מ כו'.",
+  "before": "היא שיטת רש\"י והתוספות.",
+  "after": "וי\"מ דהא דקאמר היכי עבדינן",
+  "found": true,
+  "note": "left column"
+ },
+ {
+  "page": 340,
+  "found_on": 340,
+  "l": "א",
+  "lemma": "או גורדין",
+  "before": "לה בנפיחה עם הגלעות",
+  "after": "או גורדין הבשר עם הסירכא",
+  "found": true,
+  "note": "ד/ר in \"גורדין\" not fully clear in print; read per lemma"
+ },
+ {
+  "page": 340,
+  "found_on": 340,
+  "l": "ד",
+  "lemma": "ואם רובה מן האומא טריפה.",
+  "before": "וסירכא סריך באומא וכשירה.",
+  "after": "ואם רובא מן האומא טריפה.",
+  "found": true,
+  "note": ""
+ },
+ {
+  "page": 340,
+  "found_on": 340,
+  "l": "ל",
+  "lemma": "כי הוו.",
+  "before": "רב אמי ורב אסי",
+  "after": "כי הוו אזלי בשוקא דטבריא",
+  "found": true,
+  "note": "left column"
+ },
+ {
+  "page": 342,
+  "found_on": 342,
+  "l": "מ",
+  "lemma": "פלוגתא",
+  "before": "הסמפון ולית הילכתא כוותיה",
+  "after": ": אמר רב חלב טהור סותם.",
+  "found": true,
+  "note": "mark at end of siman (before the colon); then siman כט (numeral and \"[דף מט ע\"ב]\" omitted)"
+ },
+ {
+  "page": 342,
+  "found_on": 342,
+  "l": "ע",
+  "lemma": "הא דאתמר בגמרא לענין דבש הגלוי",
+  "before": "חיטי דכרכשא וטרפשא דליבא",
+  "after": ": אמר רב נחמן חימלא ובר",
+  "found": true,
+  "note": "mark at end of siman (after an asterisk, before the colon); then siman ל (numeral omitted)"
+ },
+ {
+  "page": 343,
+  "found_on": 343,
+  "l": "ו",
+  "lemma": "הוכיח ר\"י.",
+  "before": "לקמן גבי שמוטה ושחוטה",
+  "after": "הוכיח ר\"י מההוא דשחט הוושט",
+  "found": true,
+  "note": "reference \"(דף נד.)\" omitted from before"
+ },
+ {
+  "page": 343,
+  "found_on": 343,
+  "l": "ז",
+  "lemma": "חלחולת.",
+  "before": "מבהמה לבהמה: אמר זעירי",
+  "after": "חלחולת שניקבה כשירה הואיל והירכים",
+  "found": true,
+  "note": "mark right after siman opener \"לב אמר זעירי\"; the first two \"before\" words end the previous siman (numeral לב omitted)"
+ },
+ {
+  "page": 344,
+  "found_on": 344,
+  "l": "ק",
+  "lemma": "המע\"ה.",
+  "before": "לא הוגלד פי המכה",
+  "after": "המוציא מחבירו עליו הראיה. פי'",
+  "found": true,
+  "note": "mark in the last line of p.344 left column; \"הראיה. פי'\" begin p.345 right column (first letter of הראיה clipped in the scan, ה restored)"
+ },
+ {
+  "page": 345,
+  "found_on": 345,
+  "l": "ד",
+  "lemma": "אין חוששים משום ריסוק אברים.",
+  "before": "למעלה ובא ומצאה למטה",
+  "after": "אין חוששין משום ריסוק איברים.",
+  "found": true,
+  "note": "first of the two [ד] marks on the page (siman לה \"נפלה מן הגג\"); the second [ד] is before \"דחזא הושלא\""
+ },
+ {
+  "page": 350,
+  "found_on": 350,
+  "l": "א",
+  "lemma": "הא דאמר שמואל סימנין שנדלדלו ברובן.",
+  "before": "ספק קניא אימור קניא",
+  "after": ": אמר רב יהודה דרוסה שאמרו",
+  "found": true,
+  "note": "mark at end of siman מא (\"ספק קניא (רז) [ת] אימור קניא [א] :\"); then siman מב (numeral omitted)"
+ },
+ {
+  "page": 350,
+  "found_on": 350,
+  "l": "ד",
+  "lemma": "גורדי.",
+  "before": "דרב יהושע כל שהרופא",
+  "after": "גורדו ומעמידו על בשר חי.",
+  "found": true,
+  "note": "left column; ד/ר in \"גורדו\" read per lemma/Rashi (\"גורדו\")"
+ },
+ {
+  "page": 353,
+  "found_on": 353,
+  "l": "ה",
+  "lemma": "בעובי דינר זהב.",
+  "before": "נמי אם נשתייר בו",
+  "after": "כעובי דינר זהב כשרה: נטלו",
+  "found": true,
+  "note": "after \"כשרה\" an asterisk and \"[דף נה ע\"א]\" (omitted)"
+ },
+ {
+  "page": 353,
+  "found_on": 353,
+  "l": "ט",
+  "lemma": "כדאמרי' לעיל.",
+  "before": "טריפה. וגם בריאה פסול",
+  "after": "כדאמרינן לעיל בריאה דנפל תילחי.",
+  "found": true,
+  "note": "reference \"(דף נג:)\" omitted from after"
+ },
+ {
+  "page": 353,
+  "found_on": 353,
+  "l": "י",
+  "lemma": "או עבידי.",
+  "before": "נמי טריפה אי אסרחא",
+  "after": "או עכירי. וסבר דקאי גם",
+  "found": true,
+  "note": "print clearly \"עכירי\" (lemma in list: \"או עבידי.\"); footnote mark ב) after טריפה omitted"
+ },
+ {
+  "page": 353,
+  "found_on": 353,
+  "l": "ל",
+  "lemma": "בענבה בינונית.",
+  "before": "עד כפול. בגסה עד",
+  "after": "כענבה בינונית. ואיסורא דאורייתא הוא",
+  "found": true,
+  "note": "first letter printed as כ (\"כענבה\"); lemma has בענבה"
+ }
+]

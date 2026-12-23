@@ -1,0 +1,24 @@
+{
+ "page": 205,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"ט מהלכות מעשה הקרבנות הלכה ט]:",
+   "before": "",
+   "after": "אין בשלה אלא שלימה",
+   "note": "Entry printed at the top of the column with no bold serial mark (only the Ner Mitzva letter א); Gemara letter א at the very start of the page (no Gemara words before it on this page)"
+  },
+  {
+   "mark": "פד",
+   "text": "ב מיי' פט\"ו מהל' מאכלות אסורות הלכה כא [טוש\"ע י\"ד סימן צט סעיף א]:",
+   "before": "יוחאי מאן דאמר",
+   "after": "בששים סבר בשר ועצמות",
+   "note": ""
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "First entry (א) has no bold serial mark printed; \"mark\" left empty.",
+  "פד: EM in Rashi script - \"כא\" and \"סעיף א\" read א (open glyph), \"צט\" read צ; \"י\"ד\" without ו as printed."
+ ]
+}

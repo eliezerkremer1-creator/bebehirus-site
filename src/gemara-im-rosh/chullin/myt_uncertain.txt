@@ -1,0 +1,114 @@
+301: cont: 'דאדרב הונא' is printed as one word (so copied)
+301: note ב: the word 'גרסינן.' is in Rashi letters after the square lemma 'שחיטתו כשרה' (no period after the lemma); put at start of t
+301: note ג: lemma taken as 'פר"י ושוחט אף לכתחלה.' ('פר"י' appears square); 'גרס' starts the note text
+302: note ח: ends with a second sentence 'ה"ג שחיטתו כשרה:' in Rashi letters with no bracket letter of its own; kept inside note ח
+302: notes ט and ע: the opening 'ה"ג' is in Rashi letters before the square lemma; kept at the start of dh
+302: note צ: 'חייס' (final letter read as samekh/final-mem shape; could be 'חיים') - not ש
+302: note ז: first lemma word read 'והריאה'
+303: note ב: 'ואפי' דערל הייני דערל עבריין' - copied as it looks in print; 'הייני' ends with a short stroke (may be 'היינו'), and 'ואפי'' here may be a misprint for 'ופי''
+303: note ב: 'עבריין לאכול לתיאבון אין שחיטתו כשרה' - reads so in print (sense odd)
+303: note ט: bracketed word '[בגביה]' - second letter ג or נ unclear ([בנביה]?); 'שמשבית' as printed
+304: note ל: 'והמגיה' - read so in print (sense unclear)
+304: note פ: the whole note 'ה"ג לעשות עמו ביין נסך:' is in Rashi letters with no square lemma; dh left empty; 'ביין' could be 'כיין'
+304: note ו: cut off at page end (continues on next page)
+304: note ש: 'אבל בדבר שאין לח ושיוסר חלב הנדבק' copied as printed
+305: note ז: 'סימן ס'' - the letter after סימן read as ס (could be ח/מ)
+305: note י: 'אמרי לה לא בעיא הדחה' read as printed, not zoom-verified
+305: note ל: 'מהרי"ן חביב' transcribed as it appears (gershayim placement unusual)
+305: note ל: 'וא"כ לגלי דלא בעי הדחה' - word looks like לגלי in print (perhaps לגבי); copied as seen
+305: note נ: 'ודאי דים לנו' - word looks like דים (perhaps דיה/דיו); copied as seen
+305: note ע: after 'דרב פפא:' comes an unlettered lemma 'ה"ג הואיל וקליש אידי דממשמש ביה:' - kept inside note ע
+305: page 305 was not given a full second re-read pass tile by tile; only spot zooms
+306: note פ: 'אצל בר חבו' - copied as it appears in print (possibly a misprint for 'בי רבו')
+306: note ד: lemma end read as 'כו'.' (the כ looks like ב in print)
+306: letters restart at [א] after [ת] with no 'פרק ב' heading in the band, so perek kept 1
+306: no second full re-read pass was done on this page
+307: THE SCAN IS CUT AT THE RIGHT PAGE EDGE: the first letter of every right-column line is clipped and was restored from context. Restored first letters/words (lines 1-14 of right column): [ה], 'והתוספות', 'שמתה' (first letter a guess; could be דמתה), 'שלא', 'ניחא', 'בשחיטה', 'בין', 'הרי"ף', 'דכל' (first letter a guess; could be וכל/בכל), 'וכ"כ' (first letter a guess), 'בגמרא', 'ומטמאה' (first letter a guess), 'אמרינן', 'לאיסור'
+307: the bracket letter [נ] is printed twice in a row (before 'נוגע בסכין במפרקת' and before 'ואי לא בדק כו''); copied as printed
+307: note ס: lemma 'דאינו מומחין' copied as seen (perhaps דאינן)
+307: note ח: 'ומר סבר בחזקת איסור אמרינן כלומר ולאכילה' copied as seen
+307: last note (ס) is cut off at the page end ('...דמלתא דנהי') and continues on page 308
+307: no second full re-read pass was done on this page
+308: note ר: the square bracket opens inside the lemma ('דאוקמא [כו'.') and closes in the note ('...חזקה] אחרת'); copied as printed
+308: note ר: 'והתניא ברבי אומר' copied as seen
+308: note ה: 'דלוקא ברובא' - word looks like דלוקא in print (perhaps דדוקא); copied as seen
+308: note ג: 'מדחיות כל כך' copied as seen
+308: note ד: lemma read as 'דלא אכיל בשרא' (כ/ב unclear)
+308: letters restart at [א] after [ת] with no 'פרק ב' heading in the band, so perek kept 1
+308: no second full re-read pass was done on this page
+310: lettering restarts at [א] after [ת] (no 'פרק ב' heading in the band; perek left as 1)
+310: note ד: after its final colon comes an unlettered Rashi-script item 'ה"ג דרש חייא בר רב:' (kept at end of note ד text)
+310: note ה: no square-letter lemma; whole note is 'ה"ג והא אע"פ שמתחייב:' in Rashi script (dh left empty)
+310: note ח: after its final colon comes an unlettered item 'ה"ג חזרו וקנסו על השוכח:' (kept at end of note ח text)
+310: note ת: words 'אבימי חבריא מבקר בישיא הוה' read as printed, small print - worth a glance
+311: lettering restarts at [א] after [ת] (no 'פרק ב' heading in the band; perek left as 1)
+311: note נ: after its final colon comes an unlettered item 'ה"ג בשוגג יאכל ולא גזרינן שמא יבשל:' (kept at end of note נ text)
+311: note ס: 'דהביא חלילים למת' and 'דאוושא מילתא טובא' - small print, read by context
+311: note ג: 'רב ששת מלח גרמא גרמא תרי מ"ט לא' transcribed as printed (no 'ליה' seen)
+312: note ו: the opening 'ה"ג' is in Rashi script before the square lemma 'דאין הבשר יוצא.' (kept inside dh)
+312: note ט: 'ע"כ כלומר וא"כ הוי גזירה לגזירה' and 'ניחום ליה אגב אימיה' read as printed - small print
+312: note ט: 'מדלא מוקים ההוא דהדר כשהוחם' - final letter of 'מוקים' could be ם/ס
+313: note צ: no square-letter lemma; whole note is in Rashi script (two ה"ג readings). The word read 'הלבישן' (after 'כיצד') is unclear - letters look like ה-ל/צ-ב/כ-י-ש-ן
+313: note ת: 'שהעוף' (twice) is what is printed as far as I can see, though context would suggest 'שהעוקץ'
+313: note נ: 'אמר שברי לי' - printed so (first letter looks like ש)
+313: note ל: 'לגלות על צור' - printed so
+313: note ש: lemma first word read 'עולה' (could be 'עילה')
+313: note ג: lemma ends 'קורע כו'.' (כ/ב of כו' indistinct)
+314: note ט: 'סתם ללשון הרמב"ם' - first letter of 'ללשון' looks like ל (possibly כ: 'כלשון')
+314: note ז: 'ליכא להוכיח שתירצו הר"ן' - 'שתירצו' read with some doubt
+314: note ח: 'הולכה' in the lemma has a scan artefact (line) over it
+315: note צ: no square-letter lemma (starts 'גרסי' בגמ'' in Rashi script)
+315: note י: 'ה"ג' precedes the square lemma; I included it in dh
+315: note ת: 'דפסלי למעלה כו'.' may be a continuation of the lemma (print weight unclear); placed in t
+315: note ש: 'שייר בה כחוט' - כחוט read with slight doubt
+316: extra item with "heading": true = the centered closing line 'הדרן עלך הכל שוחטין' printed inside the band before 'פרק ב' (not a note)
+316: note מ: the whole of 'שחיטתו כשרה גרסינן: ה"ג השוחט ... שכל העורף כו'.' is printed in square letters, so it is all in dh (contains an internal colon)
+316: note ל: 'גרסינן בגמרא' appears in square letters too, so included in dh
+316: note ק: 'לענין גרם המיתה עצמו' / 'דאת"ה' / 'ודאמר כי זקן' - printed so
+316: note ת: 'בפרק בא סימן דף מ"ט' - printed so
+316: note א (end of perek 1): 'ודין התמד' - third letter read as מ (התמד)
+317: note ה: 'השוחט שני תנאים כו'' - the word read as תנאים (first letter ת/מ unclear; odd word, but that is what the print seems to show)
+317: note ה: lemma 'א"כ אסור' - the כ could be ב (א"ב); read as א"כ
+317: note ה: 'יש לגרוס' - final ס/ם indistinguishable in this font, read by context
+317: note ע: 'ממסמס' - final letter ס/ם indistinguishable, read by context
+317: note ע: 'דמאימר כלבא' as printed (not דמאימא)
+317: note ס: only 'ה"ג' is in square letters; the quoted reading 'והדר נשחט האמר רבה ושט.' is in Rashi script and was put in t
+317: the first notes of this page's band: continuation, then [ג] (no [א]/[ב] on this page)
+318: after note ר: the lemma 'שחט את הוושט ואח"כ נשמט הגרגרת וכו'.' is printed in square letters with NO bracket letter; entered as a separate note with l=''
+318: note ב: no period printed after the lemma 'משום דמנתח אבר אבר' (followed by 'גרס:')
+318: note ו: 'אגדיים וטלאים' as printed
+318: note ט: 'כשלא נקבו עד שכבר נתקררו' and 'בספר ד"ח' read as printed; not zoom-verified letter by letter
+318: this page was read at tile resolution with spot zooms only; ם/ס and ב/כ decided by context throughout
+319: continuation: 'ומן התימה' - the letter looks like ח (החימה) in the print; read התימה by context
+319: note ל: 'וא"נ אינם שוה' - the letter after the gershayim is narrow, read נ (could be וא"כ)
+319: two lemmas in square letters have NO bracket letter and were entered as separate notes with l='': 'ועוד דההוא תורא.' (after note פ) and 'אמר רב יהודה אמר רב.' (after note ר)
+319: note ת: 'תפשט הסיבוך ... מתפשט דמי' as printed
+319: note ב: 'ועיין בקיצור דהכא' and note א 'יותר הקשר' read at tile resolution only
+320: note י: only 'נ"ל דה"ג' is in square letters and no period is printed after it; the rest 'ורבי אושעיא והלכך אין לסמוך:' is Rashi script
+320: last item: lemma 'מנא ה"מ' in square letters with NO bracket letter and no period; entered as a separate note with l=''
+320: note צ: 'אבל ודאי דכי נמי מפרש' as printed
+320: note ר: 'באזמל' (first time in the note) vs 'באיזמל' (lemma and second time) - as printed, tile-resolution reading
+320: note ח: 'דפ"ג מה"ש' as printed
+321: note ג: 'לגזז' read as printed (not לגזוז); 'בצמר דעומד' - first letter ב/כ decided by context
+321: note ז: 'בד"ח' (first pass read בד"ה; ח/ה similar) - please verify
+321: note ע: 'צריכי לפרש' as printed (no final ן seen)
+322: notes ל, מ: the lemma has no period; the word 'גרס.' after it is printed in Rashi script, so it was put at the start of 't'
+322: note ו: 'נקט שחוטה בוושט ושמוטה בגרגרת' - ח/מ in שחוטה/שמוטה decided partly by context
+322: note ו: first pass read 'שמוטה ושחוטה' in the lemma (square letters) - looks right but verify order
+322: note נ is cut off at the page end (continues on 323)
+323: WHOLE RIGHT COLUMN: the scan p-323.png is clipped at the right edge, so the first 1-2 letters (or the opening bracket letter) of every right-column line are cut off and were restored from context. Restored line-starts: התירו / לכן / ליה / קודם / קודם / מידי / בשחיטת / [פ] / ראשון / אסורה / ר"ש / בין / שנולדו / [ש] / שאין / לעיל / נבילה / ששחט / הויא / [א] / לה / לקדירה / דלא / משכחת / מותר / [ד] / גירסת / גם / בהמה / תחלה
+323: bracket letters פ, ש, א (ונאכלים), ד are themselves clipped (only the closing bracket/part of letter visible) - inferred from sequence
+323: note ו: 'גם הרי"ף' - only the final ם is visible; could be 'גם' or 'וגם'
+323: note ח: 'תחלה כמו ברישא' - first letter clipped; only 'חלה' visible, 'תחלה' is a guess
+323: note ק (ומה שהקשה): 'ר"ש בן לקיש' - only '"ש' visible at line start
+323: note ת (דכיון): lemma has no period, 'גרס.' follows in Rashi script; 'דמוקים למתניתין' (could be דמוקי"ם/דמוכיח - read דמוקים); 'גרם לה ליפסל' final ם/ס unclear (looks like גרס, context = גרם); "דמי'" printed with an apostrophe-like mark (may be a footnote mark)
+323: note ת: 'נבילה וכי שחט' - first letters clipped, only 'בילה' visible
+323: notes ז and מ(first): the square-letter part is only 'ה"ג' with no period; the reading itself follows in Rashi script
+323: two consecutive notes are both printed with bracket letter [מ] (ה"ג שיאכל..., and מחצר כבד שלה) - transcribed as printed
+323: note ל: parentheses '(ורבינו נראה)' and '(רש"י במתני' וכן הר"ן)' as printed
+323: last note צ is cut off at the page end (continues on 324)
+324: after note ש ('ולאו דוקא:') comes 'אמרי גרס:' with NO bracket letter ('אמרי' in square letters, 'גרס:' in Rashi) - given as a separate item with l=""
+324: notes ת, ב: square part is only 'ה"ג' (no period); note ו: lemma 'מותר' has no period
+324: note ת bracket letter: read ת (could be ח) - by sequence ת
+324: note ו: 'להגיה מומר' - read מומר (מ/ת similar; could be מותר); 'וכן קאמר' as read
+324: cont item: 'ולא היתר משום כבודו דר"א' as read

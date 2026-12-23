@@ -1,0 +1,64 @@
+{
+ "page": 61,
+ "entries": [
+  {
+   "mark": "קצט",
+   "text": "א מיי' פ\"ב מהל' טומאת אוכלין הל' כד:",
+   "before": "נמי אלא מבלבלי",
+   "after": "ה\"נ מבלבלי: מתני' כל",
+   "note": "Mark 'א'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "ר",
+   "text": "ב מיי' פ\"ד מהל' עבדים הל\"א סמג עשין פה:",
+   "before": "במקום מכר דתניא",
+   "after": "קטנה מבת יום אחד",
+   "note": "Mark 'ב' (a Mesoret HaShas letter is printed before \"דתניא\"). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "רא",
+   "text": "ג מיי' פ\"א מהל' נערה בתולה הל\"ח סמג עשין נד טוש\"ע אה\"ע סי' קעז סעיף א בהגה\"ה:",
+   "before": "אין מכר וחכ\"א",
+   "after": "קטנה מבת ג' שנים",
+   "note": "Mark 'ג'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "רב",
+   "text": "ד מיי' פ\"א מהל' יבום הלי\"ח סמג עשין נ טוש\"ע אה\"ע סי' קסו סעיף ד:",
+   "before": "מקום שיש מיאון",
+   "after": "אין חליצה וכל מקום",
+   "note": "Mark 'ד'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "רג",
+   "text": "ה ו מיי' פי\"א מהל' גירושין הל\"ד (ומיי' פ\"ד מהל' עבדים הל\"א) סמג עשין נא טוש\"ע אה\"ע סי' קנה סעי' יב:",
+   "before": "מקום שיש חליצה",
+   "after": "אין מיאון: גמ' אמר",
+   "note": "Two marks: 'ה' given here; 'ו' after \"במקום חליצה דתניא\" before \"עד מתי הבת ממאנת\" (a Mesoret HaShas letter is printed before \"דתניא\"). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "רד",
+   "text": "ז מיי' פ\"ה מהל' שבת הל' כא:",
+   "before": "הבדלה אין תקיעה",
+   "after": "יו\"ט שחל להיות בע\"ש",
+   "note": "Mark 'ז' (a Mesoret HaShas letter is printed just before it). Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "רה",
+   "text": "ח ט מיי' שם פכ\"ט הל' כב סמג עשין פט טור או\"ח סי' תעג:",
+   "before": "תוקעין כיצד מבדילין",
+   "after": "המבדיל בין קודש לקודש",
+   "note": "Two marks: 'ח' given here; 'ט' after \"לה א\"ר יהודה\" before \"בחתימתה וכן אמר ר\"נ\". Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  },
+  {
+   "mark": "רו",
+   "text": "י מיי' שם הל' (ג) [כח] סמג שם טוש\"ע או\"ח סי' תלא סעיף א:",
+   "before": "כוותיה א\"ר זירא",
+   "after": "יו\"ט שחל להיות באמצע",
+   "note": "Mark 'י'. Gemara mark is the small Ner Mitzva letter (square type); the serial number is not printed in the Gemara."
+  }
+ ],
+ "uncertain": [
+  "רו: 'סי' תלא' copied as read."
+ ]
+}

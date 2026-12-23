@@ -1,0 +1,47 @@
+{
+ "page": 253,
+ "entries": [
+  {
+   "mark": "",
+   "text": "א [מיי' פ\"א מהל' אבות הטומאות הל' ט]:",
+   "before": "תני ר' חייא",
+   "after": "אוזן חמור שטלאה לקופתו",
+   "note": "No bold serial mark printed for this entry (bracketed addition, begins with the Ner Mitzva letter). Gemara letter א"
+  },
+  {
+   "mark": "",
+   "text": "ב [מיי' שם]:",
+   "before": "אמר רבי ינאי",
+   "after": "ארבעת מילין (רבי אבהו",
+   "note": "No bold serial mark printed for this entry (bracketed addition, begins with the Ner Mitzva letter). Gemara letter ב, at the start of a line"
+  },
+  {
+   "mark": "מד",
+   "text": "ג מיי' פ\"ח מהל' בכורים הל' יא:",
+   "before": "דריש לקיש אמר)",
+   "after": "לגבל ולתפלה ולנטילת ידים",
+   "note": "Gemara letter ג (a Mesoret mark preceding it omitted)"
+  },
+  {
+   "mark": "מה",
+   "text": "ד מיי' פ\"ד מהל' תפלה הל' ב [ג] סמג עשין יט טוש\"ע א\"ח סי' צב סעיף ד [וטור א\"ח סי' רלג]:",
+   "before": "לקיש אמר) לגבל",
+   "after": "ולתפלה ולנטילת ידים ארבעת",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "מו",
+   "text": "ה (מיי' פ\"ו מהל' ברכות טוש\"ע א\"ח סימן קסג סעיף א) [ברמב\"ם לא נזכר מזה גם בטור לא נזכר]:",
+   "before": "אמר) לגבל ולתפלה",
+   "after": "ולנטילת ידים ארבעת מילין",
+   "note": "Gemara letter ה"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "The first two entries (Ner Mitzva א, ב) are printed in brackets at the top of the column with no bold serial mark; 'mark' left empty.",
+  "א: 'פ\"א' - Rashi-script א.",
+  "מה: 'סי' צב' - in this Rashi-script font צ looks almost like ל (compare 'צירן' in Rashi on the same page); read as צב; '[ג]' after 'הל' ב' copied as printed.",
+  "מו: the parenthesis after 'ה' opens '(מיי'' and closes after 'סעיף א)' as printed."
+ ]
+}

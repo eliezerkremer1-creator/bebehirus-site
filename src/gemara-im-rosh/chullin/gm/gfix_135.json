@@ -1,0 +1,10 @@
+{
+ "page": 135,
+ "words_checked": 455,
+ "fixes": [],
+ "notes": [
+  "Every Gemara line read from enlarged tiles and compared word by word; in addition the word count of every printed line was checked mechanically (word blobs per line vs. the typed words), all lines agree.",
+  "Spelling only (not counted as a fix, plene/defective): typed 'כך סמני דגים' - the print has 'כך סימני דגים' with yod.",
+  "All דאה/ראה/דיה/איה words checked at higher zoom - they agree with the typed text."
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "page": 165,
+ "words_checked": 386,
+ "fixes": [],
+ "notes": [
+  "COVERAGE: the print's Rashi on this amud begins with the dibur 'ועוד. קשיא לי עלה דהא דקתני נוהג בכלאים האמר רבא כו':' which the typed text has at the end of rashi_164 (see note there); it matches the print. Otherwise exact: 'אינו אלא להוציא את הכלאים' ... 'מה היה לו להשיב על בנין אב הראשון:'.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

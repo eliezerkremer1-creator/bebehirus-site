@@ -1,0 +1,14 @@
+{
+ "page": 41,
+ "words_checked": 514,
+ "fixes": [
+  {
+   "old": "כולהו משום שכשדוחקין אותם קיסמין ניתזין",
+   "new": "כולהו משום שכשדוחקין אותה קיסמין ניתזין",
+   "why": "print reads אותה (final letter ה, confirmed at 4x), not אותם"
+  }
+ ],
+ "notes": [
+  "Coverage matches exactly (לענין שחיטה מאי ... בירושלים בכל יום)."
+ ]
+}

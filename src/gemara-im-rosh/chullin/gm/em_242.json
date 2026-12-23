@@ -1,0 +1,53 @@
+{
+ "page": 242,
+ "entries": [
+  {
+   "mark": "קיז",
+   "text": "א מיי' פ\"ג מהל' מעילה הל\"ח:",
+   "before": "חומר בחלב שהחלב",
+   "after": "מועלין בו וחייבין עליו",
+   "note": "Gemara letter א at the very start of the Gemara text of this page; the 3 before-words are the end of the Gemara on the previous page (p-241)"
+  },
+  {
+   "mark": "קיח",
+   "text": "ב מיי' פ\"ח מהל' פסולי המוקדשין הלכה ז:",
+   "before": "וחייבין עליו משום",
+   "after": "פיגול ונותר וטמא מה",
+   "note": ""
+  },
+  {
+   "mark": "קיט",
+   "text": "ג מיי' שם הלי\"ז:",
+   "before": "עליו משום פיגול",
+   "after": "ונותר וטמא מה שאין",
+   "note": ""
+  },
+  {
+   "mark": "קכ",
+   "text": "ד מיי' שם והל' כד ופ\"ב מהל' מעילה הלכה יח:",
+   "before": "פיגול ונותר וטמא",
+   "after": "מה שאין כן בדם",
+   "note": ""
+  },
+  {
+   "mark": "קכא",
+   "text": "ה מיי' פ\"ז מהל' מאכלות אסורות הל\"א [ופ\"ב הל\"ב] סמג לאוין קלא טוש\"ע יו\"ד סי' סד סעי' א:",
+   "before": "טמאים ובין טהורים",
+   "after": "וחלב אינו נוהג אלא",
+   "note": ""
+  },
+  {
+   "mark": "קכב",
+   "text": "ו מיי' פ\"ח מהל' כלי המקדש הל\"ה:",
+   "before": "דאמרי והניחם שם",
+   "after": "מלמד שטעונין גניזה אלא",
+   "note": "The typed text has the verse reference \"(ויקרא טז, כג)\" before והניחם; not printed in the Gemara of the scan, left out of before (Torah Or mark omitted)."
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "Rashi-script א/ח read by shape: קיז \"הל\"ח\" (no tick = ח), קכ \"יח\", קכא \"הל\"א\", \"קלא\", \"סעי' א\" (tick = א).",
+  "קכא: \"פ\"ז\" - ז/ו uncertain.",
+  "קכב: Gemara letter ו before \"מלמד\" is thin (looks like a yod)."
+ ]
+}

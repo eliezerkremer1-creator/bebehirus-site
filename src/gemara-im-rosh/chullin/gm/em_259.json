@@ -1,0 +1,24 @@
+{
+ "page": 259,
+ "entries": [
+  {
+   "mark": "סא",
+   "text": "א מיי' פ\"ב מהל' טומאת מת הל' יא:",
+   "before": "ר' יוסי אומר",
+   "after": "מלא תרווד רקב מטמא",
+   "note": "Gemara letter א"
+  },
+  {
+   "mark": "סב",
+   "text": "ב מיי' פי\"ח שם הלכה ד:",
+   "before": "ומנא תימרא דתנן",
+   "after": "תיבת המגדל שיש בה",
+   "note": "Gemara letter ב (a parenthesized Mesoret mark before דתנן omitted)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s); before/after are given around that letter.",
+  "סא: 'הל' יא' - Rashi-script א (resembles ח)",
+  "סב: 'פי\"ח' read as ח (flat top, as in other פ\"ח)"
+ ]
+}

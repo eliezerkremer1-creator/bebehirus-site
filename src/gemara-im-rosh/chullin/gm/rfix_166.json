@@ -1,0 +1,9 @@
+{
+ "page": 166,
+ "words_checked": 352,
+ "fixes": [],
+ "notes": [
+  "Coverage exact: 'ואזדא שמואל לטעמיה' ... 'כולן שוין שבכולן יש ב' צדדים:'.",
+  "Method: every line read on 2x tiles (wide lines split in two overlapping halves), every difference re-checked at 3-4x."
+ ]
+}

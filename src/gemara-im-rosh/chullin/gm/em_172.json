@@ -1,0 +1,53 @@
+{
+ "page": 172,
+ "entries": [
+  {
+   "mark": "טו",
+   "text": "א מיי' פ\"י מהלכות רוצח הלכה ח:",
+   "before": "ראויה היא והתנן",
+   "after": "נמצא ההורג עד שלא",
+   "note": "Gemara letter א (a parenthesized Mesoret mark before והתנן omitted)"
+  },
+  {
+   "mark": "טז",
+   "text": "ב מיי' שם הלכה ו:",
+   "before": "ונסבין חבריא לומר",
+   "after": "ירידתה לנחל איתן אוסרתה",
+   "note": "Gemara letter ב"
+  },
+  {
+   "mark": "יז",
+   "text": "ג מיי' פי\"א מהל' טומאת צרעת הל' ז:",
+   "before": "רבי יוחנן אמר",
+   "after": "משעת שחיטה ורשב\"ל אמר",
+   "note": "Gemara letter ג at the start of a line"
+  },
+  {
+   "mark": "יח",
+   "text": "ד מיי' פי\"ב מהל' שחיטה הל' יג סמג לאוין קמט טוש\"ע י\"ד סי' טז סעיף ו:",
+   "before": "אינה משנה: מתני'",
+   "after": "שנים שלקחו פרה ובנה",
+   "note": "Gemara letter ד"
+  },
+  {
+   "mark": "יט",
+   "text": "ה ו מיי' שם הל' יב:",
+   "before": "דקאכיל בשרא: מתני'",
+   "after": "שחט פרה ואח\"כ שני",
+   "note": "Gemara letter ה here; ו before 'שחטה ואת בתה' (before: 'סופג את הארבעים', after: 'שחטה ואת בתה ואת'; a parenthesized Mesoret mark before it omitted)"
+  },
+  {
+   "mark": "כ",
+   "text": "ז מיי' שם סמג שם טוש\"ע שם סעיף א:",
+   "before": "אותו ואת בנו",
+   "after": "אותו ואת אמו מנין",
+   "note": "Gemara letter ז (print broken)"
+  }
+ ],
+ "uncertain": [
+  "In the Gemara text the reference is printed as the small Ner Mitzva letter(s), not as the bold serial mark; before/after are given around that letter.",
+  "טו: \"פ\"י\" - only two short strokes visible after פ; read as פ\"י (Rotzeach ch. 10)",
+  "יט: Gemara letter ו before \"שחטה ואת בתה\" is a thin small glyph right after the parenthesized Mesoret mark (ו)",
+  "כ: Gemara letter ז before \"אותו ואת אמו\" is broken in the scan (read as ז by sequence)"
+ ]
+}

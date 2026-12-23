@@ -1,0 +1,16 @@
+{
+ "page": 336,
+ "perek": 3,
+ "first_words": "כטרפא דאסא טריפה אבל פחות מטרפא",
+ "last_words": "בועות דהא מכשרינן כי שפכי להדדי.",
+ "words_checked": 211,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "וכן כתב בעל הלכות דבועא",
+   "new": "כתב בעל הלכות דבועא",
+   "why": "print: (וכן) in round parentheses = delete"
+  }
+ ],
+ "notes": []
+}

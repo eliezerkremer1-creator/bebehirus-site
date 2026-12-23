@@ -1,0 +1,18 @@
+{
+ "page": 325,
+ "perek": 3,
+ "first_words": "אלו טריפות בבהמות. נקובת הוושט. ופסוקת",
+ "last_words": "זה מזה ואין ללמוד אלו מאלו",
+ "words_checked": 287,
+ "fixes": [
+  {
+   "perek": 3,
+   "old": "ניקב קרום של מוח נוקב הלב",
+   "new": "ניקב קרום של מוח ניקב הלב",
+   "why": "print: ניקב הלב (typed נוקב)"
+  }
+ ],
+ "notes": [
+  "Rosh block begins with the end of chapter 2 (skipped); checked from the chapter 3 opening."
+ ]
+}
