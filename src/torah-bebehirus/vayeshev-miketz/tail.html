@@ -1,0 +1,29 @@
+</div></main>
+<script>
+(function(){
+  var KEY='tb-vayeshev-pos';
+  function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  var secs=[].slice.call(document.querySelectorAll('.ps'));
+  var saved=get();
+  if(saved && !location.hash){
+    var el=document.getElementById(saved);
+    if(el){
+      var lab=el.querySelector('.pn');var ch=el.previousElementSibling;
+      var chName='';var n=el;while(n){if(n.classList&&n.classList.contains('ch')){chName=n.textContent;break}n=n.previousElementSibling}
+      document.getElementById('resume-t').textContent='הפסקת ב'+chName+(lab?', פסוק '+lab.textContent:'');
+      document.getElementById('resume').classList.add('on');
+      document.getElementById('resume-b').addEventListener('click',function(){el.scrollIntoView({block:'start'});document.getElementById('resume').classList.remove('on')});
+      setTimeout(function(){el.scrollIntoView({block:'start',behavior:'auto'})},50);
+    }
+  }
+  var t=null;
+  window.addEventListener('scroll',function(){
+    if(t)return; t=setTimeout(function(){t=null;
+      var top=80,best=null;
+      for(var i=0;i<secs.length;i++){var r=secs[i].getBoundingClientRect(); if(r.bottom>top){best=secs[i];break}}
+      if(best)set(best.id);
+    },400);
+  },{passive:true});
+})();
+</script>
