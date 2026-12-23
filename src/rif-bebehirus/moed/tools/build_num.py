@@ -1,6 +1,6 @@
 import sys,fitz,glob,os,collections
 sys.path.insert(0,'/home/claude/er')
-import patch as P, addhag as A, rn2, renum as R
+import patch as P, addhag as A, rn2, renum as R, hl, hchk
 from specs import SPECS as ER_SPECS
 def N(key,word,dh,text,nth=0): return dict(key=key,word=word,dh=dh,text=text,nth=nth)
 NOTES={
@@ -15,6 +15,7 @@ NOTES={
    N('מקום שנהגו שלא לעשות','לעשות','שלא לעשות','כדי שלא יהא טרוד במלאכה וישכח ביעור חמצו ושחיטת הפסח ותקון מצה לצורך הלילה דמצוה לטרוח מבעוד יום כדי להסב מהר כדאמר בפרק בתרא (דף קט:) חוטפין מצה בלילי פסחים בשביל תינוקות שלא ישנו:')],
  'סוכה':[N('טלטול בעלמא','בעלמא','טלטול בעלמא','אין בו צד איסור אלא כמטלטל עצים וכיון דמן התורה הוא במקדש כל שבעה למה אסרוהו מה סייג לתורה מצאו בו:'),N('בקי ללמוד','ללמוד','ללמוד','נענועו או ברכתו:')],
  'ביצה':[N('כל המחוסר צידה','צידה','המחוסר צידה','שצריך לצודו:')],
+ 'מגילה':[],
  'מועד קטן':[N('בין קיבולת בין שאינה','קיבולת','קיבולת','לעשות בכך וכך (שרי):')],
 }
 def find13(doc,key):
@@ -27,20 +28,31 @@ ER_TAGDOC=fitz.open("/home/claude/er/z/עירובין/מהדורה רגילה/ר
 PE_TAGDOC=fitz.open("/home/claude/er/z/פסחים/מהדורה רגילה/רי״ף פסחים – שלם.pdf"); PE_TAG=(PE_TAGDOC,31,fitz.Rect(484.2,566.6,517.8,578.0),574.8)
 PE_SPEC=dict(pagekey='כגון כותח הבבלי',linekey='כגון כותח הבבלי',Ytop=366,Yc=561,U=7.5,D=5.5,base0=565.65,
   body='"תערובת חמץ עוברים עליו משום בל יראה ובל ימצא כגון המורייס וכותח הבבלי"',ref='(שו"ע או"ח סי\' תמ"ב סעי\' א\').')
+MG_TAGDOC=fitz.open('/home/claude/er/z/מגילה/מהדורה רגילה/רי״ף מגילה – שלם.pdf'); MG_TAG=(MG_TAGDOC,55,fitz.Rect(479.9,449.0,518.9,459.4),456.7)
+MG_SPEC=dict(pagekey='רשאין לעקור רגליהם',linekey='שיגמור ש',Ytop=345,Yc=551.0,U=26.0,D=0,base0=534.5,
+  body='"ויש מי שאומר שצריכין להמתין עד שיסיימו הצבור לענות אמן אחר ברכת שים שלום (וכן המנהג)"',ref='(שו"ע ורמ"א או"ח סימן קכ"ח סעיף ט"ז).')
 BE_FIX=[('ואשתו פסקון רב','ואשתו פסק רב'),('לילך ולוא אסרינן','לילך ולא אסרינן')]
 def build(m,ed,f,out,verbose=False):
     tmp='/tmp/_b1.pdf'; P.patch(f,tmp)
     if m=='ביצה': P.patch(tmp,'/tmp/_b2.pdf',FIX=BE_FIX,force=True); tmp='/tmp/_b2.pdf'
     doc=fitz.open(tmp)
+    pm0=hchk.pagemap(doc)
     notes=rn2.locate(doc,[dict(n) for n in NOTES[m]])
     log=[]
     if notes:
         info,pp,shift=rn2.plan(doc,notes)
         nch,sq=rn2.renumber(doc,info,pp,shift); log.append(('renumbered',nch,'squeezed',sq))
     A.find_page=find13
-    if m=='עירובין':
-        for sp in ER_SPECS: log.append(('hag',sp['id'],A.apply(doc,dict(sp),ER_TAG)))
-    if m=='פסחים': log.append(('hag',A.apply(doc,dict(PE_SPEC),PE_TAG,find13)))
+    specs=[(dict(sp),ER_TAG) for sp in ER_SPECS] if m=='עירובין' else [(dict(PE_SPEC),PE_TAG)] if m=='פסחים' else [(dict(MG_SPEC),MG_TAG)] if m=='מגילה' else []
+    stars=[]
+    for sp,tag in specs:
+        pos=A.star_pos(doc,sp,find13)
+        if pos: pos['spec']=sp; pos['tag']=tag; stars.append(pos)
+    if stars:
+        hinfo,pm,hshift=hl.plan(doc,stars,pm0)
+        log.append(('relettered',)+hl.reletter(doc,hinfo,pm,hshift))
+        for st in stars:
+            st['spec']['mark']=st['letter']; log.append(('hag',st['letter'],A.apply(doc,st['spec'],st['tag'],find13)))
     if notes:
         # addhag may have shifted nothing in the Rif; relocate notes (page objects changed) keeping numbers
         loc2={ (n['key'],n.get('nth',0)):n for n in rn2.locate(doc,[dict(n) for n in NOTES[m]])}
@@ -57,6 +69,9 @@ def build(m,ed,f,out,verbose=False):
         ms={x['n'] for x in pg['markers']}; ls=[x['n'] for x in pg['labels']]; prev={x['n'] for x in info[i-1]['markers']} if i else set()
         ex=[x for x in ls if x not in ms and x not in prev]; mi=[x for x in ms if x not in set(ls)]
         if ex or mi: bad.append((pg['pno']+1,ex,mi))
+    hi,hpm,hprobs,hbad,hstars=hchk.check(d2)
+    order=[pg['pno']+1 for pg in hi if [l['t'] for l in pg['labels'] if l['t'] in [m['t'] for m in pg['markers']]]!=[m['t'] for m in pg['markers']]]
+    if hprobs or hbad or hstars or order: bad=bad+[('H',hprobs,hbad,hstars,order)]
     return log,probs,bad
 if __name__=='__main__':
     only=sys.argv[1:]

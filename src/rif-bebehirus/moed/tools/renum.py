@@ -18,6 +18,12 @@ def scan(doc,thr=275.0):
                     info['markers'].append(dict(n=int(t),bbox=bb,org=s['origin'],bold='Bold' in s['font'],key=(0 if xc>thr else 1,round(s['origin'][1],0),-xc)))
                 elif s['font'].startswith('DejaVu') and 'Bold' in s['font'] and abs(s['size']-9.5)<0.1 and bb[2]>529 and bb[1]>rb-2 and bb[3]<800:
                     info['labels'].append(dict(n=int(t),bbox=bb,org=s['origin']))
+            for k in ('markers','labels'):
+                seen=set(); u=[]
+                for m in info[k]:
+                    kk=(m['n'],round(m['bbox'][0]),round(m['bbox'][1]))
+                    if kk not in seen: seen.add(kk); u.append(m)
+                info[k]=u
             info['markers'].sort(key=lambda m:m['key']); info['labels'].sort(key=lambda m:m['org'][1])
         out.append(info)
     return out

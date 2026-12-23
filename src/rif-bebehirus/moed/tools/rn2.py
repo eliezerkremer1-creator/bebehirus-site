@@ -164,27 +164,39 @@ def add_notes(doc,group,maxbot=791.5,mingap=12.0,dmax=1.3,verbose=False):
         if split>ys[i-1]+3.4: bands.append((ys[i-1]+3.4,split,-U-i*dl+before(i-1)*lead))
         bands.append((split,ys[i]+3.4,newy[i]-ys[i]))
     bands.append((ys[-1]+3.4,800,newy[-1]-ys[-1])); bands.append((800,H,0.0))
-    for a,b,dy in bands:
-        if b>a+0.05: page.show_pdf_page(fitz.Rect(0,a+dy,W,b+dy),src,0,clip=fitz.Rect(0,a,W,b))
-    rep=[]
-    # marker in the Rif: shift the rest of the line to the left
-    for n in sorted(group,key=lambda n:n['wx']):   # leftmost first so shifts on same line don't collide
+    # marker operations in the Rif (computed first, so the moved pieces can be left out of the fixed band)
+    ops=[]
+    for n in sorted(group,key=lambda n:n['wx']):
         lab=str(n['num']); mw=D4.text_length(lab,fontsize=7.5); base=n['base']; wx=n['wx']; col=n['col']
         def incol(s): return (s['bbox'][0]>283) if col==0 else (s['bbox'][2]<264)
         linesp=[s for s in sp if s['text'].strip() and incol(s) and s['bbox'][0]<wx-0.5 and s['bbox'][1]<rifbot and base-11<(s['bbox'][1]+s['bbox'][3])/2<base+3 and s['size']<16]
-        sup=[]
-        lineleft=min([s['bbox'][0] for s in linesp+sup] or [wx])
+        lineleft=min([s['bbox'][0] for s in linesp] or [wx])
         colL=46.0 if col==1 else 293.5
-        slack=lineleft-(colL-8.0)
-        sx=1.0
+        slack=lineleft-(colL-8.0); sx=1.0; Rr=None; dx=0.0
         if lineleft<wx-0.6:
             if slack<mw: sx=max(0.5,slack/mw) if slack>2 else 0.5
-            dx=mw*sx
-            Rr=fitz.Rect(lineleft-1.0,base-13.6,wx-0.05,base+5.4)
-            page.draw_rect(Rr,color=None,fill=(1,1,1))
-            page.show_pdf_page(fitz.Rect(Rr.x0-dx,Rr.y0,Rr.x1-dx,Rr.y1),src,0,clip=Rr)
-        draw_num(page,lab,wx,base-3.7,D4,7.5,mw*sx if sx<1 else None)
-        rep.append((lab,round(sx,2),round(slack,1)))
+            dx=mw*sx; Rr=fitz.Rect(lineleft-1.0,base-13.6,wx-0.05,base+5.4)
+        ops.append(dict(lab=lab,mw=mw,base=base,wx=wx,sx=sx,Rr=Rr,dx=dx,slack=slack))
+    regs=sorted([o['Rr'] for o in ops if o['Rr'] is not None],key=lambda r:r.y0)
+    overlap=any(regs[i].y1>regs[i+1].y0 for i in range(len(regs)-1))
+    def show(a,b,dy,x0=0,x1=None):
+        x1=W if x1 is None else x1
+        if b>a+0.05 and x1>x0+0.05: page.show_pdf_page(fitz.Rect(x0,a+dy,x1,b+dy),src,0,clip=fitz.Rect(x0,a,x1,b))
+    for a,b,dy in bands:
+        if a==0 and regs and not overlap:
+            y=0.0
+            for r in regs:
+                show(y,r.y0,0); show(r.y0,r.y1,0,0,r.x0); show(r.y0,r.y1,0,r.x1,W); y=r.y1
+            show(y,b,0)
+        else: show(a,b,dy)
+    rep=[]
+    for o in ops:
+        if o['Rr'] is not None:
+            Rr=o['Rr']
+            if overlap: page.draw_rect(Rr,color=None,fill=(1,1,1))
+            page.show_pdf_page(fitz.Rect(Rr.x0-o['dx'],Rr.y0,Rr.x1-o['dx'],Rr.y1),src,0,clip=Rr)
+        draw_num(page,o['lab'],o['wx'],o['base']-3.7,D4,7.5,o['mw']*o['sx'] if o['sx']<1 else None)
+        rep.append((o['lab'],round(o['sx'],2),round(o['slack'],1)))
     tw=fitz.TextWriter(page.rect)
     for k,(n,(lab,labw,dhx,spw,lines)) in enumerate(zip(group,lays)):
         idx=ins[k]; prevnew=sum(len(lays[j][4]) for j in range(k) if ins[j]<=idx)

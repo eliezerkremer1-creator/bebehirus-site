@@ -30,24 +30,28 @@ def layout(body,ref,first_w,full_w):
         curw+= (sp if cur else 0)+w; cur.append(t)
     lines.append((cur,avail))
     return lines,sp
-def draw_hagaha(page,srcdoc,tagsrc,body,ref,base0,lead=12.95):
+def draw_hagaha(page,srcdoc,tagsrc,body,ref,base0,lead=12.95,mark=None):
     """first baseline base0; returns number of lines"""
     tp,trect,tbase=tagsrc
     XB=trect.x0-1.9
     lines,sp=layout(body,ref,XB-XL,XR-XL)
     tw=fitz.TextWriter(page.rect)
     # marker
-    m='(*)'; mw=D7.text_length(m,fontsize=9.6)
-    tw.append((XR-mw,base0),m,font=D7,fontsize=9.6)
+    m='(*)'; mw=D7.text_length(m,fontsize=9.6); shx=0.0
+    if mark:
+        pw=D7.text_length('(',fontsize=9.6); lw=F7.text_length(mark,fontsize=9.6); w2=2*pw+lw; shx=max(0.0,w2-mw)
+        tw.append((XR-w2,base0),'(',font=D7,fontsize=9.6); tw.append((XR-w2+pw,base0),mark,font=F7,fontsize=9.6); tw.append((XR-pw,base0),')',font=D7,fontsize=9.6)
+    else: tw.append((XR-mw,base0),m,font=D7,fontsize=9.6)
     # tag clone
     dy=base0-tbase
-    page.show_pdf_page(fitz.Rect(trect.x0,trect.y0+dy,trect.x1,trect.y1+dy),srcdoc,tp,clip=trect)
+    page.show_pdf_page(fitz.Rect(trect.x0-shx,trect.y0+dy,trect.x1-shx,trect.y1+dy),srcdoc,tp,clip=trect)
     for i,(toksl,avail) in enumerate(lines):
         y=base0+i*lead
-        xr=XB if i==0 else XR
+        xr=(XB-shx) if i==0 else XR
+        if i==0: avail=avail-shx
         tot=sum(wwidth(*t) for t in toksl)
         gap=sp
-        if i<len(lines)-1 and len(toksl)>1: gap=(avail-tot)/(len(toksl)-1)
+        if len(toksl)>1 and (i<len(lines)-1 or tot+sp*(len(toksl)-1)>avail): gap=(avail-tot)/(len(toksl)-1)
         x=xr
         for (w,bold,size) in toksl:
             for f,t in runs(w,bold):
@@ -92,11 +96,21 @@ def apply(doc,spec,tagsrc_doc,find=None):
         np.show_pdf_page(fitz.Rect(0,y0+dy,W,y1+dy),src,0,clip=clip)
     band(0,Ytop,0); band(Ytop,Yc,-U); band(Yc,800,D); band(800,H,0)
     # rif marker
-    tw=fitz.TextWriter(np.rect); m='(*)'; mw=D7.text_length(m,fontsize=8.0)
-    tw.append((minx-mw-1.0,by-4.0),m,font=D7,fontsize=8.0); tw.write_text(np,color=(0,0,0))
+    tw=fitz.TextWriter(np.rect); m='(*)'; mw=D7.text_length(m,fontsize=8.0); mk=spec.get('mark')
+    if mk:
+        pw=D7.text_length('(',fontsize=8.0); lw=F7.text_length(mk,fontsize=8.0); x=minx-(2*pw+lw)-0.3
+        tw.append((x,by-4.0),'(',font=D7,fontsize=8.0); tw.append((x+pw,by-4.0),mk,font=F7,fontsize=8.0); tw.append((x+pw+lw,by-4.0),')',font=D7,fontsize=8.0)
+    else: tw.append((minx-mw-1.0,by-4.0),m,font=D7,fontsize=8.0)
+    tw.write_text(np,color=(0,0,0))
     # tag source
     tdoc,tpno,trect,tbase=tagsrc_doc
-    n=draw_hagaha(np,tdoc,(tpno,trect,tbase),spec['body'],spec['ref'],spec['base0'])
+    n=draw_hagaha(np,tdoc,(tpno,trect,tbase),spec['body'],spec['ref'],spec['base0'],mark=spec.get('mark'))
     if spec.get('rule'):
         y=spec['rule']; np.draw_rect(fitz.Rect(XL,y,XR,y+0.6),color=None,fill=(0,0,0))
     return pno,n
+
+def star_pos(doc,spec,find=None):
+    f=find or find_page; pno=f(doc,spec['pagekey'])
+    if pno is None: return None
+    by,minx,right=vline(doc[pno],spec['linekey'])
+    return dict(pno=pno,key=(0 if right else 1,round(by,0),-(minx-6.0)))
