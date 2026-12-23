@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מה אבא רוצה מאיתנו</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a printed sefer. Sha'ar-blatt title, one reading column, quotes set as framed "lashon" blocks, yesod lines in gold-ruled boxes. */
+:root{
+  color-scheme: light;
+  --paper:#f6f7f4;
+  --page:#ffffff;
+  --ink:#16223a;
+  --ink-soft:#4a566e;
+  --navy:#1b2f57;
+  --gold:#a8822b;
+  --gold-soft:#efe6cf;
+  --rule:#d5d9e2;
+  --display:"Frank Ruhl Libre","David","Narkisim","Times New Roman",serif;
+  --body:"Noto Serif Hebrew","Frank Ruhl Libre","David","Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.85}
+a{color:var(--navy)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* title page */
+.shaar{background:var(--navy);color:#fff;padding:44px 16px 40px;text-align:center}
+.shaar-frame{max-width:720px;margin:0 auto;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;padding:34px 20px 30px}
+.shaar h1{font-family:var(--display);font-weight:900;font-size:clamp(38px,8vw,68px);line-height:1.15;margin:0 0 10px;text-wrap:balance}
+.shaar .sub{font-family:var(--display);font-size:clamp(17px,3vw,22px);color:#e9dcb6;margin:0}
+.shaar .pasuk{font-family:var(--display);font-size:clamp(17px,2.8vw,21px);line-height:1.8;margin:22px auto 0;max-width:36em;color:#f4f1e6}
+.shaar .pasuk span{display:block;font-size:.8em;color:#e9dcb6;margin-top:6px}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:5;background:var(--page);border-bottom:1px solid var(--rule)}
+nav.top ul{list-style:none;margin:0 auto;padding:8px 16px;max-width:980px;display:flex;flex-wrap:wrap;gap:6px 8px;justify-content:center}
+nav.top a{display:block;padding:5px 13px;border-radius:999px;text-decoration:none;font-family:var(--display);font-weight:500;font-size:17px;color:var(--navy);border:1px solid transparent}
+nav.top a:hover{border-color:var(--gold);background:var(--gold-soft)}
+
+main{max-width:800px;margin:0 auto;padding:28px 16px 80px;display:flex;flex-direction:column;gap:36px}
+section.block{background:var(--page);border:1px solid var(--rule);border-radius:6px;padding:30px clamp(18px,4vw,44px) 34px;scroll-margin-top:64px}
+.eyebrow{font-family:var(--display);color:var(--gold);font-weight:700;font-size:17px;letter-spacing:.04em;margin:0}
+h2{font-family:var(--display);font-weight:900;font-size:clamp(30px,5vw,42px);line-height:1.2;margin:2px 0 18px;color:var(--navy);text-wrap:balance}
+h2::after{content:"";display:block;width:84px;height:3px;background:var(--gold);margin-top:12px}
+h3{font-family:var(--display);font-weight:700;font-size:clamp(24px,3.6vw,30px);line-height:1.3;color:var(--navy);margin:40px 0 6px;padding-top:26px;border-top:1px solid var(--rule);scroll-margin-top:64px;text-wrap:balance}
+h3 .num{color:var(--gold);margin-inline-end:.35em}
+h4{font-family:var(--display);font-weight:700;font-size:22px;margin:30px 0 4px;color:var(--ink)}
+h5{font-family:var(--display);font-weight:700;font-size:19px;margin:22px 0 2px;color:var(--ink-soft)}
+p{margin:10px 0}
+.lead{color:var(--ink-soft)}
+
+blockquote{margin:14px 0;padding:14px 20px 14px 16px;background:#f3f5fa;border-inline-start:4px solid var(--navy);border-radius:2px 0 0 2px;font-family:var(--display);font-size:20px;line-height:1.85}
+blockquote p{margin:8px 0}
+blockquote cite{display:block;font-style:normal;font-family:var(--body);font-size:15px;color:var(--ink-soft);margin-top:6px}
+blockquote.long{background:var(--page);border:1px solid var(--rule);border-inline-start:4px solid var(--gold);font-size:20.5px}
+
+.yesod{margin:10px 0 0;padding:10px 16px;background:var(--gold-soft);border-radius:3px;font-size:18px}
+.yesod b{font-family:var(--display);color:#7a5c14}
+
+ol.clean,ul.clean{margin:8px 0;padding-inline-start:1.4em}
+ol.clean li,ul.clean li{margin:4px 0}
+
+.perakim{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.perakim li a,.perakim li span{display:flex;gap:.5em;align-items:baseline;padding:8px 12px;border:1px solid var(--rule);border-radius:4px;text-decoration:none;font-family:var(--display);font-size:18px;color:var(--navy);background:var(--page);height:100%}
+.perakim li a:hover{border-color:var(--gold);background:var(--gold-soft)}
+.perakim li span{color:var(--ink-soft);background:#f3f4f6}
+.perakim .n{color:var(--gold);font-weight:700}
+.perakim small{font-family:var(--body);font-size:13px;color:var(--ink-soft);margin-inline-start:auto;white-space:nowrap}
+
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:12px}
+.summary > div{border:1px solid var(--rule);border-top:3px solid var(--gold);border-radius:3px;padding:12px 16px}
+.summary h5{margin-top:0;color:var(--navy)}
+
+.shearim{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.shearim li{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:9px 14px;border:1px solid var(--rule);border-radius:4px}
+.shearim b{font-family:var(--display);font-size:20px;color:var(--navy)}
+.shearim q{quotes:"״" "״";color:var(--ink-soft)}
+.pending{color:var(--ink-soft);font-size:17px}
+footer{text-align:center;color:var(--ink-soft);font-size:15px;padding:0 16px 40px}
+</style>
+</head>
+<body>
+
+<header class="shaar">
+  <div class="shaar-frame">
+    <h1>מה אבא רוצה מאיתנו</h1>
+    <p class="sub">חמשת הדברים שה׳ שואל מעמנו · מהותם והדרך אליהם</p>
+    <p class="pasuk">וְעַתָּה יִשְׂרָאֵל מָה ה׳ אֱלֹהֶיךָ שֹׁאֵל מֵעִמָּךְ, כִּי אִם לְיִרְאָה אֶת ה׳ אֱלֹהֶיךָ לָלֶכֶת בְּכָל דְּרָכָיו וּלְאַהֲבָה אֹתוֹ וְלַעֲבֹד אֶת ה׳ אֱלֹהֶיךָ בְּכָל לְבָבְךָ וּבְכָל נַפְשֶׁךָ. לִשְׁמֹר אֶת מִצְוֹת ה׳ וְאֶת חֻקֹּתָיו אֲשֶׁר אָנֹכִי מְצַוְּךָ הַיּוֹם לְטוֹב לָךְ.<span>דברים י, יב–יג</span></p>
+  </div>
+</header>
+
+<nav class="top" aria-label="שערי הספר">
+  <ul>
+    <li><a href="#pesicha">פתיחה</a></li>
+    <li><a href="#seder">סדר הספר</a></li>
+    <li><a href="#yirah">שער היראה</a></li>
+    <li><a href="#derachav">שער ההליכה בדרכיו</a></li>
+    <li><a href="#ahavah">שער האהבה</a></li>
+    <li><a href="#lev">שער שלמות הלב</a></li>
+    <li><a href="#mitzvos">שער שמירת המצוות</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="block" id="pesicha">
+  <p class="eyebrow">פתיחה</p>
+  <h2>דברי הרמח״ל בהקדמת מסילת ישרים</h2>
+  <blockquote class="long">
+    <p>ועתה ישראל מה ה׳ אלקיך שואל מעמך, כי אם ליראה את ה׳ אלקיך ללכת בכל דרכיו ולאהבה אותו ולעבוד את ה׳ אלקיך בכל לבבך ובכל נפשך, לשמור את מצות ה׳ ואת חקתיו. כאן כלל כל חלקי שלמות העבודה הנרצית לשמו יתברך, והם: היראה, ההליכה בדרכיו, האהבה, שלמות הלב, ושמירת כל המצות.</p>
+    <p><b>היראה</b> היא יראת רוממותו יתברך שיירא מלפניו כמו שיירא מלפני מלך גדול ונורא, ויבוש מגדולתו על כל תנועה שהוא בא להתנועע, כל שכן בדברו לפניו בתפלה או בעסקו בתורתו.</p>
+    <p><b>ההליכה בדרכיו</b> כולל כל ענין יושר המדות ותקונם. והוא מה שביארו ז״ל (שבת קל״ג): מה הוא רחום אף אתה רחום וכו׳. וכלל כל זה שינהג האדם כל מדותיו וכל מיני פעולותיו על פי היושר והמוסר. וכללו חכמינו ז״ל (אבות פ״ב): כל שהיא תפארת לעושיה ותפארת לו מן האדם, דהיינו: כל ההולך אל תכלית ההטבה האמיתית, דהיינו, שתולדתה חזוק התורה ותקון אחוות המדינות.</p>
+    <p><b>האהבה:</b> שיהיה נקבע בלב האדם אהבה אליו יתברך עד שתתעורר נפשו לעשות נחת רוח לפניו, כמו שלבו מתעורר לעשות נחת רוח לאביו ולאמו, ויצטער אם חסר זה מצדו או מאחרים ויקנא על זה וישמח שמחה רבה בעשותו דבר מזה.</p>
+    <p><b>שלמות הלב</b> הוא: שתהיה העבודה לפניו יתברך בטוהר הכוונה, דהיינו לתכלית עבודתו בלבד ולא לשום פנייה אחרת. ונכלל בזה שיהיה שלם בעבודה ולא כפוסח על שתי הסעיפים או כעושה מצות אנשים מלומדה, אלא שיהיה כל לבו נתון לזה.</p>
+    <p><b>שמירת כל המצות:</b> כמשמעו, דהינו: שמירת כל המצות כלן בכל דקדוקיהן ותנאיהן.</p>
+    <p>והנה כל אלה כללים צריכים פירוש גדול.</p>
+    <cite>מסילת ישרים, הקדמה</cite>
+  </blockquote>
+  <h4>ויש לשאול</h4>
+  <p>הדבר החמישי הוא שמירת כל המצוות. והרי היראה, ההליכה בדרכיו והאהבה הן עצמן מתרי״ג מצוות. אם כן, למה נמנו שלשת הראשונים כל אחד לעצמו, ואינם כלולים בשמירת כל המצוות?</p>
+</section>
+
+<section class="block" id="seder">
+  <p class="eyebrow">סדר הספר</p>
+  <h2>חמישה שערים, שבעה פרקים בכל שער</h2>
+  <ul class="shearim">
+    <li><b>שער היראה</b><q>ליראה את ה׳ אלהיך</q></li>
+    <li><b>שער ההליכה בדרכיו</b><q>ללכת בכל דרכיו</q></li>
+    <li><b>שער האהבה</b><q>ולאהבה אתו</q></li>
+    <li><b>שער שלמות הלב</b><q>ולעבד את ה׳ אלהיך בכל לבבך ובכל נפשך</q></li>
+    <li><b>שער שמירת המצוות</b><q>לשמר את מצות ה׳ ואת חקתיו</q></li>
+  </ul>
+  <h4>שבעת הפרקים שבכל שער</h4>
+  <ol class="clean">
+    <li><b>מסילת ישרים</b> – לשונות הרמח״ל מכל הספר, שעליו הספר הזה בנוי.</li>
+    <li><b>חז״ל</b> – גמרא, משנה ומדרש.</li>
+    <li><b>ראשונים</b></li>
+    <li><b>הגר״א ותלמידיו</b></li>
+    <li><b>הבעל שם טוב ותלמידיו</b></li>
+    <li><b>החיבור</b> – שתי הדרכים כשהן נעשות אחת.</li>
+    <li><b>הלכה למעשה</b></li>
+  </ol>
+  <h4>שני כללים</h4>
+  <p><b>בהבאת המקורות:</b> מובאים רק לשונות שמבארים את <b>מהות</b> הדבר, מהו בדיוק ומה עומקו, או שמלמדים את <b>הדרך</b> להגיע אליו. מעלת הדבר וחשיבותו אינן צריכות ראיה, כי הן מפורשות בפסוק עצמו.</p>
+  <p><b>בחיבור שתי הדרכים:</b> במקום שהן מסכימות, נכתב היסוד המוסכם. במקום שנחלקו, נכתב בבירור ״בזה נחלקו״, ואחר כך מה משותף לשתיהן ואיך אדם אחד מקיים את שתיהן למעשה.</p>
+</section>
+
+<section class="block" id="yirah">
+  <p class="eyebrow">שער ראשון</p>
+  <h2>שער היראה</h2>
+  <p class="lead">״כי אם ליראה את ה׳ אלהיך״</p>
+  <ul class="perakim">
+    <li><a href="#yirah-1"><span class="n">א</span> מסילת ישרים</a></li>
+    <li><a href="#yirah-2"><span class="n">ב</span> חז״ל</a></li>
+    <li><span><b class="n">ג</b> ראשונים <small>ייכתב</small></span></li>
+    <li><span><b class="n">ד</b> הגר״א ותלמידיו <small>ייכתב</small></span></li>
+    <li><span><b class="n">ה</b> הבעש״ט ותלמידיו <small>ייכתב</small></span></li>
+    <li><span><b class="n">ו</b> החיבור <small>ייכתב</small></span></li>
+    <li><span><b class="n">ז</b> הלכה למעשה <small>ייכתב</small></span></li>
+  </ul>
+
+  <!-- PEREK 1 -->
+  <h3 id="yirah-1"><span class="num">פרק א</span>מסילת ישרים</h3>
+
+  <h4>מהות היראה</h4>
+
+  <h5>א. הגדר שבהקדמה</h5>
+  <blockquote>היראה היא יראת רוממותו יתברך שיירא מלפניו כמו שיירא מלפני מלך גדול ונורא, ויבוש מגדולתו על כל תנועה שהוא בא להתנועע, כל שכן בדברו לפניו בתפלה או בעסקו בתורתו.<cite>הקדמה</cite></blockquote>
+
+  <h5>ב. שני מיני יראה: יראת העונש ויראת הרוממות</h5>
+  <blockquote>
+    <p>אמנם צריך שנקדים כי מיני היראה הם ב׳ שהם ג׳: האחד קלה מאד להשיגה אין דבר קל כמוהו, והב׳ קשה מן הכל, ושלימותה כמו כן שלימות גדול מאד.</p>
+    <p>יש יראת העונש, וזהו המין האחד, ויש יראת הרוממות, וזהו המין הב׳, שיראת החטא חלק ב׳ ממנו, ונבאר עתה ענינם והבדליהם. יראת העונש, כפשוטה שאדם ירא מעבור את פי ה׳ אלהיו מפני העונשים אשר לעבירות, אם לגוף, ואם לנפש. והנה זאת קלה ודאי כי כל אדם אוהב את עצמו, ויירא לנפשו, ואין דבר שירחיק אותו מעשות דבר אחד יותר מן היראה שלא תבואהו בו איזה רעה...</p>
+    <p>המין הב׳ הוא יראת הרוממות, והוא שהאדם ירחק מן החטאים, ולא יעשה מפני כבודו הגדול יתברך שמו, כי איך יקל, או איך יערב לבו של בשר ודם שפל ונמאס לעשות דבר נגד רצונו של הבורא יתברך ויתעלה שמו, והנה זאת היראה אינה כל כך קלה להשיג אותה, כי לא תולד אלא מתוך ידיעה והשכלה להתבונן על רוממותו יתברך, ועל פחיתותו של האדם, כל אלה דברים מתולדות השכל המבין ומשכיל.</p>
+    <cite>פרק כ״ד</cite>
+  </blockquote>
+
+  <h5>ג. יראת חטא</h5>
+  <blockquote>
+    <p>זאת היראה שאנחנו בביאורה עתה דהיינו יראת החטא היא כמו חלק מיראת הרוממות שזכרנו, וכמו מין בפני עצמו, והיינו כי הנה ענינה הוא שיהיה האדם ירא ודואג תמיד על מעשיו, פן נתערב בם איזה שמץ חטא, או פן יהיה שם איזה דבר קטן או גדול שאינו לפי גודל כבודו יתברך ורוממות שמו.</p>
+    <p>...אמנם ההבדל שביניהם שבעבורו תחשב כמין אחר, ובשם אחר תקרא, הוא, כי יראת הרוממות הוא בשעת המעשה או בשעת העבודה, או בפרק העבירה, דהיינו או בשעה שהוא עומד ומתפלל או עובד, שאז יבוש ויכלם ירעש וירעד מפני רום כבודו יתברך, או בשעה שמזדמנת עבירה לפניו והוא מכיר בה שהיא עבירה, שיעזוב מלעשותה למען אשר לא יעשה דבר למרות עיני כבודו ח״ו, אך יראת החטא היא בכל עת ובכל שעה, שהנה בכל רגע הוא ירא פן יכשל ויעשה דבר או חצי דבר שיהיה נגד כבוד שמו ית׳.</p>
+    <cite>פרק כ״ד</cite>
+  </blockquote>
+  <blockquote>אך חלקי היראה הזאת ב׳, הא׳ הוא בהוה או עתיד, והב׳ בעבר. בהוה הוא, שיהיה האדם ירא ודואג על מה שהוא עושה, או על מה שהולך לעשותו פן יהיה בו דבר, או פן יכנס בו איזה דבר אשר לא לפי כבודו יתברך... בעבר הוא, שיהיה האדם חושב תמיד על מה שכבר עשה, ויירא וידאג פן יצא מתחת ידיו איזה חטא בלא שידע.<cite>פרק כ״ד</cite></blockquote>
+
+  <h5>ד. מה בכלל היראה: הכנעה, בושת וכבוד</h5>
+  <blockquote>
+    <p>בכלל היראה יש ההכנעה מלפניו יתברך, הבושת בקרוב אל עבודתו, והכבוד הנעשה אל מצותיו אל שמו יתברך ואל תורתו.</p>
+    <p>הנה עיקר היראה היא יראת הרוממות שצריך האדם לחשוב בעודו מתפלל או עושה מצוה, כי לפני מלך מלכי המלכים הוא מתפלל או עושה המעשה ההוא.</p>
+    <p>ואולם היראה הזאת צריך שתתגבר בלב בתחלה, ואחר כך תראה פעולותיה גם באיברי הגוף הלא המה: כובד הראש וההשתחואה שפלות העינים וכפיפת הידים כעבד קטן לפני מלך רב.</p>
+    <cite>פרק י״ט</cite>
+  </blockquote>
+
+  <h4>הדרך אל היראה</h4>
+
+  <h5>ה. שלשה דברים שיתבונן בהם</h5>
+  <blockquote>
+    <p>והנה ג׳ דברים צריך שיסתכל האדם ויתבונן היטב, כדי שיגיע אל זאת היראה: האחד שהוא עומד ממש לפני הבורא יתברך שמו ונושא ונותן עמו, אף על פי שאין עינו של אדם רואהו, ותראה כי זה הוא היותר קשה שיצטייר בלב האדם ציור אמיתי, יען אין החוש עוזר לזה כלל, אמנם מי שהוא בעל שכל נכון, במעט התבוננות ושימת לב, יוכל לקבוע בלבו אמיתת הדבר, איך הוא בא ונושא ונותן ממש עמו יתברך, ולפניו הוא מתחנן ומאתו הוא מבקש, והוא יתברך שמו מאזין לו מקשיב לדבריו, כאשר ידבר איש אל רעהו ורעהו מקשיב שומע אליו.</p>
+    <p>ואחר שיקבע זה בדעתו, צריך שיתבונן על רוממותו יתברך, אשר הוא מרומם ונשגב על כל ברכה ותהלה, על כל מיני שלימות שתוכל מחשבתנו לדמות ולהבין.</p>
+    <p>ועוד צריך שיתבונן על שפלות האדם ופחיתותו, לפי חומריותו וגסותו, כל שכן לפי החטאים שחטא מעודו, כי על כל אלה אי אפשר שלא יחרד לבו ולא ירעש בעודו מדבר דבריו לפניו יתברך.</p>
+    <cite>פרק י״ט</cite>
+  </blockquote>
+
+  <h5>ו. התבוננות שהשכינה בכל מקום ושה׳ משגיח על הכל</h5>
+  <blockquote>
+    <p>אך דרך קניית היראה הזאת הוא ההתבונן על ב׳ ענינים אמתיים: האחד הוא, היות שכינתו יתברך נמצאת בכל מקום שבעולם ושהוא יתברך משגיח על כל דבר קטן וגדול אין נסתר מנגד עיניו, לא מפני גודל הנושא, ולא מפני פחיתותו, אלא הדבר הגדול והדבר הקטן הנקלה והנכבד הוא רואה והוא מבין בלי הפרש.</p>
+    <p>וכיון שיתברר לו שבכל מקום שהוא, הוא עומד לפני שכינתו יתברך, אז מאליה תבוא בו היראה והפחד פן יכשל במעשיו, שלא יהיו כראוי לפי רוממות כבודו, והוא מה שאמרו: דע מה למעלה ממך, עין רואה ואזן שומעת, וכל מעשיך בספר נכתבים.</p>
+    <cite>פרק כ״ה</cite>
+  </blockquote>
+
+  <h5>ז. התמדת ההתבוננות, והמפסיד: היסח הדעת</h5>
+  <blockquote>ואמנם הדבר הזה אינו מצטייר היטב בשכל האדם, אלא על ידי התמדת ההתבוננות וההסתכלות הגדול, כי כיון שהדבר רחוק מחושינו לא יציירוה השכל אלא אחר רוב העיון וההשקפה, וגם אחר שיציירהו יסור הציור ממנו בנקל אם לא יתמיד עליו הרבה, ונמצא שכמו שרוב ההתבונן הוא הדרך לקנות היראה התמידית, כן היסח הדעת וביטול העיון הוא המפסיד הגדול שלה, יהיה מחמת טרדות או ברצון, כל היסח דעת ביטול הוא ליראה התמידית.<cite>פרק כ״ה</cite></blockquote>
+
+  <h5>ח. ״למען ילמד ליראה״ – היראה נקנית בלימוד</h5>
+  <blockquote>הא למדת שאין היראה נלמדת אלא מן הקריאה הבלתי נפסקת, ותדקדק שאמר ״למען ילמד ליראה״, ולא אמר למען יירא, אלא לפי שאין היראה הזאת מושגת בטבע, כי אדרבא רחוקה היא ממנו מפני גשמיות החושים, ואינה נקנית אלא על ידי לימוד, ואין לימוד ליראה אלא ברוב ההתמדה בתורה ודרכיה בלי הפסק, והוא שיהיה האדם מתבונן ומעיין בדבר הזה תמיד בשבתו, בלכתו, בשכבו, ובקומו, עד שיקבע בדעתו אמתת הדבר, דהיינו: אמתת המצא שכינתו יתברך בכל מקום, והיותנו עומדים לפניו ממש בכל עת ובכל שעה, ואז יירא אותו באמת.<cite>פרק כ״ה</cite></blockquote>
+
+  <h4>יסודות הפרק</h4>
+  <div class="summary">
+    <div>
+      <h5>מהות היראה</h5>
+      <ol class="clean">
+        <li>יש יראת העונש, והיא קלה. עיקר היראה היא יראת הרוממות: מפני כבודו הגדול יתברך.</li>
+        <li>יראת הרוממות היא בשעת המעשה, העבודה או הנסיון. יראת חטא היא בכל עת ובכל שעה.</li>
+        <li>יראת חטא היא על ההוה והעתיד, וגם על העבר.</li>
+        <li>בכלל היראה: הכנעה, בושת וכבוד. תחילתה בלב, ואחר כך היא נראית באיברי הגוף.</li>
+      </ol>
+    </div>
+    <div>
+      <h5>הדרך אל היראה</h5>
+      <ol class="clean">
+        <li>להתבונן שהוא עומד ממש לפני הבורא, ברוממותו יתברך, ובשפלות האדם.</li>
+        <li>להתבונן שהשכינה בכל מקום ושה׳ משגיח על כל דבר קטן וגדול.</li>
+        <li>ההתבוננות צריכה התמדה. היסח הדעת הוא המפסיד הגדול.</li>
+        <li>היראה אינה בטבע. היא נקנית בלימוד, בהתמדה בתורה בלי הפסק.</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- PEREK 2 -->
+  <h3 id="yirah-2"><span class="num">פרק ב</span>חז״ל</h3>
+
+  <h4>מהות היראה</h4>
+
+  <h5>א. מורא שמים כמורא בשר ודם</h5>
+  <p>כשחלה רבן יוחנן בן זכאי נכנסו תלמידיו לבקרו.</p>
+  <blockquote>אמרו לו: רבינו ברכנו. אמר להם: יהי רצון שתהא מורא שמים עליכם כמורא בשר ודם. אמרו לו תלמידיו: עד כאן? אמר להם: ולואי! תדעו, כשאדם עובר עבירה אומר שלא יראני אדם.<cite>ברכות כח ע״ב</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> היראה היא שה׳ יהיה אצל האדם ממשי כמו אדם העומד לידו ורואה אותו.</p>
+  <p>ושם, קודם לכן, אמר רבן יוחנן בן זכאי למה הוא בוכה:</p>
+  <blockquote>ועכשיו שמוליכים אותי לפני ממ״ה הקב״ה שהוא חי וקיים לעולם ולעולמי עולמים, שאם כועס עלי כעסו כעס עולם... ואיני יכול לפייסו בדברים ולא לשחדו בממון.<cite>ברכות כח ע״ב</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> בכלל היראה גם יראת הדין.</p>
+
+  <h5>ב. דבר המסור ללב</h5>
+  <p>על מצות קימה מפני זקן שנינו:</p>
+  <blockquote>יכול יעצים עיניו כמי שלא ראהו? ת״ל תקום ויראת. דבר המסור ללב נאמר בו ויראת מאלהיך.<cite>קידושין לב ע״ב</cite></blockquote>
+  <p>כלומר: אדם יכול לעצום עיניו ולעשות עצמו כאילו לא ראה את הזקן, ושום אדם לא ידע את האמת. על דבר כזה, שרק הלב יודע, התורה כותבת ״ויראת מאלהיך״.</p>
+  <p class="yesod"><b>היסוד:</b> מקום היראה הוא בלב, במה שאין אדם אחר יודע. שם רק ה׳ רואה.</p>
+
+  <h5>ג. יראה על הפנים – זו בושה</h5>
+  <blockquote>תניא: בעבור תהיה יראתו על פניכם – זו בושה. לבלתי תחטאו – מלמד שהבושה מביאה לידי יראת חטא. מיכן אמרו: סימן יפה באדם שהוא ביישן. אחרים אומרים: כל אדם המתבייש לא במהרה הוא חוטא.<cite>נדרים כ ע״א</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> היראה הניכרת על פני האדם היא הבושה. והבושה היא גם דרך: היא מביאה לידי יראת חטא.</p>
+
+  <h5>ד. מורא רבך כמורא שמים</h5>
+  <blockquote>רבי אלעזר בן שמוע אומר: יהי כבוד תלמידך חביב עליך כשלך, וכבוד חברך כמורא רבך, ומורא רבך כמורא שמים.<cite>אבות ד, יב</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> המשנה מדמה מורא שמים למורא הרב, שהוא מורא מפני הכבוד והגדלות. זו היראה שהרמח״ל קורא לה יראת הרוממות.</p>
+
+  <h5>ה. מיראה ומאהבה</h5>
+  <blockquote>רבי שמעון בן אלעזר אומר: גדול העושה מאהבה יותר מן העושה מיראה.<cite>סוטה לא ע״א</cite></blockquote>
+  <blockquote>הנהו תרי תלמידי דהוו יתבי קמיה דרבא... אמר להו: תרוייכו רבנן צדיקי גמורי אתון, מר מאהבה ומר מיראה.<cite>סוטה לא ע״א</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> העובד מיראה צדיק גמור הוא, והעובד מאהבה גדול ממנו. היראה והאהבה הן שתי עבודות, ושתיהן נשאלות מאיתנו בפסוק.</p>
+
+  <h4>הדרך אל היראה</h4>
+
+  <h5>ו. היראה מסורה ביד האדם</h5>
+  <blockquote>ואמר רבי חנינא: הכל בידי שמים חוץ מיראת שמים, שנאמר ועתה ישראל מה ה׳ אלהיך שואל מעמך כי אם ליראה.<cite>ברכות לג ע״ב</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> היראה אינה באה מאליה ואינה ניתנת מן השמים. האדם עצמו צריך לקנותה.</p>
+
+  <h5>ז. הסתכל בשלשה דברים</h5>
+  <blockquote>והסתכל בשלשה דברים ואי אתה בא לידי עברה: דע מה למעלה ממך, עין רואה ואזן שומעת, וכל מעשיך בספר נכתבין.<cite>אבות ב, א</cite></blockquote>
+  <blockquote>עקביא בן מהללאל אומר: הסתכל בשלשה דברים ואין אתה בא לידי עברה. דע מאין באת, ולאן אתה הולך, ולפני מי אתה עתיד לתן דין וחשבון. מאין באת – מטפה סרוחה. ולאן אתה הולך – למקום עפר רמה ותולעה. ולפני מי אתה עתיד לתן דין וחשבון – לפני מלך מלכי המלכים הקדוש ברוך הוא.<cite>אבות ג, א</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> הדרך אל היראה היא הסתכלות, כלומר התבוננות קבועה: מי עומד מעלי ורואה אותי, מי אני, ולפני מי אתן דין.</p>
+
+  <h5>ח. אם אין חכמה אין יראה</h5>
+  <blockquote>רבי אלעזר בן עזריה אומר... אם אין חכמה, אין יראה. אם אין יראה, אין חכמה.<cite>אבות ג, יז</cite></blockquote>
+  <p class="yesod"><b>היסוד:</b> היראה נקנית על ידי חכמה, ובלי יראה גם החכמה אינה מתקיימת. כל אחת צריכה את חברתה.</p>
+
+  <h4>יסודות הפרק</h4>
+  <div class="summary">
+    <div>
+      <h5>מהות היראה</h5>
+      <ol class="clean">
+        <li>ה׳ ממשי אצל האדם כמו אדם העומד לידו ורואה אותו.</li>
+        <li>מקומה בלב, במה שאין אדם אחר יודע.</li>
+        <li>על הפנים היא ניכרת כבושה.</li>
+        <li>יש בה יראת הדין, ויש בה יראה מפני הכבוד.</li>
+      </ol>
+    </div>
+    <div>
+      <h5>הדרך אל היראה</h5>
+      <ol class="clean">
+        <li>היא מסורה ביד האדם, ועליו לקנותה.</li>
+        <li>התבוננות קבועה בשלשה דברים.</li>
+        <li>חכמה.</li>
+        <li>הבושה מביאה לידי יראת חטא.</li>
+      </ol>
+    </div>
+  </div>
+
+  <h3><span class="num">פרקים ג–ז</span>ייכתבו בהמשך</h3>
+  <p class="pending">ראשונים · הגר״א ותלמידיו · הבעל שם טוב ותלמידיו · החיבור · הלכה למעשה</p>
+</section>
+
+<section class="block" id="derachav">
+  <p class="eyebrow">שער שני</p>
+  <h2>שער ההליכה בדרכיו</h2>
+  <p class="lead">״ללכת בכל דרכיו״</p>
+  <p class="pending">ייכתב אחרי שער היראה.</p>
+</section>
+
+<section class="block" id="ahavah">
+  <p class="eyebrow">שער שלישי</p>
+  <h2>שער האהבה</h2>
+  <p class="lead">״ולאהבה אתו״</p>
+  <p class="pending">ייכתב בהמשך.</p>
+</section>
+
+<section class="block" id="lev">
+  <p class="eyebrow">שער רביעי</p>
+  <h2>שער שלמות הלב</h2>
+  <p class="lead">״ולעבד את ה׳ אלהיך בכל לבבך ובכל נפשך״</p>
+  <p class="pending">ייכתב בהמשך.</p>
+</section>
+
+<section class="block" id="mitzvos">
+  <p class="eyebrow">שער חמישי</p>
+  <h2>שער שמירת המצוות</h2>
+  <p class="lead">״לשמר את מצות ה׳ ואת חקתיו״</p>
+  <p class="pending">ייכתב בהמשך.</p>
+</section>
+
+</main>
+<footer>לשונות מסילת ישרים, הגמרא והמשנה הועתקו מספריית אוצריא.</footer>
+</body>
+</html>
