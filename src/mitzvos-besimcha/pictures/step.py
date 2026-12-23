@@ -1,0 +1,5 @@
+import json,sys
+q=json.load(open('queue.json'));d=dict((k,p) for k,p in q)
+dl,nx=sys.argv[-2],sys.argv[-1]
+t=json.dumps(d[nx]) if nx!='-' else 'null'
+print(f"""const g=document.querySelectorAll('[data-testid="generated-image-gallery"]');let r='';const busy=[...document.querySelectorAll('button')].some(b=>/stop/i.test(b.getAttribute('aria-label')||''));const ims=g.length?g[g.length-1].querySelectorAll('img'):[];const src=ims.length?ims[ims.length-1].src:null;if(!src||busy||src===window.__last){{r='NOTREADY'}}else{{const b=await fetch(src).then(r=>r.blob());const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='q_{dl}.png';document.body.appendChild(a);a.click();a.remove();r='dl '+b.size;window.__last=src;const t={t};if(t){{const el=document.querySelector('.ProseMirror');el.focus();document.execCommand('insertText',false,t);await new Promise(r=>setTimeout(r,1000));const bt=document.querySelector('button[aria-label="Send"]');r+=bt?(bt.click(),' sent {nx}'):' nobtn'}}}};r""")
