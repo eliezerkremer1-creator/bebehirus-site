@@ -1,0 +1,56 @@
+# src log group 2
+- 53: BY gives the Baraisa of סירוב as ברכות לד: – in our Gemara it is לד ע״א; written לד ע״א.
+- 55 l.11: Tosafos (BY 'שם', Berachos perek 7) – no daf written.
+- 55 l.17: Tur's report of his father with no place in BY – left without @@.
+- 58 l.5: BY says the ירושלמי of שבע ביום is in פרק היה קורא; existing ref 'ירושלמי ברכות פרק א' left (the derasha is in Yerushalmi Berachos 1:5 as far as known) – doubtful.
+- 59 l.13: existing 'חגיגה יד ע״א' – the line is Tosafos (BY: חגיגה יג:), the memra itself on l.14 is יד ע״א; split refs accordingly.
+- 61 l.51: ירושלמי on שמע שמע – BY gives no perek; left without @@ (Tur names it).
+- 61 l.14–26 (תשובת הרמ״ה), 38–42 in 56 (רב נחשון): Tur names the author, BY gives no place – left without @@.
+- 66 l.20: existing Rambam ref הלכה טז corrected to הלכה יז (בין ויאמר לאמת ויציב).
+- 66 l.21 (רבינו יצחק), l.11 (סמ״ק), l.14 (המנהיג); 68 l.5 (רמ״ה), l.19 (ראב״ד): Tur names the author, BY gives no place – no @@.
+- 68 l.22: BY could not find the Rosh's objection to R"T in writing – no @@.
+- 70 l.9: mishna of חתן אם רצה is ברכות טז ע״ב in our Gemara (BY: טו:).
+- 72 l.11: baraisa העוסקים בהספד is יט ע״א in our Gemara (BY: יט:).
+- 71 l.8 (יכול להחשיך על התחום): no source found in the BY's baraisa – left as Tur's words.
+- 74 l.11: existing 'ברכות כד ע״ב' – the halacha נוגע אסור רואה מותר is כה ע״ב in our Gemara; corrected.
+- 76 l.14 (צואה בפי טבעת): Gemara יומא ל ע״א, per BY.
+- 76 l.18: existing ref only Yerushalmi on l.19; Abaye/Rava on רוק is ברכות כה ע״ב.
+- 84 l.3 (מרחץ חדש): Gemara שבת י ע״א–ע״ב (BY: י.); the three rooms l.4–6 are the Baraisa שבת י ע״א.
+- 85 l.7: Tur names ר״י; the distinction is in Tosafos ברכות כב ע״ב (per BY on סימן סה, in the name of ר״מ מקוצי).
+- 87 l.16–17: Rav Yosef/Rava on מטה is ברכות כה ע״ב in our Gemara.
+- 88 l.4: BY gives חולין קלו. (נהוג עלמא) – in our Chullin it is קלו ע״ב; kept.
+- 89 l.18: BY says the Rambam (תפלה ו) does not say this for Shacharis (only Mincha) – existing ref left, doubtful.
+- 88 l.9–12, 15–16 (ר׳ ישעיה, ראב״ד), 89 l.16 (Rosh's practice): Tur names / reports – no place – no @@.
+- 90 l.29–32 (עובר אחורי בית הכנסת): Gemara ברכות ח ע״ב (BY: פ״ק דברכות ובפרק הרואה).
+- 90 l.71: BY 'כ״כ שם הרא״ש' after the Yerushalmi of פרק תפלת השחר – written רא״ש ברכות פרק ד (doubtful whether perek 1 or 4).
+- 91 l.3: existing ref שבת י ע״א is right (the Tur's own text says יא.) – kept as גמרא, שבת י ע״א.
+- 98 l.4–9, 20–29: BY says these are the Tur's own words (partly from סמ״ק) – left without @@ (pesukim kept).
+- 99 l.3: BY – 'ואפילו אם עבר זמן התפלה דחשיב כשוגג' is the Tur's own words; split off.
+- 101 l.12: BY gives the Baraisa as ברכות כ: – in our Gemara it is כד ע״ב (existing ref kept).
+- 102 l.8–11, 13–15: Tur's own reasoning / his father's oral ruling (BY did not find it in writing) – no @@.
+- 104 l.20: BY places the בעיא of שומע כעונה at ברכות כא: – kept כא ע״ב.
+- 106 l.10: existing 'שבת יא ע״א' correct (BY: יא:); kind added.
+- 107 l.4 (ר״י), 16–19 (Tur's own / his father – BY did not find it written), 21–22: no @@.
+- 108 l.7 (בה״ג), l.9 (רשב״ם): Tur names them, no place in BY – no @@.
+- 110 l.13: BY notes the Rambam's ruling on פועלים is a Baraisa (ברכות טז ע״א) – both given.
+- 111 l.4: existing ref had a doubled pasuk (תהלים כ, ב twice) – cleaned.
+- 113 l.36–47: Tur's own / his brother R' Yechiel's words (no place) – only pesukim and the Gemara Megilla on l.41.
+- 113 l.18 (רב האי, per BY in רשב״א): Tur names him – no @@.
+- 114 l.57: BY gives Rav Huna (טעה בשלש ראשונות) as ברכות לד: – in our Gemara לד ע״א; kept.
+- 114 l.4: the Gemara (תענית ב ע״א) has שלשה מפתחות; the Tur's four and the word-counts are his own (from Chasidei Ashkenaz) – ref given to the Gemara only.
+- 114 l.17, 20, 44, 47, 51–52: Tur names / explains, no place in BY – no @@.
+- 115 l.10–14, 116 l.4–6: BY: the word-counts and reasons are the Tur's own – no @@ (pesukim kept).
+- 118 l.25: existing 'מגילה יח ע״א' – the line starts on יז ע״ב and the pasuk is on יח ע״א; written יז ע״ב – יח ע״א.
+- 117 l.29, 118 l.6–11: Tur names (Yerushalmi / poskim / R' Yechiel), no place – no @@.
+- 122 l.8: BY says ברכות יז: for אלהי נצור – in our Gemara it is יז ע״א; kept.
+- 122 l.11: the Tur's own practice, BY: so wrote the Rokeach and the Manhig – given.
+- 121 l.14: per BY (אבודרהם, המנהיג).
+- 125: whole siman is minhag / Tur's own / ספר היכלות named in the Tur – only pesukim, no source added.
+- 126 l.7: BY gives the Mishna (לא יהא סרבן) as לד: – in our Gemara לד ע״א.
+- 124 l.4 (רב שרירא ורב האי), 16–17 (Tur's father orally), 25–26 (ר״י, רב כהן צדק): Tur names, no place – no @@.
+- 127 l.11: BY says סוטה מ: – in our Gemara the passage is מ ע״א; kept מ ע״א.
+- 127 l.16–19 (ספר המנהיג, quoting רש״י): Tur names – no @@.
+- 128 l.58: existing 'סוטה לח ע״א' – BY: the derasha (החזן אומר להם אמרו) is in the Sifri (cited by the Rosh); changed to Sifri.
+- 128 l.39: BY wonders why the Tur cites the Sifri when the Bavli (סוטה לח ע״א) has it too – both kept.
+- 128 l.61: BY gives this Yerushalmi as 'פ׳ אין עומדין' without halacha – written ירושלמי, ברכות פרק ה.
+- 128 l.8, 59 (ר״פ), 93–96 (רש״י, ר׳ גרשום, מהר״ם, רב נטרונאי): Tur names, no place – no @@ (pesukim/Yerushalmi kept).

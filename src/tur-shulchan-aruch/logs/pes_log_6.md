@@ -1,0 +1,8 @@
+203 | מוקש אדם ילע קדש ואחר נדרים לבקר | משלי כ, כה | vocalized (Tur letters kept)
+203 | ואחר נדרים לבקר | משלי כ, כה | vocalized (Tur letters kept)
+203 | יש בוטה כמדקרות חרב, ולשון חכמים מרפא | משלי יב, יח | vocalized (Tur letters kept)
+203 | נשבעתי ואקיימה לשמור משפטי צדקך | תהלים קיט, קו | vocalized (Tur letters kept)
+206 | בפיך | דברים כג, כד | vocalized (Tur letters kept)
+206 | לאסור איסר על נפשו | במדבר ל, ג | vocalized (Tur letters kept)
+228 | לא תקום | ויקרא יט, יח | vocalized (Tur letters kept)
+228 | לא תשנא את אחיך בלבבך | ויקרא יט, יז | vocalized (Tur letters kept)

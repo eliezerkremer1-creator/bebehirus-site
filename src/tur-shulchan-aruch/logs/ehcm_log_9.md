@@ -1,0 +1,69 @@
+# EH/CM check – group 9 (CM 306–366)
+
+- ש״ו: refs 30 lines; split 2 (ל״ג: 'ונראה –' separated; מ״ט: Rosh 'ומיהו נותן לו חלקו בשבח'); B deleted 1 (שמעכבו – 'נהנה כמשכון', no source); B sourced 3 (הקדיחו – BY/Rashi; תוספות/רא״ש; חולין י ע״א). Existing ref BB כא ע״ב on שתל changed to BM קט ע״א per BY (Rava's statement is in both).
+- ש״ז: refs 18 lines; B fixed 1 (דש ערבית – reason per Rambam: תשש כחה, not 'מטעה'); B sourced 2.
+- ש״ח: refs 24 lines; split 1 (חצי כור = Tur's inference per BY / שלשה קבין – משנה); B deleted 1 (אשה מכבדת – no source); B fixed 1 (חייב = בקלקולה per רש״י); B sourced 2.
+- ש״ט: refs 36 lines; B deleted 1 (בהר יש רוח מצננת – no source, Tur explains itself); B fixed/sourced 1 (היתד per Rashi). Rosh teshuva: BY gives כלל צב without siman.
+- ש״י: refs 24 lines; split 3 (Gemara/Tur's own 'וכגון שאמר לו חמור סתם'; Tur 'ואיני מבין' / השגות הראב״ד; Rashi / Tur's 'ולא נהירא'); B sourced 2.
+- שי״א: refs 24 lines; B sourced 1 (קפידא – רמב״ן).
+- שי״ב: refs ~70 lines; B deleted 1 (ימות הגשמים קשה למצוא בית – no source); B fixed 1 (כרכים per Rashi); B sourced 1. Doubt: Rosh teshuva BY prints 'כלל (צ״ב) [א׳]' – used כלל א. Month/year dispute (נ״ד) – BY gives only 'סוף פרק השואל', no daf.
+- שי״ג: refs 8 lines. 
+- שי״ד: refs 6 lines (ראב״ד on פצימין – BY gives no place).
+- שט״ו: refs 10 lines. Doubt: BY gives 'כלל (צ״ב) [א׳]' – used כלל א.
+- שט״ז: refs 15 lines; B fixed 1 (קרקע – per BY/HaMaggid: אין היזק מצוי בקרקע); pasuk-phrase ״הטוב והישר״ vocalized + דברים ו, יח (Tur reverses the pasuk's order – only nikud, letters kept).
+- שי״ז: refs 11 lines; B deleted 1 (אין דרך לפרוע קודם הזמן – no source in BY).
+- שי״ח: refs 6 lines.
+- שי״ט: refs 4 lines.
+- ש״כ: refs 12 lines; B fixed 1 (הובירה – per Rashbam: field must lie fallow, not 'did not work it'); B sourced 1. Existing ref BB קסח ע״א on 'אין כותבין שטר' corrected to משנה BB קסז ע״ב (our Gemara).
+- שכ״א: refs 12 lines.
+- שכ״ב: refs 5 lines; B sourced 1.
+- שכ״ג: refs 6 lines; B fixed 1 (הקריסו = התליעו per Rashi, not 'נרקבו').
+- שכ״ד: refs 6 lines; B sourced 1.
+- שכ״ה: refs 11 lines; split 1 (Rashi's reason / Gemara 'ואפילו בשבח'); B sourced 1.
+- שכ״ו: refs 6 lines.
+- שכ״ז: refs 4 lines.
+- שכ״ח: refs 5 lines; split 1 (Gemara אסמכתא / Rif 'וכמו דלא כתב לו דמי'); B ״אסמכתא״ moved under its line.
+- שכ״ט: refs 3 lines.
+- ש״ל: refs 7 lines; existing ref BM קט ע״א on 'בורין' corrected to ברייתא BB צה ע״א per BY; B fixed/sourced 2.
+- של״א: refs 9 lines; split 1 (Tur's 'פירוש' / Yerushalmi 'עד היכן'); B sourced 1.
+- של״ב: refs 21 lines. Misprint suspected (BY): line 'ואם אמר להם שכרכם על בעל הבית – נותן להם ארבעה, אם יש שנשתכרו בשלשה...' – BY says to emend to 'שלשה' (contradicts the Tur above); left as printed.
+- של״ג: refs ~55 lines; split 1 (Mishna 'ומטען' / Rosh in name of Ra'avad 'אפילו אם עדיין לא התחילו'); B deleted 1 (כפועל בטל – duplicated the Tur's own next words, no source). Note: BY's text of Tur reads 'הרשב״ם' and BY emends to 'הרשב״א' – our Tur already reads הרשב״א.
+- של״ד: refs 17 lines; split 1 (Rambam / RaMaH 'וכן כתב הרמ״ה'). BY gives Gittin 'עז' for the aris story – our Gemara has it on עד ע״ב (used ours).
+- של״ה: refs 7 lines. Misprint (BY): 'להביא לו קנים ולא מצא – נותן לו שכרו כפועל בטל' – Tosefta has 'שכרו משלם'; BY calls it טעות סופר (or a deliberate reading). Left as printed.
+- של״ו: refs 9 lines.
+- של״ז: refs ~45 lines; split 1 (Issi b. Yehuda baraisa / Tur 'ואין הלכה כמותו'); refs corrected: 'היה עושה בתאנים' פז ע״ב→משנה צא ע״ב; 'מאומן לאומן' פט ע״ב→צא ע״ב (our Gemara). Pesukim vocalized 2 (בראשית לא, ו; ל, מג – ויפרוץ kept plene). Misprint (BY): 'ולא יהבהבם על גבי סלע' – BY says words dropped ('יהבהבם ולא יפריך על גבי הסלע'); left as printed.
+- של״ח: refs 19 lines; split 1 (Mishna 'אחד שור ואחד כל שאר בהמות' / Tur 'ולא שנא דיש…בהוה'); existing BK נד ע״א→נד ע״ב (our Gemara); pesukim vocalized 2 (דברים כה, ד – תחסום kept plene; ref added on 'לא תחסום'); B fixed 1 (פיצוי לבעלים – reason per BY: משעת משיכה נתחייב במזונותיה).
+- של״ט: refs 20 lines; pesukim vocalized 4 (דברים כד, טו; משלי ג, כח ×3), ref only on 'כל אשר בארצך' (loose quote of דברים כד, יד).
+- ש״מ: refs 19 lines. Note (BY): the Rosh's words on line 'ואדוני אבי… אומר דאין נראה' are oral (not in his sefer) – left without place.
+- שמ״א: refs 30 lines; split 1 (Gemara / 'ודוקא אותה שנה' – BY gives no source); B fixed/sourced 2 (בשר בזול per Rashi; מטלטלין – תקנת הגאונים). Note (BY): Tur quotes Rambam 'משתה שלו – אין פחות משלשים יום', our Rambam reads 'שבעה ימים' – left as printed.
+- שמ״ב: refs 2 lines.
+- שמ״ג: refs 2 lines (BY's פא ע״א – our Gemara has Rafram's statement on פ ע״ב).
+- שמ״ד: refs 15 lines; split 1 ('ויכלול בשבועתו שאינה ברשותו' – פרק המפקיד / סי' רצ״ה). BY for this siman is printed under the corrupt heading 'סימן שדמ'. Rosh's teshuva (ג) – BY gives no place.
+- שמ״ו: refs ~50 lines; split 1 ('וכן כתב הרמב״ם' / RaMaH). Dafs per our Gemara: 'אשקיין מיא' and 'מקרי דרדקי' on צז ע״א (BY: צה, צג:). Misprint (BY): RaMaH line 'אבל כשאומר לו לעשות מלאכה ידועה [מיד]' – BY emends to 'בזמן ידוע'; left as printed.
+- שמ״ז: refs 5 lines.
+- שמ״ח: refs ~45 lines; split 1 (Rambam 'גובין מהם' / Gemara ב״ק ד ע״ב 'מן העדית'); pesukim vocalized 3 (ויקרא יט, יא – תגנובו plene; שמות כב, ג – הגניבה plene, two parts around וגו׳; שמות כב, ח – ירשיעון plene); ref added שמות כב, ב on 'מוכר את עצמו'.
+- שמ״ט: refs 17 lines.
+- ש״נ: refs ~40 lines; split 3 (Mishna 'חוץ מאחד ממאה' / Rambam; Rambam / Rosh ×2); B fixed 1 (צא תן לו – per BY: נעשה גזלן, וגזלן אינו משלם ד׳ וה׳). Existing ref ב״ק עד ע״ב on 'הטובח בשבת פטור' → ברייתא ב״ק עא ע״א (our Gemara). Misprint (BY): 'אלא חיובו של כפל וארבעה וחמשה' – BY: delete 'כפל'; left as printed.
+- שנ״א: refs 7 lines (ר׳ ישעיה – BY gives no place).
+- שנ״ב: refs 20 lines; split 1 (Rambam / Rosh 'ואדוני אבי… דחייב'); pasuk vocalized 1 (״כי יתן איש אל רעהו״ – both שמות כב, ו and ט begin so; kept ו, the pasuk of פקדון כסף או כלים that the baraisa ב״ק קו ע״ב darshens).
+- (fix-up) restored existing refs that were dropped by mistake in ש״ו, ש״ז, שכ״ח, של״ו, שמ״א, שמ״ג, שמ״ה, שמ״ט, שנ״ג (kept beside the BY's place). Doubt: ש״מ – existing ref רמב״ם שאלה ופקדון א:ב on 'ומתה תחתיו באותו הדרך' changed to א:א (our Rambam text has it in hal. א).
+- שנ״ד: refs 27 lines; B sourced 1.
+- שנ״ה: refs 13 lines.
+- שנ״ו: refs 21 lines. Note (BY): the Tur's text of the Rambam (ג) came from 'ספר מוטעה' – our Tur reads as printed; left.
+- שנ״ז: refs 9 lines.
+- שנ״ח: refs 24 lines; split 1 (Mishna / Baraisa+Rashi 'אבל אם הוא תפור'); B fixed 2 (אירין; אותות ודוגמאות – per Rashi). Misprints noted by BY: 'ואין לוקחין מהצבע (נ״א: מהגרדי)' – our text already has מהצבע; 'וצמר צבוע' (BY: the baraisa has 'בגד צבוע, טווי ובגדים') – left.
+- שנ״ט: refs 24 lines; pesukim vocalized 2 (לא תחמוד – plene kept; לא תתאוה).
+- ש״ס: refs 24 lines; pasuk vocalized 1 (ויקרא ה, כג – הגזילה plene); B sourced 2. Misprints: 'וכן כתב הרמב״ם: נזילה אין כאן' – obvious typo for 'גזילה'; BY also says the Tur's line 'גזל שתי אגודות… גזילה אין כאן השבה אין כאן' is missing words ('אף על פי שגזילה אין כאן, מצות השבה אין כאן') – left as printed.
+- שס״א: refs 16 lines; B deleted 1 (סתם גזילה לא הוי יאוש – reason not in BY).
+- שס״ב: refs 13 lines. Doubt: Shmuel's 'אשכול של תמרים' – BY gives 'פרק השואל (נט:)', which does not fit (נט is not in פרק השואל) and I could not find it in our Gemara; written as the BY gives it.
+- שס״ג: refs 25 lines. Note (BY): the BY's Tur reads 'רשב״ם' where ours has 'רבינו יצחק' (BY: ר״י is correct).
+- שס״ד: refs 27 lines.
+- שס״ה: refs 6 lines.
+- שס״ו: refs 9 lines; B sourced 1 (fixed per Rashi: בורות מים לשתייה). Note (BY): the BY's Tur reads 'ופירש רש״י' (BY: ט״ס for ר״י); ours already reads 'רבינו יצחק'.
+
+## Totals (CM 306–366)
+- Tur lines with a source (@@): 288 → 1092 (+804); 158 lines left without @@ as the Tur's own words (or where the BY gives no place for a named Rishon).
+- Lines split: 22 (L 1228 → 1250).
+- Biurim: 7 deleted (no source), ~16 corrected to the source, ~19 more given `|| source`; 0 added (BY offered nothing the reader clearly lacked; volumes near limit).
+- Pesukim vocalized: 16 (שט״ז 1, של״ז 2, של״ח 2, של״ט 4, שמ״ח 3, שנ״ב 1, שנ״ט 2, ש״ס 1); refs added without nikud (loose quote / allusion): דברים כד, יד (של״ט); שמות כב, ב (שמ״ח); שמות כב, יד (שמ״ו). Plene letters of the Tur kept (תחסום, תגנובו, ויפרוץ, הגניבה, ירשיעון, תחמוד, הגזילה).
+- Verification: for all 61 files joined Tur text (nikud/maqaf/״/@@ stripped) = backup, #SA byte-identical, no &…; entities.

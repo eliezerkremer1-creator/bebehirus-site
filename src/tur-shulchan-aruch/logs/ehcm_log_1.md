@@ -1,0 +1,69 @@
+# ehcm group 1 – EH simanim 1–60 – log
+(format: siman | biurim | pesukim | sources | doubtful)
+
+- א | B: 1 added (״ויש אומרים״ – BY/Rosh); others are word translations, kept | pesukim: 8 vocalized (קהלת יא,ו by hand – Tur omits ״את״) | sources: all lines; split 1 (וכן היא מסקנת…) | BY gives Abaye-quote (קידושין) as כט ע״א, ours כט ע״ב (and ours has it as רב חסדא, as BY notes); BY's ״פ״ה דאבות (דף יב.)״ written as משנה, אבות פרק ה משנה כא; BY's ״הרמב״ם בפ״ו מה׳ אישות״ for סריס/אילונית written as פרק טו (no פרק ו on this).
+- ב | B: 1 sourced (גבעוני); rest word translations | pesukim: 1 | sources: all lines; split 4 (פירוש of רש״י / Tur's own; ״אלמא…״) | BY's דף עא: for ״טהורים לעתיד לבא״ – ours עב ע״ב; BY יבמות עח: for גבעונים – ours עט ע״א; removed bare ״קידושין עו ע״ב״ from the Tur's own ״ונראה…״ line and put it on the Gemara line. Possible misprint: Tur ״וזרעו כלה״ – Gemara (ע ע״א) ״וזרעו מלח״.
+- ג | B: 1 fixed (שטר – per Rosh: written in witnesses' language), 1 trimmed (משמר/בית אב – reason not in BY dropped) | pesukim: 0 (quotes are speech) | sources: all lines (BY: whole siman from Rambam איסורי ביאה פרק כ; Gemara added) | BY's ״קידושין פ:״ for the mishna – ours עט ע״ב; BY's ״יבמות קי:״ = ours ק ע״ב; replaced existing wrong ״כתובות כד ע״ב״ on line ״כהן אני״ (it is mishna כג ע״ב / Gemara כה ע״ב) and ״יבמות ק ע״א״ → ק ע״ב.
+- ד | B: none changed/added | pesukim: 0 | sources: all lines | BY gives Rambam ״פ״ו״ for עכו״ם ועבד הבא על ממזרת and ״פ״ט״ for גר בממזרת – written as איסורי ביאה פרק טו (both clearly פט״ו); BY's mishna ״קידושין פ:״ etc. are ours עט ע״ב (simanim 3); existing ref ״פרק טו הלכה יד״ on ״של פלוני הוא״ corrected to הלכה יב.
+- ה (no-biur siman) | B: none | pesukim: 3 | sources: all lines; split 1 (״ואפילו כהן פצוע דכא״ – Gemara) | ר״ף on ר״ת (״ואין דעת רב אלפס כן״) – BY gives no place, left as is; existing ״יבמות עה ע״א״ on ״איזהו פצוע דכא״ changed to משנה ע ע״א + ברייתא/גמרא עה ע״ב per BY.
+- ו | B: none | pesukim: 0 (״כתיבה״ not a pasuk) | sources: all lines; split 1 (חלוצה מדרבנן – יבמות כ ע״א) | ״קלא דבתר נישואין״ (Rav Ashi) ours גיטין פט ע״ב (was פט ע״א); ״פריצותא״ ours פט ע״א (BY פח; was פח ע״ב); BY ״יבמות דף כו״ for אשת כהן שנאנסה – ours נו ע״ב (kept). ״כתובות יג ע״א–טו ע״א״ for the בדיעבד/תרי רובי lines given as the range of the sugya (BY paragraph too long to pin).
+- ז (no-biur siman) | B: none | pesukim: 1 | sources: all lines | BY says the Tur's ״וכן אם בא על יבמה או גיורת או משוחררת הולד חלל״ is a טעות סופר – our text already has the corrected reading (״…לשוק; אבל הבא על גיורת…״); left those two lines without @@ (BY gives no place). ״כהנות לא הוזהרו״: BY ״פרק יש מותרות״ = ours יבמות פד ע״ב. mishna ״בת חלל זכר״ / ראב״י – ours קידושין עז ע״א (BY: עו; existing ref was עו ע״א / עז ע״ב).
+- ח | B: חרורי – word translation, kept | pesukim: 0 | sources: all; split 1 (mishna קידושין סט ע״א / סו ע״ב)
+- ט | B: none | pesukim: 0 | sources: all (Rosh = ריש נערה שנתפתתה = כתובות פרק ג; תשובות כלל נג)
+- י | B: none | pesukim: 0 | sources: all; on the רמ״ה line added the Rambam (BY: ״כך נראה מדברי הרמב״ם בפ״י מה׳ גירושין״).
+- יא (no-biur siman) | B: none | pesukim: 0 | sources: all lines (ר״ת via Rosh; רי״ף; קלא דפסיק/אויבים = יבמות כה ע״א)
+- יב | B: 1 fixed (בפני נכתב – reason per BY/Gemara ״עליה קא סמכינן״, the reason about not needing קיום was not in BY), 1 word-translation kept | pesukim: 0 (״הרגתיו״ not a pasuk) | sources: all
+- יג (no-biur siman) | B: none | pesukim: 0 (״ברח״ not a pasuk) | sources: all lines except the רי״ף/רא״ש line on משעת כתיבה/נתינה (BY gives no place) and the רמ״ה/רא״ש line on שבויות (no place) | BY ״כלל נ״ג סי״ו״ written כלל נג only (unclear whether סימן ו or טז).
+- יד | B: none | pesukim: 0 | sources: BY: whole siman = טור יו״ד שצ״ב (already referenced); lines left as Tur's own.
+- טו (no-biur siman) | B: none | pesukim: 0 (pasuk refs already there) | sources: all lines | baraisa ״מה הם שניות״ and ״מותר באשת חמיו/חורגו״ ours יבמות כא ע״א (existing refs said כא ע״ב / סא ע״א); BY's ״פרק נושאין (דף צו)״ = ours צז ע״א; ״אחות אשתו״ kept BY’s ״משנה, יבמות צו ע״א״; BY ״כתבם הרמב״ם בפי״ח מהלכות אישות״ (prob. פ״א) not added.
+- טז (no-biur siman) | B: none | pesukim: 5 (מלאכי ב, יא–יב by hand; Tur's ״את קדש״ – ״את״ not in the pasuk, kept and vocalized; ״לא תתחתן״ – pasuk ״ולא״, Tur's letters kept) | sources: all lines | BY ״(סנהדרין פב.)״ for הבועל ארמית – mishna is פא ע״ב (kept); BY ״בפ״ב דעכו״ם (ל:)״ written עבודה זרה לו ע״ב.
+- יז (no-biur siman) | B: none | pesukim: 0 | ״אשת איש שקבלה קידושין בפני בעלה״ (BY: גיטין צ) – ours גיטין פט ע״ב (existing ref צ ע״א corrected) (״מת״/״לא מת״/״קברתיו״ etc. are speech, not pesukim) | sources: ~95 lines | BY ״קכח:״ for חסא (מים שאין להם סוף) = ours קכא ע״ב; lines on ״ויש אומרים / רב אלפס״ (יוסף בן שמעון), ״רמ״ה״ on מגוייד, ״אדוני אבי … נהרג״ (ערכאות) left without @@ – BY gives no place.
+- יח (no-biur) | sources: line 1 kinds + Rambam אישות פ״ד (BY)
+- יט (no-biur) | sources: all 3 lines
+- כ (no-biur) | pesukim: 2 | sources: all lines | BY gives חפשה חרופה also ״כריתות דף כ:״ (perek ד׳ מחוסרי כפרה) – kept existing כריתות יא ע״א.
+- כא (no-biur) | pesukim: 1 | sources: all lines | BY ״פרק עשרה יוחסין (דף נו.)״ for אין משתמשין באשה – ours קידושין ע ע״א; mishna מתייחד אדם עם אמו ours פ ע״ב.
+- כב (no-biur) | sources: all lines | ״מלקין על הייחוד״ ours פא ע״א (BY פא:); נשים מספרות / ובנה אחריה ours סנהדרין יט ע״א (BY יט:, existing יט ע״ב changed); BY notes Tur's ״שיודעת טעם ביאה ואינה מוסרת״ – our text already has the ו (correct reading).
+- כג (no-biur) | pesukim: 1 (״אילת אהבים ויעלת חן״ is woven into the Tur's words, not quoted – left, ref משלי ה, יט already there) | sources: all
+- כד (no-biur) | sources: all | BY ״אין מעמידין… (דף טז)״ – kept existing עבודה זרה טו ע״ב.
+- כה (no-biur) | pesukim: 8 (משלי ה, יט by hand) | sources: all lines (Rambam איסורי ביאה כב / כא, דעות ד; ראב״ד ספר בעלי הנפש for the long quote, every line ״המשך דברי הראב״ד, שם״ + the Gemara it cites); splits 3 (״אלמא…״ Tur's own; ״פירוש: מספר…״ / ברייתא / ״פירוש: באימה…״) | MISPRINT: Tur ״ויעלת הן״ (משלי ה, יט ״חן״) – kept ה, vocalized הֵן; Tur ״ירווך״ (pasuk ירוך) – kept. ״שכר פרי הבטן״ (no quote marks, in the Raavad's words) left. ״עירובין ק ע״ב״ for ״אץ ברגלים״ per BY.
+- כו (no-biur) | pesukim: 1 | sources: all lines (Rambam אישות פ״א per BY; Rosh responsum כלל לב סימן טו)
+- כז | B: 3 (word/term explanations: לאנתו, עסוקים באותו ענין, ידים מוכיחות) kept | pesukim: 0 (quoted words of kiddushin are not pesukim) | sources: all except the רמ״ה lines (BY gives only ״רבינו ירוחם בשמו״)
+- כח | B: 3 sourced (13 רש״י via BY; 42 trimmed+sourced; 67 sourced), 1 fixed (59 – ״מתקנת חכמים״ removed: מעמד שלשתן is a הלכה, not a takana), others term/word explanations kept | pesukim: 0 | sources: most lines; the רמ״ה / רי״ף / ר״י / ר״ח / ״הר״מ״ lines without place in BY left | BY notes the Tur's ״כתב הרמב״ם: דוקא דשקלתינהו…״ is a misprint for הרמ״ה – our text already reads הרמ״ה. BY ״(דף י״ג:)״ for וורשכי – ours יג ע״א.
+- כט | B: 2 fixed (6: per Gemara ״מדין ערב״ – she is mekudeshes though no benefit reached her, the old biur said she benefits; 14: per Gemara/Rashi ״מדין עבד כנעני״, the old reason ״זכין לאדם״ was not the Gemara's), 2 sourced (17 Rambam, 27 Ran) | pesukim: 0 | sources: all except רמ״ה lines
+- ל | B: 2 sourced (8; 30 reworded slightly per Ran ״דקא מציל לה מיניה״), סימטא kept | pesukim: 0 | sources: all except רמ״ה line
+- לא | B: 2 fixed (16: per BY it is the FIRST who would look like מחזיר גרושתו; 45: per Rashi ״איתתא לבי תרי לא חזיא״), 2 word translations kept | pesukim: 0 | sources: most; רמ״ה/ר״י/ר״ח lines without BY place left | BY: the Tur's line ״והטעם – משום שמא שוה פרוטה בשום מקום״ is out of place (belongs after ״הוי ספק קידושין״) – left as printed, without @@.
+- לב | B: 1 sourced (BY) | sources: all
+- לג (no-biur) | sources: all
+- לד | B: 2 word translations kept | pesukim: 1 (״לא תשא״ שמות כ, ז; the ברכה text is nusach, not pasuk) | sources: all
+- לה | B: 1 sourced (נוגעים – Rosh/Yerushalmi), 2 translations kept | sources: most; ״הן הן שלוחיו הן הן עדיו״ ours קידושין מג ע״א (existing ref was גיטין סד ע״א – changed); רמ״ה line on כיסופא דאב – BY says it is really the Rosh's report of the Ramban; left without @@ (Tur names רמ״ה).
+- לו | B: 2 kept (ברחוקים – plain; translation) | sources: most | BY: Rambam on שליח האשה ״בפ״ד״ – existing ref ״פרק ג הלכה טו״ left unchanged (not verified); יש יד לקידושין ours נדרים ו ע״ב.
+- לז | B: 2 kept (translation; term) | pesukim: 0 (״בתך״ etc. not pesukim) | sources: most lines; the ר״ת lines (״בתך הגדולה״) and plain-reasoning lines left | BY: the Tur names ״שאלתות״ where the Rosh brings it from בה״ג (קטנה שהשיאוה אחיה ואמה) – noted; BY says the Rosh's responsum (כלל לה סימן ד) is not relevant here – left as printed.
+- לח | B: 3 sourced (7, 19 Rashi via BY; 93 Gemara ״דברים שבלב אינם דברים״ קידושין נ ע״א), 4 term/word explanations kept | pesukim: 0 (the quoted single words are conditions, not pesukim) | sources: most lines | BY: the רמ״ה line ״דוקא שאמרה בלבי היה…״ is brought by רבינו ירוחם in the name of the Rosh – written ״רבינו ירוחם״; mishna עשיר/עני ours מח ע״ב–מט ע״א (existing מט ע״ב); BY's ״(שם דף ס)״ for בית כור ours ס ע״ב.
+- לט | B: none | pesukim: 0 | sources: most lines; BY gives ״כתובות עה:״ for הלכה אצל חכם – kept existing עד ע״ב; removed bare ״כתובות עו ע״א״ from the Rambam line (it is the Rambam's own reasoning per BY/ה״ה).
+- מ | B: 2 sourced (Rashi via BY) | sources: most | BY: there is a lacuna in the Tur here (the רמ״ה ״ספק מקודשת״ belongs to the two-perutos case) – left as printed. BY says the Tur's ״ויראה לי שצריך לחזור ולקדשה…״ is the Rambam's words (״בפ״י״) – marked ״המשך דברי הרמב״ם״.
+- מא (no B) | sources: all except the ״וכן כתב הרמב״ם״ line (no place in BY)
+- מב | B: translation kept | sources: all | ״תליוה וקדיש״ ours בבא בתרא מח ע״ב (BY מח.; existing מח ע״א changed); BY ״הרמב״ם בפ״ב מהלכות אישות״ for ״אתם עדי״ written as given (prob. פ״ד).
+- מג | B: 1 sourced (מנה ומאתים – Rashi via BY), מיאון kept | sources: most
+- מד | B: none | sources: most | BY: nusach note – the Rambam has ״חוץ מיבמה שנתקדשה לזר״ before ״אף על פי שאסור לו לכנוס״; our Tur order left as printed.
+- מה | B: translation kept | sources: most (ר״ח line without place)
+- מו | B: 4 term/word explanations kept | sources: most; ״נרות דולקות״ (Ulla) ours גיטין פט ע״א (existing פט ע״ב corrected) | BY: could not find the Tur's ״כתב הרמב״ן: חד מתרי הוי קלא״ in the Ramban, and found it in a precise copy as ״הרמ״ה״ – possible misprint in the Tur (רמב״ן ↔ רמ״ה); left as printed, no @@.
+- מז | B: term kept | sources: all
+- מח | B: 1 sourced (Rashi via BY) | sources: all
+- מט | B: kept (plain explanation of ״מניח כתובה ביניהן״) | sources: all except ״חזר בו מיד״ (no place in BY) | BY gives Rambam for the lost-kesuba line ״בפ׳ הנזכר״ (perek not clear in BY) – written ״רמב״ם הלכות אישות״.
+- נ | B: 1 fixed (43 אסמכתא בשידוכין – per Tosafot/Rosh: custom + compensation for the shame, not ״גמירות דעת מחמת בושה״), 1 sourced (11), 6 word/term explanations kept | sources: all
+- נא | B: 1 sourced (BY), translation kept | sources: most; ניתנו ליכתב ours כתובות קב ע״ב
+- נב | B: translation kept | sources: all
+- נג (no B) | sources: all
+- נד | B: 1 sourced (Rashi via BY), translation kept | sources: all
+- נה | B: 1 sourced (BY), 2 term explanations kept | sources: most
+- נו (no B) | sources: most; mishna ״נותנין לבתולה״ ours נז ע״א (BY נז:)
+- נז | B: 1 sourced (BY) | sources: most
+- נח | B: 1 trimmed+sourced (dropped ״שלא תתבזה״, not in the Mishna) | sources: all; BY ״הרמב״ם בפ״ב מהלכות אישות״ for עשיר – written as given (perhaps פ״כ)
+- נט | B: 1 fixed (per Rashi in BY: a house the father set aside for the wedding), 1 term kept | sources: all
+- ס | B: 2 fixed (12: per Gemara ״דלאו אדעתא דהכי יהיב ליה״; 29: ״חוזרת מן האמצע״ – per Rashi the heirs must repay as their father's debt; the old biur said ״immediately, without waiting״), 1 term kept | pesukim: 1 (״לא יגוש״ – Tur's ו kept: יִגּוֹשׂ) | sources: most; the closing רמ״ה lines (BY: not in the Gemara, ״דברים של טעם״) left
+
+## Totals (EH 1–60)
+- Tur L lines: 1498 → 1509 (11 splits: א 1, ב 4, ה 1, ו 1, ח 1, כה 3). Every file verified: joined Tur text (nikud/maqaf/״/@@ stripped) identical to /tmp/bk_eh, #SA byte-identical, no &…; entities.
+- Sources: 797 lines got a @@ source for the first time; 488 existing refs corrected/completed (kind of source added, Rishon/Rambam place added, wrong daf fixed).
+- Biurim: 99 → 100 (1 added – א ״ויש אומרים״; 0 deleted); ~13 fixed/trimmed (ג 2, יב 1, כח 2, כט 2, לא 2, נ 1, נח 1, נט 1, ס 2) and ~22 given a source (mostly ״בית יוסף / בשם רש״י״); the rest are plain word/term translations left without source. No-biur simanim (ה, ז, יא, יג, טו–כו) – B lines untouched (none existed), none added.
+- Pesukim: 33 quotes vocalized (Tur letters kept; by hand: קהלת יא,ו; מלאכי ב,יא–יב; משלי ה,יט). Quotes judged not pesukim: the speech/formula quotes (״הרגתיו״, ״מת״, ״קברתיו״, kiddushin formulas, ברכת אירוסין nusach, etc.).

@@ -1,0 +1,48 @@
+# Source log – group 7 (OC 369–442)
+
+- 369: Mishna "נותן אדם מעה" is on פא ע״א in our Gemara (old ref said פא ע״ב). Line "וזיכה גם לזה... נמצא שאין לו חלק" marked as continuation of Rashi (BY: "כך פירש״י" with וכו׳).
+- 370: line "אם אינן ניטלין..." split: Baraisa (פו ע״א, תנא דבי שמואל/תניא) / Rashi reasons.
+- 371: Rambam ref "פרק ב" corrected to פרק ד (הלכות יב, יג). Line 7 second half ("ואף על פי שעירב הזוכה...") left as Tur's own (explanation, not found verbatim).
+- 372: BY gives כב ע״א for "קרפף עד בית סאתים" – in our Gemara it is כג ע״ב (רב הונא בריה דרב יהושע, "כמאן כרבי שמעון"). Rashi for קרפף לקרפף is Rashi Shabbos קל ע״ב. Baraisa "חמשה שגבו" for joint eruv is מט ע״ב in our text (BY: מט.). "נסר לאורכו" is Rava on עט ע״א (old ref עח ע״ב); "חריץ צידו אחד עמוק" is Rav Shizbi on עז ע״א (old ref עח ע״ב). Lines "אבל אינן יכולין להעלות מפירות הבית... אפילו אין בו רוחב ארבעה" attributed to Rif/Rosh (BY) – doubtful. Lines 25-26 (כותל גבוה לאחד) left as Tur's own (BY: כדפרישית).
+- 376: line 'ובלבד שתהא עשויה לכך' left as Tur's own (BY: against R' Yehuda in the Mishna); 'ואפילו יש לחורבות בעלים' left as Tur's own (Rashi says they have no owners).
+- 378: lines "וכן שלש חצירות... אין אוסרין עליה" left as Tur's own (BY: Rif reads the Gemara the other way; Tur follows Shmuel's view by his own reasoning).
+- 379: BY gives עט ע״א for "שתי חצירות ושני בתים ביניהן" – in our Gemara it is Rechava's question on עו ע״א.
+- 380: "נועל ביתו" – Baraisa on עט ע״א, Gemara's explanation on עט ע״ב (BY: עט:).
+- 381/382: the story of המן בר רסתק is on סג ע״ב in our Gemara (BY: סג.). Mishna "הדר עם הנכרי" is on סא ע״ב (BY: סב:). 381 lines "שלא תשמש ולא תעבור עליה..." and "או עירבו יחד ונתנו עירובן בחיצונה..." left as Tur's own (BY: from the general din of mevatel / כדפרישית).
+- 382 line "אם נשאר לו שום תפיסה" – BY: Rashba quoted by the Maggid Mishneh; marked so.
+- 385: Rambam ref "פרק ב" given halacha טז (BY: ספ״ב).
+- 386: line 5 'ואפילו לא גבו אותו לשם שיתוף... בעל הבית שהיה שותף' – Mishna עא ע״א (line 6 'בכלי אחד' – Rav in the Gemara). Line 43 (רגיל עם שניהם ושיתף עם אחד) left as Tur's own – BY: learned by kal vachomer. Line 17 תבלין – BY: 'הכי משמע' in Gemara כח and the Rosh.
+- 387: BY gives פא: – the Baraisa/Gemara 'מערבין בחצירות ומשתתפין במבוי' is on עא ע״ב. Second half of line 3 ('ואדוני אבי הרא״ש לא כתב כן') split off with Rosh ref.
+- 388: lines 'וזה ודאי אי אפשר; דאפילו רב...' marked as Gemara Shabbos קל ע״ב (the Tur's proof from it).
+- 390: old ref סד ע״ב–סה ע״א replaced by עד ע״ב ('מבוי שצידו אחד גוי', BY: עד – found on עד ע״ב); same correction in 382.
+- 391: lines 0-2 left as Tur's own (BY: 'זה פשוט').
+- 392: lines 3-4 (dividing the city into mevo'os with a 10-tefach wall / פסין) and 'וצריך שיעשה צורת פתח' left as Tur's own (BY: learned from siman שס״ג). 'הרבה סולמות' is Shmuel on ס ע״א (old ref נט ע״ב). Rambam 'קנין של יחיד' = פרק ה הלכה יט.
+- 393: 'ולמחר יאמר... והני מילי בשני ימים טובים של גליות' left as Tur's own.
+- 396: 'תניא:' line now carries only the Baraisa ref; the pasuk ref moved to the next line where the pasuk is. Line 10 split: מוקף/סאתים (Baraisa מט ע״ב) / תל גבוה עשרה (Baraisa טו ע״א). Lines 2-6 (explanation + references back to סימן שמ״ט) left as Tur's own.
+- 397: 'האשה ששאלה' is in the Mishna on ביצה לז ע״א (old ref לט ע״א). 'נהרות המושכין ומעיינות הנובעין' is a Baraisa quoted on לט ע״א (ורמינהו). Line 14 (שאין דרך לקנות ממנו אלא אנשי עירו) – BY quotes the Rambam הלכות יום טוב פרק ה; marked so. Line 5-6 הולכי מדברות – BY: ספ״ק דעירובין טז ע״ב; kept as BY says (not checked verbatim).
+- 398: line 9-12 (one of the mitabrin buildings near one end) – Tosafos נה ע״א per BY. Line 33 split: Tur's own conclusion ('אבל שאר עיירות... מהחיצון', BY: 'פשוט הוא') / Rambam. Rambam 'פכ״ה' in BY for line 19 – kept as פרק כח (existing; hilchos Shabbos 28 is the tchumin perek).
+- 399: Rashi with the Tosefta (וימתחנו בכל כחו): BY says on the Mishna 'אין מודדין אלא מן המומחה' – that Mishna is on נח ע״ב (BY: נח.); ref corrected. R"T's shita (line 34) is in Tosafos/Rosh פרק מי שהוציאוהו (=פרק ד) per BY, old ref said פרק ה. Lines 31-33 (טבלא מרובעת calculation) left as Tur's own.
+- 408: line 6 split: Tur's objection to the Rambam ('ולא נהירא... לא יוכל לחזור לביתו') / Baraisa on פגע בעיר אחרת.
+- 409: Rava 'לא שנו אלא שנתגלגל חוץ לד״א' is on לה ע״א (old ref לה ע״ב). Lines 12 (זה הכלל), 14, 22, 25, 29 (שמונה ביצים), 33 left as Tur's own. Lines 41-44 (קונה שביתה בעיקרו / ארבעת אלפים) – Gemara מט ע״ב–נ ע״א (BY: Shmuel's explanation of the Mishna), page range not verified line by line.
+- 410: the Mishna 'מי שיצא לילך' and Ulla's 'מי שהחזיק בדרך' are on נב ע״א (old ref נב ע״א–ע״ב). Line 1 (explanation) left as Tur's own.
+- 411: Mishna 'מי שהיה במזרח' is on ס ע״א (old ref ס ע״ב).
+- 415: Rav Yosef 'אין מערבין אלא לדבר מצוה' is on פב ע״א (also cited on לא ע״א). Line 4 split: Rambam / Behag.
+- 417: PdRE – Tur says פרק מ״ה, BY says מ״ד; left as the Tur's text has it (פרק מה). Brother R' Yehuda's reason (line 6) has only the pasuk refs (no other source).
+- 418: line 3 ('נדרו בטל... ויפתח לו בחרטה') marked continuation of the Gemara on תענית יב ע״א – doubtful (may be Tur/Rishonim's explanation). Ramban line given as 'רמב״ן' (BY gives no place).
+- 419: BY says the 'באלו אמרו ... סעודת ר״ח' text is the Yerushalmi on the Mishna Megila פ״א (not our Bavli ה ע״א); ref changed to ירושלמי מגילה פרק א. Old pasuk refs on line 1 kept.
+- 422: removed old ref סוכה לח ע״ב from 'וכל הצבור קורין ביחד' (BY: this is our minhag; the Gemara there describes a different way); the Gemara ref moved to the next lines (הוא אומר הודו / אנא ה׳). Rav Amram's view (line 5) left without ref – BY gives no place. 'ובאשכנז כופלין הכל' – Baraisa 'רבי כופל בה דברים' סוכה לט ע״א added after the pasuk refs.
+- 425: line 4 split: Rav Gidel (שבת כד ע״א) / the Ri's view (BY gives no place; left without ref).
+- 426: 'ויש גורסין פועלי אמת' – Rashi's girsa (BY); the first explanation (line 3) left as Tur's own.
+- 429: BY: the Soferim source is the last perek (not פ״ק as the Tur says); kept ref פרק כא. Line 13 (Tur's own 'ונראה לי') and 14-15 left without source except the pasuk.
+- 430: lines 2-3 (the story of the Egyptians) – Midrash quoted by Tosafos שבת פז ע״ב (BY).
+- 431: line 7 split: Rashi's 'השבתה בלב' / the reason for removing it from the house (left as Tur's own). Rabbeinu Yona (17-18) – no place given by BY.
+- 432: Ittur's two views (lines 4-6) and 'עשרה שעושין מצוה' (13-15) left without ref (BY: no place / Tur's own).
+- 433: 'אוצרות שכר' – Baraisa (תני ר׳ חייא) ח ע״א (old ref ח ע״ב). Line 9 split: Gemara list / Tur's own 'ומטעם זה כל חדרי הבית' (BY: דברי עצמו). Line 13 (הגבוהין שאין יד מגעת) Tur's own. Line 28 split: end of ח ע״ב sugya / 'בידוע שיש תחתיו חמץ' לא ע״ב. Line 32 split: R"Shbg Baraisa / Tur's remark that Rosh & Rif omit it. Ra'avan line: BY says Mordechai brings it – ref מרדכי פסחים פרק א.
+- 434: R' Peretz's nusach (lines 10-11) – no place in BY, left without ref.
+- 436: Behag's view on the bracha and the Tur's argument (7-10), and the Tur's objection to the Ra'avyah (18-19) left without ref.
+- 437: 'המשכיר בית... מפתח' and 'הכל נאמנים' are Baraisos on פסחים ד ע״א (old refs ד ע״א / ד ע״ב); 'ואפילו ידענו שלא בדק' – Gemara ד ע״ב (old ref was on the whole line).
+- 438: 'אם לא ביטל צריך לבדוק...' conclusions (5, 8) left as Tur's own; Raavad split off with ref to his Hasagos (BY: on Rambam's ככר בבור, פ״ב).
+- 439: lines 1-2 (ספק ספיקא analysis) left as Tur's own (BY: 'וסובר רבינו'); line 17 split: Gemara / Tur's closing remark.
+- 440: the Baraisa 'נכנס לחצירו ובציקו בידו / הפקידו אצלו / ייחד לו בית' is on פסחים ו ע״א (old ref of line 12 said ה ע״ב). Line 9 (summary) left as Tur's own. Line 14 split: Baraisa / Rashi / R"T (Tosafos, Rosh).
+- 441: Mishna 'גוי שהלוה' is on ל ע״ב; line 3 old ref לא ע״א changed to the Mishna on ל ע״ב with the Rosh (BY). Line 2 split: R' Ephraim/Rambam / Raavad + Rosh.
+- 442: lines 4, 6, 19-21, 23-24 (Tur's own conclusions – BY: 'סברת רבינו'), Ittur & Rav Natronai (10-17), Ra'avyah on קולן של סופרים (26) left without ref. 'ר״א' line 3 – Baraisa מג ע״א (BY: מב.). Line 45: 'יש אומרים... ולזה הסכים הרא״ש' marked Rosh פרק ב (BY cites the Ran for the yesh omrim, who is later than the Tur – doubtful).

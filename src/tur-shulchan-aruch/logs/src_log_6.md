@@ -1,0 +1,41 @@
+# Group 6 – sources log (סימנים שי״ח–שס״ח)
+
+- שי״ח ה-6 (חולין טו ע״א): our Chullin text reads "דתנן", but Gittin נג ע״ב and Kesubos לד ע״א have "דתניא" and the three-way machlokes is not in any Mishna – marked ברייתא.
+- שי״ח: existing "שבת מב ע״ב" on "כלי ראשון מבשל" corrected to משנה, שבת מב ע״א (מתני׳ האלפס והקדרה).
+- שי״ח: "כלי שיש בו תבשיל קר..." (סעיף ו) – BY only refers back to סימן רנ״ח; left as the Tur's words. Also "הלכך אסור ליתן בו אפילו בשר שור", "דכיון שהם לרחיצה..." , "וכן הדין בכלי ראשון והוא לשתייה" and "אבל אסור לקרבו אל האש" – the Tur's own derivations (BY explains them from Tosafos/Ran), left without @@.
+- שי״ח: הר״פ (line "וכתב הר״פ") – BY gives no place; left without @@.
+- Rosh on Shabbos is not in src/ – Rosh refs given by perek only (no siman), never guessed.
+- שי״ט: "הבורר – חייב" ref corrected עד ע״א → משנה, שבת עג ע״א (the 39 melachos). "ויין או מים... ליבון" lines (41–43) – BY: Tur's own (per רשב״ם in Tosafos); left without @@. "ולפי זה – תורמוס שלנו" – Tur's own.
+- שי״ט "משמרת ... אסור ליתן בה שמרים" – existing קלט ע״ב corrected to משנה, שבת קלז ע״ב (ר״פ תולין).
+- ש״כ: "זיתים וענבים" existing קמד ע״א → משנה וגמרא, שבת קמג ע״ב–קמד ע״א; "סוחט אשכול" existing קמה ע״א corrected to קמד ע״ב. בעל התרומות (סעיף י), מהר״ם מרוטנבורק / הרא״ש on the snow, בעל התרומות on salt – BY gives no place; left without @@. "הסוחט בגד – חייב" left as Tur's statement (BY: פשוט). Rosh teshuvos found: כלל כב סימנים א–ג.
+- שכ״א: "שום ובוסר ומלילות שרסקן" – BY only refers to סימן רנ״ב; given as משנה, עדיות ב, ו (the Mishna of ר׳ ישמעאל and ר׳ עקיבא) – not found in our Shabbos text. "שכיון שעושהו כדי להתקיים – דמו לעיבוד" and "אסור לחתוך הירק... שדומה לטוחן" reasoning left as Tur's explanation where no separate source shown. "מימלח לא מימלחנא" not found in our text; ref given as the sugya on קח ע״ב.
+- שכ״ב: "שירי פתילה" and "לפידים" (הכנה) – BY only says "יתבאר בהלכות יו״ט"; not found in our Beitza text; left without @@. "אוכלי בהמה" existing לג ע״א corrected to לג ע״ב (מימרא דרב יהודה); "קיסם" = משנה לג ע״א.
+- שכ״ג: existing "שבת קמח ע״א" on "מלא לי כלי זה" corrected to משנה, ביצה כט ע״א (BY: ס״פ אין צדין). "תן לי ביצים ואגוזים במנין" – BY calls it משנה; given משנה ביצה כט ע״ב (the Mishna of the חנוני). "אם אי אפשר לשנות – מותר" = תנא (ברייתא) ביצה ל ע״א.
+- שכ״ד: "ולפירוש ר״י" – BY gives this pirush as the Rif's (ר׳ יצחק אלפסי) and the Rambam; marked רי״ף. "עצים שקצצן מן הדקל" (סעיף ה) – no source found in BY; left without @@. Mixed lines "אין אובסין / ולא דורסין / מלעיטו / מאמרין / מהלקטים" split: Mishna words / the Gemara's explanation. "מחתכין... ומעביר במקל" BY says קנו ע״ב; our Gemara has it on קנו ע״א.
+- שכ״ה: "ספר המצות" = סמ״ג (BY). Lines with the Tur's own conclusions ("והכי מסתבר לאסור", "ודבר שאין בו חשש צידה", "ואם אמר לו ישראל להביאן... אסורין לו לעולם" – BY: "לא ידענא מהיכא נפקא ליה") left without @@. ר״י / רי״ף on ספק חוץ לתחום (סעיף ט) – BY gives no place; left without @@. "ודוקא שהעכו״ם בחצר" – the BY: תוספות/רא״ש/ר״ן on שבת יט ע״א.
+- שכ״ו: "אמת המים" existing לט ע״ב → משנה, שבת לח ע״ב; "לא ישתטף... ויתחמם" = ברייתא מ ע״ב; "מרחץ שסתמו נקביו" existing מ ע״א kept, kind ברייתא. "ואדוני אבי הרא״ש התירם בכל ענין" – BY: not explicit in the Rosh; left without @@.
+- שכ״ח: "החושש בשיניו – מטילין לו סם" existing יומא פד ע״א → משנה וגמרא, יומא פג ע״א; פד ע״א (the Mishna says בגרונו; Gemara: צפדינא). "מעבירין גלדי המכה" split: ברייתא שבת נ ע״ב (מגרר גלדי מכה) / וסכין – ברייתא נג ע״ב / אבל לא בחלב – מרדכי וסמ״ג (BY). "הנשאל הרי זה מגונה" – ירושלמי יומא ח, ה (BY gives no place; from the known Yerushalmi). "אמדוהו... גרוגרות" BY says מנחות סד ע״ב; our text has it on סד ע״א. "וכתב רבינו יצחק: שאין צריך מומחה" – no place in BY; left without @@. "רוחצין במי גרר" existing kept as ברייתא שבת קט ע״א.
+- שכ״ט: "אבל אם נעקרו כולן..." (the distinction קבוע / נעקרו) – the Rishonim's explanation of the Gemara, left without @@.
+- ש״ל: "אבל נכרית – אין מילדין אותה בשבת" – BY not shown with source; given משנה וברייתא, עבודה זרה כו ע״א (בת ישראל לא תילד את הנכרית / בשכר). "ואדוני אבי ז״ל פסק שאין חותכין" and "ורבינו חננאל פירש" – no place in BY; left without @@ (the Rambam half of that line split off with its ref).
+- של״ד: "ונראה לי שהוא אסור..." and "ואינו נראה לי" – the Tur's own; left without @@. "אפיקורסים" existing קטז ע״א kept (ברייתא). "גחלת" existing מב ע״א kept (מימרא דשמואל).
+- של״ה: "נתפזרו לו פירות" existing kept; BY prints קמח ע״ב – our text has the ת״ר at קמג ע״ב.
+- של״ו: existing "ביצה לו ע״ב" kept as משנה (אין עולין באילן). "עשבים ששתלן בטיט לחה" = רב הונא, שבת נ ע״ב (סליקוסתא). Hadas: BY prints סוכה לו ע״א; our Gemara has רבה on לז ע״ב.
+- של״ז: "כל דבר שאינו מתכוין – מותר" – the Tur's summary of the halacha (כר״ש); left without @@. בה״ג and ר״י on כיבוד – BY gives no place; left without @@.
+- של״ח: ר״ח / מהר״ם / רי״ף / ר״ת on השמעת קול, "אבל גלגל קטן", ר״י / רש״י on covering bricks (line "וכן הלבינים") – BY gives no place (or says it is ר״ת's view without place); left without @@. "כלי תחת הדלף" existing שבת מג ע״א → משנה, ביצה לה ע״ב; גמרא, שבת מג ע״א.
+- של״ט: "ולא שטין... ואפילו בבריכה קטנה" split: Mishna / גמרא שבת מ ע״ב (BY). "ולא מטפחין – להכות כף אל כף" glosses split off (no source). Mishna "לא דנין" BY prints לז ע״ב; our text has it on לו ע״ב.
+- ש״מ: "מותר לרשום בצפורן", "חוט של תפירה" – no source in BY; left without @@. "הנותן זרע פשתן" – BY: "פשוט בזבחים פרק דם חטאת" without daf; given without daf.
+- שמ״ב: "וכן כתב הר״י: שמותר לומר לעכו״ם בין השמשות" – no place in BY; left without @@.
+- שמ״ג: the Tur's own question and answer; only the Rambam (שבת כד, יא) and the Gemara (יבמות קיד ע״א) marked. ספר המצות / בעל התרומות – no place; left.
+- שמ״ד: BY not found by the script (heading); source known – גמרא שבת סט ע״ב (רב הונא).
+- שמ״ה: "ואויר רשות היחיד... עד לרקיע" existing ז ע״א → ז ע״ב (רב חסדא, our text). "בין עמודים", "קרן זוית" existing ו ע״א → גמרא ז ע״א. "או תל... וכן חריץ" existing עירובין פז ע״ב → ברייתא, עירובין סז ע״ב (BY: סלע שבים, פרק הדר). "חורי כרמלית" existing פז ע״ב → ברייתא פז ע״א. Rambam refs given halacha numbers (יד, א / ו / ז). "כגון מבואות שיש להם שלש מחיצות", "ורשות הרבים שיש עליו תקרה", "דבר המוקף מחיצות שאינן גבוהות עשרה" – the explanation (BY cut), left without @@.
+- שמ״ח: lines "ויעקור מתחילה... וכמה צדדים" – the Tur's own summary; left without @@.
+- שמ״ט: "היו שנים" – BY and our text: משנה עירובין מה ע״א (existing מח ע״א is where the Gemara discusses it; changed to the Mishna's place). Rambam ref completed to פרק יב הלכות יח–יט.
+- ש״נ: line "הילכך יכול לעמוד ברשות הרבים וליטול מפתח" given as Gemara צח ע״ב (not individually checked).
+- שנ״ה: "מותרין גם לשפוך ממנה" existing פח ע״א → פח ע״ב (BY: פח ע״ב, תרי לישני). Lines "ואין חילוק בין אם יעשנה למטה..." – Tur's; left. Existing Rambam refs without halacha number left as is (halacha not pinned with certainty).
+- שס״א: "אבל אם הוא משופע" existing עירובין כה ע״א → כה ע״ב (BY).
+- שס״ו: "וכשזוכין בו – צריכין להגביהו טפח" – BY: מימרא in ס״פ חלון (פ ע״א); existing עט ע״ב kept (not verified which amud) – doubtful. "אף על פי שמן התורה... אבל חכמים אסרו" – BY: the Rambam's words (הלכות עירובין פרק א); marked.
+
+## Summary (group 6)
+- 51 files (sh/318–344, oc/345–368). Tur L lines: 1094 → 1144 (50 new lines from splits). Lines with @@: 379 → 975.
+- All files verified against /tmp/bk3: Tur text identical after removing @@; non-L lines and #SA part unchanged.
+- Rosh on Shabbos/Eruvin not in src/ – Rosh refs by perek only. Many Rambam refs given with halacha number from yd/src/rambam; some old refs (פרק טו/טז/יז without halacha) left as they were.
