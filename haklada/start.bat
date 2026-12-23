@@ -10,11 +10,15 @@ echo.
 echo The speech model is not here yet. Downloading it now, one time only (about 1.6 GB).
 echo This needs internet now. After that the program works without internet.
 echo.
-curl -L --fail -o models\model.part "https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml/resolve/main/ggml-model.bin"
+curl -L --fail --ssl-no-revoke -o models\model.part "https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml/resolve/main/ggml-model.bin"
 if errorlevel 1 (
   del models\model.part 2>nul
   echo.
   echo The download failed. Check the internet connection and run start.bat again.
+  echo.
+  echo Or download the file in the browser from this address,
+  echo and put it inside the "models" folder:
+  echo https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml/resolve/main/ggml-model.bin
   pause
   exit /b 1
 )
