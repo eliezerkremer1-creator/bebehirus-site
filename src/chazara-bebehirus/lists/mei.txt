@@ -1,0 +1,7 @@
+mei|מעילה|מַסֶּכֶת מְעִילָה
+mei1|q/mei1.txt
+mei2|q/mei2.txt
+mei3|q/mei3.txt
+mei4|q/mei4.txt
+mei5|q/mei5.txt
+mei6|q/mei6.txt

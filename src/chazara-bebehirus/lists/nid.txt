@@ -1,0 +1,11 @@
+nid|נדה|מַסֶּכֶת נִדָּה
+nid1|q/nid1_a.txt,q/nid1_b.txt
+nid2|q/nid2_a.txt,q/nid2_b.txt
+nid3|q/nid3_a.txt,q/nid3_b.txt
+nid4|q/nid4_a.txt,q/nid4_b.txt
+nid5|q/nid5_a.txt,q/nid5_b.txt
+nid6|q/nid6.txt
+nid7|q/nid7.txt
+nid8|q/nid8.txt
+nid9|q/nid9.txt
+nid10|q/nid10_a.txt,q/nid10_b.txt

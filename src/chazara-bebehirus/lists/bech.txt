@@ -1,0 +1,10 @@
+bech|בכורות|מַסֶּכֶת בְּכוֹרוֹת
+bech1|q/bech1_a.txt,q/bech1_b.txt
+bech2|q/bech2.txt
+bech3|q/bech3.txt
+bech4|q/bech4.txt
+bech5|q/bech5.txt
+bech6|q/bech6.txt
+bech7|q/bech7.txt
+bech8|q/bech8.txt
+bech9|q/bech9_a.txt,q/bech9_b.txt

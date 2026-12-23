@@ -1,0 +1,10 @@
+ber|ברכות|מַסֶּכֶת בְּרָכוֹת
+ber1|q/ber1_a.txt,q/ber1_b.txt
+ber2|q/ber2.txt
+ber3|q/ber3_a.txt,q/ber3_b.txt
+ber4|q/ber4.txt
+ber5|q/ber5.txt
+ber6|q/ber6_a.txt,q/ber6_b.txt
+ber7|q/ber7.txt
+ber8|q/ber8.txt
+ber9|q/ber9_a.txt,q/ber9_b.txt

@@ -1,0 +1,13 @@
+chul|חולין|מַסֶּכֶת חֻלִּין
+chul1|q/chul1_a.txt,q/chul1_b.txt,q/chul1_c.txt,q/chul1_d.txt
+chul2|q/chul2_a.txt,q/chul2_b.txt
+chul3|q/chul3_a.txt,q/chul3_b.txt,q/chul3_c.txt,q/chul3_d.txt
+chul4|q/chul4_a.txt,q/chul4_b.txt
+chul5|q/chul5.txt
+chul6|q/chul6.txt
+chul7|q/chul7_a.txt,q/chul7_b.txt
+chul8|q/chul8_a.txt,q/chul8_b.txt
+chul9|q/chul9_a.txt,q/chul9_b.txt
+chul10|q/chul10.txt
+chul11|q/chul11.txt
+chul12|q/chul12.txt

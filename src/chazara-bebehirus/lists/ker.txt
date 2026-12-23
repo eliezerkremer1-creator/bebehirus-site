@@ -1,0 +1,7 @@
+ker|כריתות|מַסֶּכֶת כְּרֵיתוֹת
+ker1|q/ker1.txt
+ker2|q/ker2.txt
+ker3|q/ker3.txt
+ker4|q/ker4.txt
+ker5|q/ker5.txt
+ker6|q/ker6.txt

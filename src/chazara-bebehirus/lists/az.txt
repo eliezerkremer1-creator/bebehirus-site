@@ -1,0 +1,6 @@
+az|עבודה זרה|מַסֶּכֶת עֲבוֹדָה זָרָה
+az1|q/az1_a.txt,q/az1_b.txt,q/az1_c.txt
+az2|q/az2_a.txt,q/az2_b.txt,q/az2_c.txt
+az3|q/az3_a.txt,q/az3_b.txt
+az4|q/az4_a.txt,q/az4_b.txt
+az5|q/az5_a.txt,q/az5_b.txt,q/az5_c.txt

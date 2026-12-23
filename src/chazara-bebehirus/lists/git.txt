@@ -1,0 +1,10 @@
+git|גיטין|מַסֶּכֶת גִּיטִּין
+git1|q/git1_a.txt,q/git1_b.txt
+git2|q/git2_a.txt,q/git2_b.txt
+git3|q/git3_a.txt,q/git3_b.txt
+git4|q/git4_a.txt,q/git4_b.txt,q/git4_c.txt
+git5|q/git5_a.txt,q/git5_b.txt,q/git5_c.txt
+git6|q/git6.txt
+git7|q/git7_a.txt,q/git7_b.txt
+git8|q/git8.txt
+git9|q/git9_a.txt,q/git9_b.txt

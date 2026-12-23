@@ -1,0 +1,4 @@
+hor|הוריות|מַסֶּכֶת הוֹרָיוֹת
+hor1|q/hor1.txt
+hor2|q/hor2.txt
+hor3|q/hor3.txt

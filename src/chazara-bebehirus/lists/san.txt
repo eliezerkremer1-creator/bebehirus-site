@@ -1,0 +1,12 @@
+san|סנהדרין|מַסֶּכֶת סַנְהֶדְרִין
+san1|q/san1_a.txt,q/san1_b.txt,q/san1_c.txt
+san2|q/san2.txt
+san3|q/san3_a.txt,q/san3_b.txt
+san4|q/san4_a.txt,q/san4_b.txt
+san5|q/san5.txt
+san6|q/san6.txt
+san7|q/san7_a.txt,q/san7_b.txt,q/san7_c.txt
+san8|q/san8.txt
+san9|q/san9_a.txt,q/san9_b.txt
+san10|q/san10.txt
+san11|q/san11_a.txt,q/san11_b.txt,q/san11_c.txt,q/san11_d.txt

@@ -1,0 +1,8 @@
+tem|תמורה|מַסֶּכֶת תְּמוּרָה
+tem1|q/tem1_a.txt,q/tem1_b.txt
+tem2|q/tem2.txt
+tem3|q/tem3.txt
+tem4|q/tem4.txt
+tem5|q/tem5.txt
+tem6|q/tem6.txt
+tem7|q/tem7.txt

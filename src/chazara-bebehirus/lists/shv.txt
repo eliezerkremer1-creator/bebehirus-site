@@ -1,0 +1,9 @@
+shv|שבועות|מַסֶּכֶת שְׁבוּעוֹת
+shv1|q/shv1_a.txt,q/shv1_b.txt
+shv2|q/shv2.txt
+shv3|q/shv3_a.txt,q/shv3_b.txt
+shv4|q/shv4.txt
+shv5|q/shv5.txt
+shv6|q/shv6.txt
+shv7|q/shv7.txt
+shv8|q/shv8.txt

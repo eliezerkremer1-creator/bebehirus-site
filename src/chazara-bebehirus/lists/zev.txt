@@ -1,0 +1,15 @@
+zev|זבחים|מַסֶּכֶת זְבָחִים
+zev1|q/zev1_a.txt,q/zev1_b.txt
+zev2|q/zev2_a.txt,q/zev2_b.txt,q/zev2_c.txt
+zev3|q/zev3.txt
+zev4|q/zev4_a.txt,q/zev4_b.txt
+zev5|q/zev5_a.txt,q/zev5_b.txt
+zev6|q/zev6_a.txt,q/zev6_b.txt
+zev7|q/zev7.txt
+zev8|q/zev8_a.txt,q/zev8_b.txt
+zev9|q/zev9.txt
+zev10|q/zev10.txt
+zev11|q/zev11.txt
+zev12|q/zev12_a.txt,q/zev12_b.txt
+zev13|q/zev13.txt
+zev14|q/zev14_a.txt,q/zev14_b.txt

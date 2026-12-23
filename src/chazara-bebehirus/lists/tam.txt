@@ -1,0 +1,8 @@
+tam|תמיד|מַסֶּכֶת תָּמִיד
+tam1|q/tam1.txt
+tam2|q/tam2.txt
+tam3|q/tam3.txt
+tam4|q/tam4.txt
+tam5|q/tam5.txt
+tam6|q/tam6.txt
+tam7|q/tam7.txt

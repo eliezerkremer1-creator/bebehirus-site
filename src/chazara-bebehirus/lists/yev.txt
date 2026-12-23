@@ -1,0 +1,17 @@
+yev|יבמות|מַסֶּכֶת יְבָמוֹת
+yev1|q/yev1_a.txt,q/yev1_b.txt,q/yev1_c.txt
+yev2|q/yev2_a.txt,q/yev2_b.txt
+yev3|q/yev3_a.txt,q/yev3_b.txt
+yev4|q/yev4_a.txt,q/yev4_b.txt,q/yev4_c.txt
+yev5|q/yev5.txt
+yev6|q/yev6_a.txt,q/yev6_b.txt
+yev7|q/yev7.txt
+yev8|q/yev8_a.txt,q/yev8_b.txt,q/yev8_c.txt
+yev9|q/yev9.txt
+yev10|q/yev10_a.txt,q/yev10_b.txt
+yev11|q/yev11.txt
+yev12|q/yev12.txt
+yev13|q/yev13.txt
+yev14|q/yev14.txt
+yev15|q/yev15.txt
+yev16|q/yev16.txt

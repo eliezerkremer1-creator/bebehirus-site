@@ -1,0 +1,58 @@
+@font-face{font-family:FR;font-weight:400;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-hebrew-400-normal.woff2);unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:FR;font-weight:500;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-hebrew-500-normal.woff2);unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:FR;font-weight:700;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-hebrew-700-normal.woff2);unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:FR;font-weight:900;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-hebrew-900-normal.woff2);unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:FR;font-weight:400;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-latin-400-normal.woff2);unicode-range:U+0000-024F,U+2011-206F,U+2190-22FF}
+@font-face{font-family:FR;font-weight:500;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-latin-500-normal.woff2);unicode-range:U+0000-024F,U+2011-206F,U+2190-22FF}
+@font-face{font-family:FR;font-weight:700;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-latin-700-normal.woff2);unicode-range:U+0000-024F,U+2011-206F,U+2190-22FF}
+@font-face{font-family:FR;font-weight:900;src:url(/home/claude/cb/lines/fonts/frank-ruhl-libre-latin-900-normal.woff2);unicode-range:U+0000-024F,U+2011-206F,U+2190-22FF}
+@font-face{font-family:HB;font-weight:400;src:url(/home/claude/cb/lines/fonts/heebo-latin-400-normal.woff2)}
+@font-face{font-family:HB;font-weight:700;src:url(/home/claude/cb/lines/fonts/heebo-latin-700-normal.woff2)}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:FR,serif;color:#000;direction:rtl}
+#measure{position:absolute;left:-9999px;top:0}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;break-after:page;background:#fff}
+.hdr{position:absolute;top:30pt;left:57pt;right:57pt;height:32pt;border-bottom:.7pt solid #000;display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:4pt}
+.hdr .hd-daf{font-weight:700;font-size:13pt}
+.hdr .hd-t{font-weight:700;font-size:14.5pt;word-spacing:2pt}
+.hdr .hd-t span{margin-right:14pt}
+.col{position:absolute;top:74pt;width:229pt}
+.col.r{right:57pt}
+.col.l{left:57pt}
+.ln{font-size:13.2pt;line-height:19.6pt;position:relative;text-align:right}
+.ln b{font-weight:700}
+.ref{font-size:8.2pt;color:#333;white-space:nowrap}
+.amud{position:absolute;top:1pt;font-weight:700;font-size:10.5pt;white-space:nowrap}
+.col.r .amud{right:-30pt}
+.col.l .amud{right:-21pt}
+.gap{height:8pt}
+.lbl{font-weight:900;font-size:14.8pt;line-height:20pt;padding-top:3pt;padding-bottom:2pt}
+.hadran{font-weight:900;font-size:14pt;text-align:center;padding-top:12pt;line-height:20pt}
+.qtitle{font-weight:900;font-size:17.8pt;text-align:center;padding:0 0 6pt;line-height:24pt}
+.qdaf{font-weight:700;font-size:14.2pt;padding-top:9pt;padding-bottom:2pt;line-height:20pt}
+.q{font-size:12.1pt;line-height:18pt;text-align:justify;padding-bottom:5pt}
+.notes{position:absolute;left:57pt;right:57pt;bottom:62pt;display:none}
+.notes.on{display:block}
+.notes .nt{border-top:.7pt solid #000;text-align:center;font-weight:700;font-size:9pt;padding-top:2pt;line-height:12pt}
+.notes .nc{column-count:2;column-gap:21pt;direction:rtl}
+.tn{font-size:9.6pt;line-height:13.4pt;break-inside:avoid;text-align:justify;padding-bottom:1.5pt}
+.tn b{font-weight:700}
+.pn{position:absolute;bottom:34pt;left:0;right:0;text-align:center;font-size:10pt}
+/* covers */
+.cov{color:#1f3864}
+.cov svg.frame{position:absolute;inset:0;width:100%;height:100%}
+.cov .in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center}
+.cov .bsd{position:absolute;top:58pt;width:100%;text-align:center;font-size:9pt;color:#555}
+.cov .orn{width:220pt;height:30pt}
+.cov .title{font-weight:900;font-size:60pt;line-height:66pt;text-align:center;color:#1f3864}
+.cov .mas{font-weight:900;font-size:25pt;color:#000;margin-top:4pt}
+.cov .sub{font-weight:500;font-size:15pt;color:#000;margin-top:6pt}
+.cov .dafim{font-size:10pt;color:#444;margin-top:12pt}
+.cov .foot{position:absolute;bottom:72pt;width:100%;text-align:center;font-size:10pt;color:#555;letter-spacing:.5pt}
+.inside{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center}
+.inside .t{font-size:12pt;line-height:21pt;color:#000;margin:14pt 0}
+.inside .em{font-family:HB,sans-serif;font-weight:700;font-size:14pt;color:#1f3864;direction:ltr;margin:4pt 0 16pt}
+.back .quote{font-size:17pt;font-weight:500;line-height:28pt;text-align:center;color:#000;max-width:330pt;margin:22pt 0 10pt}
+.back .src{font-size:10pt;color:#555;margin-bottom:22pt}

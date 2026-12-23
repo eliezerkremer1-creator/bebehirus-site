@@ -1,0 +1,11 @@
+bb|בבא בתרא|מַסֶּכֶת בָּבָא בַתְרָא
+bb1|q/bb1_a.txt,q/bb1_b.txt,q/bb1_c.txt
+bb2|q/bb2_a.txt,q/bb2_b.txt
+bb3|q/bb3_a.txt,q/bb3_b.txt,q/bb3_c.txt,q/bb3_d.txt
+bb4|q/bb4_a.txt,q/bb4_b.txt
+bb5|q/bb5_a.txt,q/bb5_b.txt,q/bb5_c.txt
+bb6|q/bb6_a.txt,q/bb6_b.txt
+bb7|q/bb7.txt
+bb8|q/bb8_a.txt,q/bb8_b.txt,q/bb8_c.txt,q/bb8_d.txt
+bb9|q/bb9_a.txt,q/bb9_b.txt,q/bb9_c.txt
+bb10|q/bb10_a.txt,q/bb10_b.txt,q/bb10_c.txt

@@ -1,0 +1,10 @@
+naz|נזיר|מַסֶּכֶת נָזִיר
+naz1|q/naz1.txt
+naz2|q/naz2.txt
+naz3|q/naz3.txt
+naz4|q/naz4_a.txt,q/naz4_b.txt
+naz5|q/naz5.txt
+naz6|q/naz6_a.txt,q/naz6_b.txt
+naz7|q/naz7_a.txt,q/naz7_b.txt
+naz8|q/naz8.txt
+naz9|q/naz9.txt

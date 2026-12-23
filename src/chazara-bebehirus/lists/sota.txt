@@ -1,0 +1,10 @@
+sota|סוטה|מַסֶּכֶת סוֹטָה
+sota1|q/sota1_a.txt,q/sota1_b.txt
+sota2|q/sota2.txt
+sota3|q/sota3.txt
+sota4|q/sota4.txt
+sota5|q/sota5.txt
+sota6|q/sota6.txt
+sota7|q/sota7_a.txt,q/sota7_b.txt
+sota8|q/sota8.txt
+sota9|q/sota9.txt

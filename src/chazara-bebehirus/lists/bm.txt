@@ -1,0 +1,11 @@
+bm|בבא מציעא|מַסֶּכֶת בָּבָא מְצִיעָא
+bm1|q/bm1_a.txt,q/bm1_b.txt,q/bm1_c.txt
+bm2|q/bm2_a.txt,q/bm2_b.txt
+bm3|q/bm3_a.txt,q/bm3_b.txt
+bm4|q/bm4_a.txt,q/bm4_b.txt,q/bm4_c.txt
+bm5|q/bm5_a.txt,q/bm5_b.txt,q/bm5_c.txt
+bm6|q/bm6.txt
+bm7|q/bm7_a.txt,q/bm7_b.txt
+bm8|q/bm8_a.txt,q/bm8_b.txt
+bm9|q/bm9_a.txt,q/bm9_b.txt
+bm10|q/bm10.txt

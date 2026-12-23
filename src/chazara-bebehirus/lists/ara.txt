@@ -1,0 +1,10 @@
+ara|ערכין|מַסֶּכֶת עֲרָכִין
+ara1|q/ara1.txt
+ara2|q/ara2.txt
+ara3|q/ara3.txt
+ara4|q/ara4.txt
+ara5|q/ara5.txt
+ara6|q/ara6.txt
+ara7|q/ara7.txt
+ara8|q/ara8.txt
+ara9|q/ara9.txt

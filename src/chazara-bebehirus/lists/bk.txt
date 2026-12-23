@@ -1,0 +1,11 @@
+bk|בבא קמא|מַסֶּכֶת בָּבָא קַמָּא
+bk1|q/bk1_a.txt,q/bk1_b.txt,q/bk1_c.txt
+bk2|q/bk2_a.txt,q/bk2_b.txt
+bk3|q/bk3_a.txt,q/bk3_b.txt
+bk4|q/bk4_a.txt,q/bk4_b.txt
+bk5|q/bk5_a.txt,q/bk5_b.txt
+bk6|q/bk6.txt
+bk7|q/bk7_a.txt,q/bk7_b.txt,q/bk7_c.txt
+bk8|q/bk8_a.txt,q/bk8_b.txt
+bk9|q/bk9_a.txt,q/bk9_b.txt,q/bk9_c.txt
+bk10|q/bk10_a.txt,q/bk10_b.txt

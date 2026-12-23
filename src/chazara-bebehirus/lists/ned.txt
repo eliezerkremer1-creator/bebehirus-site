@@ -1,0 +1,12 @@
+ned|נדרים|מַסֶּכֶת נְדָרִים
+ned1|q/ned1_a.txt,q/ned1_b.txt
+ned2|q/ned2.txt
+ned3|q/ned3_a.txt,q/ned3_b.txt
+ned4|q/ned4_a.txt,q/ned4_b.txt
+ned5|q/ned5.txt
+ned6|q/ned6.txt
+ned7|q/ned7.txt
+ned8|q/ned8.txt
+ned9|q/ned9.txt
+ned10|q/ned10_a.txt,q/ned10_b.txt
+ned11|q/ned11_a.txt,q/ned11_b.txt

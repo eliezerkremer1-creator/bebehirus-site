@@ -1,0 +1,14 @@
+ket|כתובות|מַסֶּכֶת כְּתֻבּוֹת
+ket1|q/ket1_a.txt,q/ket1_b.txt
+ket2|q/ket2_a.txt,q/ket2_b.txt
+ket3|q/ket3_a.txt,q/ket3_b.txt
+ket4|q/ket4_a.txt,q/ket4_b.txt
+ket5|q/ket5_a.txt,q/ket5_b.txt
+ket6|q/ket6.txt
+ket7|q/ket7_a.txt,q/ket7_b.txt
+ket8|q/ket8.txt
+ket9|q/ket9_a.txt,q/ket9_b.txt
+ket10|q/ket10.txt
+ket11|q/ket11.txt
+ket12|q/ket12.txt
+ket13|q/ket13_a.txt,q/ket13_b.txt
