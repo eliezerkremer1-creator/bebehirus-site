@@ -1,0 +1,12 @@
+\documentclass{article}
+\usepackage[paperwidth=150mm,paperheight=210mm,inner=36mm,outer=15mm]{geometry}
+\usepackage{graphicx,eso-pic,fontspec,xcolor}
+\usepackage{polyglossia}\setmainlanguage{hebrew}
+\newfontfamily\hebrewfont[Script=Hebrew]{Frank Ruehl CLM}
+\AddToShipoutPictureBG{\AtPageLowerLeft{\put(-30mm,50mm){\color{red}\rule{10mm}{10mm}}}}
+\AddToShipoutPictureBG{\LRE{\AtPageLowerLeft{\put(20mm,80mm){\color{blue}\rule{10mm}{10mm}}}}}
+\AddToShipoutPictureBG{\beginL\AtPageLowerLeft{\put(20mm,110mm){\color{green}\rule{10mm}{10mm}}}\endL}
+\AddToShipoutPictureBG{\AtPageLowerLeft{\put(20mm,140mm){\color{orange}\rule{10mm}{10mm}}}}
+\begin{document}
+שלום עולם
+\end{document}
