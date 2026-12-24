@@ -1,0 +1,11 @@
+from weasyprint import HTML
+I=[("1","שער העיגולים, הערה א (סוף השורה הראשונה)","jkn1xj","7k15m4",'…שנסתלק ונתצמצם אח"ך לצדדים. <b>דכ"ב די"ט ע"ד. ודמ"ט ע"ג</b> וע"ד. ובזה יהיה מדוקדק מ"ש בסמוך…','מראי מקומות (דף ועמוד) בלי שם ספר. לאיזה ספר הכוונה?'),
+("2","שער טנת\"א, הערה א (השורה השלישית בתמונה)","95eagl","7bqjkw",'…ולא הבנתי כוונתם. וכן נ"ל לפרש בכוונת <b>מול"ן</b> שנדפסה בע"ח ש\' טנת"א פ"א במ"ב…','נראה מול"ן או מוצ"ן (בדפוס הזה צ\' ול\' כמעט זהות).'),
+("3","שער טנת\"א, סוף הערה א (השורה האחרונה בתמונה)","95eagl","y3orme",'…ולפי מ"ש בסוף מ"ב רפ"א מש\' טנת"א הנז\' <b>וכפ"ה מ"ש אנ"ך</b> לא יתיישב תירוצם על נכון וק"ל.','לא ידעתי לפתוח את "וכפ"ה" ואת "אנ"ך".'),
+("4","שער טנת\"א, הערה ב (השורה השנייה בתמונה) – הכרעתי, לבדיקה","7gxl6e","t1n9cz",'…וס"ג דס"ג יש בו עסמ"ב יעו"ש <b>יפ"ש</b> אות א\'. ומה שלא הביא מפרקין…','פתחתי: "יפה שעה אות א\'", וכן "הריפ"ש" = "הרב יפה שעה".'),
+("5","שער טנת\"א, סוף הערה ג (השורה הרביעית בתמונה)","m3fv8l","41fdnq",'…וכ"כ הריפ"ש בסוף אות הנ"ל כנלע"ד. ועי\' בהגהות וביאורים <b>שעל פ"ח</b> בפרקין אות ג\'…','נראה פ"ח או ע"ח. לפי העניין: "שעל עץ חיים".'),
+("6","שער טנת\"א, הערה ה (השורה הראשונה בתמונה)","vgaood","71vfvd",'ה) ד"ה לקבלו כלל. פי\' אפי\' ע"י כלי לא היו יכולים לקבל. <b>יוס"ד</b>. ובזה אזלא לה קושית מהרי"ב…','נראה חתימה או ראשי תיבות.')]
+pg=''.join(f'''<div class="pg"><h2>מקום {n} – {t}</h2><div class="l">ההקשר בסריקה:</div><img class="c" src="eifa/doubts/{c}.jpg"><div class="l">המקום עצמו, מוגדל:</div><img class="z" src="eifa/doubts/{z}.jpg"><div class="l">כך הקלדתי (כלשון הדפוס, המסופק מודגש):</div><p class="t">{x}</p><p class="g">{g}</p></div>''' for n,t,c,z,x,g in I)
+HTML(string=f'''<html lang="he" dir="rtl"><style>@font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}@font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
+@page{{size:A4 landscape;margin:12mm}} body{{font-family:K;font-size:15pt}} .pg{{break-after:page}} h2{{font-size:18pt;margin:0 0 3mm}}
+.l{{font-size:11pt;margin:3mm 0 1mm}} img.c{{width:100%;border:0.5pt solid #000}} img.z{{height:26mm;max-width:100%;border:0.5pt solid #000}} .t{{margin:0;font-size:17pt;line-height:1.5}} .g{{font-size:12pt;margin:2mm 0 0}}</style><body>{pg}</body></html>''',base_url='.').write_pdf('eifa/doubts.pdf')

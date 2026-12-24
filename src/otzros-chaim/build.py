@@ -17,6 +17,20 @@ def esc(s):
     for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
     return h
 import mafteach
+import os
+def eifa_notes(k):
+    d={}; cur=None
+    f=f'eifa/{k}.txt'
+    if not os.path.exists(f): return d
+    for p in [x.strip() for x in open(f,encoding='utf8').read().split('\n\n') if x.strip()]:
+        if p.startswith('@@L@@'):
+            cur,x=p[5:].split('@@',1); lem,rest=x.split('.',1)
+            d[cur]=[f'<p class="ep"><b>{cur}) {esc(lem)}.</b>{esc(rest)}</p>']
+        else: d[cur].append(f'<p class="ep ec">{esc(p)}</p>')
+    return d
+def eifa_block(notes,letters):
+    if not letters: return ''
+    return '<div class="eifa"><div class="eh">איפה שלימה</div>'+''.join(''.join(notes[l]) for l in letters if l in notes)+'</div>'
 FRONT=open('front.html',encoding='utf8').read()
 import re
 SHEM2='<div class="shem2">'+re.search(r'<div class="shem">(.*?)</div>\n',FRONT,re.S).group(1)+'</div>'
@@ -24,28 +38,21 @@ out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/open.txt",encoding='utf8').read()
     paras=[p.strip() for p in t.split('\n\n') if p.strip()]
+    EN=eifa_notes(c['k'])
     out.append(f'<div class="hd"><h2>{c["title"]}</h2><div class="sub2">{c["sub"]}</div></div>')
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(fig); continue
         if p.startswith('@@C@@'):
-            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>' if c['k']=='tanta' else 'בחינת טעמים')+'</div>'); continue
+            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>' if c['k']=='tanta' else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
         if p.startswith('@@L@@'):
             a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
         h=esc(p)
+        hit=[v for k,v in MARKS.get(c['k'],[]) if k in h]
         for k,v in MARKS.get(c['k'],[]): h=h.replace(k,k+f'<sup class="en">{v}</sup>',1) if k in h else h
         if i==0 and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
-    import os
-    ef=f"eifa/{c['k']}.txt"
-    if os.path.exists(ef):
-        out.append('<div class="eh">איפה שלימה</div><div class="eifa">')
-        for p in [x.strip() for x in open(ef,encoding='utf8').read().split('\n\n') if x.strip()]:
-            if p.startswith('@@L@@'):
-                a,x=p[5:].split('@@',1); lem,rest=x.split('.',1)
-                out.append(f'<p class="ep"><b>{a}) {esc(lem)}.</b>{esc(rest)}</p>')
-            else: out.append(f'<p class="ep ec">{esc(p)}</p>')
-        out.append('</div>')
+        out.append(eifa_block(EN,hit))
     if n<len(SH)-1: out.append('<div class="gap"></div>')
 head='<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
@@ -88,8 +95,8 @@ p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .mg{{font-weight:bold;font-size:12.5pt;border-bottom:0.5pt solid #000;margin:1.5mm 0 0.4mm;padding-bottom:0.2mm;line-height:1.2}}
 .mt{{width:100%;border-collapse:collapse;font-size:11.5pt;line-height:1.22}} .mt td{{padding:0.15mm 0;vertical-align:baseline}}
 .mn{{width:9mm}} .mp{{text-align:left;width:24mm;font-size:10.5pt}} .msub{{font-size:10.5pt}} tr.here td{{font-weight:bold}} .mnote{{font-size:8.5pt;text-align:center;margin-top:1mm}}
-.eh{{text-align:center;font-size:15pt;margin:6mm 0 2mm;border-top:0.5pt solid #000;padding-top:3mm;break-after:avoid}}
-.eifa{{font-size:11pt;line-height:1.4}} p.ep{{text-indent:0;margin:0 0 2mm}} p.ec{{text-indent:1.2em}}
+.eifa{{font-size:10.5pt;line-height:1.38;margin:1mm 5mm 4mm 0;padding:1.2mm 3mm 0.5mm 0;border-right:1.2pt solid #000;border-top:0.5pt solid #000}}
+.eh{{font-size:9.5pt;font-weight:bold;margin:0 0 0.8mm;break-after:avoid}} p.ep{{text-indent:0;margin:0 0 2mm}} p.ec{{text-indent:1.2em}}
 sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
