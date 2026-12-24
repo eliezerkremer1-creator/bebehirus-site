@@ -51,7 +51,7 @@ p.first{{text-indent:0}}
 .sm{{font-size:10.5pt}}
 .cen{{break-inside:avoid;text-align:center;margin:1.5mm 0 3mm;line-height:1.45}}
 .front{{break-after:page;text-align:justify}}
-.shem{{text-align:center;direction:rtl;margin:0 0 4mm}}
+.shem{{text-align:center;direction:rtl;margin:0 0 2.5mm}}
 .ot{{display:inline-block;text-align:center;margin:0 0.6mm}}
 .ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
 .nk{{display:block;width:10mm;height:4mm;margin:0 auto}}
@@ -61,7 +61,7 @@ p.first{{text-indent:0}}
 b{{font-weight:bold}}
 .lh{{text-align:center;font-weight:bold;font-size:15pt;margin:4mm 0 2mm;break-after:avoid}}
 .li{{display:flex;margin:0 0 1.8mm}} .ln{{flex:0 0 7mm;font-weight:bold}} .lt{{flex:1}}
-p.q{{font-size:10.5pt;line-height:1.36;text-indent:0;margin:0 0 0.4mm}}
+p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
