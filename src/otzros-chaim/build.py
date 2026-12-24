@@ -14,6 +14,7 @@ def esc(s):
     h=h.replace('@@S@@','<span class="sm">').replace('@@/S@@','</span>')
     for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
     return h
+import mafteach
 FRONT=open('front.html',encoding='utf8').read()
 import re
 SHEM2='<div class="shem2">'+re.search(r'<div class="shem">(.*?)</div>\n',FRONT,re.S).group(1)+'</div>'
@@ -70,11 +71,15 @@ b{{font-weight:bold}}
 p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
 .shem2 .ot .l{{font-size:18pt;line-height:1.05}} .shem2 .nk{{width:2.5mm;height:1.8mm}} .shem2 .ot{{margin:0}}
+.maf{{break-after:page}} .mh{{text-align:center;font-size:20pt;margin:0;line-height:1.2}} .ms{{text-align:center;font-size:10pt;margin:0 0 1.5mm}}
+.mg{{font-weight:bold;font-size:12.5pt;border-bottom:0.5pt solid #000;margin:1.5mm 0 0.4mm;padding-bottom:0.2mm;line-height:1.2}}
+.mt{{width:100%;border-collapse:collapse;font-size:11.5pt;line-height:1.22}} .mt td{{padding:0.15mm 0;vertical-align:baseline}}
+.mn{{width:9mm}} .mp{{text-align:left;width:24mm;font-size:10.5pt}} .msub{{font-size:10.5pt}} tr.here td{{font-weight:bold}} .mnote{{font-size:8.5pt;text-align:center;margin-top:1mm}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
 .fig{{text-align:center;margin:3mm 0}}
 </style></head><body>
-{SHEM2}{FRONT}{head}
+{SHEM2}{FRONT}{mafteach.html()}{head}
 {''.join(out)}
 <div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 </body></html>'''
