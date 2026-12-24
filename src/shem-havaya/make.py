@@ -18,7 +18,9 @@ x=(W-total)/2; base=H/2-110
 c=canvas.Canvas('shem.pdf',pagesize=(W,H)); c.setTitle('שם הוי"ה')
 # רקע תכלת
 from reportlab.lib.colors import HexColor
-c.setFillColor(HexColor('#3fa9e0')); c.rect(0,0,W,H,stroke=0,fill=1)
+m=22; bw=34
+c.setFillColor(HexColor('#3fa9e0')); c.rect(m,m,W-2*m,H-2*m,stroke=0,fill=1)
+c.setFillColor(HexColor('#ffffff')); c.rect(m+bw,m+bw,W-2*(m+bw),H-2*(m+bw),stroke=0,fill=1)
 c.setFillColor(HexColor('#000000'))
 c.setFont('Stam',size); pos=[]
 for ch in word:
