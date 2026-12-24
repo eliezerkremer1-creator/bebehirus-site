@@ -26,6 +26,7 @@ for i in SECS:
     D=json.load(open(f'sec{i}.json')); skip=False; tskip=False
     for t,x in D:
         if t=='title': tskip=(x=='פרקי אבות')
+        if t=='h' and x=='פרקי אבות': tskip=True
         if t=='title' and tskip: items.append(('skipblock',x)); continue
         if tskip: continue
         if t in('title','h'):
