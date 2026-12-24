@@ -12,3 +12,4 @@ python3 yiy.py
 python3 harmonize.py
 python3 rav1.py
 python3 rav2.py
+python3 ae_fix3.py
