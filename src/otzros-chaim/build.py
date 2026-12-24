@@ -85,7 +85,7 @@ p.first{{text-indent:0}}
 .front{{break-after:page;text-align:justify}}
 .shem{{text-align:center;direction:rtl;margin:0 0 2.5mm}}
 .shem2{{position:running(shem);text-align:center;direction:rtl}}
-.ot{{display:inline-block;text-align:center;margin:0 -0.45mm}}
+.ot{{display:inline-block;text-align:center;margin:0 0.1mm}}
 .ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
 .nk{{display:block;width:5.5mm;height:4mm;margin:0 auto}}
 .st{{text-align:center;margin:0 0 1mm;font-weight:bold}}
@@ -98,7 +98,7 @@ b{{font-weight:bold}}
 .li{{display:flex;margin:0 0 1.8mm}} .ln{{flex:0 0 7mm;font-weight:bold}} .lt{{flex:1}}
 p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
-.shem2 .ot .l{{font-size:18pt;line-height:1.05}} .shem2 .nk{{width:2.5mm;height:1.8mm}} .shem2 .ot{{margin:0 -0.25mm}}
+.shem2 .ot .l{{font-size:18pt;line-height:1.05}} .shem2 .nk{{width:2.5mm;height:1.8mm}} .shem2 .ot{{margin:0}}
 .maf{{break-after:page}} .mh{{text-align:center;font-size:20pt;margin:0;line-height:1.2}} .ms{{text-align:center;font-size:10pt;margin:0 0 1.5mm}}
 .mg{{font-weight:bold;font-size:12.5pt;border-bottom:0.5pt solid #000;margin:1.5mm 0 0.4mm;padding-bottom:0.2mm;line-height:1.2}}
 .mt{{width:100%;border-collapse:collapse;font-size:11.5pt;line-height:1.22}} .mt td{{padding:0.15mm 0;vertical-align:baseline}}
