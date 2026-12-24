@@ -2,7 +2,8 @@
 # usage: python3 expand.py <shaar> for each shaar, then python3 build.py
 import html, sys
 from weasyprint import HTML
-SH=[dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קדמון',open='הקדמה'),
+SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לספר עץ חיים (הקדמתו על שער ההקדמות)',open='אמר'),
+    dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קדמון',open='הקדמה'),
     dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר')]
 OUT='otzros-chaim.pdf'
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
@@ -12,6 +13,7 @@ def esc(s):
     h=h.replace('@@S@@','<span class="sm">').replace('@@/S@@','</span>')
     for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
     return h
+FRONT=open('front.html',encoding='utf8').read()
 out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/open.txt",encoding='utf8').read()
@@ -25,12 +27,13 @@ for n,c in enumerate(SH):
         if i==0 and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
     if n<len(SH)-1: out.append('<div class="gap"></div>')
-head='<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים ויטאל זלה"ה, מפי רבו האר"י ז"ל</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
+head='<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @page{{size:A5;margin:16mm 15mm 18mm 15mm;@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:"אוצרות חיים";font-family:K;font-size:9.5pt}}}}
-@page:first{{@top-center{{content:none}}}}
+@page:first{{margin:11mm 14mm 12mm 14mm;@top-center{{content:none}}@bottom-center{{content:none}}}}
 body{{font-family:K;font-size:13pt;line-height:1.47;text-align:justify;direction:rtl}}
 h1{{font-size:30pt;text-align:center;margin:2mm 0 1mm;font-weight:normal}}
 .sub{{text-align:center;font-size:10.5pt;margin:0 0 5mm}}
@@ -42,11 +45,20 @@ p.first{{text-indent:0}}
 .open{{font-size:17pt}}
 .sm{{font-size:10.5pt}}
 .cen{{break-inside:avoid;text-align:center;margin:1.5mm 0 3mm;line-height:1.45}}
+.front{{break-after:page;text-align:justify}}
+.shem{{text-align:center;direction:rtl;margin:0 0 4mm}}
+.ot{{display:inline-block;text-align:center;margin:0 0.6mm}}
+.ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
+.nk{{display:block;width:10mm;height:4mm;margin:0 auto}}
+.st{{text-align:center;font-size:13pt;margin:3.2mm 0 1.2mm;letter-spacing:0.3pt}}
+.st:before{{content:"— "}} .st:after{{content:" —"}}
+p.q{{font-size:10.6pt;line-height:1.36;text-indent:0;margin:0 0 0.4mm}}
+.src{{font-size:8.6pt;text-align:left;margin:0 0 1.6mm}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
 .fig{{text-align:center;margin:3mm 0}}
 </style></head><body>
-{head}
+{FRONT}{head}
 {''.join(out)}
 <div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 </body></html>'''
