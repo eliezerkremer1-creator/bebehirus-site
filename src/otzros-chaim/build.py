@@ -3,6 +3,7 @@
 import html, sys
 from weasyprint import HTML
 SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לספר עץ חיים (הקדמתו על שער ההקדמות)',open='אמר'),
+    dict(k='od-hakdama',title='עוד הקדמה לרבינו חיים ויטאל',sub='תנאי הלימוד בחכמה זו: סור מרע ועשה טוב',open='אני'),
     dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קדמון',open='הקדמה'),
     dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר')]
 OUT='otzros-chaim.pdf'
@@ -23,6 +24,9 @@ for n,c in enumerate(SH):
         if p=='@@FIG@@': out.append(fig); continue
         if p.startswith('@@C@@'):
             out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n'))+'</div>'); continue
+        if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
+        if p.startswith('@@L@@'):
+            a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
         h=esc(p)
         if i==0 and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
@@ -31,6 +35,7 @@ head='<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים וי�
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
+@font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
 @page{{size:A5;margin:16mm 15mm 18mm 15mm;@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:"אוצרות חיים";font-family:K;font-size:9.5pt}}}}
 @page:first{{margin:11mm 14mm 12mm 14mm;@top-center{{content:none}}@bottom-center{{content:none}}}}
@@ -50,11 +55,13 @@ p.first{{text-indent:0}}
 .ot{{display:inline-block;text-align:center;margin:0 0.6mm}}
 .ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
 .nk{{display:block;width:10mm;height:4mm;margin:0 auto}}
-.st{{text-align:center;font-size:13pt;margin:3.2mm 0 1.2mm;letter-spacing:0.3pt}}
-.st:before{{content:"— "}} .st:after{{content:" —"}}
+.st{{text-align:center;margin:3mm 0 1.2mm;font-weight:bold;border-top:0.5pt solid #000;padding-top:1.6mm}}
+.s1{{font-size:12pt}} .s2{{font-size:13.5pt}} .s3{{font-size:15pt}}
+.st .n{{display:inline-block;border:0.6pt solid #000;border-radius:50%;width:1.5em;height:1.5em;line-height:1.5em;margin-left:1.5mm;font-size:0.8em}}
+b{{font-weight:bold}}
+.lh{{text-align:center;font-weight:bold;font-size:15pt;margin:4mm 0 2mm;break-after:avoid}}
+.li{{display:flex;margin:0 0 1.8mm}} .ln{{flex:0 0 7mm;font-weight:bold}} .lt{{flex:1}}
 p.q{{font-size:10.5pt;line-height:1.36;text-indent:0;margin:0 0 0.4mm}}
-.kol{{font-size:12.5pt}}
-p.qg{{font-size:11pt}}
 .src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
