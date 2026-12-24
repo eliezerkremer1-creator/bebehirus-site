@@ -10,3 +10,4 @@ python3 y8.py
 python3 ygra.py
 python3 yiy.py
 python3 harmonize.py
+python3 rav1.py
