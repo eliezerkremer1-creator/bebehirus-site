@@ -40,7 +40,7 @@ def inline(s):
         m=re.fullmatch(r'\[\[([^|\]]*)\|?([^\]]*)\]\]',p)
         out+= r(m) if m else html.escape(p)
     return out
-body=[];pend=None;gap=False;n=0;note=[]
+PK=[];body=[];pend=None;gap=False;n=0;note=[]
 for ln in t.split('\n'):
     ln=ln.strip()
     if ln.startswith('%%'):
@@ -49,7 +49,7 @@ for ln in t.split('\n'):
         body.append('<aside class="hea"><div class="nt">הערה</div>'+''.join(f'<p>{x}</p>' for x in note)+'</aside>'); note=[]
     if not ln: gap=True; continue
     if ln.startswith('##'):
-        body.append(f'<h3 class="fs">{html.escape(ln[2:].strip())}</h3>'); gap=False; continue
+        PK.append(ln[2:].strip()); body.append(f'<h3 class="fs" id="p{len(PK)}">{html.escape(ln[2:].strip())}</h3>'); gap=False; continue
     m=re.fullmatch(r'@(\d+)',ln)
     if m: pend=m.group(1); continue
     cls='ln'+(' gap' if gap else ''); gap=False
@@ -144,4 +144,7 @@ try{{if(window.claude&&window.claude.use)window.claude.use('db').then(function(d
 }})();
 </script>
 </body></html>'''
+import nav
+_O={'הראשון':'א','השני':'ב','השלישי':'ג','הרביעי':'ד','החמישי':'ה','השישי':'ו','השביעי':'ז','השמיני':'ח','התשיעי':'ט','העשירי':'י'}
+page=nav.apply(page,'yichud',[('פתיחה','top')]+[('פרק '+_O.get(h.split()[-1],h)+'׳','p'+str(i+1)) for i,h in enumerate(PK)])
 open('y1/index.html','w',encoding='utf8').write(page); print(n,len(page))

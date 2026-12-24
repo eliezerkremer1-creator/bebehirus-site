@@ -141,4 +141,6 @@ try{{if(window.claude&&window.claude.use)window.claude.use('db').then(function(d
 }})();
 </script>
 </body></html>'''
+import nav
+page=nav.apply(page,'bechina')
 open('s2/index.html','w',encoding='utf8').write(page); print(n,len(page))
