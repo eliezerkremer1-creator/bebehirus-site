@@ -38,7 +38,7 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
 @page{{size:A5;margin:16mm 15mm 18mm 15mm;@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:"אוצרות חיים";font-family:K;font-size:9.5pt}}}}
-@page:first{{margin:11mm 14mm 12mm 14mm;@top-center{{content:none}}@bottom-center{{content:none}}}}
+@page:first{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@bottom-center{{content:none}}}}
 body{{font-family:K;font-size:13pt;line-height:1.47;text-align:justify;direction:rtl}}
 h1{{font-size:30pt;text-align:center;margin:2mm 0 1mm;font-weight:normal}}
 .sub{{text-align:center;font-size:10.5pt;margin:0 0 5mm}}
@@ -55,9 +55,11 @@ p.first{{text-indent:0}}
 .ot{{display:inline-block;text-align:center;margin:0 0.6mm}}
 .ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
 .nk{{display:block;width:10mm;height:4mm;margin:0 auto}}
-.st{{text-align:center;margin:3mm 0 1.2mm;font-weight:bold;border-top:0.5pt solid #000;padding-top:1.6mm}}
+.st{{text-align:center;margin:0 0 1mm;font-weight:bold}}
 .s1{{font-size:12pt}} .s2{{font-size:13.5pt}} .s3{{font-size:15pt}}
-.st .n{{display:inline-block;border:0.6pt solid #000;border-radius:50%;width:1.5em;height:1.5em;line-height:1.5em;margin-left:1.5mm;font-size:0.8em}}
+.fr{{border:0.5pt solid #000;padding:1.6mm 2.6mm 1.2mm;margin-top:1.6mm}}
+.f2{{border-width:1.1pt}} .f3{{border-width:1.8pt}}
+.fr .src:last-child{{margin-bottom:0}}
 b{{font-weight:bold}}
 .lh{{text-align:center;font-weight:bold;font-size:15pt;margin:4mm 0 2mm;break-after:avoid}}
 .li{{display:flex;margin:0 0 1.8mm}} .ln{{flex:0 0 7mm;font-weight:bold}} .lt{{flex:1}}
