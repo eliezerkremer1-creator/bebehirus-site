@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>הקלדה בדיבור</title>
+<style>
+:root{--bg:#fbf6ea;--card:#fffdf7;--ink:#2b1c0e;--muted:#8a7256;--line:#e3d5b8;--accent:#7a3f12;--on:#fff6dc;--fs:22px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,Arial,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:14px 18px 40px}
+h1{margin:4px 0 2px;color:var(--accent);font-size:26px}.sub{color:var(--muted);font-size:14px;margin-bottom:12px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2;border-bottom:1px solid var(--line)}
+button,select,input{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 14px;cursor:pointer}
+button:hover{border-color:var(--accent)}button:disabled{opacity:.45;cursor:default}
+#rec{font-size:20px;font-weight:700;padding:12px 26px;background:var(--accent);color:var(--on);border-color:var(--accent);border-radius:999px;min-width:210px}
+#rec.on{background:#b3261e;border-color:#b3261e}
+#lvl{width:120px;height:12px;border:1px solid var(--line);border-radius:6px;background:var(--card);overflow:hidden}#lvl i{display:block;height:100%;width:0;background:#3d8b4f;transition:width .08s}
+#st{font-size:15px;color:var(--muted);flex:1;min-width:160px}#st b{color:var(--accent)}
+#ed{background:var(--card);border:1px solid var(--line);border-radius:14px;min-height:52vh;padding:20px 24px;margin-top:14px;font-size:var(--fs);line-height:1.8;outline:none;white-space:pre-wrap;font-family:"David","Frank Ruehl","Times New Roman",serif}
+#ed:empty::before{content:"לחצו על ״התחל להקליט״ ודברו. הטקסט יופיע כאן, ואפשר לתקן אותו ביד.";color:var(--muted)}
+#ed .pend{color:var(--muted);font-style:italic}
+.opts{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:12px;font-size:14px;color:var(--muted)}
+.opts input[type=text]{flex:1;min-width:220px;cursor:text}
+.msg{background:#fff3d6;border:1px solid #e0b860;border-radius:12px;padding:12px 16px;margin-top:12px;line-height:1.6;display:none}.msg.on{display:block}
+details{margin-top:14px;color:var(--muted);font-size:14px;line-height:1.7}summary{cursor:pointer;color:var(--accent)}
+</style></head><body><div class="wrap">
+<h1>🎤 הקלדה בדיבור</h1><div class="sub">מדברים, והמחשב מקליד. עובד בלי אינטרנט.</div>
+<div class="bar">
+  <button id="rec" disabled>🎤 התחל להקליט</button>
+  <div id="lvl" title="עוצמת הקול"><i></i></div>
+  <div id="st">בודק את המנוע…</div>
+  <button id="bCopy">📋 העתק הכול</button>
+  <button id="bWord">💾 שמור ל-Word</button>
+  <button id="bTxt">שמור כטקסט</button>
+  <button id="bUndo" title="מוחק את הקטע האחרון שהוקלד">↩ מחק קטע אחרון</button>
+  <button id="bClear">נקה</button>
+</div>
+<div class="msg" id="msg"></div>
+<div id="ed" contenteditable="true" spellcheck="false"></div>
+<div class="opts">
+  <label>שפה: <select id="lang"><option value="he">עברית</option><option value="auto">זיהוי אוטומטי</option><option value="en">אנגלית</option><option value="yi">אידיש</option></select></label>
+  <label>גודל: <button id="fm">א−</button> <button id="fp">א+</button></label>
+  <label style="flex:1;display:flex;gap:6px;align-items:center">מילים מיוחדות: <input type="text" id="vocab" placeholder="שמות ומילים שחוזרות אצלכם, מופרדים בפסיק (עוזר למחשב לזהות אותם)"></label>
+</div>
+<details><summary>איך משתמשים</summary>
+<p>לוחצים על הכפתור ומדברים ברור, לא רחוק מהמיקרופון. אחרי כל הפסקה קצרה המחשב מקליד את מה שנאמר. הפסקה ארוכה (כ-4 שניות) פותחת פסקה חדשה. אפשר גם לומר <b>״שורה חדשה״</b> או <b>״פסקה חדשה״</b>.</p>
+<p>הטקסט נשמר במחשב גם אם סוגרים את הדף. אפשר לתקן ביד בכל רגע. הזיהוי אינו מושלם, במיוחד בלשון הקודש, בארמית ובראשי תיבות, ולכן כדאי לעבור על הטקסט.</p>
+<p>שום דבר לא נשלח לאינטרנט: ההקלטה מעובדת במחשב הזה בלבד ואינה נשמרת.</p></details>
+</div>
+<script>
+const $=i=>document.getElementById(i), ed=$('ed');
+const SR=16000, MAXSEG=25, SIL_END=0.9, SIL_PARA=4.0, MINSEG=0.6;
+let ctx,src,node,stream, on=false, pre=null, buf=[], bufLen=0, speaking=false, silence=0, sinceSpeech=99, noise=0.004, queue=[], busy=false, paraNext=false, lastSegs=[];
+const say=(h)=>{ $('st').innerHTML=h; };
+function showMsg(h){ const m=$('msg'); m.innerHTML=h; m.classList.toggle('on',!!h); }
+/* --- settings and autosave --- */
+try{ ed.innerText=localStorage.getItem('hakladaText')||''; $('lang').value=localStorage.getItem('hakladaLang')||'he'; $('vocab').value=localStorage.getItem('hakladaVocab')||''; document.documentElement.style.setProperty('--fs',(localStorage.getItem('hakladaFs')||22)+'px'); }catch(e){}
+const save=()=>{ try{ localStorage.setItem('hakladaText',ed.innerText); }catch(e){} };
+ed.addEventListener('input',save);
+$('lang').onchange=e=>{ try{ localStorage.setItem('hakladaLang',e.target.value); }catch(x){} };
+$('vocab').onchange=e=>{ try{ localStorage.setItem('hakladaVocab',e.target.value); }catch(x){} };
+function fs(d){ const v=Math.max(14,Math.min(44,parseInt(getComputedStyle(document.documentElement).getPropertyValue('--fs'))+d)); document.documentElement.style.setProperty('--fs',v+'px'); try{ localStorage.setItem('hakladaFs',v); }catch(e){} }
+$('fm').onclick=()=>fs(-2); $('fp').onclick=()=>fs(2);
+/* --- engine check --- */
+async function health(){
+  try{ const r=await fetch('/health',{cache:'no-store'}); if(r.ok){ $('rec').disabled=false; say('המנוע מוכן. אפשר להתחיל.'); showMsg(''); return true; } }catch(e){}
+  $('rec').disabled=true; say('המנוע אינו פועל');
+  showMsg('<b>מנוע הזיהוי אינו פועל.</b><br>פותחים את התוכנה בלחיצה כפולה על הקובץ <span dir="ltr">start.bat</span> שבתיקייה, ומחכים שהחלון השחור יכתוב שהמנוע מוכן. אין לסגור את החלון השחור בזמן העבודה.');
+  setTimeout(health,3000); return false;
+}
+health();
+/* --- wav --- */
+function wav(f32){ const n=f32.length, b=new ArrayBuffer(44+n*2), v=new DataView(b); const w=(o,s)=>{ for(let i=0;i<s.length;i++) v.setUint8(o+i,s.charCodeAt(i)); };
+  w(0,'RIFF'); v.setUint32(4,36+n*2,true); w(8,'WAVE'); w(12,'fmt '); v.setUint32(16,16,true); v.setUint16(20,1,true); v.setUint16(22,1,true); v.setUint32(24,SR,true); v.setUint32(28,SR*2,true); v.setUint16(32,2,true); v.setUint16(34,16,true); w(36,'data'); v.setUint32(40,n*2,true);
+  for(let i=0;i<n;i++){ const s=Math.max(-1,Math.min(1,f32[i])); v.setInt16(44+i*2,s<0?s*0x8000:s*0x7FFF,true); } return new Blob([b],{type:'audio/wav'}); }
+function resample(f,from){ if(from===SR) return f; const r=from/SR, n=Math.floor(f.length/r), o=new Float32Array(n); for(let i=0;i<n;i++){ const p=i*r, a=Math.floor(p), t=p-a; o[i]=f[a]*(1-t)+(f[a+1]||f[a])*t; } return o; }
+/* --- recording, cut into pieces at the pauses --- */
+function flush(){
+  if(!bufLen) return; const all=new Float32Array(bufLen); let o=0; for(const b of buf){ all.set(b,o); o+=b.length; } buf=[]; bufLen=0;
+  const sec=all.length/ctx.sampleRate; if(sec<MINSEG) return;
+  const para=paraNext; paraNext=false;
+  const el=document.createElement('span'); el.className='pend'; el.textContent=' … '; ed.appendChild(el); el.scrollIntoView({block:'nearest'});
+  queue.push({pcm:resample(all,ctx.sampleRate),el,para}); pump();
+}
+function onAudio(e){
+  const d=e.inputBuffer.getChannelData(0); let s=0; for(let i=0;i<d.length;i++) s+=d[i]*d[i]; const rms=Math.sqrt(s/d.length), dt=d.length/ctx.sampleRate;
+  $('lvl').firstElementChild.style.width=Math.min(100,rms*900)+'%';
+  const thr=Math.max(0.012,noise*3.2), loud=rms>thr;
+  if(!loud) noise=noise*0.97+rms*0.03;
+  if(loud){ if(!speaking&&sinceSpeech>=SIL_PARA) paraNext=true; speaking=true; silence=0; sinceSpeech=0; } else { silence+=dt; sinceSpeech+=dt; }
+  const chunk=new Float32Array(d);
+  if(speaking||bufLen){ if(!bufLen&&pre){ buf.push(pre); bufLen+=pre.length; } buf.push(chunk); bufLen+=chunk.length; pre=null; }
+  else pre=chunk;                                   // keep a little lead-in from before the speech started
+  const sec=bufLen/ctx.sampleRate;
+  if(speaking&&silence>=SIL_END){ speaking=false; flush(); }
+  else if(sec>=MAXSEG){ flush(); }
+}
+async function start(){
+  try{ stream=await navigator.mediaDevices.getUserMedia({audio:{channelCount:1,echoCancellation:true,noiseSuppression:true,autoGainControl:true}}); }
+  catch(e){ showMsg('<b>אין גישה למיקרופון.</b><br>צריך לאשר לדפדפן להשתמש במיקרופון (הסמל ליד שורת הכתובת), ולוודא שמחובר מיקרופון למחשב.'); return; }
+  showMsg('');
+  ctx=new (window.AudioContext||window.webkitAudioContext)(); src=ctx.createMediaStreamSource(stream); node=ctx.createScriptProcessor(4096,1,1);
+  node.onaudioprocess=onAudio; src.connect(node); node.connect(ctx.destination);
+  on=true; speaking=false; silence=0; sinceSpeech=99; buf=[]; bufLen=0; $('rec').classList.add('on'); $('rec').textContent='⏹ עצור'; say('<b>מקשיב…</b> דברו עכשיו');
+}
+function stop(){
+  on=false; if(speaking||bufLen){ speaking=false; flush(); }
+  try{ node.disconnect(); src.disconnect(); stream.getTracks().forEach(t=>t.stop()); ctx.close(); }catch(e){}
+  $('rec').classList.remove('on'); $('rec').textContent='🎤 התחל להקליט'; $('lvl').firstElementChild.style.width='0'; if(!busy&&!queue.length) say('נעצר.');
+}
+$('rec').onclick=()=>on?stop():start();
+/* --- sending the pieces to the engine, one after the other --- */
+const JUNK=/^(תודה( רבה)?( על הצפייה)?\.?|תודה שצפיתם\.?|כתוביות.*|תרגום.*|\[.*\]|\(.*\)|\.+|you|thank you\.?|thanks for watching!?)$/i;
+function tidy(t){
+  t=(t||'').replace(/\s+/g,' ').trim(); if(JUNK.test(t)) return '';
+  t=t.replace(/[,.]?\s*פסקה חדשה[,.]?\s*/g,'\n\n').replace(/[,.]?\s*שורה חדשה[,.]?\s*/g,'\n');
+  return t;
+}
+async function pump(){
+  if(busy) return; const job=queue.shift(); if(!job){ say(on?'<b>מקשיב…</b>':'מוכן.'); return; }
+  busy=true; say('<b>מקליד…</b>'+(queue.length?' (עוד '+queue.length+' בתור)':''));
+  let text='';
+  try{
+    const fd=new FormData(); fd.append('file',wav(job.pcm),'a.wav'); fd.append('response_format','json'); fd.append('temperature','0.0');
+    const lang=$('lang').value; fd.append('language',lang);
+    const tail=ed.innerText.replace(/\s+/g,' ').trim().slice(-160), voc=$('vocab').value.trim();
+    const prompt=((voc?voc+'. ':'')+tail).trim(); if(prompt) fd.append('prompt',prompt);
+    const r=await fetch('/inference',{method:'POST',body:fd}); const j=await r.json(); text=tidy(j.text);
+  }catch(e){ showMsg('<b>הקטע לא הוקלד.</b> ייתכן שהחלון השחור של המנוע נסגר. פותחים שוב את <span dir="ltr">start.bat</span>.'); health(); }
+  if(text){
+    let cur=''; for(let n=job.el.previousSibling;n;n=n.previousSibling){ if(!(n.classList&&n.classList.contains('pend'))) cur=n.textContent+cur; }
+    const pre=!cur.trim()?'':(job.para?'\n\n':(/[\s\n]$/.test(cur)?'':' '));
+    const s=document.createElement('span'); s.textContent=pre+text; job.el.replaceWith(s); lastSegs.push(s); if(lastSegs.length>50) lastSegs.shift(); s.scrollIntoView({block:'nearest'});
+  } else job.el.remove();
+  save(); busy=false; pump();
+}
+/* --- buttons --- */
+$('bCopy').onclick=async()=>{ try{ await navigator.clipboard.writeText(ed.innerText); say('הועתק. אפשר להדביק בכל תוכנה.'); }catch(e){ const r=document.createRange(); r.selectNodeContents(ed); const s=getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand('copy'); say('הועתק.'); } };
+function dl(name,blob){ const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),4000); }
+const stamp=()=>{ const d=new Date(), p=n=>String(n).padStart(2,'0'); return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+'_'+p(d.getHours())+p(d.getMinutes()); };
+const escH=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+$('bTxt').onclick=()=>dl('haklada_'+stamp()+'.txt',new Blob(['\ufeff'+ed.innerText],{type:'text/plain;charset=utf-8'}));
+$('bWord').onclick=()=>{ const ps=ed.innerText.split(/\n{2,}/).map(p=>'<p dir="rtl" style="text-align:right;font-family:David,\'Times New Roman\';font-size:14pt;line-height:1.6">'+escH(p).replace(/\n/g,'<br>')+'</p>').join('');
+  dl('haklada_'+stamp()+'.doc',new Blob(['\ufeff<html><head><meta charset="utf-8"></head><body dir="rtl">'+ps+'</body></html>'],{type:'application/msword'})); };
+$('bUndo').onclick=()=>{ const s=lastSegs.pop(); if(s&&s.isConnected){ s.remove(); save(); } };
+$('bClear').onclick=()=>{ if(!ed.innerText.trim()||confirm('למחוק את כל הטקסט?')){ ed.innerHTML=''; lastSegs=[]; save(); } };
+addEventListener('beforeunload',save);
+</script></body></html>
