@@ -52,8 +52,10 @@ p.first{{text-indent:0}}
 .nk{{display:block;width:10mm;height:4mm;margin:0 auto}}
 .st{{text-align:center;font-size:13pt;margin:3.2mm 0 1.2mm;letter-spacing:0.3pt}}
 .st:before{{content:"— "}} .st:after{{content:" —"}}
-p.q{{font-size:10.6pt;line-height:1.36;text-indent:0;margin:0 0 0.4mm}}
-.src{{font-size:8.6pt;text-align:left;margin:0 0 1.6mm}}
+p.q{{font-size:10.5pt;line-height:1.36;text-indent:0;margin:0 0 0.4mm}}
+.kol{{font-size:12.5pt}}
+p.qg{{font-size:11pt}}
+.src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
 .fig{{text-align:center;margin:3mm 0}}
