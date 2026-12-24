@@ -39,8 +39,9 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
 @page{{size:A5;margin:19mm 15mm 17mm 15mm;@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
- @top-center{{content:element(shem);vertical-align:middle}}}}
-@page:first{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@bottom-center{{content:none}}}}
+ @top-center{{content:element(shem);vertical-align:middle}}
+ @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
+@page:first{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
 body{{font-family:K;font-size:13pt;line-height:1.47;text-align:justify;direction:rtl}}
 h1{{font-size:30pt;text-align:center;margin:2mm 0 1mm;font-weight:normal}}
 .sub{{text-align:center;font-size:10.5pt;margin:0 0 5mm}}
