@@ -56,9 +56,9 @@ p.first{{text-indent:0}}
 .front{{break-after:page;text-align:justify}}
 .shem{{text-align:center;direction:rtl;margin:0 0 2.5mm}}
 .shem2{{position:running(shem);text-align:center;direction:rtl}}
-.ot{{display:inline-block;text-align:center;margin:0 0.6mm}}
+.ot{{display:inline-block;text-align:center;margin:0 0.1mm}}
 .ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
-.nk{{display:block;width:10mm;height:4mm;margin:0 auto}}
+.nk{{display:block;width:5.5mm;height:4mm;margin:0 auto}}
 .st{{text-align:center;margin:0 0 1mm;font-weight:bold}}
 .s1{{font-size:12pt}} .s2{{font-size:13.5pt}} .s3{{font-size:15pt}}
 .fr{{border:0.5pt solid #000;padding:1.6mm 2.6mm 1.2mm;margin-top:1.6mm}}
@@ -69,7 +69,7 @@ b{{font-weight:bold}}
 .li{{display:flex;margin:0 0 1.8mm}} .ln{{flex:0 0 7mm;font-weight:bold}} .lt{{flex:1}}
 p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
-.shem2 .ot .l{{font-size:18pt;line-height:1.05}} .shem2 .nk{{width:4.5mm;height:1.8mm}} .shem2 .ot{{margin:0 0.3mm}}
+.shem2 .ot .l{{font-size:18pt;line-height:1.05}} .shem2 .nk{{width:2.5mm;height:1.8mm}} .shem2 .ot{{margin:0}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
 .fig{{text-align:center;margin:3mm 0}}
