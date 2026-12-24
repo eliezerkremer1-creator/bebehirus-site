@@ -83,6 +83,7 @@ p.first{{text-indent:0}}
 .sm{{font-size:10.5pt}}
 .cen{{break-inside:avoid;text-align:center;margin:1.5mm 0 3mm;line-height:1.45}}
 .front{{break-after:page;text-align:justify}}
+@page plain{{margin:11mm 13mm 11mm 13mm;@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}} .maf,.maf2{{page:plain}}
 .shem{{text-align:center;direction:rtl;margin:0 0 2.5mm}}
 .shem2{{position:running(shem);text-align:center;direction:rtl}}
 .ot{{display:inline-block;text-align:center;margin:0 -0.45mm}}
@@ -110,9 +111,12 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .fn::footnote-call{{content:none}} .fn::footnote-marker{{content:none}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
+.maf2{{break-after:page;text-align:right}} .marr{{text-align:center;font-size:8pt;line-height:1;margin:0.6mm 0}}
+.mgb{{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid}} .mg2{{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}}
+.mr{{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify}} .mrn{{flex:0 0 6.5mm;font-weight:bold}} .mrt{{flex:1}}
 .fig{{text-align:center;margin:3mm 0}}
 </style></head><body>
-{SHEM2}{FRONT}{mafteach.html()}{head}
+{SHEM2}{FRONT}{mafteach.html()}{mafteach.html2()}{head}
 {''.join(out)}
 <div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 </body></html>'''
