@@ -126,8 +126,7 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 <div class="c3">שער העיגולים<br>שער טנת"א</div>
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
-<div class="c4">מחולק לפי הענין<br>ראשי התיבות פתוחים<br>ועם הגהות איפה שלימה, כל הגהה במקומה</div>
-<div class="c5">נוסח דפוס ירושלים, מוגה על פי לוח הטעויות שבסופו</div>
+<div class="c4">מחולק לפי הענין<br>עם הגהות איפה שלימה</div>
 </div></div></div>{FRONT}{head}
 {''.join(out)}
 </body></html>'''
