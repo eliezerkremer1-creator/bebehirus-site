@@ -17,7 +17,14 @@ def esc(s):
     for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
     return h
 import mafteach
-import os
+import os,re
+def _chunks(txt,maxw=38):
+    ss=[s for s in re.split(r'(?<=[.])\s+',txt.strip()) if s]; out=[]; cur=''
+    for s in ss:
+        if cur and len((cur+' '+s).split())>maxw: out.append(cur); cur=s
+        else: cur=(cur+' '+s).strip()
+    if cur: out.append(cur)
+    return out
 def eifa_notes(k):
     d={}; cur=None
     f=f'eifa/{k}.txt'
@@ -25,12 +32,13 @@ def eifa_notes(k):
     for p in [x.strip() for x in open(f,encoding='utf8').read().split('\n\n') if x.strip()]:
         if p.startswith('@@L@@'):
             cur,x=p[5:].split('@@',1); lem,rest=x.split('.',1)
-            d[cur]=[f'<p class="ep"><b>{cur}) {esc(lem)}.</b>{esc(rest)}</p>']
-        else: d[cur].append(f'<p class="ep ec">{esc(p)}</p>')
+            ch=_chunks(rest); d[cur]=[f'<span class="fn"><b>{cur}) {esc(lem)}.</b> {esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
+        else:
+            ch=_chunks(p); d[cur]+= [f'<span class="fn fc">{esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
     return d
 def eifa_block(notes,letters):
     if not letters: return ''
-    return '<div class="eifa"><div class="eh">איפה שלימה</div>'+''.join(''.join(notes[l]) for l in letters if l in notes)+'</div>'
+    return ''
 FRONT=open('front.html',encoding='utf8').read()
 import re
 SHEM2='<div class="shem2">'+re.search(r'<div class="shem">(.*?)</div>\n',FRONT,re.S).group(1)+'</div>'
@@ -43,13 +51,13 @@ for n,c in enumerate(SH):
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(fig); continue
         if p.startswith('@@C@@'):
-            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>' if c['k']=='tanta' else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
+            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
         if p.startswith('@@L@@'):
             a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
         h=esc(p)
         hit=[v for k,v in MARKS.get(c['k'],[]) if k in h]
-        for k,v in MARKS.get(c['k'],[]): h=h.replace(k,k+f'<sup class="en">{v}</sup>',1) if k in h else h
+        for k,v in MARKS.get(c['k'],[]): h=h.replace(k,k+f'<sup class="en">{v}</sup>'+''.join(EN.get(v,[])),1) if k in h else h
         if i==0 and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
         out.append(eifa_block(EN,hit))
@@ -59,7 +67,7 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
-@page{{size:A5;margin:19mm 15mm 17mm 15mm;@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{border-top:0.6pt solid #000;padding-top:1.5mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:element(shem);vertical-align:middle}}
  @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
 @page:first{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
@@ -98,6 +106,8 @@ p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .eifa{{font-size:10.5pt;line-height:1.38;margin:1mm 5mm 4mm 0;padding:1.2mm 3mm 0.5mm 0;border-right:1.2pt solid #000;border-top:0.5pt solid #000}}
 .eh{{font-size:9.5pt;font-weight:bold;margin:0 0 0.8mm;break-after:avoid}} p.ep{{text-indent:0;margin:0 0 2mm}} p.ec{{text-indent:1.2em}}
 sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
+.fn{{float:footnote;display:block;font-size:10pt;line-height:1.36;text-align:justify;text-indent:0;margin:0 0 0.5mm;font-weight:normal}} .fn.fc{{text-indent:1em}}
+.fn::footnote-call{{content:none}} .fn::footnote-marker{{content:none}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
 .fig{{text-align:center;margin:3mm 0}}
