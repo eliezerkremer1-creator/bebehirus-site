@@ -6,7 +6,7 @@ SH=[dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קד�
     dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר')]
 OUT='otzros-chaim-inyan.pdf'
 MARKS={'haigulim':[('באמצע האור שלו','א'),('החלל הוא עגול','ב'),('עשר ספירות דאריך','ג')],
- 'tanta':[('כלול מכולם','ב'),('בהתפשטות מכנגד','ג'),("נקראים אות ה' לבד",'ד'),('יכולים לקבלו כלל','ה')]}
+ 'tanta':[('כלול מכולם','ב'),('מכנגד התפשטות דרך שער הזקן','ג'),("נקראים אות ה' לבד",'ד'),('יכולים לקבלו כלל','ה')]}
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
 fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
 def esc(s):
@@ -68,7 +68,7 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
-@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{border-top:0.6pt solid #000;padding-top:1.5mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url(eifa-label.png) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:element(shem);vertical-align:middle}}
  @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
 
@@ -111,12 +111,24 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .fn::footnote-call{{content:none}} .fn::footnote-marker{{content:none}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{break-after:page}}
+@page plain{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
+.front{{page:plain}} .cover{{page:plain;break-after:page}}
+.cv{{border:1.6pt solid #000;padding:1.2mm;height:180mm;box-sizing:border-box}} .cv2{{border:0.5pt solid #000;height:100%;box-sizing:border-box;text-align:center;padding:10mm 8mm}}
+.c0{{font-size:10pt;text-align:right}} .c1{{font-size:46pt;font-weight:bold;margin-top:13mm;line-height:1.2}} .c2{{font-size:13pt;margin-top:5mm;line-height:1.5}} .crule{{text-align:center;margin:8mm 0;line-height:1}} .c3{{font-size:25pt;line-height:1.45}} .c4{{font-size:14pt;line-height:1.6}} .c5{{font-size:10.5pt;margin-top:7mm}}
 .stg{{margin:0 0 3.2mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
 </style></head><body>
-{SHEM2}{head}
+{SHEM2}<div class="cover"><div class="cv"><div class="cv2">
+<div class="c0">בס"ד</div>
+<div class="c1">אוצרות חיים</div>
+<div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>
+<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
+<div class="c3">שער העיגולים<br>שער טנת"א</div>
+<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
+<div class="c4">מחולק לפי הענין<br>ראשי התיבות פתוחים<br>ועם הגהות איפה שלימה, כל הגהה במקומה</div>
+<div class="c5">נוסח דפוס ירושלים, מוגה על פי לוח הטעויות שבסופו</div>
+</div></div></div>{FRONT}{head}
 {''.join(out)}
-<div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT); print(OUT,'pages',len(d.pages))

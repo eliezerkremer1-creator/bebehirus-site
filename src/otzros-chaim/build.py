@@ -8,7 +8,7 @@ SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לס
     dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר')]
 OUT='otzros-chaim.pdf'
 MARKS={'haigulim':[('באמצע האור שלו','א'),('החלל הוא עגול','ב'),('עשר ספירות דאריך','ג')],
- 'tanta':[('כלול מכולם','ב'),('בהתפשטות מכנגד','ג'),("נקראים אות ה' לבד",'ד'),('יכולים לקבלו כלל','ה')]}
+ 'tanta':[('כלול מכולם','ב'),('מכנגד התפשטות דרך שער הזקן','ג'),("נקראים אות ה' לבד",'ד'),('יכולים לקבלו כלל','ה')]}
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
 fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
 def esc(s):
@@ -67,7 +67,7 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
-@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{border-top:0.6pt solid #000;padding-top:1.5mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url(eifa-label.png) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:element(shem);vertical-align:middle}}
  @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
 @page:first{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
