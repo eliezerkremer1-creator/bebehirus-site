@@ -1,0 +1,122 @@
+# Builds the plain Otzros Chaim booklets (A5 pages; print as a booklet, 2 pages per side of A4).
+# usage: python3 expand.py <shaar> for each shaar, then python3 build.py
+import html, sys
+from weasyprint import HTML
+SH=[dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קדמון',open='הקדמה'),
+    dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר')]
+OUT='otzros-chaim-inyan.pdf'
+MARKS={'haigulim':[('באמצע האור שלו','א'),('החלל הוא עגול','ב'),('עשר ספירות דאריך','ג')],
+ 'tanta':[('כלול מכולם','ב'),('בהתפשטות מכנגד','ג'),("נקראים אות ה' לבד",'ד'),('יכולים לקבלו כלל','ה')]}
+circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
+fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
+def esc(s):
+    h=html.escape(s,quote=False)
+    h=h.replace('@@S@@','<span class="sm">').replace('@@/S@@','</span>')
+    for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
+    return h
+import mafteach
+import os,re
+def _chunks(txt,maxw=38):
+    ss=[s for s in re.split(r'(?<=[.])\s+',txt.strip()) if s]; out=[]; cur=''
+    for s in ss:
+        if cur and len((cur+' '+s).split())>maxw: out.append(cur); cur=s
+        else: cur=(cur+' '+s).strip()
+    if cur: out.append(cur)
+    return out
+def eifa_notes(k):
+    d={}; cur=None
+    f=f'eifa/{k}.txt'
+    if not os.path.exists(f): return d
+    for p in [x.strip() for x in open(f,encoding='utf8').read().split('\n\n') if x.strip()]:
+        if p.startswith('@@L@@'):
+            cur,x=p[5:].split('@@',1); lem,rest=x.split('.',1)
+            ch=_chunks(rest); d[cur]=[f'<span class="fn"><b>{cur}) {esc(lem)}.</b> {esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
+        else:
+            ch=_chunks(p); d[cur]+= [f'<span class="fn fc">{esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
+    return d
+def eifa_block(notes,letters):
+    if not letters: return ''
+    return ''
+FRONT=open('front.html',encoding='utf8').read()
+import re
+SHEM2='<div class="shem2">'+re.search(r'<div class="shem">(.*?)</div>\n',FRONT,re.S).group(1)+'</div>'
+out=[]
+for n,c in enumerate(SH):
+    t=open(f"{c['k']}/inyan.txt",encoding='utf8').read()
+    paras=[p.strip() for p in t.split('\n\n') if p.strip()]
+    EN=eifa_notes(c['k']); DONE=set()
+    out.append(f'<div class="hd"><h2>{c["title"]}</h2><div class="sub2">{c["sub"]}</div></div>')
+    for i,p in enumerate(paras):
+        if p=='@@FIG@@': out.append(fig); continue
+        if p.startswith('@@C@@'):
+            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
+        if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
+        if p.startswith('@@L@@'):
+            a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
+        ls=[]
+        for j,l in enumerate(p.split('\n')):
+            h=esc(l)
+            for k,v in MARKS.get(c['k'],[]):
+                if k in h and v not in DONE:
+                    DONE.add(v); h=h.replace(k,k+f'<sup class="en">{v}</sup>'+''.join(EN.get(v,[])),1)
+            if i==0 and j==0 and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
+            ls.append(f'<div class="l2">{h}</div>')
+        out.append('<div class="stg">'+''.join(ls)+'</div>')
+    if n<len(SH)-1: out.append('<div class="gap"></div>')
+head='<h1>אוצרות חיים</h1><div class="sub" style="margin-bottom:1mm">מחולק לפי הענין, עם הגהות איפה שלימה</div><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
+doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
+@font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
+@font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
+@font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{border-top:0.6pt solid #000;padding-top:1.5mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+ @top-center{{content:element(shem);vertical-align:middle}}
+ @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
+
+body{{font-family:K;font-size:13pt;line-height:1.47;text-align:justify;direction:rtl}}
+h1{{font-size:30pt;text-align:center;margin:2mm 0 1mm;font-weight:normal}}
+.sub{{text-align:center;font-size:10.5pt;margin:0 0 5mm}}
+.rule{{text-align:center;margin:0 0 5mm;line-height:1}}
+h2{{font-size:21pt;text-align:center;margin:0;font-weight:normal}}
+.sub2{{text-align:center;font-size:14pt;margin:1mm 0 7mm}}
+p{{margin:0 0 2.2mm;text-indent:1.2em;orphans:2;widows:2}}
+p.first{{text-indent:0}}
+.open{{font-size:17pt}}
+.sm{{font-size:10.5pt}}
+.cen{{break-inside:avoid;text-align:center;margin:1.5mm 0 3mm;line-height:1.45}}
+.front{{break-after:page;text-align:justify}}
+.shem{{text-align:center;direction:rtl;margin:0 0 2.5mm}}
+.shem2{{position:running(shem);text-align:center;direction:rtl}}
+.ot{{display:inline-block;text-align:center;margin:0 -0.45mm}}
+.ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
+.nk{{display:block;width:5.5mm;height:4mm;margin:0 auto}}
+.st{{text-align:center;margin:0 0 1mm;font-weight:bold}}
+.s1{{font-size:12pt}} .s2{{font-size:13.5pt}} .s3{{font-size:15pt}}
+.fr{{border:0.5pt solid #000;padding:1.6mm 2.6mm 1.2mm;margin-top:1.6mm}}
+.f2{{border-width:1.1pt}} .f3{{border-width:1.8pt}}
+.fr .src:last-child{{margin-bottom:0}}
+b{{font-weight:bold}}
+.lh{{text-align:center;font-weight:bold;font-size:15pt;margin:4mm 0 2mm;break-after:avoid}}
+.li{{display:flex;margin:0 0 1.8mm}} .ln{{flex:0 0 7mm;font-weight:bold}} .lt{{flex:1}}
+p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
+.src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
+.shem2 .ot .l{{font-size:18pt;line-height:1.05}} .shem2 .nk{{width:2.5mm;height:1.8mm}} .shem2 .ot{{margin:0 -0.25mm}}
+.maf{{break-after:page}} .mh{{text-align:center;font-size:20pt;margin:0;line-height:1.2}} .ms{{text-align:center;font-size:10pt;margin:0 0 1.5mm}}
+.mg{{font-weight:bold;font-size:12.5pt;border-bottom:0.5pt solid #000;margin:1.5mm 0 0.4mm;padding-bottom:0.2mm;line-height:1.2}}
+.mt{{width:100%;border-collapse:collapse;font-size:11.5pt;line-height:1.22}} .mt td{{padding:0.15mm 0;vertical-align:baseline}}
+.mn{{width:9mm}} .mp{{text-align:left;width:24mm;font-size:10.5pt}} .msub{{font-size:10.5pt}} tr.here td{{font-weight:bold}} .mnote{{font-size:8.5pt;text-align:center;margin-top:1mm}}
+.eifa{{font-size:10.5pt;line-height:1.38;margin:1mm 5mm 4mm 0;padding:1.2mm 3mm 0.5mm 0;border-right:1.2pt solid #000;border-top:0.5pt solid #000}}
+.eh{{font-size:9.5pt;font-weight:bold;margin:0 0 0.8mm;break-after:avoid}} p.ep{{text-indent:0;margin:0 0 2mm}} p.ec{{text-indent:1.2em}}
+sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
+.fn{{float:footnote;display:block;font-size:10pt;line-height:1.36;text-align:justify;text-indent:0;margin:0 0 0.5mm;font-weight:normal}} .fn.fc{{text-indent:1em}}
+.fn::footnote-call{{content:none}} .fn::footnote-marker{{content:none}}
+.hd{{break-after:avoid;break-inside:avoid}}
+.gap{{break-after:page}}
+.stg{{margin:0 0 3.2mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
+.cen{{text-align:center}}
+.fig{{text-align:center;margin:3mm 0}}
+</style></head><body>
+{SHEM2}{head}
+{''.join(out)}
+<div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
+</body></html>'''
+d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT); print(OUT,'pages',len(d.pages))
