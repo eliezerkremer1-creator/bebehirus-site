@@ -24,6 +24,9 @@ Open the abbreviations as above, plus the scholars' shorthand: עי' עיין ·
 Sigla of sefarim or people you cannot identify with certainty (so far unknown: יוס"ד, שמ"ן, הרד"ף, מהרי"ב, "הגהות המתחיל א"י") stay exactly as printed. Do not invent an expansion.
 Beware a rule hitting inside a longer word: פי' inside הספי', ש"ש inside הרש"ש, ח"י as the number 18 ("אות ח"י" → אות י"ח), מ"ב as the number 42.
 
+**Settled in the earlier she'arim (use the same):** יוס"ד = הרב יוסף סדבון (leave the siglum only where it is the signature of the gloss itself); א"מ as a signature = אמר מאיר; אל"י = אמת ליעקב; שפ"א = שפת אמת; נה"ש = נהר שלום; מאמ"ר = מאמרי רשב"י; הרמד"ל = הרב מנחם די לונזאנו; יש"ס = ישראל סבא; ע"ק = עתיקא קדישא; מו"ס = מוחא סתימאה; מדומ"ן = מיין דוכרין ומיין נוקבין; אש"ל = איפה שלימה; עו"ת = עולת תמיד; הנד"מ = הנדפס מחדש; א"ח in the notes = אחור; א"א sometimes = אי אפשר; חו"ג = חסדים וגבורות (or חסד וגבורה where the two sefiros are meant). ז"ש/וז"ש of a quotation = וזה שאמר / וזה שכתוב. Stay unopened: הגד"מ, שמ"ן, הרד"ף, מהרי"ט, מהרי"ץ, אי"ה, אמ"ן, את"ם, הרא"ש, הרא"ס. "ב"פ" may be שני פרקין or שני פרצופים: decide by the place.
+In the notes, sub-paragraphs that the print sets off with " : " become separate paragraphs (only the first begins with `@@L@@`). A sentence should not run on for more than about 40 words where the print has a clear pause: a comma or a full stop may be added, never a word.
+
 ## C. Checks you must run and deliver
 1. A script that proves the inyan file has the same words as the text file apart from opened abbreviations: align the two word lists (difflib), and write every changed pair (printed → opened) with a few words of context to a `pairs` file. Then **read the whole pairs file** and fix every wrong or doubtful opening. Do the same for the notes.
 2. No line of the inyan file may be longer than about 22 words; no stage longer than about 7 lines.

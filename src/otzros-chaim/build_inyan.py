@@ -19,11 +19,18 @@ if PART=='2':
         dict(k='brudim',title='שער הברודים',sub='',open='והנה'),
         dict(k='atik',title='שער עתיק',sub='',open='')]; SH=[c for c in SH if _os.path.exists(c['k']+'/inyan.txt') and c['k'] in _os.environ.get('ONLY',c['k'])]
     OUT=OUT.replace('.pdf','-2.pdf')
+if PART=='3':
+    SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
+        dict(k='aba',title='שער אבא ואמא',sub='',open=''),
+        dict(k='zeir',title='שער זעיר אנפין',sub='',open='')]
+    SH=[c for c in SH if _os.path.exists(c['k']+'/inyan.txt')]
+    OUT=OUT.replace('.pdf','-3.pdf')
 for _c in SH:
     _f=f"{_c['k']}/marks.txt"
     if _os.path.exists(_f):
         MARKS[_c['k']]=[tuple(reversed(l.rstrip('\n').split('\t'))) for l in open(_f,encoding='utf8') if '\t' in l]
 FIG2='<div class="fig"><div style="display:inline-block;font-size:10.5pt;line-height:1.35"><div style="border:0.8pt solid #000;border-radius:3mm;padding:1mm 4mm">כתר<br>חכמה &nbsp;&nbsp; בינה</div><div>חסד<br>גבורה<br>תפארת<br>נצח<br>הוד<br>יסוד<br>מלכות</div></div></div>'
+NPL=int(_os.environ.get('NPL','2' if PART=='3' else '3'))
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
 fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
 def esc(s):
@@ -86,13 +93,11 @@ for n,c in enumerate(SH):
                 if k.replace('|',' ') in h and v not in DONE:
                     DONE.add(v); h=h.replace(k.replace('|',' '),k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k.replace('|',' ')[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
             if i==0 and j==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
-            h+=''.join(Q[:3]); del Q[:3]
+            h+=''.join(Q[:NPL]); del Q[:NPL]
             ls.append(f'<div class="l2">{h}</div>')
         out.append('<div class="stg">'+''.join(ls)+'</div>')
-    if Q:
-        first=Q[:3]; rest=Q[3:]
-        out.append('<div class="l2">'+''.join(first)+'</div>')
-        for a in range(0,len(rest),8): out.append('<div style="break-before:page;font-size:1pt;line-height:1">'+''.join(rest[a:a+8])+'</div>')
+    if Q:  # what is left of the notes when the text of the shaar ends: ordinary full pages, under the same title
+        out.append('<div class="eifrest"><div class="eiflab"><img src="eifa-label.png"></div>'+''.join(x.replace('class="fn fc"','class="fb fc"').replace('class="fn"','class="fb"') for x in Q)+'</div>')
     if n<len(SH)-1: out.append('<div class="gap"></div>')
 head='<h1>אוצרות חיים</h1><div class="sub" style="margin-bottom:1mm">מחולק לפי הענין, עם הגהות איפה שלימה</div><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
@@ -139,6 +144,7 @@ p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .eh{{font-size:9.5pt;font-weight:bold;margin:0 0 0.8mm;break-after:avoid}} p.ep{{text-indent:0;margin:0 0 2mm}} p.ec{{text-indent:1.2em}}
 sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .fn{{float:footnote;display:block;font-size:10pt;line-height:1.36;text-align:justify;text-indent:0;margin:0 0 0.5mm;font-weight:normal}} .fn.fc{{text-indent:1em}}
+.fb{{display:block;font-size:10pt;line-height:1.36;text-align:justify;text-indent:0;margin:0 0 0.5mm}} .fb.fc{{text-indent:1em}} .eifrest{{break-before:page}} .eiflab{{line-height:0;margin:0 0 2mm}} .eiflab img{{width:100%}}
 .fn::footnote-call{{content:none}} .fn::footnote-marker{{content:none}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{break-after:page}}

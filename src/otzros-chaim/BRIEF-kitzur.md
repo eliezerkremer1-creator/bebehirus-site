@@ -1,0 +1,6 @@
+# קיצור (after the opening is finished)
+Write the kitzur of your shaar for the printed "תוכן מפורט", in the style and length of `tochen.py` (list `T`) and `tochen2.py` (list `T2`) — read two or three paragraphs there first. One paragraph a perek, about 80–140 words: plain, flowing Hebrew that begins from the simple point and builds on it; every technical term explained in a few words the first time; no rashei teivos (the names ע"ב ס"ג מ"ה ב"ן stay); no lists. Write only what your inyan file says, never from memory, and add nothing. A gloss in square brackets is not summarized. Terms already explained in the earlier she'arim (פרסא, מיין נוקבין, חסדים וגבורות …) may be used, with a word of reminder where it helps. Nothing of a scientific or historical nature of your own.
+Deliver it as a Python file with one tuple in this structure (escape quotation marks as \"):
+`S=("<שער name>","<3–5 word subtitle>",[("פרק א · <2–4 word title>","<paragraph>"), …])`
+Check that it imports, then reread each paragraph against its perek (numbers, right/left, who clothes whom, the order of events) and correct it.
+In addition give one or two sentences (up to 35 words) describing the whole shaar for the "סדר ההשתלשלות" page, as `LINE="…"` in the same file; every term in it must be understood where it stands.

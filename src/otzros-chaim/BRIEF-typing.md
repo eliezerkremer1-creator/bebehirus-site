@@ -22,4 +22,10 @@ Save crops that prove doubtful readings into an `img/` folder next to your files
 - **Two passes are required.** After typing a perek, read your typed text against the scan a second time at 300 dpi, word by word, before going on. The first typing of the previous shaar had about 15 misreadings that only a second reading caught — mostly look-alike letters: ה/ד/ח, ו/י/ז, ר/ד, ם/ס, כ/ב/נ, and small words (הוא/היא, זה/זו, נ"ל/צ"ל). Read the notes twice too; where the print is faint, enlarge.
 - Do not use any other edition or the internet to fill in words. The scan decides every word.
 
+## Lessons from the earlier she'arim
+- Look-alikes in this Rashi face: א/ח (א"ח = אחור is not א"א), צ/ל/נ (צ"ל, נ"ל, צ"ע, נ"ע), ד/ר, ס/ם at the end of an abbreviation (יש"ס), למעלה/למטה. Check each abbreviation letter by letter.
+- The reference letter normally stands BEFORE the words the note opens with. In the `##` line always say in brackets whether the letter stands before or after the quoted words.
+- Never correct silently. A note's sub-paragraphs opening with an enlarged word: keep " : " before each, in one paragraph.
+- A small line such as "בע"ח הוא פ"א משער…" above a perek: its own paragraph `@@S@@…@@/S@@`.
+
 Your final message: pages covered, word count of the text file, number of notes, list of doubts, and anything not finished.
