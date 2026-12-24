@@ -15,6 +15,8 @@ def esc(s):
     for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
     return h
 FRONT=open('front.html',encoding='utf8').read()
+import re
+SHEM2='<div class="shem2">'+re.search(r'<div class="shem">(.*?)</div>\n',FRONT,re.S).group(1)+'</div>'
 out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/open.txt",encoding='utf8').read()
@@ -36,8 +38,8 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
-@page{{size:A5;margin:16mm 15mm 18mm 15mm;@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
- @top-center{{content:"אוצרות חיים";font-family:K;font-size:9.5pt}}}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+ @top-center{{content:element(shem);vertical-align:middle}}}}
 @page:first{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@bottom-center{{content:none}}}}
 body{{font-family:K;font-size:13pt;line-height:1.47;text-align:justify;direction:rtl}}
 h1{{font-size:30pt;text-align:center;margin:2mm 0 1mm;font-weight:normal}}
@@ -52,6 +54,7 @@ p.first{{text-indent:0}}
 .cen{{break-inside:avoid;text-align:center;margin:1.5mm 0 3mm;line-height:1.45}}
 .front{{break-after:page;text-align:justify}}
 .shem{{text-align:center;direction:rtl;margin:0 0 2.5mm}}
+.shem2{{position:running(shem);text-align:center;direction:rtl}}
 .ot{{display:inline-block;text-align:center;margin:0 0.6mm}}
 .ot .l{{display:block;font-family:ST;font-size:40pt;line-height:1.05}}
 .nk{{display:block;width:10mm;height:4mm;margin:0 auto}}
@@ -65,11 +68,12 @@ b{{font-weight:bold}}
 .li{{display:flex;margin:0 0 1.8mm}} .ln{{flex:0 0 7mm;font-weight:bold}} .lt{{flex:1}}
 p.q{{font-size:10.3pt;line-height:1.33;text-indent:0;margin:0 0 0.4mm}}
 .src{{font-size:8.8pt;text-align:left;margin:0 0 1.8mm}}
+.shem2 .ot .l{{font-size:18pt;line-height:1.05}} .shem2 .nk{{width:4.5mm;height:1.8mm}} .shem2 .ot{{margin:0 0.3mm}}
 .hd{{break-after:avoid;break-inside:avoid}}
 .gap{{height:7mm}}
 .fig{{text-align:center;margin:3mm 0}}
 </style></head><body>
-{FRONT}{head}
+{SHEM2}{FRONT}{head}
 {''.join(out)}
 <div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 </body></html>'''
