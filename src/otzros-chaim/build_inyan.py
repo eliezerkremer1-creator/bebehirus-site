@@ -3,9 +3,14 @@
 import html, sys
 from weasyprint import HTML
 SH=[dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קדמון',open='הקדמה'),
-    dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר')]
+    dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר'),
+    dict(k='akudim',title='שער העקודים',sub='פרק א',open='ואחר')]
 OUT='otzros-chaim-inyan.pdf'
 MARKS={'haigulim':[('באמצע האור שלו','א'),('החלל הוא עגול','ב'),('עשר ספירות דאריך','ג')],
+ 'akudim':[('באו הטעמים התחתונים','א'),('רק בחינת כלי אחד בלבד','ב'),('אשר הוא נקרא בשם יעקב','ג'),('כי פה בגימטריא ס"ג ועשרים ושתים אותיות','ד'),('יצאו עשרה אורות פנימים ועשרה מקיפים','ה'),
+ ('ויצא דרך הפה בסוד אור מקיף','ו'),('ונעשה בחינת חיצוניות הכלי','ז'),('והוא כי הנה אור המקיף','ח'),('להדבק עם האור הפנימי','ט'),('והנה כבר ביארנו שלשה בחינות הטעמים','י'),('ומזה תעמיק ותראה','יא'),
+ ('לקשר דרוש זה','יב'),('מחסד ועד הוד','יג'),('אך מן הפה של אדם קדמון ולמטה','יד'),('ושני מקיפים העליונים','טו'),('ולאימא חמשה אורות פנימיים לבד','טז'),('לצורך הזווג','יז'),
+ ('ואמנם נשאר בה רשימו בלבד','ד-א'),('היו מניחים רשימו למטה','ה-א'),('ואז אותו האור דיסוד','ה-ב'),('אבל לא עשה בחינת כלי','ה-ג'),('אל עשר ספירות הנקודים','ה-ד')],
  'tanta':[('כלול מכולם','ב'),('מכנגד התפשטות דרך שער הזקן','ג'),("נקראים אות ה' לבד",'ד'),('יכולים לקבלו כלל','ה')]}
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
 fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
@@ -30,7 +35,7 @@ def eifa_notes(k):
     for p in [x.strip() for x in open(f,encoding='utf8').read().split('\n\n') if x.strip()]:
         if p.startswith('@@L@@'):
             cur,x=p[5:].split('@@',1); lem,rest=x.split('.',1)
-            ch=_chunks(rest); d[cur]=[f'<span class="fn"><b>{cur}) {esc(lem)}.</b> {esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
+            ch=_chunks(rest); d[cur]=[f'<span class="fn"><b>{cur.split("-")[-1]}) {esc(lem)}.</b> {esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
         else:
             ch=_chunks(p); d[cur]+= [f'<span class="fn fc">{esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
     return d
@@ -58,7 +63,7 @@ for n,c in enumerate(SH):
             h=esc(l)
             for k,v in MARKS.get(c['k'],[]):
                 if k in h and v not in DONE:
-                    DONE.add(v); h=h.replace(k,k+f'<sup class="en">{v}</sup>'+''.join(EN.get(v,[])),1)
+                    DONE.add(v); h=h.replace(k,k+f'<sup class="en">{v.split("-")[-1]}</sup>'+''.join(EN.get(v,[])),1)
             if i==0 and j==0 and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
             ls.append(f'<div class="l2">{h}</div>')
         out.append('<div class="stg">'+''.join(ls)+'</div>')
@@ -68,7 +73,7 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
-@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url(eifa-label.png) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url(eifa-label.png) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm;max-height:150mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:element(shem);vertical-align:middle}}
  @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
 
@@ -114,7 +119,7 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 @page plain{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
 .front{{page:plain}} .cover{{page:plain;break-after:page}}
 .cv{{border:1.6pt solid #000;padding:1.2mm;height:180mm;box-sizing:border-box}} .cv2{{border:0.5pt solid #000;height:100%;box-sizing:border-box;text-align:center;padding:10mm 8mm}}
-.c0{{font-size:10pt;text-align:right}} .c1{{font-size:46pt;font-weight:bold;margin-top:13mm;line-height:1.2}} .c2{{font-size:13pt;margin-top:5mm;line-height:1.5}} .crule{{text-align:center;margin:8mm 0;line-height:1}} .c3{{font-size:25pt;line-height:1.45}} .c4{{font-size:14pt;line-height:1.6}} .c5{{font-size:10.5pt;margin-top:7mm}}
+.c0{{font-size:10pt;text-align:right}} .c1{{font-size:46pt;font-weight:bold;margin-top:8mm;line-height:1.2}} .c2{{font-size:13pt;margin-top:5mm;line-height:1.5}} .crule{{text-align:center;margin:8mm 0;line-height:1}} .c3{{font-size:25pt;line-height:1.45}} .c4{{font-size:14pt;line-height:1.6}} .c5{{font-size:10.5pt;margin-top:7mm}}
 .stg{{margin:0 0 3.2mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
@@ -124,7 +129,7 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 <div class="c1">אוצרות חיים</div>
 <div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
-<div class="c3">שער העיגולים<br>שער טנת"א</div>
+<div class="c3">שער העיגולים<br>שער טנת"א<br>שער העקודים</div>
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 <div class="c4">מחולק לפי הענין<br>עם הגהות איפה שלימה</div>
 </div></div></div>{FRONT}{head}

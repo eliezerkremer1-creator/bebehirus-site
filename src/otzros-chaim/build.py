@@ -5,9 +5,14 @@ from weasyprint import HTML
 SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לספר עץ חיים (הקדמתו על שער ההקדמות)',open='אמר'),
     dict(k='od-hakdama',title='עוד הקדמה לרבינו חיים ויטאל',sub='תנאי הלימוד בחכמה זו: סור מרע ועשה טוב',open='אני'),
     dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קדמון',open='הקדמה'),
-    dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר')]
+    dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר'),
+    dict(k='akudim',title='שער העקודים',sub='פרק א',open='ואחר')]
 OUT='otzros-chaim.pdf'
 MARKS={'haigulim':[('באמצע האור שלו','א'),('החלל הוא עגול','ב'),('עשר ספירות דאריך','ג')],
+ 'akudim':[('באו הטעמים התחתונים','א'),('רק בחינת כלי אחד בלבד','ב'),('אשר הוא נקרא בשם יעקב','ג'),('כי פה בגימטריא ס"ג ועשרים ושתים אותיות','ד'),('יצאו עשרה אורות פנימים ועשרה מקיפים','ה'),
+ ('ויצא דרך הפה בסוד אור מקיף','ו'),('ונעשה בחינת חיצוניות הכלי','ז'),('והוא כי הנה אור המקיף','ח'),('להדבק עם האור הפנימי','ט'),('והנה כבר ביארנו שלשה בחינות הטעמים','י'),('ומזה תעמיק ותראה','יא'),
+ ('לקשר דרוש זה','יב'),('מחסד ועד הוד','יג'),('אך מן הפה של אדם קדמון ולמטה','יד'),('ושני מקיפים העליונים','טו'),('ולאימא חמשה אורות פנימיים לבד','טז'),('לצורך הזווג','יז'),
+ ('ואמנם נשאר בה רשימו בלבד','ד-א'),('היו מניחים רשימו למטה','ה-א'),('ואז אותו האור דיסוד','ה-ב'),('אבל לא עשה בחינת כלי','ה-ג'),('אל עשר ספירות הנקודים','ה-ד')],
  'tanta':[('כלול מכולם','ב'),('מכנגד התפשטות דרך שער הזקן','ג'),("נקראים אות ה' לבד",'ד'),('יכולים לקבלו כלל','ה')]}
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
 fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
@@ -32,7 +37,7 @@ def eifa_notes(k):
     for p in [x.strip() for x in open(f,encoding='utf8').read().split('\n\n') if x.strip()]:
         if p.startswith('@@L@@'):
             cur,x=p[5:].split('@@',1); lem,rest=x.split('.',1)
-            ch=_chunks(rest); d[cur]=[f'<span class="fn"><b>{cur}) {esc(lem)}.</b> {esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
+            ch=_chunks(rest); d[cur]=[f'<span class="fn"><b>{cur.split("-")[-1]}) {esc(lem)}.</b> {esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
         else:
             ch=_chunks(p); d[cur]+= [f'<span class="fn fc">{esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
     return d
@@ -46,7 +51,7 @@ out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/open.txt",encoding='utf8').read()
     paras=[p.strip() for p in t.split('\n\n') if p.strip()]
-    EN=eifa_notes(c['k'])
+    EN=eifa_notes(c['k']); DONE=set()
     out.append(f'<div class="hd"><h2>{c["title"]}</h2><div class="sub2">{c["sub"]}</div></div>')
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(fig); continue
@@ -57,7 +62,9 @@ for n,c in enumerate(SH):
             a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
         h=esc(p)
         hit=[v for k,v in MARKS.get(c['k'],[]) if k in h]
-        for k,v in MARKS.get(c['k'],[]): h=h.replace(k,k+f'<sup class="en">{v}</sup>'+''.join(EN.get(v,[])),1) if k in h else h
+        for k,v in MARKS.get(c['k'],[]):
+            if k in h and v not in DONE:
+                DONE.add(v); h=h.replace(k,k+f'<sup class="en">{v.split("-")[-1]}</sup>'+''.join(EN.get(v,[])),1)
         if i==0 and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
         out.append(eifa_block(EN,hit))
@@ -67,7 +74,7 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
-@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url(eifa-label.png) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url(eifa-label.png) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm;max-height:150mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:element(shem);vertical-align:middle}}
  @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
 @page:first{{margin:9mm 12mm 9mm 12mm;@top-center{{content:none}}@top-right{{content:none}}@bottom-center{{content:none}}}}
