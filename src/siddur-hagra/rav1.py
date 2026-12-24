@@ -24,7 +24,7 @@ for i in range(1,12):
 for i in range(1,12):
     D=load(i); ch=False
     for k,(t,x) in enumerate(D):
-        if t=='note' and (x.startswith('לפני נשיאת כפיים אומרים הכהנים') or x.startswith('הכהנים')) and k+1<len(D) and 'שתהא הברכה הזאת' in S(D[k+1][1]):
+        if t=='note' and k+1<len(D) and 'שתהא הברכה הזאת' in S(D[k+1][1]):
             D[k][1]='הכהנים אומרים "כי עקר כרעיה" – "בעבודה למיסק" (סוטה לט ע"א ורש"י שם):'
             if D[k+1][0]=='t' and 'שתהא הברכה הזאת' in S(D[k+1][1]): D[k+1][0]='small'
             ch=True
