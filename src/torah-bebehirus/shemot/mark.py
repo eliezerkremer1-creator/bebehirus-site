@@ -151,10 +151,11 @@ M = {
 (2,'כה','נתן לבו על מכאובם, להושיעם.'): ['להושיעם'],
 }
 import json, os
-if os.path.exists('marks3.json'):
-    for k, v in json.load(open('marks3.json', encoding='utf8')).items():
-        pas, plain = k.split('|', 1)
-        M[(3, pas, plain)] = v
+for _ch in (3, 4):
+    if os.path.exists(f'marks{_ch}.json'):
+        for k, v in json.load(open(f'marks{_ch}.json', encoding='utf8')).items():
+            pas, plain = k.split('|', 1)
+            M[(_ch, pas, plain)] = v
 src = open('src.txt', encoding='utf8').read().replace('‹', '').replace('›', '')
 out = []; ch = 1; cur = None; used = set(); miss = []
 for l in src.split('\n'):
