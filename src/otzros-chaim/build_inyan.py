@@ -19,6 +19,11 @@ if PART=='2':
         dict(k='brudim',title='שער הברודים',sub='',open='והנה'),
         dict(k='atik',title='שער עתיק',sub='',open='')]; SH=[c for c in SH if _os.path.exists(c['k']+'/inyan.txt') and c['k'] in _os.environ.get('ONLY',c['k'])]
     OUT=OUT.replace('.pdf','-2.pdf')
+if PART=='K':  # הכרך הראשון: ההקדמות ושלושת השערים הראשונים
+    _sh=[c for c in SH if c['k'] not in('hakdama','od-hakdama')]
+    SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לספר עץ חיים (הקדמתו על שער ההקדמות)',open='אמר'),
+        dict(k='od-hakdama',title='עוד הקדמה לרבינו חיים ויטאל',sub='תנאי הלימוד בחכמה זו: סור מרע ועשה טוב',open='אני')]+_sh
+    OUT='kerech-inyan.pdf'
 if PART=='4':
     SH=[dict(k='rapach',title='שער רפ"ח ניצוצין',sub='',open=''),
         dict(k='anach',title='שער אורות ניצוצות וכלים',sub='',open=''),
@@ -43,7 +48,7 @@ def esc(s):
     h=h.replace('@@S@@','<span class="sm">').replace('@@/S@@','</span>')
     for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
     return h
-import mafteach
+import mafteach,kerech
 import os,re
 def _chunks(txt,maxw=38):
     ss=[s for s in re.split(r'(?<=[.:])\s+',txt.strip()) if s]; ss2=[]
@@ -82,6 +87,7 @@ out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/inyan.txt",encoding='utf8').read()
     paras=[p.strip() for p in t.split('\n\n') if p.strip()]
+    SECS={p.strip() for p in t.replace('\n\n\n','\n\n\x00').split('\n\n') if p.startswith('\x00')} if c['k'] in('hakdama','od-hakdama') else set(); SECS={x.lstrip('\x00').strip() for x in SECS}
     EN=eifa_notes(c['k']); DONE=set(); Q=[]
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
@@ -101,7 +107,7 @@ for n,c in enumerate(SH):
             if i==0 and j==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
             h+=''.join(Q[:NPL]); del Q[:NPL]
             ls.append(f'<div class="l2">{h}</div>')
-        out.append(('<div class="stg" style="break-inside:avoid">' if i==len(paras)-1 else '<div class="stg">')+''.join(ls)+'</div>')
+        out.append(('<div class="stg" style="break-inside:avoid">' if i==len(paras)-1 else '<div class="stg sec">' if p in SECS else '<div class="stg">')+''.join(ls)+'</div>')
     _miss=[k for k in EN if k not in DONE and any(v==k for _,v in MARKS.get(c['k'],[]))]+[k for k in EN if MARKS.get(c['k']) and not any(v==k for _,v in MARKS[c['k']])]
     _miss=[x for x in _miss if (c['k'],x)!=('tanta','א')]
     if _miss: print('!!! notes not placed:',c['k'],_miss)
@@ -109,6 +115,16 @@ for n,c in enumerate(SH):
         out.append('<div class="eifrest"><div class="eiflab"><img src="eifa-label.png"></div>'+''.join(x.replace('class="fn fc"','class="fb fc"').replace('class="fn"','class="fb"') for x in Q)+'</div>')
     if n<len(SH)-1: out.append('<div class="gap"></div>')
 head='<h1>אוצרות חיים</h1><div class="sub" style="margin-bottom:1mm">מחולק לפי הענין, עם הגהות איפה שלימה</div><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
+COVER=f'''<div class="cover"><div class="cv"><div class="cv2">
+<div class="c0">בס"ד</div>
+<div class="c1">אוצרות חיים</div>
+<div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>
+<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
+<div class="c3">{"<br>".join(c["title"] for c in SH)}</div>
+<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
+<div class="c4">מחולק לפי הענין<br>עם הגהות איפה שלימה</div>
+</div></div></div>{FRONT}'''
+KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'inyan',FRONT,mafteach) if PART=='K' else ''
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
@@ -164,16 +180,8 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .stg{{margin:0 0 3.2mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
-</style></head><body>
-{SHEM2}<div class="cover"><div class="cv"><div class="cv2">
-<div class="c0">בס"ד</div>
-<div class="c1">אוצרות חיים</div>
-<div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>
-<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
-<div class="c3">{"<br>".join(c["title"] for c in SH)}</div>
-<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
-<div class="c4">מחולק לפי הענין<br>עם הגהות איפה שלימה</div>
-</div></div></div>{FRONT}{head}
+{kerech.CSS if PART=='K' else ''}</style></head><body>
+{SHEM2}{KF if PART=='K' else COVER}{head}
 {''.join(out)}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT); print(OUT,'pages',len(d.pages))

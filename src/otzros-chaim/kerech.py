@@ -1,0 +1,26 @@
+# פתיחת הכרך: כריכה, גב הכריכה (הערות ותיקונים), דף "שויתי", עמוד ריק, מפתח
+RULE='<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 8" width="60mm" height="4mm"><g stroke="#000" stroke-width="0.7" fill="none"><line x1="0" y1="4" x2="50" y2="4"/><line x1="70" y1="4" x2="120" y2="4"/><path d="M60 0.8 L64 4 L60 7.2 L56 4 Z"/></g><path d="M60 2.6 L61.8 4 L60 5.4 L58.2 4 Z"/></svg></div>'
+CSS='''
+@page plain{margin:9mm 12mm 9mm 12mm;@top-center{content:none}@top-right{content:none}@bottom-center{content:none}}
+@page mafp{margin:11mm 13mm 11mm 13mm;@top-center{content:none}@top-right{content:none}@bottom-center{content:none}}
+.front{page:plain;break-after:page} .cover,.back,.blank{page:plain;break-after:page} .maf,.maf2{page:mafp}
+.cv{border:1.6pt solid #000;padding:1.2mm;height:188mm;box-sizing:border-box} .cv2{border:0.5pt solid #000;height:100%;box-sizing:border-box;text-align:center;padding:6mm 8mm}
+.c0{font-size:10pt;text-align:right} .c1{font-size:46pt;font-weight:bold;margin-top:11mm;line-height:1.2} .c2{font-size:13pt;margin-top:4mm;line-height:1.5} .crule{text-align:center;margin:8mm 0;line-height:1}
+.ch{font-size:16pt;line-height:1.4;margin-bottom:3mm} .c3{font-size:24pt;line-height:1.42} .c4{font-size:14pt;line-height:1.6}
+.bk{padding-top:62mm;text-align:center} .bk h3{font-size:19pt;font-weight:bold;margin:0 0 4mm} .bk p{text-indent:0;text-align:center;font-size:13pt;line-height:1.7;margin:0} .ml{direction:ltr;font-size:14pt;margin-top:3mm}
+.maf{break-after:page} .mh{text-align:center;font-size:20pt;margin:0;line-height:1.2} .ms{text-align:center;font-size:10pt;margin:0 0 1.5mm}
+.mg{font-weight:bold;font-size:12.5pt;border-bottom:0.5pt solid #000;margin:1.5mm 0 0.4mm;padding-bottom:0.2mm;line-height:1.2}
+.mt{width:100%;border-collapse:collapse;font-size:11.5pt;line-height:1.22} .mt td{padding:0.15mm 0;vertical-align:baseline}
+.mn{width:9mm} .mp{text-align:left;width:24mm;font-size:10.5pt} .msub{font-size:10.5pt} tr.here td{font-weight:bold} .mnote{font-size:8.5pt;text-align:center;margin-top:1mm}
+.maf2{break-after:page;text-align:right} .marr{text-align:center;font-size:8pt;line-height:1;margin:0.6mm 0}
+.mgb{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid} .mg2{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}
+.mr{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify} .mrn{flex:0 0 6.5mm;font-weight:bold} .mrt{flex:1}
+.sec{margin-top:7mm} .shn{break-after:page}
+'''
+def front(shaarim,kind,FRONT,mafteach):
+    bottom='מחולק לפי הענין<br>עם הגהות איפה שלימה' if kind=='inyan' else 'עם הגהות איפה שלימה'
+    return f'''<div class="cover"><div class="cv"><div class="cv2"><div class="c0">בס"ד</div>
+<div class="c1">אוצרות חיים</div><div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>{RULE}
+<div class="ch">הקדמת רבינו חיים ויטאל</div><div class="c3">{"<br>".join(shaarim)}</div>{RULE}<div class="c4">{bottom}</div></div></div></div>
+<div class="back"><div class="bk"><h3>הערות ותיקונים</h3><p>כל הערה ותיקון יתקבלו בברכה</p><p class="ml">eliezerkremer1@gmail.com</p></div></div>
+{FRONT}<div class="blank">&nbsp;</div>{mafteach.html()}{mafteach.html2()}'''

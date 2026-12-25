@@ -14,3 +14,16 @@ for k in [x for x in ['nekudim','brudim','atik','arich','aba','zeir','rapach','a
     ps=[p for p in re.split(r'\n\s*\n',t) if p.strip()]
     o=[p.strip() if p.lstrip().startswith('@@') else ' '.join(p.split()) for p in ps]
     open(k+'/open.txt','w',encoding='utf8').write('\n\n'.join(o)+'\n')
+
+# ההקדמות: שני הכרכים מאותו קובץ (inyan); במהדורה הפשוטה כל ענין הוא פסקה
+import os
+if os.path.exists('hakdama/inyan-1.txt'):
+    open('hakdama/inyan.txt','w',encoding='utf8').write('\n\n\n'.join(open(f'hakdama/inyan-{i}.txt',encoding='utf8').read().strip('\n') for i in '123')+'\n')
+    for k in ['hakdama','od-hakdama']:
+        t=open(k+'/inyan.txt',encoding='utf8').read().strip()
+        ps=[]
+        for sec in re.split(r'\n[ \t]*\n[ \t]*\n+',t):
+            for l in ['\x00']+[x for x in sec.split('\n') if x.strip()]:   # a heading or a lettered item starts its own paragraph
+                if l=='\x00' or l.startswith('@@') or (ps and ps[-1].startswith('@@H@@')): ps.append('' if l=='\x00' else l.strip())
+                else: ps[-1]=(ps[-1]+' '+l.strip()).strip()
+        open(k+'/open.txt','w',encoding='utf8').write('\n\n'.join(p for p in ps if p)+'\n')

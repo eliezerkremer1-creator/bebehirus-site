@@ -21,6 +21,11 @@ if PART=='2':
         dict(k='brudim',title='שער הברודים',sub='',open='והנה'),
         dict(k='atik',title='שער עתיק',sub='',open='')]; SH=[c for c in SH if _os.path.exists(c['k']+'/inyan.txt') and c['k'] in _os.environ.get('ONLY',c['k'])]
     OUT=OUT.replace('.pdf','-2.pdf')
+if PART=='K':  # הכרך הראשון: ההקדמות ושלושת השערים הראשונים
+    _sh=[c for c in SH if c['k'] not in('hakdama','od-hakdama')]
+    SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לספר עץ חיים (הקדמתו על שער ההקדמות)',open='אמר'),
+        dict(k='od-hakdama',title='עוד הקדמה לרבינו חיים ויטאל',sub='תנאי הלימוד בחכמה זו: סור מרע ועשה טוב',open='אני')]+_sh
+    OUT='kerech-plain.pdf'
 if PART=='4':
     SH=[dict(k='rapach',title='שער רפ"ח ניצוצין',sub='',open=''),
         dict(k='anach',title='שער אורות ניצוצות וכלים',sub='',open=''),
@@ -45,7 +50,7 @@ def esc(s):
     h=h.replace('@@S@@','<span class="sm">').replace('@@/S@@','</span>')
     for x in ['(ספר אחר: נאצל)','(פירוש: ולא עד בכלל)']: h=h.replace(x,f'<span class="sm">{x}</span>')
     return h
-import mafteach
+import mafteach,kerech
 import os,re
 def _chunks(txt,maxw=38):
     ss=[s for s in re.split(r'(?<=[.:])\s+',txt.strip()) if s]; ss2=[]
@@ -108,9 +113,10 @@ for n,c in enumerate(SH):
     if _miss: print('!!! notes not placed:',c['k'],_miss)
     if Q:  # what is left of the notes when the text of the shaar ends: ordinary full pages, under the same title
         out.append('<div class="eifrest"><div class="eiflab"><img src="eifa-label.png"></div>'+''.join(x.replace('class="fn fc"','class="fb fc"').replace('class="fn"','class="fb"') for x in Q)+'</div>')
-    if n<len(SH)-1: out.append('<div class="gap"></div>')
+    if n<len(SH)-1: out.append('<div class="shn"></div>' if PART=='K' else '<div class="gap"></div>')
 head='<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
 ENDRULE='''<div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'''
+KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'plain',FRONT,mafteach) if PART=='K' else ''
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
@@ -164,9 +170,9 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .mgb{{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid}} .mg2{{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}}
 .mr{{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify}} .mrn{{flex:0 0 6.5mm;font-weight:bold}} .mrt{{flex:1}}
 .fig{{text-align:center;margin:3mm 0}}
-</style></head><body>
-{SHEM2}{(FRONT+mafteach.html()+mafteach.html2()) if PART=='1' else ''}{head}
+{kerech.CSS if PART=='K' else ''}</style></head><body>
+{SHEM2}{(FRONT+mafteach.html()+mafteach.html2()) if PART=='1' else KF if PART=='K' else ''}{head}
 {''.join(out)}
-{ENDRULE if PART=='1' else ''}
+{ENDRULE if PART in('1','K') else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT); print(OUT,'pages',len(d.pages))

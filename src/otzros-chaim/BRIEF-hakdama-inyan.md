@@ -1,0 +1,12 @@
+# Punctuating and dividing the hakdama of R' Chaim Vital
+The hakdama is printed at the head of ספר אוצרות חיים for a learning group, in two editions with exactly the same words: a plain one, and one "מחולק לפי הענין". The text is already proofread; its sentences run on as in the old print. Your job: punctuation, and division by inyan. **No word may be added, dropped, changed, moved or respelled — not even an apparent mistake.** (List anything suspicious in your report instead.) Everything is local; no browser.
+
+Format (model: the first 80 lines of `/home/claude/otzros/tanta/inyan.txt`):
+- One line per unit of meaning (a statement, a question, an answer, a quoted phrase, a reason). About 6–16 words, never more than 20. Never cut a unit in the middle: a connecting word stays with what it governs, a verb with its object, "זה לשונו" at the end of its line before the quotation.
+- A blank line between stages of the argument; a stage is 2–7 lines.
+- A line that opens a new section of the hakdama gets TWO blank lines before it (a new section = where the author himself turns to a new subject: "והנה…", "עוד מאמר אחר", "וכנגד הכת…"; keep the present paragraph starts of open.txt where they are true section starts; a paragraph start that falls in mid-argument becomes an ordinary stage). No headings of your own.
+Punctuation: commas, full stops, colons before a quotation, question marks where the author truly asks. Quotations (pesukim, Chazal, Zohar) are set off by a colon or comma before and a full stop or comma after; use quotation marks "…" only for a short quotation inside a sentence where without them the reader would be lost. Read carefully enough to know who is speaking and where each quotation ends, especially in the Aramaic of the Zohar and Tikkunim; punctuate the Aramaic by its sense. Existing punctuation may be changed. No parentheses of your own, no nikud, no dashes.
+Aim: a learner who reads line after line understands it without stumbling.
+
+Check by script before finishing: the word list of your output (after removing , . : ; ? ! and the quotation marks you added; keep gershayim inside abbreviations and geresh) equals the word list of your part of the source, in order. No line over 20 words. Then read your whole output once as a learner and correct the punctuation.
+Final message: that the word check passed, number of lines, and the list of places where you were unsure of the sense or suspect the text.
