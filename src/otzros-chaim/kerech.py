@@ -172,7 +172,10 @@ def put_mark(h,k,sup):
     if not m: return None
     p=m.start('at')
     if '|' in k and n==0:   # האות נדפסת אחרי המילה שלפני הדיבור המתחיל
-        q=len(h[:p].rstrip(' \x01'));  p=q or p
+        q=len(h[:p].rstrip(' \x01'))
+        if q==0 or h[:q].endswith('</sup>\u00a0'): return h[:p]+sup+'\u00a0'+h[p:]   # בראש שורה: רווח אחרי האות, שלא תידבק למילה
+        if h[:q].endswith('</sup>'): return h[:q]+sup.replace('>','>,',1)+h[q:]
+        p=q
     return h[:p]+sup+h[p:]
 _vc=lambda x,y,t,r: f'<text transform="translate({x} {y}) rotate({r})" text-anchor="middle" font-family="K" font-size="7.4">{t[::-1]}</text>'
 _hc=lambda x,y,t: f'<text x="{x}" y="{y}" text-anchor="middle" font-family="K" font-size="7.4">{t[::-1]}</text>'

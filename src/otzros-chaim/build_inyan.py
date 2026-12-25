@@ -6,6 +6,10 @@ SH=[dict(k='haigulim',title='שער העיגולים',sub='דרוש אדם קד�
     dict(k='tanta',title='שער טנת"א',sub='פרק א',open='ונבאר'),
     dict(k='akudim',title='שער העקודים',sub='פרק א',open='ואחר')]
 OUT='otzros-chaim-inyan.pdf'
+import os as _os0
+STG=_os0.environ.get('STG','3.1')
+LABEL='ramchal-label.png' if _os0.environ.get('PART')=='R' else 'eifa-label.png'
+WITH='עם ביאור הרמח"ל' if _os0.environ.get('PART')=='R' else 'עם הגהות איפה שלימה'
 MARKS={'haigulim':[('באמצע האור שלו','א'),('החלל הוא עגול','ב'),('עשר ספירות דאריך','ג')],
  'akudim':[('באו הטעמים התחתונים','א'),('רק בחינת כלי אחד בלבד','ב'),('אשר הוא נקרא בשם יעקב','ג'),('כי פה בגימטריא ס"ג ועשרים ושתים אותיות','ד'),('יצאו עשרה אורות פנימים ועשרה מקיפים','ה'),
  ('ויצא דרך הפה בסוד אור מקיף','ו'),('ונעשה בחינת חיצוניות הכלי','ז'),('והוא כי הנה אור המקיף','ח'),('להדבק עם האור הפנימי','ט'),('והנה כבר ביארנו שלשה בחינות הטעמים','י'),('ומזה תעמיק ותראה','יא'),
@@ -29,6 +33,8 @@ if PART=='4':
         dict(k='anach',title='שער אורות ניצוצות וכלים',sub='',open=''),
         dict(k='leida',title='שער לידת המוחין',sub='',open='')]
     OUT=OUT.replace('.pdf','-4.pdf')
+if PART=='R':  # שלושת השערים הראשונים עם ביאורי הרמח"ל בלבד
+    OUT='otzros-chaim-ramchal.pdf'
 if PART=='5':
     SH=[dict(k='muchin',title='שער המוחין',sub='',open=''),
         dict(k='tzelem',title='שער מוחין דצלם',sub='',open=''),
@@ -41,7 +47,7 @@ if PART=='3':
     SH=[c for c in SH if _os.path.exists(c['k']+'/inyan.txt')]
     OUT=OUT.replace('.pdf','-3.pdf')
 for _c in SH:
-    _f=f"{_c['k']}/marks.txt"
+    _f=f"{_c['k']}/marks.txt" if PART!='R' else f"ramchal/{_c['k']}-marks.txt"
     if _os.path.exists(_f):
         MARKS[_c['k']]=[tuple(reversed(l.rstrip('\n').split('\t'))) for l in open(_f,encoding='utf8') if '\t' in l]
 FIG2='<div class="fig"><div style="display:inline-block;font-size:10.5pt;line-height:1.35"><div style="border:0.8pt solid #000;border-radius:3mm;padding:1mm 4mm">כתר<br>חכמה &nbsp;&nbsp; בינה</div><div>חסד<br>גבורה<br>תפארת<br>נצח<br>הוד<br>יסוד<br>מלכות</div></div></div>'
@@ -77,7 +83,7 @@ def _chunks(txt,maxw=38):
     return out
 def eifa_notes(k):
     d={}; cur=None
-    f=f'eifa/{k}.txt'
+    f=f'eifa/{k}.txt' if PART!='R' else f'ramchal/{k}.txt'
     if not os.path.exists(f): return d
     for p in [x.strip() for x in open(f,encoding='utf8').read().split('\n\n') if x.strip()]:
         if p.startswith('@@L@@'):
@@ -103,12 +109,12 @@ for n,c in enumerate(SH):
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     SECI={i for i,p in enumerate(paras) if p in SECS}
-    if PART in('K','5'): paras=kerech.Quotes(c['k']).paras(paras)
+    if PART in('K','5','R'): paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.LAMED if c['k']=='tzelem' else fig); continue
         if p.startswith('@@C@@'):
-            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
+            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN.get('א') else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@T@@'):
             a,x=p[5:].split('@@',1); out.append(f'<div class="tt" id="t{a}">{esc(x)}</div>'); continue
         if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
@@ -129,19 +135,20 @@ for n,c in enumerate(SH):
     _miss=[x for x in _miss if (c['k'],x)!=('tanta','א')]
     if _miss: print('!!! notes not placed:',c['k'],_miss)
     if Q:  # what is left of the notes when the text of the shaar ends: ordinary full pages, under the same title
-        out.append('<div class="eifrest"><div class="eiflab"><img src="eifa-label.png"></div>'+''.join(x.replace('class="fn fc"','class="fb fc"').replace('class="fn"','class="fb"') for x in Q)+'</div>')
+        out.append('<div class="eifrest"><div class="eiflab"><img src="'+LABEL+'"></div>'+''.join(x.replace('class="fn fc"','class="fb fc"').replace('class="fn"','class="fb"') for x in Q)+'</div>')
     if n<len(SH)-1: out.append('<div class="gap"></div>')
-head='<h1>אוצרות חיים</h1><div class="sub" style="margin-bottom:1mm">מחולק לפי הענין, עם הגהות איפה שלימה</div><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
+head='<h1>אוצרות חיים</h1><div class="sub" style="margin-bottom:1mm">מחולק לפי הענין, '+WITH+'</div><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
 COVER=f'''<div class="cover"><div class="cv"><div class="cv2">
 <div class="c0">בס"ד</div>
 <div class="c1">אוצרות חיים</div>
-{'<div style="font-size:25pt;line-height:1.2;margin-top:1mm">בבהירות</div>' if PART=='5' else ''}
+{'<div style="font-size:25pt;line-height:1.2;margin-top:1mm">בבהירות</div>' if PART in('5','R') else ''}
 <div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 <div class="c3">{"<br>".join(c["title"] for c in SH)}</div>
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
-<div class="c4">מחולק לפי הענין<br>עם הגהות איפה שלימה</div>
+<div class="c4">מחולק לפי הענין<br>{WITH}</div>
 </div></div></div>{FRONT}'''
+if PART=='R': head=head.replace('</div><div class="rule">','<br><span style="font-size:8.5pt">מראי המקומות שבסוגריים קטנים נוספו לתועלת הלומד, ואינם מלשון המחבר.</span></div><div class="rule">',1)
 if PART=='K': head=''; out.append('</div>')
 KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'inyan',FRONT,mafteach) if PART=='K' else ''
 out=[kerech.quo(x) for x in out]
@@ -150,7 +157,7 @@ doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><st
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
 @font-face{{font-family:K;font-weight:bold;src:url(fonts/KeterYG-Heavy.ttf)}}
-@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url(eifa-label.png) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm;max-height:150mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
+@page{{size:A5;margin:19mm 15mm 17mm 15mm;@footnote{{background:url({LABEL}) no-repeat top center;background-size:100% auto;padding-top:7mm;margin-top:3mm;max-height:150mm}}@bottom-center{{content:counter(page);font-family:K;font-size:10pt}}
  @top-center{{content:element(shem);vertical-align:middle}}
  @top-right{{content:"אוצרות חיים";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm}}}}
 
@@ -198,10 +205,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .front{{page:plain}} .cover{{page:plain;break-after:page}}
 .cv{{border:1.6pt solid #000;padding:1.2mm;height:180mm;box-sizing:border-box}} .cv2{{border:0.5pt solid #000;height:100%;box-sizing:border-box;text-align:center;padding:10mm 8mm}}
 .c0{{font-size:10pt;text-align:right}} .c1{{font-size:46pt;font-weight:bold;margin-top:8mm;line-height:1.2}} .c2{{font-size:13pt;margin-top:5mm;line-height:1.5}} .crule{{text-align:center;margin:8mm 0;line-height:1}} .c3{{font-size:25pt;line-height:1.45}} .c4{{font-size:14pt;line-height:1.6}} .c5{{font-size:10.5pt;margin-top:7mm}}
-.stg{{margin:0 0 3.1mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
+.stg{{margin:0 0 {STG}mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSSI if PART=='K' else kerech._Q if PART=='5' else ''}</style></head><body>
+{kerech.CSS+kerech.CSSI if PART=='K' else kerech._Q if PART in('5','R') else ''}</style></head><body>
 {SHEM2}{KF if PART=='K' else COVER}{head}
 {''.join(out)}
 {NOTE5 if PART=='5' else ''}
