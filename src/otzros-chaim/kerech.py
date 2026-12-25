@@ -23,8 +23,16 @@ CSS='''
 '''
 # במהדורה הפשוטה ההקדמות נדפסות בשני טורים
 CSS2='''
-.hkd{columns:2;column-gap:7mm;column-fill:balance;font-size:11.8pt;line-height:1.42} .hkd .hd{column-span:all} .hkd .open{font-size:15pt} .hkd p{text-indent:1em;margin:0 0 1.6mm} .hkd p.first{text-indent:0} .hkd .li{break-inside:avoid}
+/* רשת שורות קבועה: כל רווח הוא כפולה של שורה, כדי ששני הטורים ייגמרו באותו קו */
+.hkd{columns:2;column-gap:7mm;column-fill:balance;font-size:11.8pt;line-height:16.8pt;orphans:1;widows:1}
+.hkd .hd{column-span:all} .hkd .open{font-size:15pt;line-height:0}
+.hkd p{text-indent:1em;margin:0;orphans:1;widows:1} .hkd p.first{text-indent:0}
+.hkd .lh{margin:0;padding:8.4pt 0;line-height:16.8pt;font-size:13.5pt;break-after:avoid}
+.hkd .li,.hkd .ln,.hkd .lt{margin-top:0;margin-bottom:0;line-height:16.8pt;orphans:1;widows:1}
 @page hkd{margin:19mm 12mm 17mm 12mm}
+.hkd:not(.od) p:last-of-type{word-spacing:-0.7pt;letter-spacing:-0.2pt}
+.hkd.od .up{margin-top:15.6pt} .hkd.od p.up{margin-top:23.4pt}
+.od,.hkd.od .li,.hkd.od .ln,.hkd.od .lt,.hkd.od .lh{line-height:15.6pt} .hkd.od .lh{padding:7.8pt 0}
 '''
 def front(shaarim,kind,FRONT,mafteach):
     bottom=RULE+'<div class="c4">מחולק לפי הענין</div>' if kind=='inyan' else ''
@@ -33,3 +41,9 @@ def front(shaarim,kind,FRONT,mafteach):
 <div class="ch">הקדמת רבינו חיים ויטאל<br><span class="chs">לשמונה שערים, על שער ההקדמות</span></div><div class="c3">{"<br>".join(shaarim)}</div>{bottom}</div></div></div>
 <div class="back"><div class="bk"><h3>הערות ותיקונים</h3><p>כל הערה ותיקון יתקבלו בברכה</p><p class="ml">bebehirus@gmail.com</p></div></div>
 {FRONT}<div class="blank">&nbsp;</div>{mafteach.html()}'''
+
+def even(h):
+    # השוואת שני הטורים ב"עוד הקדמה": רווח לפני תחילת ענין
+    for a,c in [('<div class="lh">סור מרע','up'),('<p class="">וצריך ליזהר','up'),('<p class="">השגת החכמה','up')]:
+        assert h.count(a)==1,a; h=h.replace(a,a.replace('class="lh"','class="lh up"').replace('class=""','class="up"'))
+    return h
