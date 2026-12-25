@@ -37,8 +37,9 @@ CSS2='''
 '''
 def front(shaarim,kind,FRONT,mafteach):
     bottom=RULE+'<div class="c4">מחולק לפי הענין</div>' if kind=='inyan' else ''
+    bb='<div class="c1b">בבהירות</div>' if kind=='inyan' else ''   # "בבהירות" רק במחולק לפי הענין
     return f'''<div class="cover"><div class="cv"><div class="cv2"><div class="c0">בס"ד</div>
-<div class="c1">אוצרות חיים</div><div class="c1b">בבהירות</div><div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>{RULE}
+<div class="c1">אוצרות חיים</div>{bb}<div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>{RULE}
 <div class="ch">הקדמת רבינו חיים ויטאל<br><span class="chs">לשמונה שערים</span></div><div class="c3">{"<br>".join(shaarim)}</div>{bottom}</div></div></div>
 <div class="back"><div class="bk"><h3>הערות ותיקונים</h3><p>כל הערה ותיקון יתקבלו בברכה</p><p class="ml">bebehirus@gmail.com</p></div></div>
 {FRONT}<div class="blank">&nbsp;</div>{mafteach.html()}'''
