@@ -47,3 +47,35 @@ def even(h):
     for a,c in [('<div class="lh">סור מרע','up'),('<p class="">וצריך ליזהר','up'),('<p class="">השגת החכמה','up')]:
         assert h.count(a)==1,a; h=h.replace(a,a.replace('class="lh"','class="lh up"').replace('class=""','class="up"'))
     return h
+
+# ---- כותרות ותוכן להקדמה (מהדורה פשוטה) ----
+import os,json,re
+def _gem(n):
+    s='';
+    if n in(15,16): return {15:'טו',16:'טז'}[n]
+    for v,c in [(30,'ל'),(20,'כ'),(10,'י')]:
+        while n>=v: s+=c; n-=v
+    return s+('אבגדהוזחט'[n-1] if n else '')
+def headings(paras):
+    txt='\n\n'.join(paras); toc=[]; n=0; pos=0
+    for l in open('hakdama/headings.txt',encoding='utf8'):
+        l=l.rstrip('\n')
+        if not l or l[0]=='#': continue
+        if l[0]=='=': toc.append(('part',l[1:])); continue
+        a,_,h=l.partition('\t'); assert txt.count(a)==1,(a,txt.count(a))
+        i=txt.index(a); assert i>=pos,('order',a); pos=i
+        if h: n+=1; toc.append((n,h)); ins=f'\n\n@@T@@{n}@@{_gem(n)}. {h}\n\n'
+        else: ins='\n\n'
+        txt=txt[:i].rstrip()+ins+txt[i:]
+    return [p.strip() for p in txt.split('\n\n') if p.strip()],toc
+SP=json.load(open('hakdama/space.json')) if os.path.exists('hakdama/space.json') else {}
+def sp(i): return f' id="hk{i}"'+(f' style="margin-top:{SP[str(i)]*16.8:.1f}pt"' if SP.get(str(i)) else '')
+def tocpage(toc):
+    o=['<div class="maf tk"><div class="mh">תוכן ההקדמה</div><table class="mt">']
+    for a,h in toc:
+        o.append(f'<tr><td colspan="3" class="tkp">{h}</td></tr>' if a=='part' else f'<tr><td class="mn">{_gem(a)}</td><td>{h}</td><td class="mp"><a href="#t{a}"></a></td></tr>')
+    return ''.join(o)+'</table><div class="mnote">התוכן והכותרות נוספו לתועלת הלומד, ואינם מלשון המחבר.</div></div>'
+CSS2+="""
+.tk .mh{font-size:18pt} .tk .mt{font-size:11.3pt;line-height:1.12} .tk .mt td{padding:0.1mm 0} .tk .mt .tkp{font-weight:bold;font-size:11.8pt;border-bottom:0.5pt solid #000;padding-top:1.1mm} .tk .mp a{color:#000;text-decoration:none} .tk .mp a::after{content:target-counter(attr(href),page)}
+.hkd .tt{padding:8.4pt 0;line-height:16.8pt;font-size:12.6pt;font-weight:bold;text-align:center;break-after:avoid;break-inside:avoid} .hkd .tt.t1{padding-top:0;padding-bottom:16.8pt}
+"""

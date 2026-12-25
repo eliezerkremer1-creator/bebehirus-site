@@ -95,6 +95,7 @@ out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/open.txt",encoding='utf8').read()
     paras=[p.strip() for p in t.split('\n\n') if p.strip()]
+    if PART=='K' and n==0: paras,TOC=kerech.headings(paras); out.insert(0,kerech.tocpage(TOC))
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     if PART=='K' and n==1: out.append('</div><div class="hkd od">')
@@ -103,6 +104,8 @@ for n,c in enumerate(SH):
         if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else fig); continue
         if p.startswith('@@C@@'):
             out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
+        if p.startswith('@@T@@'):
+            a,x=p[5:].split('@@',1); out.append(f'<div class="tt"{kerech.sp(i)}><span id="t{a}">{esc(x)}</span></div>'); continue
         if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
         if p.startswith('@@L@@'):
             a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
@@ -112,9 +115,9 @@ for n,c in enumerate(SH):
             k0=k.replace('|',' ').strip()
             if k0 in h and v not in DONE:
                 DONE.add(v); h=h.replace(k0,k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k0[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
-        if i==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
+        if i<=(1 if PART=='K' and n==0 else 0) and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         h+=''.join(Q[:NPL]); del Q[:NPL]
-        out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
+        out.append(f'<p class="{"first" if i==0 or paras[i-1].startswith("@@T@@") else ""}"{kerech.sp(i) if PART=='K' and n==0 else ''}>{h}</p>')
         out.append(eifa_block(EN,hit))
     _miss=[k for k in EN if k not in DONE and any(v==k for _,v in (MARKS.get(c['k'],[]) if EN else []))]+[k for k in EN if MARKS.get(c['k']) and not any(v==k for _,v in MARKS[c['k']])]
     _miss=[x for x in _miss if (c['k'],x)!=('tanta','א')]
@@ -184,4 +187,7 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 {''.join(out)}
 {ENDRULE if PART in('1','K') else ''}
 </body></html>'''
-d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT); print(OUT,'pages',len(d.pages))
+d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)
+if PART=='K':
+    import json; json.dump([[k,pn,v[0],v[1]] for pn,p in enumerate(d.pages) for k,v in p.anchors.items() if k.startswith('hk')],open('/tmp/anch.json','w'))
+#; print(OUT,'pages',len(d.pages))
