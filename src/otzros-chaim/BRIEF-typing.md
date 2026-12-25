@@ -25,6 +25,9 @@ Save crops that prove doubtful readings into an `img/` folder next to your files
 ## Lessons from the earlier she'arim
 - Look-alikes in this Rashi face: א/ח (א"ח = אחור is not א"א), צ/ל/נ (צ"ל, נ"ל, צ"ע, נ"ע), ד/ר, ס/ם at the end of an abbreviation (יש"ס), למעלה/למטה. Check each abbreviation letter by letter.
 - The reference letter normally stands BEFORE the words the note opens with. In the `##` line always say in brackets whether the letter stands before or after the quoted words.
+- In worn places a broken ו often looks like י (הוא/היא, זהו/זהי, הגבו'/הגבי'): decide by the sense and list only where the sense is open.
+- Spelled-out names (יו"ד ה"י וי"ו ה"י, מילויים and rows of them in large square type): type letter by letter exactly as printed, check each letter at 600 dpi, and keep a row that the print sets apart as its own paragraph.
+- The four-letter Shem, if printed in full, is typed exactly as printed; say so in the notes file.
 - Never correct silently. A note's sub-paragraphs opening with an enlarged word: keep " : " before each, in one paragraph.
 - A small line such as "בע"ח הוא פ"א משער…" above a perek: its own paragraph `@@S@@…@@/S@@`.
 

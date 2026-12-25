@@ -21,6 +21,11 @@ if PART=='2':
         dict(k='brudim',title='שער הברודים',sub='',open='והנה'),
         dict(k='atik',title='שער עתיק',sub='',open='')]; SH=[c for c in SH if _os.path.exists(c['k']+'/inyan.txt') and c['k'] in _os.environ.get('ONLY',c['k'])]
     OUT=OUT.replace('.pdf','-2.pdf')
+if PART=='4':
+    SH=[dict(k='rapach',title='שער רפ"ח ניצוצין',sub='',open=''),
+        dict(k='anach',title='שער אורות ניצוצות וכלים',sub='',open=''),
+        dict(k='leida',title='שער לידת המוחין',sub='',open='')]
+    OUT=OUT.replace('.pdf','-4.pdf')
 if PART=='3':
     SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
         dict(k='aba',title='שער אבא ואמא',sub='',open=''),
@@ -32,7 +37,7 @@ for _c in SH:
     if _os.path.exists(_f):
         MARKS[_c['k']]=[tuple(reversed(l.rstrip('\n').split('\t'))) for l in open(_f,encoding='utf8') if '\t' in l]
 FIG2='<div class="fig"><div style="display:inline-block;font-size:10.5pt;line-height:1.35"><div style="border:0.8pt solid #000;border-radius:3mm;padding:1mm 4mm">כתר<br>חכמה &nbsp;&nbsp; בינה</div><div>חסד<br>גבורה<br>תפארת<br>נצח<br>הוד<br>יסוד<br>מלכות</div></div></div>'
-NPL=int(_os.environ.get('NPL','9'))
+NPL=int(_os.environ.get('NPL','7' if PART=='4' else '9'))
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
 fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
 def esc(s):
@@ -91,12 +96,16 @@ for n,c in enumerate(SH):
         h=esc(p)
         hit=[]
         for k,v in MARKS.get(c['k'],[]):
-            if k.replace('|',' ') in h and v not in DONE:
-                DONE.add(v); h=h.replace(k.replace('|',' '),k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k.replace('|',' ')[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
+            k0=k.replace('|',' ').strip()
+            if k0 in h and v not in DONE:
+                DONE.add(v); h=h.replace(k0,k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k0[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
         if i==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         h+=''.join(Q[:NPL]); del Q[:NPL]
         out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
         out.append(eifa_block(EN,hit))
+    _miss=[k for k in EN if k not in DONE and any(v==k for _,v in MARKS.get(c['k'],[]))]+[k for k in EN if MARKS.get(c['k']) and not any(v==k for _,v in MARKS[c['k']])]
+    _miss=[x for x in _miss if (c['k'],x)!=('tanta','א')]
+    if _miss: print('!!! notes not placed:',c['k'],_miss)
     if Q:  # what is left of the notes when the text of the shaar ends: ordinary full pages, under the same title
         out.append('<div class="eifrest"><div class="eiflab"><img src="eifa-label.png"></div>'+''.join(x.replace('class="fn fc"','class="fb fc"').replace('class="fn"','class="fb"') for x in Q)+'</div>')
     if n<len(SH)-1: out.append('<div class="gap"></div>')

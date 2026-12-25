@@ -19,6 +19,11 @@ if PART=='2':
         dict(k='brudim',title='שער הברודים',sub='',open='והנה'),
         dict(k='atik',title='שער עתיק',sub='',open='')]; SH=[c for c in SH if _os.path.exists(c['k']+'/inyan.txt') and c['k'] in _os.environ.get('ONLY',c['k'])]
     OUT=OUT.replace('.pdf','-2.pdf')
+if PART=='4':
+    SH=[dict(k='rapach',title='שער רפ"ח ניצוצין',sub='',open=''),
+        dict(k='anach',title='שער אורות ניצוצות וכלים',sub='',open=''),
+        dict(k='leida',title='שער לידת המוחין',sub='',open='')]
+    OUT=OUT.replace('.pdf','-4.pdf')
 if PART=='3':
     SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
         dict(k='aba',title='שער אבא ואמא',sub='',open=''),
@@ -90,12 +95,16 @@ for n,c in enumerate(SH):
         for j,l in enumerate(p.split('\n')):
             h=esc(l)
             for k,v in MARKS.get(c['k'],[]):
-                if k.replace('|',' ') in h and v not in DONE:
-                    DONE.add(v); h=h.replace(k.replace('|',' '),k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k.replace('|',' ')[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
+                k0=k.replace('|',' ').strip()
+                if k0 in h and v not in DONE:
+                    DONE.add(v); h=h.replace(k0,k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k0[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
             if i==0 and j==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
             h+=''.join(Q[:NPL]); del Q[:NPL]
             ls.append(f'<div class="l2">{h}</div>')
-        out.append('<div class="stg">'+''.join(ls)+'</div>')
+        out.append(('<div class="stg" style="break-inside:avoid">' if i==len(paras)-1 else '<div class="stg">')+''.join(ls)+'</div>')
+    _miss=[k for k in EN if k not in DONE and any(v==k for _,v in MARKS.get(c['k'],[]))]+[k for k in EN if MARKS.get(c['k']) and not any(v==k for _,v in MARKS[c['k']])]
+    _miss=[x for x in _miss if (c['k'],x)!=('tanta','א')]
+    if _miss: print('!!! notes not placed:',c['k'],_miss)
     if Q:  # what is left of the notes when the text of the shaar ends: ordinary full pages, under the same title
         out.append('<div class="eifrest"><div class="eiflab"><img src="eifa-label.png"></div>'+''.join(x.replace('class="fn fc"','class="fb fc"').replace('class="fn"','class="fb"') for x in Q)+'</div>')
     if n<len(SH)-1: out.append('<div class="gap"></div>')
