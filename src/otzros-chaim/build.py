@@ -31,6 +31,11 @@ if PART=='4':
         dict(k='anach',title='שער אורות ניצוצות וכלים',sub='',open=''),
         dict(k='leida',title='שער לידת המוחין',sub='',open='')]
     OUT=OUT.replace('.pdf','-4.pdf')
+if PART=='5':
+    SH=[dict(k='muchin',title='שער המוחין',sub='',open=''),
+        dict(k='tzelem',title='שער מוחין דצלם',sub='',open=''),
+        dict(k='iburim',title='שער העיבורים',sub='',open='')]
+    OUT=OUT.replace('.pdf','-5.pdf')
 if PART=='3':
     SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
         dict(k='aba',title='שער אבא ואמא',sub='',open=''),
@@ -99,10 +104,10 @@ for n,c in enumerate(SH):
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     if PART=='K' and n==1: out.append('</div><div class="hkd od">')
-    if PART=='K': paras=kerech.Quotes(c['k']).paras(paras)
+    if PART in('K','5'): paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
-        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else fig); continue
+        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.LAMED if c['k']=='tzelem' else fig); continue
         if p.startswith('@@C@@'):
             out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@T@@'):
@@ -113,9 +118,9 @@ for n,c in enumerate(SH):
         h=esc(p)
         hit=[]
         for k,v in (MARKS.get(c['k'],[]) if EN else []):
-            k0=k.replace('|',' ').strip()
-            if k0 in h and v not in DONE:
-                DONE.add(v); h=h.replace(k0,k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k0[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
+            if v in DONE: continue
+            h1=kerech.put_mark(h,k,f'<sup class="en">{v.split("-")[-1]}</sup>')
+            if h1: DONE.add(v); h=h1; Q.extend(EN.get(v,[]))
         if i<=(1 if PART=='K' and n==0 else 0) and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
         h+=''.join(Q[:NPL]); del Q[:NPL]
         out.append(f'<p class="{"first" if i==0 or paras[i-1].startswith("@@T@@") else ""}"{kerech.sp(i) if PART=='K' and n==0 else ''}>{h}</p>')
@@ -131,6 +136,7 @@ ENDRULE='''<div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.or
 if PART=='K': head=''; out.append('</div>'); out=[kerech.even(''.join(out))]
 KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'plain',FRONT,mafteach) if PART=='K' else ''
 out=[kerech.quo(x) for x in out]
+NOTE5='<div style="font-size:9pt;text-align:center;margin-top:5mm">מראי המקומות שבסוגריים קטנים נוספו לתועלת הלומד, ואינם מלשון המחבר.</div>'
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
@@ -184,9 +190,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .mgb{{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid}} .mg2{{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}}
 .mr{{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify}} .mrn{{flex:0 0 6.5mm;font-weight:bold}} .mrt{{flex:1}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSS2 if PART=='K' else ''}</style></head><body>
+{kerech.CSS+kerech.CSS2 if PART=='K' else kerech._Q if PART=='5' else ''}</style></head><body>
 {SHEM2}{(FRONT+mafteach.html()+mafteach.html2()) if PART=='1' else KF if PART=='K' else ''}{head}
 {''.join(out)}
+{NOTE5 if PART=='5' else ''}
 {ENDRULE if PART in('1','K') else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)

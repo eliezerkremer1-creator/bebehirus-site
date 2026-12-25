@@ -102,8 +102,8 @@ CSSI="""
 _sig=lambda t: re.sub(r'@@T@@\d+@@[^\n]*','',t)
 def _refs():
     R={}; f=None
-    for l in open('refs.txt',encoding='utf8'):
-        l=l.rstrip('\n')
+    L=open('refs.txt',encoding='utf8').read().split('\n')
+    for l in L:
         if not l or l[0]=='#': continue
         if l[0]=='=': f=l[1:]; continue
         p,r=l.split('\t'); n,_,j=p.partition('.'); R[(f,int(n),int(j or 0))]=r
@@ -158,3 +158,23 @@ _Q="""@font-face{font-family:KQ;src:url(fonts/KeterYG-Quote.ttf)}
 .q{font-family:KQ;font-weight:normal} .mm{font-size:73%} .q,.mm{line-height:0}
 """
 CSS+=_Q
+
+def put_mark(h,k,sup):
+    """מציב אות הערה אחרי מילות הסימון גם כשיש ביניהן סימני ציטוט או מראה מקום; מחזיר None אם לא נמצא"""
+    parts=[p.split() for p in k.split('|')] if '|' in k else [[],k.split()]
+    ws=parts[0]+parts[1]; gap=r'(?:\x02)?(?: \x03[^\x04]*\x04[.,:;]?)?\s+(?:\x01)?'
+    rx=''; n=len(parts[0])
+    for i,w in enumerate(ws):
+        core=w.rstrip('.,:;'); t=re.escape(core)+(r'[.,:;]?' if core!=w else '')
+        if '|' in k and i==n==0: rx+=r'(?P<at>)'
+        rx+=t+(r'(?P<at>)' if '|' in k and i==n-1 else '')+(gap if i<len(ws)-1 else '')
+    m=re.search(rx+('' if '?P<at>' in rx else r'(?P<at>)'),h)
+    if not m: return None
+    p=m.start('at')
+    if '|' in k and n==0:   # האות נדפסת אחרי המילה שלפני הדיבור המתחיל
+        q=len(h[:p].rstrip(' \x01'));  p=q or p
+    return h[:p]+sup+h[p:]
+_vc=lambda x,y,t,r: f'<text transform="translate({x} {y}) rotate({r})" text-anchor="middle" font-family="K" font-size="7.4">{t[::-1]}</text>'
+_hc=lambda x,y,t: f'<text x="{x}" y="{y}" text-anchor="middle" font-family="K" font-size="7.4">{t[::-1]}</text>'
+# ציור הלמ"ד בשער מוחין דצלם פרק ג, כבדפוס
+LAMED='<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 172" width="66mm" height="75.7mm"><g stroke="#000" fill="none"><g stroke-width="2.4"><path d="M12 6H24"/><path d="M23 5V69"/><path d="M22 69H106"/><path d="M106 72V134"/></g><path d="M102 135L79 171" stroke-width="1.1"/><path d="M66 119V145" stroke-width="0.9"/></g><circle cx="62.5" cy="118" r="2.6"/>'+_vc(34,36,'חצי עליון',-90)+_vc(47,36,'דתפארת זקוף',-90)+_hc(64,80,'חצי תחתון תפארת')+_hc(64,91,'דתבונה כפוף על')+_hc(64,102,'ראש זעיר אנפין')+_vc(117,118,'נצח הוד יסוד חדשים דתבונה',-90)+_vc(130,118,'הם יורדים מאחורי זעיר אנפין',-90)+_vc(53,134,'ראש',90)+_vc(43,134,'זעיר אנפין',90)+'</svg></div>'

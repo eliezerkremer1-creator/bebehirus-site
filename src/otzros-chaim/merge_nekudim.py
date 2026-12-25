@@ -9,7 +9,7 @@ cat([f'inyan-{i}.txt' for i in '123'],d+'inyan.txt')
 cat([f'eifa-open-{i}.txt' for i in '123'],'eifa/nekudim.txt','\n\n')
 cat([f'marks-{i}.txt' for i in '123'],d+'marks.txt','\n')
 # open.txt for the plain edition: each stage of inyan becomes a paragraph
-for k in [x for x in ['nekudim','brudim','atik','arich','aba','zeir','rapach','anach','leida'] if __import__('os').path.exists(x+'/inyan.txt')]:
+for k in [x for x in ['nekudim','brudim','atik','arich','aba','zeir','rapach','anach','leida','muchin','tzelem','iburim'] if __import__('os').path.exists(x+'/inyan.txt')]:
     t=open(k+'/inyan.txt',encoding='utf8').read()
     ps=[p for p in re.split(r'\n\s*\n',t) if p.strip()]
     o=[p.strip() if p.lstrip().startswith('@@') else ' '.join(p.split()) for p in ps]

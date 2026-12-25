@@ -29,6 +29,11 @@ if PART=='4':
         dict(k='anach',title='שער אורות ניצוצות וכלים',sub='',open=''),
         dict(k='leida',title='שער לידת המוחין',sub='',open='')]
     OUT=OUT.replace('.pdf','-4.pdf')
+if PART=='5':
+    SH=[dict(k='muchin',title='שער המוחין',sub='',open=''),
+        dict(k='tzelem',title='שער מוחין דצלם',sub='',open=''),
+        dict(k='iburim',title='שער העיבורים',sub='',open='')]
+    OUT=OUT.replace('.pdf','-5.pdf')
 if PART=='3':
     SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
         dict(k='aba',title='שער אבא ואמא',sub='',open=''),
@@ -98,10 +103,10 @@ for n,c in enumerate(SH):
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     SECI={i for i,p in enumerate(paras) if p in SECS}
-    if PART=='K': paras=kerech.Quotes(c['k']).paras(paras)
+    if PART in('K','5'): paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
-        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else fig); continue
+        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.LAMED if c['k']=='tzelem' else fig); continue
         if p.startswith('@@C@@'):
             out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@T@@'):
@@ -113,9 +118,9 @@ for n,c in enumerate(SH):
         for j,l in enumerate(p.split('\n')):
             h=esc(l)
             for k,v in (MARKS.get(c['k'],[]) if EN else []):
-                k0=k.replace('|',' ').strip()
-                if k0 in h and v not in DONE:
-                    DONE.add(v); h=h.replace(k0,k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k0[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
+                if v in DONE: continue
+                h1=kerech.put_mark(h,k,f'<sup class="en">{v.split("-")[-1]}</sup>')
+                if h1: DONE.add(v); h=h1; Q.extend(EN.get(v,[]))
             if i<=(1 if PART=='K' and n==0 else 0) and j==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
             h+=''.join(Q[:NPL]); del Q[:NPL]
             ls.append(f'<div class="l2">{h}</div>')
@@ -130,6 +135,7 @@ head='<h1>אוצרות חיים</h1><div class="sub" style="margin-bottom:1mm">�
 COVER=f'''<div class="cover"><div class="cv"><div class="cv2">
 <div class="c0">בס"ד</div>
 <div class="c1">אוצרות חיים</div>
+{'<div style="font-size:25pt;line-height:1.2;margin-top:1mm">בבהירות</div>' if PART=='5' else ''}
 <div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 <div class="c3">{"<br>".join(c["title"] for c in SH)}</div>
@@ -139,6 +145,7 @@ COVER=f'''<div class="cover"><div class="cv"><div class="cv2">
 if PART=='K': head=''; out.append('</div>')
 KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'inyan',FRONT,mafteach) if PART=='K' else ''
 out=[kerech.quo(x) for x in out]
+NOTE5='<div style="font-size:9pt;text-align:center;margin-top:5mm">מראי המקומות שבסוגריים קטנים נוספו לתועלת הלומד, ואינם מלשון המחבר.</div>'
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
@@ -194,9 +201,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .stg{{margin:0 0 3.1mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSSI if PART=='K' else ''}</style></head><body>
+{kerech.CSS+kerech.CSSI if PART=='K' else kerech._Q if PART=='5' else ''}</style></head><body>
 {SHEM2}{KF if PART=='K' else COVER}{head}
 {''.join(out)}
+{NOTE5 if PART=='5' else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)
 if PART=='K':
