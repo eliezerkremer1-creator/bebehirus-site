@@ -23,7 +23,7 @@ if PART=='2':
     OUT=OUT.replace('.pdf','-2.pdf')
 if PART=='K':  # הכרך הראשון: ההקדמות ושלושת השערים הראשונים
     _sh=[c for c in SH if c['k'] not in('hakdama','od-hakdama')]
-    SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לספר עץ חיים (הקדמתו על שער ההקדמות)',open='אמר'),
+    SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לשמונה שערים, על שער ההקדמות',open='אמר'),
         dict(k='od-hakdama',title='עוד הקדמה לרבינו חיים ויטאל',sub='תנאי הלימוד בחכמה זו: סור מרע ועשה טוב',open='אני')]+_sh
     OUT='kerech-plain.pdf'
 if PART=='4':
@@ -44,7 +44,12 @@ for _c in SH:
 FIG2='<div class="fig"><div style="display:inline-block;font-size:10.5pt;line-height:1.35"><div style="border:0.8pt solid #000;border-radius:3mm;padding:1mm 4mm">כתר<br>חכמה &nbsp;&nbsp; בינה</div><div>חסד<br>גבורה<br>תפארת<br>נצח<br>הוד<br>יסוד<br>מלכות</div></div></div>'
 NPL=int(_os.environ.get('NPL','7' if PART=='4' else '9'))
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
-fig=f'<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="52mm" height="52mm">{circles}<line x1="100" y1="5" x2="100" y2="104" stroke="#000" stroke-width="1.6"/></svg></div>'
+import math as _m
+def _ring(r,w=14):
+    y=_m.sqrt(r*r-w*w); return f'<path d="M{100+w} {100-y:.2f} A{r} {r} 0 1 1 {100-w} {100-y:.2f}" fill="none" stroke="#000" stroke-width="0.7"/>'
+_cap=lambda x,y,t: f'<text transform="translate({x} {y}) rotate(-90)" text-anchor="middle" font-family="K" font-size="8.6">{t[::-1]}</text>'
+# הציור כמו בדפוס: העיגולים פתוחים למעלה, והיושר נמשך בתוכם עם כיתוביו
+fig='<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="68mm" height="68mm">'+''.join(_ring(r) for r in range(24,97,8))+_cap(97,30,"ג' ראשונות")+_cap(107,30,'יושר אדם קדמון')+_cap(97,91,"ז' תחתוניות")+_cap(107,91,'אורך אדם קדמון')+'</svg></div>'
 def esc(s):
     h=html.escape(s,quote=False)
     h=h.replace('@@S@@','<span class="sm">').replace('@@/S@@','</span>')
@@ -85,22 +90,25 @@ def eifa_block(notes,letters):
 FRONT=open('front.html',encoding='utf8').read()
 import re
 SHEM2='<div class="shem2">'+re.search(r'<div class="shem">(.*?)</div>\n',FRONT,re.S).group(1)+'</div>'
+HEADK='''<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div>'''+kerech.RULE
 out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/open.txt",encoding='utf8').read()
     paras=[p.strip() for p in t.split('\n\n') if p.strip()]
-    EN=eifa_notes(c['k']); DONE=set(); Q=[]
+    EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
+    if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
+    if PART=='K' and n==1: out.append('</div><div class="hkd">')
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else fig); continue
         if p.startswith('@@C@@'):
-            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
+            out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
         if p.startswith('@@L@@'):
             a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
         h=esc(p)
         hit=[]
-        for k,v in MARKS.get(c['k'],[]):
+        for k,v in (MARKS.get(c['k'],[]) if EN else []):
             k0=k.replace('|',' ').strip()
             if k0 in h and v not in DONE:
                 DONE.add(v); h=h.replace(k0,k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k0[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
@@ -108,7 +116,7 @@ for n,c in enumerate(SH):
         h+=''.join(Q[:NPL]); del Q[:NPL]
         out.append(f'<p class="{"first" if i==0 else ""}">{h}</p>')
         out.append(eifa_block(EN,hit))
-    _miss=[k for k in EN if k not in DONE and any(v==k for _,v in MARKS.get(c['k'],[]))]+[k for k in EN if MARKS.get(c['k']) and not any(v==k for _,v in MARKS[c['k']])]
+    _miss=[k for k in EN if k not in DONE and any(v==k for _,v in (MARKS.get(c['k'],[]) if EN else []))]+[k for k in EN if MARKS.get(c['k']) and not any(v==k for _,v in MARKS[c['k']])]
     _miss=[x for x in _miss if (c['k'],x)!=('tanta','א')]
     if _miss: print('!!! notes not placed:',c['k'],_miss)
     if Q:  # what is left of the notes when the text of the shaar ends: ordinary full pages, under the same title
@@ -116,6 +124,7 @@ for n,c in enumerate(SH):
     if n<len(SH)-1: out.append('<div class="shn"></div>' if PART=='K' else '<div class="gap"></div>')
 head='<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים ויטאל, מפי רבו רבינו יצחק לוריא, זכרונם לחיי העולם הבא</div><div class="rule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'
 ENDRULE='''<div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'''
+if PART=='K': head=''; out.append('</div>')
 KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'plain',FRONT,mafteach) if PART=='K' else ''
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
@@ -170,7 +179,7 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .mgb{{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid}} .mg2{{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}}
 .mr{{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify}} .mrn{{flex:0 0 6.5mm;font-weight:bold}} .mrt{{flex:1}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS if PART=='K' else ''}</style></head><body>
+{kerech.CSS+kerech.CSS2 if PART=='K' else ''}</style></head><body>
 {SHEM2}{(FRONT+mafteach.html()+mafteach.html2()) if PART=='1' else KF if PART=='K' else ''}{head}
 {''.join(out)}
 {ENDRULE if PART in('1','K') else ''}

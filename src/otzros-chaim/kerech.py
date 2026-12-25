@@ -1,6 +1,10 @@
 # פתיחת הכרך: כריכה, גב הכריכה (הערות ותיקונים), דף "שויתי", עמוד ריק, מפתח
 RULE='<div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 8" width="60mm" height="4mm"><g stroke="#000" stroke-width="0.7" fill="none"><line x1="0" y1="4" x2="50" y2="4"/><line x1="70" y1="4" x2="120" y2="4"/><path d="M60 0.8 L64 4 L60 7.2 L56 4 Z"/></g><path d="M60 2.6 L61.8 4 L60 5.4 L58.2 4 Z"/></svg></div>'
 CSS='''
+@page hkd{@top-right{content:"הקדמת רבינו חיים ויטאל";font-family:K;font-size:10pt;vertical-align:bottom;padding-bottom:2.5mm;white-space:nowrap}}
+.hkd{page:hkd} .chs{font-size:13pt}
+.ozr>.crule{margin:0 0 5mm}
+
 @page plain{margin:9mm 12mm 9mm 12mm;@top-center{content:none}@top-right{content:none}@bottom-center{content:none}}
 @page mafp{margin:11mm 13mm 11mm 13mm;@top-center{content:none}@top-right{content:none}@bottom-center{content:none}}
 .front{page:plain;break-after:page} .cover,.back,.blank{page:plain;break-after:page} .maf,.maf2{page:mafp}
@@ -17,10 +21,15 @@ CSS='''
 .mr{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify} .mrn{flex:0 0 6.5mm;font-weight:bold} .mrt{flex:1}
 .sec{margin-top:7mm} .shn{break-after:page}
 '''
+# במהדורה הפשוטה ההקדמות נדפסות בשני טורים
+CSS2='''
+.hkd{columns:2;column-gap:7mm;column-fill:balance;font-size:11.8pt;line-height:1.42} .hkd .hd{column-span:all} .hkd .open{font-size:15pt} .hkd p{text-indent:1em;margin:0 0 1.6mm} .hkd p.first{text-indent:0} .hkd .li{break-inside:avoid}
+@page hkd{margin:19mm 12mm 17mm 12mm}
+'''
 def front(shaarim,kind,FRONT,mafteach):
-    bottom='מחולק לפי הענין<br>עם הגהות איפה שלימה' if kind=='inyan' else 'עם הגהות איפה שלימה'
+    bottom=RULE+'<div class="c4">מחולק לפי הענין</div>' if kind=='inyan' else ''
     return f'''<div class="cover"><div class="cv"><div class="cv2"><div class="c0">בס"ד</div>
 <div class="c1">אוצרות חיים</div><div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>{RULE}
-<div class="ch">הקדמת רבינו חיים ויטאל</div><div class="c3">{"<br>".join(shaarim)}</div>{RULE}<div class="c4">{bottom}</div></div></div></div>
-<div class="back"><div class="bk"><h3>הערות ותיקונים</h3><p>כל הערה ותיקון יתקבלו בברכה</p><p class="ml">eliezerkremer1@gmail.com</p></div></div>
-{FRONT}<div class="blank">&nbsp;</div>{mafteach.html()}{mafteach.html2()}'''
+<div class="ch">הקדמת רבינו חיים ויטאל<br><span class="chs">לשמונה שערים, על שער ההקדמות</span></div><div class="c3">{"<br>".join(shaarim)}</div>{bottom}</div></div></div>
+<div class="back"><div class="bk"><h3>הערות ותיקונים</h3><p>כל הערה ותיקון יתקבלו בברכה</p><p class="ml">bebehirus@gmail.com</p></div></div>
+{FRONT}<div class="blank">&nbsp;</div>{mafteach.html()}'''
