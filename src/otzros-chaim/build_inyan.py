@@ -97,6 +97,8 @@ for n,c in enumerate(SH):
     SECS={p.strip() for p in t.replace('\n\n\n','\n\n\x00').split('\n\n') if p.startswith('\x00')} if c['k'] in('hakdama','od-hakdama') else set(); SECS={x.lstrip('\x00').strip() for x in SECS}
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
+    SECI={i for i,p in enumerate(paras) if p in SECS}
+    if PART=='K': paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else fig); continue
@@ -117,7 +119,7 @@ for n,c in enumerate(SH):
             if i<=(1 if PART=='K' and n==0 else 0) and j==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
             h+=''.join(Q[:NPL]); del Q[:NPL]
             ls.append(f'<div class="l2">{h}</div>')
-        out.append(('<div class="stg" style="break-inside:avoid">' if i==len(paras)-1 else '<div class="stg sec">' if p in SECS else '<div class="stg">')+''.join(ls)+'</div>')
+        out.append(('<div class="stg" style="break-inside:avoid">' if i==len(paras)-1 else '<div class="stg sec">' if i in SECI else '<div class="stg">')+''.join(ls)+'</div>')
     _miss=[k for k in EN if k not in DONE and any(v==k for _,v in (MARKS.get(c['k'],[]) if EN else []))]+[k for k in EN if MARKS.get(c['k']) and not any(v==k for _,v in MARKS[c['k']])]
     _miss=[x for x in _miss if (c['k'],x)!=('tanta','א')]
     if _miss: print('!!! notes not placed:',c['k'],_miss)
@@ -136,6 +138,7 @@ COVER=f'''<div class="cover"><div class="cv"><div class="cv2">
 </div></div></div>{FRONT}'''
 if PART=='K': head=''; out.append('</div>')
 KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'inyan',FRONT,mafteach) if PART=='K' else ''
+out=[kerech.quo(x) for x in out]
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}
@@ -188,7 +191,7 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .front{{page:plain}} .cover{{page:plain;break-after:page}}
 .cv{{border:1.6pt solid #000;padding:1.2mm;height:180mm;box-sizing:border-box}} .cv2{{border:0.5pt solid #000;height:100%;box-sizing:border-box;text-align:center;padding:10mm 8mm}}
 .c0{{font-size:10pt;text-align:right}} .c1{{font-size:46pt;font-weight:bold;margin-top:8mm;line-height:1.2}} .c2{{font-size:13pt;margin-top:5mm;line-height:1.5}} .crule{{text-align:center;margin:8mm 0;line-height:1}} .c3{{font-size:25pt;line-height:1.45}} .c4{{font-size:14pt;line-height:1.6}} .c5{{font-size:10.5pt;margin-top:7mm}}
-.stg{{margin:0 0 3.2mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
+.stg{{margin:0 0 3.1mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
 {kerech.CSS+kerech.CSSI if PART=='K' else ''}</style></head><body>

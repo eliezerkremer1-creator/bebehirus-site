@@ -1,7 +1,7 @@
 # בודק ששני הטורים בהקדמות נגמרים באותו קו
 import fitz,sys
 d=fitz.open(sys.argv[1])
-for n in range(5,37):
+for n in range(5,41):
     p=d[n]; W=p.rect.width; H=p.rect.height; r=[];l=[]
     for b in p.get_text('dict')['blocks']:
         for x in b.get('lines',[]):

@@ -99,6 +99,7 @@ for n,c in enumerate(SH):
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     if PART=='K' and n==1: out.append('</div><div class="hkd od">')
+    if PART=='K': paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else fig); continue
@@ -129,6 +130,7 @@ head='<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים וי�
 ENDRULE='''<div class="rule" style="margin-top:7mm"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="30mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>'''
 if PART=='K': head=''; out.append('</div>'); out=[kerech.even(''.join(out))]
 KF=kerech.front([c['title'] for c in SH if 'hakdama' not in c['k']],'plain',FRONT,mafteach) if PART=='K' else ''
+out=[kerech.quo(x) for x in out]
 doc=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{{font-family:ST;src:url(fonts/Stam.ttf)}}
 @font-face{{font-family:K;src:url(fonts/KeterYG-Medium.ttf)}}

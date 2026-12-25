@@ -9,7 +9,7 @@ CSS='''
 @page mafp{margin:11mm 13mm 11mm 13mm;@top-center{content:none}@top-right{content:none}@bottom-center{content:none}}
 .front{page:plain;break-after:page} .cover,.back,.blank{page:plain;break-after:page} .maf,.maf2{page:mafp}
 .cv{border:1.6pt solid #000;padding:1.2mm;height:188mm;box-sizing:border-box} .cv2{border:0.5pt solid #000;height:100%;box-sizing:border-box;text-align:center;padding:6mm 8mm}
-.c0{font-size:10pt;text-align:right} .c1{font-size:46pt;font-weight:bold;margin-top:11mm;line-height:1.2} .c2{font-size:13pt;margin-top:4mm;line-height:1.5} .crule{text-align:center;margin:8mm 0;line-height:1}
+.c0{font-size:10pt;text-align:right} .c1{font-size:46pt;font-weight:bold;margin-top:6mm;line-height:1.2} .c1b{font-size:25pt;line-height:1.2;margin-top:1mm} .c2{font-size:13pt;margin-top:4mm;line-height:1.5} .crule{text-align:center;margin:8mm 0;line-height:1}
 .ch{font-size:16pt;line-height:1.4;margin-bottom:3mm} .c3{font-size:24pt;line-height:1.42} .c4{font-size:14pt;line-height:1.6}
 .bk{padding-top:62mm;text-align:center} .bk h3{font-size:19pt;font-weight:bold;margin:0 0 4mm} .bk p{text-indent:0;text-align:center;font-size:13pt;line-height:1.7;margin:0} .ml{direction:ltr;font-size:14pt;margin-top:3mm}
 .maf{break-after:page} .mh{text-align:center;font-size:20pt;margin:0;line-height:1.2} .ms{text-align:center;font-size:10pt;margin:0 0 1.5mm}
@@ -32,20 +32,19 @@ CSS2='''
 @page hkd{margin:19mm 12mm 17mm 12mm}
 .hkd:not(.od) p:last-of-type{word-spacing:-0.7pt;letter-spacing:-0.2pt}
 .hkd.od .up{margin-top:15.6pt} .hkd.od p.up{margin-top:23.4pt}
+.hkd .li{display:block;padding-right:6.5mm;position:relative} .hkd .ln{position:absolute;right:0;top:0} .hkd .lt{display:inline}
 .od,.hkd.od .li,.hkd.od .ln,.hkd.od .lt,.hkd.od .lh{line-height:15.6pt} .hkd.od .lh{padding:7.8pt 0}
 '''
 def front(shaarim,kind,FRONT,mafteach):
     bottom=RULE+'<div class="c4">מחולק לפי הענין</div>' if kind=='inyan' else ''
     return f'''<div class="cover"><div class="cv"><div class="cv2"><div class="c0">בס"ד</div>
-<div class="c1">אוצרות חיים</div><div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>{RULE}
+<div class="c1">אוצרות חיים</div><div class="c1b">בבהירות</div><div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>{RULE}
 <div class="ch">הקדמת רבינו חיים ויטאל<br><span class="chs">לשמונה שערים</span></div><div class="c3">{"<br>".join(shaarim)}</div>{bottom}</div></div></div>
 <div class="back"><div class="bk"><h3>הערות ותיקונים</h3><p>כל הערה ותיקון יתקבלו בברכה</p><p class="ml">bebehirus@gmail.com</p></div></div>
 {FRONT}<div class="blank">&nbsp;</div>{mafteach.html()}'''
 
 def even(h):
     # השוואת שני הטורים ב"עוד הקדמה": רווח לפני תחילת ענין
-    for a,c in [('<div class="lh">סור מרע','up'),('<p class="">וצריך ליזהר','up'),('<p class="">השגת החכמה','up')]:
-        assert h.count(a)==1,a; h=h.replace(a,a.replace('class="lh"','class="lh up"').replace('class=""','class="up"'))
     return h
 
 # ---- כותרות ותוכן להקדמה (מהדורה פשוטה) ----
@@ -74,7 +73,7 @@ def tocpage(toc):
     o=['<div class="maf tk"><div class="mh">תוכן ההקדמה</div><table class="mt">']
     for a,h in toc:
         o.append(f'<tr><td colspan="3" class="tkp">{h}</td></tr>' if a=='part' else f'<tr><td class="mn">{_gem(a)}</td><td>{h}</td><td class="mp"><a href="#t{a}"></a></td></tr>')
-    return ''.join(o)+'</table><div class="mnote">התוכן והכותרות נוספו לתועלת הלומד, ואינם מלשון המחבר.</div></div>'
+    return ''.join(o)+'</table><div class="mnote">התוכן, הכותרות ומראי המקומות שבסוגריים קטנים נוספו לתועלת הלומד, ואינם מלשון המחבר.</div></div>'
 CSS2+="""
 .tk .mh{font-size:18pt} .tk .mt{font-size:11.3pt;line-height:1.12} .tk .mt td{padding:0.1mm 0} .tk .mt .tkp{font-weight:bold;font-size:11.8pt;border-bottom:0.5pt solid #000;padding-top:1.1mm} .tk .mp a{color:#000;text-decoration:none} .tk .mp a::after{content:target-counter(attr(href),page)}
 .hkd .tt{padding:8.4pt 0;line-height:16.8pt;font-size:12.6pt;font-weight:bold;text-align:center;break-after:avoid;break-inside:avoid} .hkd .tt.t1{padding-top:0;padding-bottom:16.8pt}
@@ -97,3 +96,64 @@ CSSI="""
 .tk .mh{font-size:18pt} .tk .mt{font-size:11.3pt;line-height:1.12} .tk .mt td{padding:0.1mm 0} .tk .mt .tkp{font-weight:bold;font-size:11.8pt;border-bottom:0.5pt solid #000;padding-top:1.1mm} .tk .mp a{color:#000;text-decoration:none} .tk .mp a::after{content:target-counter(attr(href),page)}
 .tt{font-size:14.5pt;font-weight:bold;text-align:center;margin:3.4mm 0 1.2mm;break-after:avoid;break-inside:avoid}
 """
+
+# ---- ציטוטים כהים: הסימון נשמר לפי מספר המילה (q.txt / q-1..3.txt), והוא זהה בשני הכרכים ----
+_sig=lambda t: re.sub(r'@@T@@\d+@@[^\n]*','',t)
+def _refs():
+    R={}; f=None
+    for l in open('refs.txt',encoding='utf8'):
+        l=l.rstrip('\n')
+        if not l or l[0]=='#': continue
+        if l[0]=='=': f=l[1:]; continue
+        p,r=l.split('\t'); n,_,j=p.partition('.'); R[(f,int(n),int(j or 0))]=r
+    return R
+class Quotes:
+    def __init__(s,k):
+        fs=[f'hakdama/q-{i}.txt' for i in (1,2,3)] if k=='hakdama' else [k+'/q.txt']
+        s.w=[]; s.i=0; R=_refs(); used=set()
+        for f in fs:
+            for n,l in enumerate(open(f,encoding='utf8').read().split('\n'),1):
+                on=False; tot=l.count('⟫'); j=0
+                for x in l.split():
+                    if '⟪' in x: on=True
+                    ref=''
+                    if '⟫' in x:
+                        j+=1; key=(f,n,j) if (f,n,j) in R else (f,n,0) if j==tot else None
+                        if key in R: ref=R[key]; used.add(key)
+                    s.w.append((x.replace('⟪','').replace('⟫',''),on,ref))
+                    if '⟫' in x: on=False
+        left=[x for x in R if x[0] in fs and x not in used]; assert not left,left
+    def mark(s,t):
+        """\x01..\x02 סביב ציטוט, \x03..\x04 סביב מקור; הטקסט בא לפי הסדר"""
+        o=[]; on=False
+        for x in t.split():
+            w,q,ref=s.w[s.i]; assert w==x,(s.i,w,x); s.i+=1
+            if on and not q: o[-1]+='\x02'; on=False
+            if ref and ref in s.seen: ref=''      # אותו מקור פעם אחת בכל סימן
+            pre=''
+            if q and not on: pre='\x01'
+            c=x.rfind('@@')+2 if '@@' in x else 0
+            if ref:
+                s.seen.add(ref); m=re.search(r'[.,:;]$',x); core,tail=(x[:-1],x[-1]) if m else (x,'')
+                x=core[:c]+pre+core[c:]+'\x02 \x03('+ref.replace(', ',',\u00a0').replace(' ע"','\u00a0ע"')+')\x04'+tail; on=False
+            else: x=x[:c]+pre+x[c:]; on=q
+            o.append(x)
+        if on: o[-1]+='\x02'
+        return ' '.join(o)
+    seen=set()
+    def paras(s,ps):
+        o=[]; s.seen=set()
+        for p in ps:
+            if p.startswith('@@T@@'): s.seen=set(); o.append(p); continue
+            if p.startswith('@@H@@'): s.seen=set()
+            o.append('\n'.join(s.mark(l) for l in p.split('\n')))
+        assert s.i==len(s.w),(s.i,len(s.w)); return o
+def quo(h):
+    h=h.replace('\x01','<b class="q">').replace('\x02','</b>').replace('\x03','<span class="mm">').replace('\x04','</span>')
+    h=re.sub(r'</span>([.,:;])',r'\1</span>',h)
+    # הרווח נכנס לתוך הסימון: אחרת השורה בולטת מן הטור (WeasyPrint)
+    return re.sub(r' (<b class="q">|<span class="mm">)',r'\1 ',h)
+_Q="""@font-face{font-family:KQ;src:url(fonts/KeterYG-Quote.ttf)}
+.q{font-family:KQ;font-weight:normal} .mm{font-size:73%} .q,.mm{line-height:0}
+"""
+CSS+=_Q

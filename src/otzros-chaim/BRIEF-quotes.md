@@ -1,0 +1,11 @@
+# Marking every quotation
+In the printed book every quotation will be set darker, so the learner sees at once what is quoted and what are the author's own words. Your job: copy your source file to the output file and put ⟪ before the first word and ⟫ after the last word (after its punctuation) of every quotation. **Change nothing else**: no word, sign, space or line. Everything is local; no browser.
+Rules
+- The marks open and close within ONE line. A quotation of several lines is marked line by line, each line on its own. Lines, blank lines and `@@…@@` signs stay as they are.
+- Mark: words of a pasuk; words of the Mishna, Gemara, Midrash, Heichalos, Zohar, Tikkunim, Raaya Meheimna; words of the Rambam, Ramban, Raavad, Rekanati and any other sefer quoted in its own words. Also a short piece of a pasuk or maamar that the author repeats in order to explain it (for example: וזהו שכתוב ⟪עד מתי אראה נס⟫, הוא הנס של המשיח), and words he puts in the mouth of a quoted source.
+- Do not mark: the words that introduce it (וזה לשונו, כמו שאמר הכתוב, אמרו רבותינו זכרונם לברכה, בפרשת… דף… עמוד…, שנאמר, רוצה לומר, פירוש, עד כאן לשונו); the author's explanations between pieces of the quotation; paraphrase in his own words; melitza where he only weaves words of a pasuk into his own sentence without citing it; what he puts in the mouth of an imagined questioner (ואל יאמר אדם: …), unless those words are a pasuk or maamar.
+- When a source is quoted that itself contains names of speakers (אמר רבי שמעון…, תא חזי), they are part of the quotation if they stand in the source after "וזה לשונו". "וכולי"/"וגומר" in the middle of a quotation stays inside; at its end it stays outside.
+- Read for the sense: decide exactly where each quotation ends and the author's own voice returns. This is the main difficulty, especially after Aramaic passages.
+- Whole words only.
+Check by script: after removing ⟪ and ⟫ the output is byte-identical to the source; in every line the marks are balanced and not nested. Then list all marked pieces and read the list once for errors.
+Final message: that the check passed, the number of marked pieces, and the places where you were unsure where a quotation begins or ends (with your decision).
