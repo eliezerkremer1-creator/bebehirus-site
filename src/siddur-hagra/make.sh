@@ -13,3 +13,5 @@ python3 harmonize.py
 python3 rav1.py
 python3 rav2.py
 python3 ae_fix3.py
+python3 ae_fix4.py
+python3 ae_fix5.py
