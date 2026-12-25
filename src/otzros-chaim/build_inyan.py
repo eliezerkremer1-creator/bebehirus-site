@@ -21,7 +21,7 @@ if PART=='2':
     OUT=OUT.replace('.pdf','-2.pdf')
 if PART=='K':  # הכרך הראשון: ההקדמות ושלושת השערים הראשונים
     _sh=[c for c in SH if c['k'] not in('hakdama','od-hakdama')]
-    SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לשמונה שערים, על שער ההקדמות',open='אמר'),
+    SH=[dict(k='hakdama',title='הקדמת רבינו חיים ויטאל',sub='לשמונה שערים',open='אמר'),
         dict(k='od-hakdama',title='עוד הקדמה לרבינו חיים ויטאל',sub='תנאי הלימוד בחכמה זו: סור מרע ועשה טוב',open='אני')]+_sh
     OUT='kerech-inyan.pdf'
 if PART=='4':
