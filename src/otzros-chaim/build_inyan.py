@@ -88,7 +88,7 @@ def eifa_notes(k):
     for p in [x.strip() for x in open(f,encoding='utf8').read().split('\n\n') if x.strip()]:
         if p.startswith('@@L@@'):
             cur,x=p[5:].split('@@',1); lem,rest=(x.split('.',1)+[''])[:2]
-            if len(lem.split())>16 or not rest.strip(): lem,rest='',x
+            if len(lem.split())>(40 if PART=='R' else 16) or not rest.strip(): lem,rest='',x
             ch=_chunks(rest); d[cur]=[f'<span class="fn"><b>{cur.split("-")[-1]}) {esc(lem)+"." if lem else ""}</b> {esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
         else:
             ch=_chunks(p); d[cur]+= [f'<span class="fn fc">{esc(ch[0])}</span>']+[f'<span class="fn">{esc(c)}</span>' for c in ch[1:]]
