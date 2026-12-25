@@ -79,3 +79,21 @@ CSS2+="""
 .tk .mh{font-size:18pt} .tk .mt{font-size:11.3pt;line-height:1.12} .tk .mt td{padding:0.1mm 0} .tk .mt .tkp{font-weight:bold;font-size:11.8pt;border-bottom:0.5pt solid #000;padding-top:1.1mm} .tk .mp a{color:#000;text-decoration:none} .tk .mp a::after{content:target-counter(attr(href),page)}
 .hkd .tt{padding:8.4pt 0;line-height:16.8pt;font-size:12.6pt;font-weight:bold;text-align:center;break-after:avoid;break-inside:avoid} .hkd .tt.t1{padding-top:0;padding-bottom:16.8pt}
 """
+
+def headings_inyan(t):
+    """אותן כותרות במהדורה המחולקת לפי הענין; כל כותרת חייבת ליפול בתחילת שורה"""
+    toc=[]; n=0
+    for l in open('hakdama/headings.txt',encoding='utf8'):
+        l=l.rstrip('\n')
+        if not l or l[0]=='#': continue
+        if l[0]=='=': toc.append(('part',l[1:])); continue
+        a,_,h=l.partition('\t')
+        if not h: continue
+        m=re.findall(r'(?:^|(?<=\n))'+r'\s+'.join(map(re.escape,a.split())),t); assert len(m)==1,(a,len(m))
+        i=t.index(m[0]); n+=1; toc.append((n,h))
+        t=t[:i].rstrip('\n')+f'\n\n@@T@@{n}@@{_gem(n)}. {h}\n\n'+t[i:]
+    return t,toc
+CSSI="""
+.tk .mh{font-size:18pt} .tk .mt{font-size:11.3pt;line-height:1.12} .tk .mt td{padding:0.1mm 0} .tk .mt .tkp{font-weight:bold;font-size:11.8pt;border-bottom:0.5pt solid #000;padding-top:1.1mm} .tk .mp a{color:#000;text-decoration:none} .tk .mp a::after{content:target-counter(attr(href),page)}
+.tt{font-size:14.5pt;font-weight:bold;text-align:center;margin:3.4mm 0 1.2mm;break-after:avoid;break-inside:avoid}
+"""

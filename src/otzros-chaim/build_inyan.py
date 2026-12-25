@@ -92,6 +92,7 @@ HEADK='''<h1>אוצרות חיים</h1><div class="sub">לרבינו חיים ו
 out=[]
 for n,c in enumerate(SH):
     t=open(f"{c['k']}/inyan.txt",encoding='utf8').read()
+    if PART=='K' and n==0: t,TOC=kerech.headings_inyan(t); out.insert(0,kerech.tocpage(TOC))
     paras=[p.strip() for p in t.split('\n\n') if p.strip()]
     SECS={p.strip() for p in t.replace('\n\n\n','\n\n\x00').split('\n\n') if p.startswith('\x00')} if c['k'] in('hakdama','od-hakdama') else set(); SECS={x.lstrip('\x00').strip() for x in SECS}
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
@@ -101,6 +102,8 @@ for n,c in enumerate(SH):
         if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else fig); continue
         if p.startswith('@@C@@'):
             out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
+        if p.startswith('@@T@@'):
+            a,x=p[5:].split('@@',1); out.append(f'<div class="tt" id="t{a}">{esc(x)}</div>'); continue
         if p.startswith('@@H@@'): out.append('<div class="lh">'+esc(p[5:])+'</div>'); continue
         if p.startswith('@@L@@'):
             a,x=p[5:].split('@@',1); out.append(f'<div class="li"><span class="ln">{a}</span><span class="lt">{esc(x)}</span></div>'); continue
@@ -111,7 +114,7 @@ for n,c in enumerate(SH):
                 k0=k.replace('|',' ').strip()
                 if k0 in h and v not in DONE:
                     DONE.add(v); h=h.replace(k0,k.split('|')[0]+f'<sup class="en">{v.split("-")[-1]}</sup>'+k0[len(k.split('|')[0]):],1); Q.extend(EN.get(v,[]))
-            if i==0 and j==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
+            if i<=(1 if PART=='K' and n==0 else 0) and j==0 and c['open'] and h.startswith(c['open']): h=f'<span class="open">{c["open"]}</span>'+h[len(c['open']):]
             h+=''.join(Q[:NPL]); del Q[:NPL]
             ls.append(f'<div class="l2">{h}</div>')
         out.append(('<div class="stg" style="break-inside:avoid">' if i==len(paras)-1 else '<div class="stg sec">' if p in SECS else '<div class="stg">')+''.join(ls)+'</div>')
@@ -188,8 +191,11 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .stg{{margin:0 0 3.2mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS if PART=='K' else ''}</style></head><body>
+{kerech.CSS+kerech.CSSI if PART=='K' else ''}</style></head><body>
 {SHEM2}{KF if PART=='K' else COVER}{head}
 {''.join(out)}
 </body></html>'''
-d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT); print(OUT,'pages',len(d.pages))
+d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)
+if PART=='K':
+    import json; json.dump({k:pn+1 for pn,p in enumerate(d.pages) for k in p.anchors if re.fullmatch(r't\d+',k)},open('/tmp/anchi.json','w'))
+#; print(OUT,'pages',len(d.pages))
