@@ -33,6 +33,11 @@ F=[
 ('melachim/eifa-print-1.txt','בסוד בנסתרים תבכה','בסוד במסתרים תבכה',P),
 ('partzufim/eifa-print.txt','וא"כ כוון שיוצא','וא"כ כיון שיוצא',P),
 ('partzufim/eifa-print.txt','כל הצורך\'','כל הצורך',P),
+('melachim/text-1.txt','מתחיל מחסד ולמעלה','מתחיל מחסד ולמטה',P),
+('partzufim/text.txt','משמאל אל מימין','משמאל א"ל מימין',P),
+('partzufim/text.txt','בתחתינים','בתחתונים',P),
+('partzufim/text.txt','ואלו ב\' קוים ימין','ואילו ב\' קוים ימין',P),
+('melachim/eifa-print-1.txt','ט\' התאין','ט\' תתאין',P),
 ]
 if __name__=='__main__':
     for f,a,b,k in F:

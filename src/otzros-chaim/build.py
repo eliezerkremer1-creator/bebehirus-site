@@ -36,6 +36,11 @@ if PART=='5':
         dict(k='tzelem',title='שער מוחין דצלם',sub='',open=''),
         dict(k='iburim',title='שער העיבורים',sub='',open='')]
     OUT=OUT.replace('.pdf','-5.pdf')
+if PART=='6':
+    SH=[dict(k='melachim',title='שער המלכים',sub='',open=''),
+        dict(k='partzufim',title='שער פרצופי זו"ן',sub='זעיר אנפין ונוקביה',open=''),
+        dict(k='nukva',title='שער תיקון הנוקבא',sub='',open='')]
+    OUT=OUT.replace('.pdf','-6.pdf')
 if PART=='3':
     SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
         dict(k='aba',title='שער אבא ואמא',sub='',open=''),
@@ -48,6 +53,7 @@ for _c in SH:
         MARKS[_c['k']]=[tuple(reversed(l.rstrip('\n').split('\t'))) for l in open(_f,encoding='utf8') if '\t' in l]
 FIG2='<div class="fig"><div style="display:inline-block;font-size:10.5pt;line-height:1.35"><div style="border:0.8pt solid #000;border-radius:3mm;padding:1mm 4mm">כתר<br>חכמה &nbsp;&nbsp; בינה</div><div>חסד<br>גבורה<br>תפארת<br>נצח<br>הוד<br>יסוד<br>מלכות</div></div></div>'
 NPL=int(_os.environ.get('NPL','7' if PART=='4' else '9'))
+NPL0=NPL
 circles=''.join(f'<circle cx="100" cy="100" r="{r}" fill="none" stroke="#000" stroke-width="0.6"/>' for r in range(14,96,9))
 import math as _m
 def _ring(r,w=14):
@@ -101,10 +107,11 @@ for n,c in enumerate(SH):
     t=open(f"{c['k']}/open.txt",encoding='utf8').read()
     paras=[p.strip() for p in t.split('\n\n') if p.strip()]
     if PART=='K' and n==0: paras,TOC=kerech.headings(paras); out.insert(0,kerech.tocpage(TOC))
+    NPL=int(_os.environ.get('NPL_'+c['k'],NPL0))
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     if PART=='K' and n==1: out.append('</div><div class="hkd od">')
-    if PART in('K','5'): paras=kerech.Quotes(c['k']).paras(paras)
+    if PART in('K','5','6'): paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
         if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.LAMED if c['k']=='tzelem' else fig); continue
@@ -190,10 +197,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .mgb{{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid}} .mg2{{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}}
 .mr{{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify}} .mrn{{flex:0 0 6.5mm;font-weight:bold}} .mrt{{flex:1}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSS2 if PART=='K' else kerech._Q if PART=='5' else ''}</style></head><body>
+{kerech.CSS+kerech.CSS2 if PART=='K' else kerech._Q if PART in('5','6') else ''}</style></head><body>
 {SHEM2}{(FRONT+mafteach.html()+mafteach.html2()) if PART=='1' else KF if PART=='K' else ''}{head}
 {''.join(out)}
-{NOTE5 if PART=='5' else ''}
+{NOTE5 if PART in('5','6') else ''}
 {ENDRULE if PART in('1','K') else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)
