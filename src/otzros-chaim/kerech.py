@@ -184,3 +184,13 @@ LAMED='<div class="fig"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150
 
 # הציור שבשער יעקב ולאה פ"ב, כצורתו בדפוס
 YAAKOV='<div class="fig" style="margin:2mm 0"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 66" width="15mm" height="16.5mm"><path d="M4 6 H54" stroke="#000" stroke-width="8" fill="none"/><path d="M50 14 V62" stroke="#000" stroke-width="8" fill="none"/><path d="M16 22 H38" stroke="#000" stroke-width="4.5" fill="none"/><path d="M36 28 V44" stroke="#000" stroke-width="4.5" fill="none"/></svg></div>'
+
+def siyum():
+    # דברי הסיום של מחבר איפה שלימה, בסוף חלק ח
+    import html
+    o='<div class="siy"><div class="eiflab"><img src="eifa-label.png"></div><div class="siyt">סיום מחבר ספר איפה שלימה</div>'
+    for p in open('onaah/siyum-eifa-open.txt',encoding='utf8').read().strip().split('\n\n'):
+        if p.startswith('@@C@@'): o+='<div class="siyc">'+'<br>'.join(html.escape(l.replace('@@C@@',''),quote=False) for l in p.split('\n'))+'</div>'
+        else: o+='<p class="siyp">'+html.escape(p,quote=False)+'</p>'
+    return o+'</div>'
+SIYCSS='.siy{break-before:page}.siy .eiflab{line-height:0;margin:0 0 2mm}.siy .eiflab img{width:100%}.siyt{text-align:center;font-weight:bold;font-size:13pt;margin:0 0 3mm}p.siyp{font-size:11pt;line-height:1.4;text-indent:0;margin:0 0 2.2mm;text-align:justify}.siyc{text-align:center;font-size:11pt;margin-top:2.5mm;break-inside:avoid}'

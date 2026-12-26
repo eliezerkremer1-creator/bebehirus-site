@@ -205,10 +205,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .mgb{{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid}} .mg2{{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}}
 .mr{{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify}} .mrn{{flex:0 0 6.5mm;font-weight:bold}} .mrt{{flex:1}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSS2 if PART=='K' else kerech._Q if PART in('5','6','7','8') else ''}</style></head><body>
+{kerech.CSS+kerech.CSS2 if PART=='K' else kerech._Q if PART in('5','6','7','8') else ''}{kerech.SIYCSS if PART=='8' else ''}</style></head><body>
 {SHEM2}{(FRONT+mafteach.html()+mafteach.html2()) if PART=='1' else KF if PART=='K' else ''}{head}
 {''.join(out)}
-{NOTE5 if PART in('5','6','7','8') else ''}
+{NOTE5 if PART in('5','6','7','8') else ''}{kerech.siyum() if PART=='8' else ''}
 {ENDRULE if PART in('1','K') else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)

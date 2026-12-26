@@ -223,10 +223,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .stg{{margin:0 0 {STG}mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSSI if PART=='K' else kerech._Q if PART in('5','6','7','8','R') else ''}</style></head><body>
+{kerech.CSS+kerech.CSSI if PART=='K' else kerech._Q if PART in('5','6','7','8','R') else ''}{kerech.SIYCSS if PART=='8' else ''}</style></head><body>
 {SHEM2}{KF if PART=='K' else COVER}{head}
 {''.join(out)}
-{NOTE5 if PART in('5','6','7','8') else ''}
+{NOTE5 if PART in('5','6','7','8') else ''}{kerech.siyum() if PART=='8' else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)
 if PART=='K':
