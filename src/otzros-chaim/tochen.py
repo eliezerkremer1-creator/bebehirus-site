@@ -23,7 +23,8 @@ from tochen3 import T3
 from tochen4 import T4
 from tochen5 import T5
 from tochen6 import T6
-T=T+T2+T3+T4+T5+T6
+from tochen7 import T7
+T=T+T2+T3+T4+T5+T6+T7
 def html():
     o=['<div class="tc"><div class="mh">תוכן מפורט</div><div class="ms">קיצור הספר בלשון ברורה, שער אחר שער ופרק אחר פרק</div>']
     for name,sub,rows in T:

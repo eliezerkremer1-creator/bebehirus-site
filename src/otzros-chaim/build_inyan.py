@@ -45,6 +45,14 @@ if PART=='6':
         dict(k='partzufim',title='שער פרצופי זו"ן',sub='זעיר אנפין ונוקביה',open=''),
         dict(k='nukva',title='שער תיקון הנוקבא',sub='',open='')]
     OUT=OUT.replace('.pdf','-6.pdf')
+if PART=='7':
+    SH=[dict(k='yaakov',title='שער יעקב ולאה',sub='',open=''),
+        dict(k='rachel',title='שער רחל ולאה',sub='',open='')]
+    OUT=OUT.replace('.pdf','-7.pdf')
+if PART=='8':
+    SH=[dict(k='hearot',title='שער הארות זו"ן',sub='זעיר אנפין ונוקביה',open=''),
+        dict(k='onaah',title='שער האונאה',sub='',open='')]
+    OUT=OUT.replace('.pdf','-8.pdf')
 if PART=='3':
     SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
         dict(k='aba',title='שער אבא ואמא',sub='',open=''),
@@ -116,10 +124,10 @@ for n,c in enumerate(SH):
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     SECI={i for i,p in enumerate(paras) if p in SECS}
-    if PART in('K','5','6','R'): paras=kerech.Quotes(c['k']).paras(paras)
+    if PART in('K','5','6','7','8','R'): paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
-        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.LAMED if c['k']=='tzelem' else fig); continue
+        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.YAAKOV if c['k']=='yaakov' else kerech.LAMED if c['k']=='tzelem' else fig); continue
         if p.startswith('@@C@@'):
             out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN.get('א') else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@T@@'):
@@ -148,7 +156,7 @@ head='<h1>אוצרות חיים</h1><div class="sub" style="margin-bottom:1mm">�
 COVER=f'''<div class="cover"><div class="cv"><div class="cv2">
 <div class="c0">בס"ד</div>
 <div class="c1">אוצרות חיים</div>
-{'<div style="font-size:25pt;line-height:1.2;margin-top:1mm">בבהירות</div>' if PART in('5','6','R') else ''}
+{'<div style="font-size:25pt;line-height:1.2;margin-top:1mm">בבהירות</div>' if PART in('5','6','7','8','R') else ''}
 <div class="c2">לרבינו חיים ויטאל<br>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</div>
 <div class="crule"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 2" width="34mm" height="0.6mm"><line x1="0" y1="1" x2="100" y2="1" stroke="#000" stroke-width="1"/></svg></div>
 <div class="c3">{"<br>".join(c["title"] for c in SH)}</div>
@@ -215,10 +223,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .stg{{margin:0 0 {STG}mm;text-align:right}} .l2{{padding-right:1.3em;text-indent:-1.3em;orphans:2;widows:2}}
 .cen{{text-align:center}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSSI if PART=='K' else kerech._Q if PART in('5','6','R') else ''}</style></head><body>
+{kerech.CSS+kerech.CSSI if PART=='K' else kerech._Q if PART in('5','6','7','8','R') else ''}</style></head><body>
 {SHEM2}{KF if PART=='K' else COVER}{head}
 {''.join(out)}
-{NOTE5 if PART in('5','6') else ''}
+{NOTE5 if PART in('5','6','7','8') else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)
 if PART=='K':

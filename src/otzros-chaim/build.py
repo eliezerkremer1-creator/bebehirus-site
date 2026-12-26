@@ -41,6 +41,14 @@ if PART=='6':
         dict(k='partzufim',title='שער פרצופי זו"ן',sub='זעיר אנפין ונוקביה',open=''),
         dict(k='nukva',title='שער תיקון הנוקבא',sub='',open='')]
     OUT=OUT.replace('.pdf','-6.pdf')
+if PART=='7':
+    SH=[dict(k='yaakov',title='שער יעקב ולאה',sub='',open=''),
+        dict(k='rachel',title='שער רחל ולאה',sub='',open='')]
+    OUT=OUT.replace('.pdf','-7.pdf')
+if PART=='8':
+    SH=[dict(k='hearot',title='שער הארות זו"ן',sub='זעיר אנפין ונוקביה',open=''),
+        dict(k='onaah',title='שער האונאה',sub='',open='')]
+    OUT=OUT.replace('.pdf','-8.pdf')
 if PART=='3':
     SH=[dict(k='arich',title='שער אריך אנפין',sub='',open=''),
         dict(k='aba',title='שער אבא ואמא',sub='',open=''),
@@ -111,10 +119,10 @@ for n,c in enumerate(SH):
     EN={} if PART=='K' else eifa_notes(c['k']); DONE=set(); Q=[]  # כרך א נדפס בלי איפה שלימה
     if PART=='K' and n in(0,2): out.append('<div class="hkd">' if n==0 else '</div><div class="ozr">'+HEADK)
     if PART=='K' and n==1: out.append('</div><div class="hkd od">')
-    if PART in('K','5','6'): paras=kerech.Quotes(c['k']).paras(paras)
+    if PART in('K','5','6','7','8'): paras=kerech.Quotes(c['k']).paras(paras)
     out.append(f'<div class="hd"><h2>{c["title"]}</h2>{'<div class="sub2">'+c["sub"]+'</div>' if c["sub"] else ''}</div>')
     for i,p in enumerate(paras):
-        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.LAMED if c['k']=='tzelem' else fig); continue
+        if p=='@@FIG@@': out.append(FIG2 if c['k']=='nekudim' else kerech.YAAKOV if c['k']=='yaakov' else kerech.LAMED if c['k']=='tzelem' else fig); continue
         if p.startswith('@@C@@'):
             out.append('<div class="cen">'+'<br>'.join(esc(l.replace('@@C@@','')) for l in p.split('\n')).replace('בחינת טעמים','בחינת טעמים<sup class="en">א</sup>'+''.join(EN.get('א',[])) if c['k']=='tanta' and EN else 'בחינת טעמים')+'</div>'); out.append(eifa_block(EN,['א'] if c['k']=='tanta' and 'בחינת טעמים' in p else [])); continue
         if p.startswith('@@T@@'):
@@ -197,10 +205,10 @@ sup.en{{font-size:7.5pt;vertical-align:super;line-height:0;margin-right:0.3mm}}
 .mgb{{border:0.6pt solid #000;padding:1.2mm 2.2mm 0.6mm;break-inside:avoid}} .mg2{{font-weight:bold;font-size:12.5pt;text-align:center;margin:0 0 0.8mm;line-height:1.2}}
 .mr{{display:flex;font-size:10.6pt;line-height:1.3;margin:0 0 1mm;text-align:justify}} .mrn{{flex:0 0 6.5mm;font-weight:bold}} .mrt{{flex:1}}
 .fig{{text-align:center;margin:3mm 0}}
-{kerech.CSS+kerech.CSS2 if PART=='K' else kerech._Q if PART in('5','6') else ''}</style></head><body>
+{kerech.CSS+kerech.CSS2 if PART=='K' else kerech._Q if PART in('5','6','7','8') else ''}</style></head><body>
 {SHEM2}{(FRONT+mafteach.html()+mafteach.html2()) if PART=='1' else KF if PART=='K' else ''}{head}
 {''.join(out)}
-{NOTE5 if PART in('5','6') else ''}
+{NOTE5 if PART in('5','6','7','8') else ''}
 {ENDRULE if PART in('1','K') else ''}
 </body></html>'''
 d=HTML(string=doc,base_url='.').render(); d.write_pdf(OUT)
