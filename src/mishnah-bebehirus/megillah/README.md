@@ -8,3 +8,5 @@
 הכללים של הספר נמצאים במיומנות `mishnah-bebehirus`.
 
 - `make_pdf.py` – בונה את דף ההדפסה (A4, שני טורים, כל משנה מתחילה בעמוד חדש): `python3 make_pdf.py <תיקיית הגופנים>` יוצר `print.html` מתוך `index.html`, ו-Chrome מדפיס אותו ל-PDF (`google-chrome --headless=new --no-pdf-header-footer --print-to-pdf=out.pdf print.html`). הגופנים (Frank Ruhl Libre, David Libre) ממאגר google/fonts.
+
+- מילות המשנה (בגוף ובדיבור המתחיל) בגופן "כתר" (Keter YG, מפרויקט Culmus, רישיון חופשי): `KeterYG-Bold.ttf` ו-`KeterYG-Medium.ttf`. הגופנים אינם שמורים כאן; בדף האינטרנט הם מצורפים ל-Artifact בתיקיית `fonts/`, ולהדפסה הם צריכים להיות בתיקיית הגופנים.

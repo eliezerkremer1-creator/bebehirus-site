@@ -23,6 +23,8 @@ for p in parts:
     groups.append('<div class="grp">%s<div class="cols">%s</div></div>' % (top, p))
 css = '''
 @font-face{font-family:FR;src:url("file://%(F)s/FrankRuhlLibre[wght].ttf");font-weight:300 900}
+@font-face{font-family:KT;src:url("file://%(F)s/KeterYG-Bold.ttf");font-weight:700}
+@font-face{font-family:KT;src:url("file://%(F)s/KeterYG-Medium.ttf");font-weight:400}
 @font-face{font-family:DV;src:url("file://%(F)s/DavidLibre-Regular.ttf");font-weight:400}
 @font-face{font-family:DV;src:url("file://%(F)s/DavidLibre-Medium.ttf");font-weight:500}
 @font-face{font-family:DV;src:url("file://%(F)s/DavidLibre-Bold.ttf");font-weight:700}
@@ -37,14 +39,14 @@ a{color:inherit;text-decoration:none}
 .rh b{font-family:FR,serif;font-size:17pt;font-weight:700;color:#000}
 .kesher{font-size:10pt;color:#444;margin:2mm 0 0;text-align:justify}
 .guf{font-family:DV,serif;font-size:13pt;line-height:1.62;text-align:justify;margin:0 0 4mm;padding-bottom:3mm;border-bottom:.6pt solid #000}
-.guf b{font-family:FR,serif;font-weight:700;font-size:14.5pt}
+.guf b{font-family:KT,FR,serif;font-weight:700;font-size:15.5pt}
 .guf .q{color:#333}
 .guf sup{font-size:7.5pt;font-weight:700;line-height:0}
 .box{margin:0 0 3.5mm}
 .box h3{font-family:FR,serif;font-size:12pt;font-weight:700;margin:0 0 1.2mm;text-align:center;letter-spacing:.3pt;break-after:avoid}
 .box h3::before,.box h3::after{content:" · ";color:#777}
 .n{margin:0 0 1.8mm;text-align:justify;orphans:2;widows:2}
-.dh{font-family:FR,serif;font-weight:700}
+.dh{font-family:KT,FR,serif;font-weight:700;font-size:12.5pt}
 .ps{font-family:FR,serif}
 .src{color:#555;font-size:9.5pt}
 .mk{padding-right:5mm;position:relative}
