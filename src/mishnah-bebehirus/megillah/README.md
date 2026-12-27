@@ -6,3 +6,5 @@
   הרצה מתוך התיקייה הזאת: `python3 build_perek1.py <תיקיית otzaria-library>`. הפלט: `index.html.new`.
 
 הכללים של הספר נמצאים במיומנות `mishnah-bebehirus`.
+
+- `make_pdf.py` – בונה את דף ההדפסה (A4, שני טורים, כל משנה מתחילה בעמוד חדש): `python3 make_pdf.py <תיקיית הגופנים>` יוצר `print.html` מתוך `index.html`, ו-Chrome מדפיס אותו ל-PDF (`google-chrome --headless=new --no-pdf-header-footer --print-to-pdf=out.pdf print.html`). הגופנים (Frank Ruhl Libre, David Libre) ממאגר google/fonts.
