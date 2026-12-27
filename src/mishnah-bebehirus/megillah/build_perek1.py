@@ -44,7 +44,7 @@ KLALI = '<section class="box klali" id="klali">\n<h2>רקע כללי למסכת 
 KLALI += N('מקרא מגילה', 'קריאת המגילה אינה מצווה הכתובה בתורה, אלא תקנה של הנביאים שהיו באותו הדור. שנו חכמים ' + S('מגילה יד.') + ': ' + Q("ארבעים ושמונה נביאים ושבע נביאות נתנבאו להם לישראל ולא פחתו ולא הותירו על מה שכתוב בתורה חוץ ממקרא מגילה") + '. ומניין למדו לתקן אותה? מקל וחומר מן השירה שאמרו ישראל על הים: ' + Q("ומה מעבדות לחירות אמרי' שירה ממיתה לחיים לא כל שכן") + '. וכתב הרמב״ם ' + S('מגילה א, א') + ': ' + Q("קריאת המגילה בזמנה מצות עשה מדברי סופרים. והדברים ידועים שהיא תקנת הנביאים") + '.')
 KLALI += N('מי תיקן', 'מרדכי כתב לכל ישראל לקבוע את שני ימי הפורים בכל שנה: ' + PQ('וַיִּכְתֹּב מָרְדֳּכַי אֶת הַדְּבָרִים הָאֵלֶּה וַיִּשְׁלַח סְפָרִים אֶל כָּל הַיְּהוּדִים') + '… ' + PQ('לְקַיֵּם עֲלֵיהֶם לִהְיוֹת עֹשִׂים אֵת יוֹם אַרְבָּעָה עָשָׂר לְחֹדֶשׁ אֲדָר וְאֵת יוֹם חֲמִשָּׁה עָשָׂר בּוֹ בְּכָל שָׁנָה וְשָׁנָה', 'אסתר ט, כ–כא') + '. וישראל קיבלו זאת עליהם ועל זרעם: ' + PQ('קִיְּמוּ וְקִבְּלוּ הַיְּהוּדִים עֲלֵיהֶם וְעַל זַרְעָם', 'אסתר ט, כז') + '. והתקנה היא של אנשי כנסת הגדולה, כמו שאמרו בגמרא ' + S('מגילה ב.') + ': ' + Q("כולהו אנשי כנה''ג תקנינהו") + '.')
 KLALI += N('נקבעה ונכתבה לדורות', 'אסתר ביקשה מחכמי דורה שיקבעו את הפורים לדורות, ושיכתבו את המגילה. בגמרא ' + S('מגילה ז.') + ': ' + Q("שלחה להם אסתר לחכמים קבעוני לדורות") + '… ' + Q("שלחה להם אסתר לחכמים כתבוני לדורות") + '. וחכמים הסכימו לכתוב אותה כשמצאו לדבר מקור בתורה: ' + Q("עד שמצאו לו מקרא כתוב בתורה") + ' ' + P('כְּתֹב זֹאת זִכָּרוֹן בַּסֵּפֶר', 'שמות יז, יד') + '.')
-KLALI += N('סדר המסכת', 'במסכת ארבעה פרקים. פרק א: באיזה יום קוראים את המגילה, ואגב כך שורה של משניות הפותחות "אין בין". פרק ב: כיצד קוראים אותה, ומי כשר לקרוא. פרק ג: קדושת בית הכנסת, והקריאות בתורה שבשבתות אדר ובמועדים. פרק ד: סדר קריאת התורה והתפילה בציבור.')
+KLALI += N('סדר המסכת והקשר בין הפרקים', 'במסכת ארבעה פרקים, ונראה שכולם נמשכים מקריאת המגילה, בזה אחר זה. פרק א, מתי קוראים: באיזה יום ובאיזה חודש. ואגב "אין בין אדר הראשון לאדר השני" נשנתה שם שורה של משניות הפותחות "אין בין". פרק ב, כיצד קוראים: אחרי שנתבאר הזמן, המשנה מבארת את הקריאה עצמה, שתהיה כסדרה ומן הכתב, ובאיזו לשון, ומי כשר לקרוא, ובאיזו שעה ביום. פרק ג, היכן קוראים: המגילה נקראת בציבור, ומכאן עוברת המשנה אל בית הכנסת וקדושתו, ואל שאר הקריאות שהציבור קורא בו בתורה במשך השנה, ותחילתן בארבע הפרשיות של חודש אדר. פרק ד, סדר הקריאה בציבור: פותח שוב בקורא את המגילה, אם עומד ואם יושב, וממנו עובר לסדר קריאת התורה והתפילה בציבור, כמה קוראים בכל יום, ומה אינו נעשה בפחות מעשרה.')
 KLALI += '</section>\n\n'
 
 # ------------------------------------------------------------------ משנה ב
@@ -348,8 +348,23 @@ for p in PESUKIM:
         bad += 1; print('PASUK NOT FOUND:', p)
 print('quotes', len(QUOTES), 'pesukim', len(PESUKIM), 'problems', bad)
 
+
+KESHER = {
+ 'm1': 'המסכת פותחת בזמן קריאת המגילה: באילו ימים היא נקראת, ומי קורא בכל יום.',
+ 'm2': 'המשנה הקודמת סיימה שהכפרים מקדימים ליום הכניסה. עתה היא מפרטת כיצד, לפי היום בשבוע שחל בו ארבעה עשר.',
+ 'm3': 'בשתי המשניות הקודמות נזכרו כפרים ועיירות גדולות, ושיש מקדימים לקרוא. עתה המשנה מגדירה מה היא עיר גדולה, ומבארת את כלל ההקדמה ואת דינו של היום שהקדימו אליו.',
+ 'm4': 'עד כאן נתבאר באיזה יום בחודש קוראים. עתה: באיזה חודש קוראים, בשנה שיש בה שני אדרים.',
+ 'm5': 'אגב "אין בין אדר הראשון לאדר השני" המשנה שונה מכאן ועד סוף הפרק עוד זוגות של דברים, ששווים זה לזה חוץ מדבר אחד או שניים. תחילה בימים הקדושים.',
+ 'm6': 'עוד "אין בין", בענייני נדרים: תחילה נדרי איסור, ואחריהם נדרי קרבן.',
+ 'm7': 'עוד "אין בין", בענייני טומאה: הזב והמצורע.',
+ 'm8': 'עוד "אין בין", בכתיבת כתבי הקודש.',
+ 'm9': 'עוד "אין בין", בכהן הגדול.',
+ 'm10': 'מן הכהן הגדול אל מקום העבודה: עוד "אין בין", בבמות שהקריבו בהן לפני שנבנה בית המקדש.',
+ 'm11': 'המשנה הקודמת דיברה בזמן שהבמות היו מותרות. עתה, בשני המקומות שבזמנם הבמות נאסרו: שילה וירושלים.',
+}
+PEREK = '<section class="perek" id="perek1">\n<h2>פרק א</h2>\n<p class="kesher">זה הפרק הראשון במסכת, ועניינו זמן קריאת המגילה: באיזה יום קוראים (משניות א–ג) ובאיזה חודש (משנה ד). ומשם ועד סוף הפרק (משניות ה–יא) משניות "אין בין", שנשנו אגב משנה ד.</p>\n</section>\n\n'
 # ================================================================== assemble
-src = io.open('index.html', encoding='utf8').read()
+src = io.open('index.m1only.html', encoding='utf8').read()
 a = src.index('<section id="m1">'); b = src.index('</main>')
 m1 = src[a:b].replace('<section id="m1">', '<section class="mishna" id="m1">')
 head = src[:a]
@@ -357,8 +372,13 @@ head = head.replace('<div class="tag">דוגמה – משנה א</div>', '<div c
 head = re.sub(r'<title>.*?</title>', '<title>משנה בבהירות – מגילה פרק א</title>', head)
 head = re.sub(r'<meta name="claude:search" content="[^"]*">', '<meta name="claude:search" content="דף קריאה בעברית של משנה בבהירות, מסכת מגילה פרק א, אחת עשרה משניות. לכל משנה: הנוסח המנוקד עם ביאור משולב קצר של פירוש המילים, ומתחתיו רקע (מציאות, הלכה, שיטות, תנאים), טעמים ממקורות חז״ל ומקורות הפירוש ממוספרים. בראש הדף רקע כללי למסכת. הדף זוכר היכן הקורא עצר.">', head)
 names = ['א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז', 'ח', 'ט', 'י', 'יא']
-nav = '<style>\n.nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 20px}\n.nav a{border:1px solid var(--line);border-radius:18px;padding:2px 12px;font-size:16px;color:var(--fg)}\n.mishna{border-top:3px double var(--line);margin-top:34px;padding-top:18px}\n.klali h2{margin-bottom:10px}\n.mk{padding-right:26px;position:relative}\n.mk .mkn{position:absolute;right:0;top:0;font-weight:700;color:var(--acc)}\n.guf sup a{font-family:"David Libre",serif;font-size:13px;font-weight:700;padding:0 2px}\n.n:target{background:var(--soft);outline:6px solid var(--soft);border-radius:4px}\n</style>\n<nav class="nav"><a href="#klali">רקע כללי</a>' + ''.join('<a href="#m%d">משנה %s</a>' % (i + 1, n) for i, n in enumerate(names)) + '</nav>\n\n'
+nav = '<style>\n.nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 20px}\n.nav a{border:1px solid var(--line);border-radius:18px;padding:2px 12px;font-size:16px;color:var(--fg)}\n.mishna{border-top:3px double var(--line);margin-top:34px;padding-top:18px}\n.klali h2{margin-bottom:10px}\n.kesher{font-size:17px;line-height:1.6;color:var(--mut);border-right:3px solid var(--line);padding-right:10px;margin:0 0 12px}\n.perek{margin-top:34px;text-align:center}\n.perek h2{font-size:26px;margin:0 0 8px}\n.perek .kesher{border:0;padding:0;text-align:right}\n.mk{padding-right:26px;position:relative}\n.mk .mkn{position:absolute;right:0;top:0;font-weight:700;color:var(--acc)}\n.guf sup a{font-family:"David Libre",serif;font-size:13px;font-weight:700;padding:0 2px}\n.n:target{background:var(--soft);outline:6px solid var(--soft);border-radius:4px}\n</style>\n<nav class="nav"><a href="#klali">רקע כללי</a>' + ''.join('<a href="#m%d">משנה %s</a>' % (i + 1, n) for i, n in enumerate(names)) + '</nav>\n\n'
 tail = src[b:]
-out = head + nav + KLALI + m1 + ''.join(M) + tail
+body = m1 + ''.join(M)
+for mid, txt in KESHER.items():
+    pat = re.compile(r'(<section class="mishna" id="%s">\s*<h2>[^<]*</h2>\n)' % mid)
+    assert pat.search(body), mid
+    body = pat.sub(lambda m_: m_.group(1) + '<p class="kesher">' + txt + '</p>\n', body, count=1)
+out = head + nav + KLALI + PEREK + body + tail
 io.open('index.html.new', 'w', encoding='utf8').write(out)
 print('written', len(out))
