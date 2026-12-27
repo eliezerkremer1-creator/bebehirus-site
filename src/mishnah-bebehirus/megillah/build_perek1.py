@@ -380,6 +380,15 @@ for mid, txt in KESHER.items():
     assert pat.search(body), mid
     body = pat.sub(lambda m_: m_.group(1) + '<p class="kesher">' + txt + '</p>\n', body, count=1)
 body = body.replace('<h3>רקע – שיטות</h3>', '<h3>שיטות</h3>')
+ORDER = ['רקע – מציאות', 'רקע – הלכה', 'רקע – תנאים', 'שיטות', 'טעמים', 'מקורות הפירוש']
+def reorder(grp):
+    boxes = re.findall(r'<section class="box">.*?</section>\s*', grp, flags=re.S)
+    if not boxes: return grp
+    start = grp.index(boxes[0])
+    assert grp[start:] == ''.join(boxes), 'unexpected content between boxes'
+    key = lambda b: ORDER.index(re.search(r'<h3>([^<]*)</h3>', b).group(1))
+    return grp[:start] + ''.join(sorted(boxes, key=key))
+body = ''.join(reorder(g) for g in re.split(r'(?=<section class="mishna")', body) if g)
 out = head + nav + KLALI + PEREK + body + tail
 io.open('index.html.new', 'w', encoding='utf8').write(out)
 print('written', len(out))
