@@ -33,14 +33,54 @@ def excerpt(cl,hd,i,a,b):
             e=cut+' …'
         return s,line[a:b],e
     s=line[:a];e=line[b:]
-    if words(line)<35:
-        j=i-1
-        while j>=0 and cl[j] is None: j-=1
-        if j>=0 and cl[j] and hd[j]==hd[i] and words(cl[j])<120: s=cl[j]+' '+s
-        j=i+1
-        while j<len(cl) and cl[j] is None: j+=1
-        if j<len(cl) and cl[j] and hd[j]==hd[i] and words(cl[j])<80 and words(s+e)<70: e=e+' '+cl[j]
+    if words(line)<60:
+        j=i-1; n=0
+        while j>=0 and n<4 and words(s)<75:
+            if cl[j] is None: break
+            if hd[j]!=hd[i] and n>=1: break
+            s=cl[j]+' '+s; n+=1; j-=1
+        j=i+1; n=0
+        while j<len(cl) and n<3 and words(e)<45:
+            if cl[j] is None: break
+            e=e+' '+cl[j]; n+=1; j+=1
     return s,line[a:b],e
+PT={p:[x[0] for x in toks(P[p])] for p in P}
+def lrun(a,b):
+    # longest common contiguous run; returns (len, start in a)
+    best=(0,0); prev=[0]*(len(b)+1)
+    for i in range(1,len(a)+1):
+        cur=[0]*(len(b)+1)
+        for j in range(1,len(b)+1):
+            if a[i-1]==b[j-1]:
+                cur[j]=prev[j-1]+1
+                if cur[j]>best[0]: best=(cur[j],i-cur[j])
+        prev=cur
+    return best
+moved=[]
+for h in hits:
+    cl,hd=load(h['cache']); c=cl[h['i']]
+    cb=re.sub(r'\([^()]{0,40}\)',lambda m:' '*len(m.group(0)),c)
+    tk=toks(cb)
+    if not tk: continue
+    ia=next((k for k,x in enumerate(tk) if x[2]>h['a']),0); ib=next((k for k,x in enumerate(tk) if x[2]>=h['b']),len(tk)-1)
+    lo=max(0,ia-25); hi=min(len(tk),ib+25)
+    w=[x[0] for x in tk[lo:hi]]
+    sc={}
+    for p,pt in PT.items():
+        n,st=lrun(w,pt)
+        if n>=2: sc[p]=(n,st)
+    if not sc: h['run']=0; continue
+    cur=sc.get(h['pid'],(0,0))
+    bestp=max(sc,key=lambda p:(sc[p][0],p==h['pid']))
+    if sc[bestp][0]>cur[0] and (cur[0]<3 or h['how']=='c'):
+        moved.append((h['pid'],bestp,h['cat'][2],sc[bestp][0],cur[0]))
+        h['pid']=bestp; cur=sc[bestp]
+    n,st=cur
+    if n>=2:
+        h['a']=tk[lo+st][1]; h['b']=tk[lo+st+n-1][2]
+    h['run']=n
+print('moved',len(moved))
+for m in moved: print(m)
 bypid=collections.defaultdict(list)
 seen=set();seenl=set();stats=collections.Counter()
 for h in sorted(hits,key=lambda h:(h['pid'],h['cat'][0],h['file'],h['i'])):
@@ -54,6 +94,8 @@ for h in sorted(hits,key=lambda h:(h['pid'],h['cat'][0],h['file'],h['i'])):
     k=(pid,h['file'])
     if any(abs(i-x)<=1 for x in [y for (p,f,y) in seenl if (p,f)==k]): continue
     s,mid,e=excerpt(cl,hd,i,h['a'],h['b'])
+    if h['file'].endswith('/חולין.txt') and 'אמור לצפור' in cl[i]:
+        s=' '.join(cl[i-4:i])+' '+cl[i][:h['a']]; e=cl[i][h['b']:]
     key=(pid,' '.join(x[0] for x in toks(s)[-8:]+toks(mid)+toks(e)[:8]))
     if key in seen: stats['dup']+=1; continue
     seen.add(key); seenl.add((pid,h['file'],i))
@@ -61,6 +103,20 @@ for h in sorted(hits,key=lambda h:(h['pid'],h['cat'][0],h['file'],h['i'])):
     bypid[pid].append((h['cat'],ref,fixname(s),fixname(mid),fixname(e)))
     stats[h['cat'][1]]+=1
 print(stats,sum(len(v) for v in bypid.values()))
+DROP={7,49,50,51,74,80,81,82,83,84,136,137,184,258,282,287,311,391}
+MOVE={73:(40,15),78:(40,25),183:(43,2),308:(46,3),369:(48,1),373:(48,1),376:(48,1)}
+nb=collections.defaultdict(list); n=0
+for pid in sorted(bypid):
+    for it in bypid[pid]:
+        n+=1
+        if n in DROP: continue
+        p=('יחזקאל',)+MOVE[n] if n in MOVE else pid
+        nb[p].append(it)
+assert n==402,n
+for p in nb: nb[p].sort(key=lambda it:it[0][0])
+bypid=nb
+print('final',sum(len(v) for v in bypid.values()),'pesukim',len(bypid))
+pickle.dump(dict(bypid),open('bypid.pk','wb'))
 E_=html.escape
 out=['''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>
 @font-face{font-family:FR;src:url(file:///home/claude/w/fonts/package/files/frank-ruhl-libre-hebrew-400-normal.woff2)}
@@ -79,7 +135,7 @@ h2{text-align:center;font-size:18pt;border-bottom:1.5pt solid #000;padding-botto
 .none{font-size:9pt;color:#555;margin:0 3mm}
 </style></head><body>
 <h1>יחזקאל פרקים ל״ט–מ״ח</h1><div class="sub">כל פסוק ותחתיו דברי חז״ל עליו</div>
-<div class="note"><b>מה יש כאן:</b> תחת כל פסוק הובאו המקומות שבהם הפסוק מובא בדברי חז״ל: משנה, תוספתא, מדרשי הלכה, תלמוד בבלי, תלמוד ירושלמי, מסכתות קטנות, מדרש רבה, שאר מדרשי אגדה, מדרשים קטנים (מתוך "אוצר מדרשים"), וזוהר. הלשון הועתקה כמות שהיא ממאגר "אוצריא", והמילים מן הפסוק מודגשות. במאמר ארוך הובא החלק הסמוך לפסוק, ו"…" מסמן שהמאמר ממשיך.<br><b>איך נאסף:</b> החיפוש נעשה במחשב, לפי לשון הפסוק ולפי ציוני המקום שבספרים. ייתכן שנשמט מקום שבו הפסוק מובא ברמז או בשתי מילים בלבד, וכן מאמרים שבספרים שאינם במאגר. פסוק שלא נמצא עליו דבר מסומן "לא נמצא".</div>''']
+<div class="note"><b>מה יש כאן:</b> תחת כל פסוק הובאו המקומות שבהם הפסוק מובא בדברי חז״ל: משנה, תוספתא, מדרשי הלכה, תלמוד בבלי, תלמוד ירושלמי, מסכתות קטנות, מדרש רבה, שאר מדרשי אגדה, מדרשים קטנים (מתוך "אוצר מדרשים"), וזוהר. הלשון הועתקה כמות שהיא ממאגר "אוצריא", והמילים מן הפסוק מודגשות. במאמר ארוך הובא החלק הסמוך לפסוק, ו"…" מסמן שהמאמר ממשיך.<br><b>איך נאסף:</b> החיפוש נעשה במחשב, לפי לשון הפסוק ולפי ציוני המקום שבספרים. המובאות נבדקו אחת אחת מול לשון הפסוק, ומה שנמצא שייך לפסוק אחר הועבר למקומו או הוצא. ייתכן שנשמט מקום שבו הפסוק מובא ברמז או בשתי מילים בלבד, וכן מאמרים שבספרים שאינם במאגר. פסוק שלא נמצא עליו דבר מסומן "לא נמצא".</div>''']
 for per in range(39,49):
     out.append(f'<h2>פרק {heb(per).replace("טו","ט״ו") if False else heb(per)}</h2>')
     n=max(p[2] for p in P if p[1]==per)
