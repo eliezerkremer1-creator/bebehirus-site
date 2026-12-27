@@ -3,13 +3,23 @@ ns={}
 with contextlib.redirect_stdout(io.StringIO()):
     exec(open('mk.py',encoding='utf8').read(),ns)
 body,INTRO=ns['body'],ns['INTRO']
-_b=[]
+_b=[];_last=0;FM='<i class="fnm"></i>'
+def _fn(ps): return '<span class="fn">'+''.join(f'<span class="fp">{q}</span>' for q in ps)+'</span>'
 for x in body:
     if x.startswith('<aside class="hea">'):
         ps=re.findall(r'<p>(.*?)</p>',x,flags=re.S)
-        fn='<span class="fn">'+''.join(f'<span class="fp">{q}</span>' for q in ps)+'</span>'
-        assert _b and _b[-1].endswith('</div>'); _b[-1]=_b[-1][:-6]+fn+'</div>'
+        # מספר ההערה עומד ליד המילה שעליה היא נאמרה (הסימן ‡ בקובץ הטקסט)
+        k=sum(y.count(FM) for y in _b[_last:])
+        if k==0:
+            assert _b and _b[-1].endswith('</div>'); _b[-1]=_b[-1][:-6]+_fn(ps)+'</div>'
+        else:
+            assert k==1 or k==len(ps),(k,len(ps),ps[0][:40])
+            parts=[ps] if k==1 else [[p] for p in ps]
+            for i in range(_last,len(_b)):
+                while FM in _b[i]: _b[i]=_b[i].replace(FM,_fn(parts.pop(0)),1)
+        _last=len(_b)
     else: _b.append(x)
+assert not any(FM in y for y in _b)
 body=_b
 
 t=open('h3.txt',encoding='utf8').read().split('\n')

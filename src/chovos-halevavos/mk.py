@@ -52,7 +52,7 @@ for ln in t.split('\n'):
     if m: pend=m.group(1); continue
     cls='ln'+(' gap' if gap else ''); gap=False
     mk=f'<span class="pg">{pend}</span>' if pend else ''; pend=None
-    body.append(f'<div class="{cls}" data-i="{n}">{mk}{inline(ln)}</div>'); n+=1
+    body.append(f'<div class="{cls}" data-i="{n}">{mk}{inline(ln)}</div>'.replace('‡','<i class="fnm"></i>')); n+=1
 print('MISS',_MISS)
 assert '[[' not in ''.join(re.sub(r'<[^>]+>','',b) for b in body), 'unparsed'
 T='חובות הלבבות – תרגום חדש מן המקור הערבי – ההקדמה'
