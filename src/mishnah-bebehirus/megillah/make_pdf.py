@@ -20,7 +20,11 @@ for p in parts:
     p = re.sub(r'<h2>[^<]*</h2>', '', p, count=1)
     if k: p = p.replace(k.group(0), '', 1)
     top = '<div class="top"><div class="rh"><span>מסכת מגילה · פרק א</span><b>%s</b><span>משנה בבהירות</span></div>%s</div>' % (h, ('<p class="kesher">%s</p>' % k.group(1)) if k else '')
-    groups.append('<div class="grp">%s<div class="cols">%s</div></div>' % (top, p))
+    boxes = re.findall(r'<section class="box">.*?</section>', p, flags=re.S)
+    mish = p[:p.index(boxes[0])]
+    mek = ''.join(b for b in boxes if 'מקורות הפירוש' in b).replace('<section class="box">', '<section class="box mekor">')
+    rest = ''.join(b for b in boxes if 'מקורות הפירוש' not in b)
+    groups.append('<div class="grp">%s<div class="head">%s%s</div><div class="cols">%s</div></div>' % (top, mish, mek, rest))
 css = '''
 @font-face{font-family:FR;src:url("file://%(F)s/FrankRuhlLibre[wght].ttf");font-weight:300 900}
 @font-face{font-family:KT;src:url("file://%(F)s/KeterYG-Bold.ttf");font-weight:700}
@@ -30,7 +34,7 @@ css = '''
 @font-face{font-family:DV;src:url("file://%(F)s/DavidLibre-Bold.ttf");font-weight:700}
 @page{size:A4;margin:15mm 15mm 16mm}
 *{box-sizing:border-box}
-body{margin:0;font-family:DV,serif;font-size:11.5pt;line-height:1.5;color:#000;direction:rtl}
+body{margin:0;font-family:DV,serif;font-size:11pt;line-height:1.48;color:#000;direction:rtl}
 a{color:inherit;text-decoration:none}
 .grp{break-before:page}
 .cols{column-count:2;column-gap:9mm;column-rule:.4pt solid #999}
@@ -38,8 +42,14 @@ a{color:inherit;text-decoration:none}
 .rh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:.6pt solid #000;padding-bottom:1.2mm;font-size:9.5pt;color:#444}
 .rh b{font-family:FR,serif;font-size:17pt;font-weight:700;color:#000}
 .kesher{font-size:10pt;color:#444;margin:2mm 0 0;text-align:justify}
-.guf{font-family:DV,serif;font-size:13pt;line-height:1.62;text-align:justify;margin:0 0 4mm;padding-bottom:3mm;border-bottom:.6pt solid #000}
-.guf b{font-family:KT,FR,serif;font-weight:700;font-size:15.5pt}
+.guf{font-family:DV,serif;font-size:13.5pt;line-height:1.7;text-align:justify;margin:0 0 2.5mm}
+.head{border-bottom:.8pt solid #000;margin-bottom:5mm;padding-bottom:2mm}
+.mekor{font-size:9.5pt;line-height:1.4;margin:0;border-top:.4pt solid #999;padding-top:1.5mm;column-count:2;column-gap:9mm}
+.mekor h3{display:none}
+.mekor .n{margin:0 0 .8mm;break-inside:avoid}
+.mekor .dh{font-size:10pt}
+.mekor .src{font-size:8.5pt}
+.guf b{font-family:KT,FR,serif;font-weight:700;font-size:16pt}
 .guf .q{color:#333}
 .guf sup{font-size:7.5pt;font-weight:700;line-height:0}
 .box{margin:0 0 3.5mm}
