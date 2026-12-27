@@ -379,6 +379,7 @@ for mid, txt in KESHER.items():
     pat = re.compile(r'(<section class="mishna" id="%s">\s*<h2>[^<]*</h2>\n)' % mid)
     assert pat.search(body), mid
     body = pat.sub(lambda m_: m_.group(1) + '<p class="kesher">' + txt + '</p>\n', body, count=1)
+body = body.replace('<h3>רקע – שיטות</h3>', '<h3>שיטות</h3>')
 out = head + nav + KLALI + PEREK + body + tail
 io.open('index.html.new', 'w', encoding='utf8').write(out)
 print('written', len(out))
