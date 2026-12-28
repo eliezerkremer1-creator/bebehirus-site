@@ -32,13 +32,13 @@ for x in(m,W-m):
     for y in(m,H-m):
         A(f'<rect x="{x-4.4}" y="{y-4.4}" width="8.8" height="8.8" fill="#fff" stroke="{N}" stroke-width="0.6"/>'+rosette(x,y,3.9))
 # --- זוהר סביב השם ---
-sy=56
+sy=55
 for i,d in enumerate(range(0,360,5)):
-    a=math.radians(d); r1=31; r2=31+(13 if i%4==0 else 6 if i%2==0 else 9)
+    a=math.radians(d); r1=27; r2=27+(13 if i%4==0 else 6 if i%2==0 else 9)
     # הקרניים למטה קצרות, כדי שלא יכנסו לפסוק
-    if 25<d<155: r2=min(r2,31+6)
+    if 25<d<155: r2=min(r2,27+5)
     A(f'<line x1="{cx+math.cos(a)*r1:.2f}" y1="{sy+math.sin(a)*r1*.62:.2f}" x2="{cx+math.cos(a)*r2:.2f}" y2="{sy+math.sin(a)*r2*.62:.2f}" stroke="{G if i%2 else G2}" stroke-width="{0.5 if i%4==0 else 0.3}"/>')
-A(f'<ellipse cx="{cx}" cy="{sy}" rx="29" ry="18" fill="none" stroke="{G}" stroke-width="0.35"/>')
+A(f'<ellipse cx="{cx}" cy="{sy}" rx="25" ry="16" fill="none" stroke="{G}" stroke-width="0.35"/>')
 # --- שער: עמודים וקשת ---
 x1,x2,top,base=36,174,104,262; r=(x2-x1)/2; sp=top+r
 A(f'<path d="M{x1} {sp} A{r} {r} 0 0 1 {x2} {sp}" fill="none" stroke="{N}" stroke-width="1.3"/>')
@@ -90,8 +90,8 @@ html=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><s
 @page{{size:A4;margin:0}} body{{margin:0;font-family:K;color:{N}}} .pg{{position:relative;width:210mm;height:297mm}}
 .t{{position:absolute;left:0;right:0;text-align:center}}
 .bsd{{top:23.5mm;right:26mm;left:auto;font-size:11pt}}
-.shem{{top:38mm;direction:rtl}} .ot{{display:inline-block;text-align:center;margin:0 -0.7mm}} .ot .l{{display:block;font-family:ST;font-size:74pt;line-height:1.05}} .nk{{display:block;width:10mm;height:7.2mm;margin:0 auto;fill:{N}}}
-.pasuk{{top:80mm;font-size:21pt;font-weight:bold}} .pm{{top:91mm;font-size:9.5pt;color:{G}}}
+.shem{{top:41mm;direction:rtl}} .ot{{display:inline-block;text-align:center;margin:0 -0.7mm}} .ot .l{{display:block;font-family:ST;font-size:60pt;line-height:1.05}} .nk{{display:block;width:8.2mm;height:5.9mm;margin:0 auto;fill:{N}}}
+.pasuk{{top:77mm;font-size:26pt;font-weight:bold}} .pm{{top:90.5mm;font-size:9.5pt;color:{G}}}
 .sefer{{top:124mm;font-size:17pt;color:{G};letter-spacing:1pt}}
 .title{{top:133mm;font-size:62pt;font-weight:bold;line-height:1.15}} .sh{{color:{G2};margin:.7mm -.7mm 0 0}}
 .auth{{top:185mm;font-size:22pt;line-height:1.45}} .auth small{{font-size:15pt}}
