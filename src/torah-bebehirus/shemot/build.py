@@ -46,6 +46,10 @@ for line in src:
         chaps.append((f'c{ch}', title))
         out.append(f'<h2 class="ch" id="c{ch}">{title}</h2>')
         continue
+    if line.startswith('H:'):
+        flush(); cur = None
+        out.append(f'<p class="hk">{line[2:]}</p>')
+        continue
     if line.startswith('@'):
         flush()
         pid, let, ali = line[1:].split('|')
