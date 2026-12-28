@@ -288,11 +288,21 @@ def section(anchor,title):
     s=prs.slides.add_slide(LAY); place(anchor); t=s.shapes.title
     t.left,t.top,t.width,t.height=Pt(66),Pt(200),Pt(828),Pt(104); t.text_frame.text=title; p=t.text_frame.paragraphs[0]; rtl(p,'ctr'); font(p.runs[0])
     return s
+def pic(anchor,f,cap):
+    from PIL import Image
+    s=prs.slides.add_slide(LAY); place(anchor); s.shapes.title._element.getparent().remove(s.shapes.title._element)
+    p=f'pics/{f}.jpg'; W,H=Image.open(p).size; k=min(880/W,440/H); w,h=W*k,H*k
+    s.shapes.add_picture(p,Pt((960-w)/2),Pt(14+(440-h)/2),Pt(w),Pt(h))
+    tb(s,40,458,880,34,cap,20,'ctr','156082')
+    tb(s,24,506,912,20,'הדמיה להמחשה בלבד, אינה לפי קנה מידה מדויק',11,'l','7F7F7F')
+    s.notes_slide.notes_text_frame.text='שקופית חדשה (תמונה שנוצרה ב-ChatGPT).'
 blocks=[];cur=None
 for l in open('content.txt',encoding='utf8'):
     l=l.rstrip('\n')
     if l.startswith('@section'):
         a,t=l[9:].split(' | '); blocks.append(('sec',int(a),t)); cur=None
+    elif l.startswith('@pic'):
+        a,f,c=re.match(r'@pic (\d+) \| file=(\S+) \| cap=(.*)',l).groups(); blocks.append(('pic',int(a),f,c)); cur=None
     elif l.startswith('@'):
         kind,a=l[1:].split(' ')[:2]; o=dict(re.findall(r'(fig|src|note)=(.*?)(?= \| |$)',l)); cur=(kind,int(a),o,[]); blocks.append(cur)
     elif l.strip():
@@ -300,6 +310,7 @@ for l in open('content.txt',encoding='utf8'):
 new=0;seen=[]
 for b in blocks:
     if b[0]=='sec': section(b[1],b[2]); new+=1; continue
+    if b[0]=='pic': pic(*b[1:]); new+=1; continue
     kind,a,o,vs=b
     if kind=='fill':
         s=orig[a-1]
