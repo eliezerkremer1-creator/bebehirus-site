@@ -294,8 +294,8 @@ def pic(anchor,f,cap):
     p=f'pics/{f}.jpg'; W,H=Image.open(p).size; k=min(880/W,440/H); w,h=W*k,H*k
     s.shapes.add_picture(p,Pt((960-w)/2),Pt(14+(440-h)/2),Pt(w),Pt(h))
     tb(s,40,458,880,34,cap,20,'ctr','156082')
-    tb(s,24,506,912,20,'הדמיה להמחשה בלבד, אינה לפי קנה מידה מדויק',11,'l','7F7F7F')
-    s.notes_slide.notes_text_frame.text='שקופית חדשה (תמונה שנוצרה ב-ChatGPT).'
+    tb(s,24,506,912,20,'הדמיה לפי המידות שבפסוקים ובשרטוטים. הגבהים שלא נתפרשו הם השערה' if f in ('courts','facade','altar') else 'הדמיה להמחשה בלבד, אינה לפי קנה מידה מדויק',11,'l','7F7F7F')
+    s.notes_slide.notes_text_frame.text='שקופית חדשה ('+('הדמיה ממודל תלת-ממדי' if f in ('courts','facade','altar') else 'תמונה שנוצרה ב-ChatGPT')+').'
 blocks=[];cur=None
 for l in open('content.txt',encoding='utf8'):
     l=l.rstrip('\n')
