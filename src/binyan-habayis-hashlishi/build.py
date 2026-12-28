@@ -144,17 +144,24 @@ def poly(s,pts,text,fill,size=14):
     fb=s.shapes.build_freeform(Pt(pts[0][0]),Pt(pts[0][1]),scale=1.0); fb.add_line_segments([(Pt(a),Pt(c)) for a,c in pts[1:]],close=True)
     p=fb.convert_to_shape(); p.fill.solid(); p.fill.fore_color.rgb=RGBColor.from_string(fill); p.line.color.rgb=RGBColor.from_string('404040'); p.line.width=Pt(1.25); p.shadow.inherit=False
 def f_lish(s):
-    k=2.05;x=520;y=60;w=100*k;h=50*k
-    poly(s,[(x+25*k,y),(x+75*k,y),(x+w,y+h),(x,y+h)],'',Y); tb(s,x+25*k-4,y+18,50*k+8,60,'לשכה צפונית\nמערבית',13)
-    tb(s,x+25*k,y-20,50*k,18,'50',12); tb(s,x+25*k,y+h-20,50*k,18,'100',12)
-    box(s,x,y+h,w,20*k,'ריווח 20 אמה','FFFFFF',size=12)
-    m=y+h+20*k; box(s,x,m,w,44*k,'ההיכל, קדש הקדשים\nוהתאים',B,size=14)
-    m2=m+44*k; box(s,x,m2,w,20*k,'ריווח 20 אמה','FFFFFF',size=12)
-    z=m2+20*k; poly(s,[(x,z),(x+w,z),(x+75*k,z+h),(x+25*k,z+h)],'',Y); tb(s,x+25*k-4,z+30,50*k+8,60,'לשכה דרומית\nמערבית',13)
-    ex=x+w+12*k
-    box(s,ex,y,50*k,h,'לשכה\nצפונית מזרחית\n50 על 50',O,size=13); box(s,ex,z,50*k,h,'לשכה\nדרומית מזרחית\n50 על 50',O,size=13)
-    line(s,x+w+6*k,z+h,x+w+6*k,z,'156082',2,True); line(s,x+w+6*k,y,x+w+6*k,y+h,'156082',2,True); tb(s,x+w-14,m+4,24*k+16,34,'הדרך\n10 אמות',11,color='156082')
-    compass(s,ex+30,m+48); tb(s,500,z+h+4,430,18,'שרטוט סכמטי. צהוב: אכילת קדשי קדשים; כתום: הנחת הבגדים',11,color='606060')
+    # לפי קנה מידה: 1 אמה = k נקודות. מזרח מימין. Y = מרחק מן החומה המזרחית, X = מצפון (+) לדרום (-)
+    k=1.62; px=lambda Y:932-(Y-132)*k; py=lambda X:232-X*k
+    def R(Y0,Y1,X0,X1,t='',f=None,size=11,**kw): return box(s,px(max(Y0,Y1)),py(max(X0,X1)),abs(Y1-Y0)*k,abs(X1-X0)*k,t,f,size=size,**kw)
+    R(194,306,-56,56,'',W); R(200,300,-50,50,'עזרת ישראל\n100 על 100','FFFFFF',13)
+    R(300,320,-50,50,'','E8E8E8'); R(320,400,-35,35,'ההיכל,\nקדש הקדשים\nוהתאים',B,13)
+    for a in (1,-1):
+        n='צפונית' if a>0 else 'דרומית'
+        poly(s,[(px(310),py(55*a)),(px(310),py(105*a)),(px(360),py(105*a)),(px(410),py(55*a))],'',Y)
+        tb(s,px(372),py(80*a)-19,62*k,38,f'לשכה {n}\nמערבית',12)
+        R(134,184,55*a,105*a,f'לשכה {n}\nמזרחית\n50 על 50',O,12)
+        o=py(105*a)-(18 if a>0 else 0); tb(s,px(360),o,50*k,18,'50',12)
+        tb(s,px(410),py(55*a)-(18 if a>0 else 0),50*k,18,'100',12)
+        for y0 in (300,184): R(y0,y0+10,56*a,105*a,'','CFE8D5',line=None)
+        q=py(112*a)-(16 if a>0 else -2)
+        tb(s,px(305)-45,q,90,16,'הדרך, 10 אמות',11,color='156082'); tb(s,px(189)-45,q,90,16,'הדרך, 10 אמות',11,color='156082')
+        tb(s,px(398),py(45*a)-8,74*k,16,'ריווח 20 אמה',11,color='606060')
+    tb(s,480,py(-112)+22,455,20,'צהוב: אכילת קדשי קדשים; כתום: הנחת הבגדים; ירוק: הדרך',12,color='606060')
+    compass(s,px(152)-22,py(0)-24)
 def f_har(s):
     x=560;y=80
     box(s,x,y,320,320,'',Y,lw=3); box(s,x+95,y+95,130,130,'המקדש',B,size=18)
@@ -175,7 +182,7 @@ def f_altar(s):
     tb(s,500,420,430,40,'2 + 4 + 3 + 1 = 10',20,bold=True)
 def f_top(s):
     x=590;y=70
-    box(s,x,y,280,280,'',B); box(s,x+20,y+20,240,240,'',Y); box(s,x+100,y+290,80,90,'הכבש\n(בדרום)',G,size=14)
+    box(s,x,y,280,280,'',B); box(s,x+20,y+20,240,240,'',Y); box(s,x+140,y+282,100,98,'הכבש\n(בדרום, נוטה\nלמזרח)',G,size=13)
     tb(s,x+30,y+100,220,60,'האריאל\n12 על 12',20); tb(s,x+60,y-1,160,20,'הסובב 14 על 14',13)
     compass(s,888,180)
     tb(s,560,456,340,20,'',11)
