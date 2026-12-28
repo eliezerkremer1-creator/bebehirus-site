@@ -12,6 +12,8 @@ main = re.sub(r'<script.*?</script>', '', main, flags=re.S)
 i_k = main.index('<section class="box klali"'); i_m = main.index('<section class="mishna"')
 front_head = main[:i_k]; front = main[i_k:i_m]; rest = main[i_m:]
 parts = re.split(r'(?=<section class="mishna")', rest)
+import json, os
+TIGHT = json.load(open('tight.json')) if os.path.exists('tight.json') else {}
 groups = []
 for p in parts:
     if not p.strip(): continue
@@ -23,8 +25,21 @@ for p in parts:
     boxes = re.findall(r'<section class="box">.*?</section>', p, flags=re.S)
     mish = p[:p.index(boxes[0])]
     mek = ''.join(b for b in boxes if 'מקורות הפירוש' in b).replace('<section class="box">', '<section class="box mekor">')
-    rest = ''.join(b for b in boxes if 'מקורות הפירוש' not in b)
-    groups.append('<div class="grp">%s<div class="head">%s%s</div><div class="cols">%s</div></div>' % (top, mish, mek, rest))
+    def title(b): return re.search(r'<h3>([^<]*)</h3>', b).group(1)
+    def sec(name, bs, sub=False):
+        if not bs: return ''
+        inner = ''
+        for b in bs:
+            body = re.sub(r'<h3>[^<]*</h3>', '', b, count=1).replace('<section class="box">', '').replace('</section>', '')
+            lab = ('<div class="subh">%s</div>' % title(b).replace('רקע – ', '')) if sub else ''
+            inner += '<div class="sub">%s%s</div>' % (lab, body)
+        return '<div class="sec"><div class="sech"><span>%s</span></div><div class="cols">%s</div></div>' % (name, inner)
+    others = [b for b in boxes if 'מקורות הפירוש' not in b]
+    rest = (sec('רקע', [b for b in others if title(b).startswith('רקע')], sub=True)
+            + sec('ביאור השיטות', [b for b in others if title(b) == 'ביאור השיטות'])
+            + sec('ביאור הטעמים', [b for b in others if title(b) == 'ביאור הטעמים']))
+    assert sum(len(re.findall(r'class="n', x)) for x in others) == len(re.findall(r'class="n', rest)), h
+    groups.append('<div class="grp t%d">' % TIGHT.get(h, 0) + '%s<div class="head">%s%s</div>%s</div>' % (top, mish, mek, rest))
 css = '''
 @font-face{font-family:FR;src:url("file://%(F)s/FrankRuhlLibre[wght].ttf");font-weight:300 900}
 @font-face{font-family:KT;src:url("file://%(F)s/KeterYG-Bold.ttf");font-weight:700}
@@ -53,6 +68,15 @@ a{color:inherit;text-decoration:none}
 .guf .q{color:#333}
 .guf sup{font-size:7.5pt;font-weight:700;line-height:0}
 .box{margin:0 0 3.5mm}
+.sec{margin:0 0 5mm}
+.t1{font-size:10.5pt}.t1 .guf{font-size:13pt;line-height:1.62}.t1 .guf b{font-size:15.2pt}.t1 .sec{margin-bottom:3.5mm}
+.t2{font-size:10pt;line-height:1.42}.t2 .guf{font-size:12.5pt;line-height:1.55}.t2 .guf b{font-size:14.5pt}.t2 .sec{margin-bottom:3mm}.t2 .sech span{font-size:12.5pt}
+.sech{display:flex;align-items:center;gap:4mm;margin:0 0 2.5mm;break-after:avoid}
+.sech::before,.sech::after{content:"";flex:1;border-top:.8pt solid #000}
+.sech span{font-family:FR,serif;font-weight:700;font-size:14pt;letter-spacing:.4pt;border:.8pt solid #000;padding:.4mm 5mm}
+.sub{margin:0 0 2mm}
+.subh{font-family:FR,serif;font-weight:700;font-size:10.5pt;margin:0 0 1mm;break-after:avoid;border-bottom:.4pt solid #999;display:inline-block;padding-left:3mm}
+.head{border-bottom:0 !important;margin-bottom:4mm !important}
 .box h3{font-family:FR,serif;font-size:12pt;font-weight:700;margin:0 0 1.2mm;text-align:center;letter-spacing:.3pt;break-after:avoid}
 .box h3::before,.box h3::after{content:" · ";color:#777}
 .n{margin:0 0 1.8mm;text-align:justify;orphans:2;widows:2}
