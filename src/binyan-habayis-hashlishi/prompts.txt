@@ -1,0 +1,20 @@
+הוראות ל-ChatGPT לתמונות של מצגת בניין הבית השלישי
+מעתיקים כל פעם הוראה אחת. בסוף כל הוראה כתוב לאיזה פסוק היא שייכת.
+
+==== 1. המזבח (מג, יג-יז) ====
+Photorealistic architectural rendering, landscape 16:9. A large square stone altar standing in an open stone courtyard, made of three stacked square blocks, smooth whitewashed stone, sharp straight edges, no decoration. Bottom block: 16 units wide, 2 units high. Middle block: 14 units wide, 4 units high, set back 1 unit on every side. Top block: 12 units wide, 3 units high, set back 1 unit on every side. On each of the 4 top corners stands one small plain cube, 1 unit high. Total height 10 units. A thin stone lip, half a unit wide, runs around the top edge of the middle block. One straight smooth ramp without any steps leads up from the south side. Morning light from the east. No people, no animals, no fire, no text, no letters.
+
+==== 2. חזית הבית והאולם (מ, מח-מט; מא, יד) ====
+Photorealistic architectural rendering, landscape 16:9, seen straight from the front (from the east). A monumental temple building of pale Jerusalem stone. The front wall is 100 units wide. Behind it rises the main building, 70 units wide and centered, so the front wall extends 15 units past it on each side. In the middle of the front is one tall rectangular doorway with wide stone steps leading up to it, and one free-standing round pillar on each side of the doorway. Plain, dignified, straight lines, no arches, no domes, no towers, no statues, no flags. Clear blue sky. No people, no text, no letters.
+
+==== 3. ההיכל מבפנים (מא, א-ב, טז-כו) ====
+Photorealistic interior rendering, landscape 16:9. A long rectangular hall, twice as long as it is wide, seen from the entrance looking to the far end. All walls are covered from floor to ceiling with wooden panels overlaid with gold, carved in low relief with rows of palm trees only. High narrow windows near the ceiling. The doorway frames are square and straight, not arched. At the far end is a closed double door of gold-covered wood, each door made of two folding panels, carved with palm trees. In front of it stands one simple rectangular wooden table-altar, 3 units high and 2 units long, with square corners. Warm soft light. No people, no figures, no faces, no curtain, no text, no letters.
+
+==== 4. הנחל היוצא מן המקדש (מז, א-יב) ====
+Photorealistic landscape, 16:9. A clear stream begins as a tiny trickle from under the threshold of a large pale stone building on a hill in the far background, and flows toward the viewer down a green valley in the Judean desert. It grows wider and deeper all the way, until in the foreground it is a broad deep river. On both banks grow very many fruit trees of many different kinds, with fresh green leaves and ripe fruit. Beyond the trees the hills are dry desert. Bright morning light. No people, no animals, no boats, no text, no letters.
+
+==== 5. עין גדי והדייגים (מז, ט-יא) ====
+Photorealistic landscape, 16:9. The shore of the Dead Sea near Ein Gedi with high reddish cliffs, but the water is now fresh, clear and full of fish seen below the surface. A green river enters the sea. Many simple fishing nets are spread out to dry on wooden poles along the shore. In the distance, a few small white salt marshes remain. No people, no boats with sails, no text, no letters.
+
+==== 6. החצרות מלמעלה (מ; מב, טו-כ) ====
+Photorealistic aerial rendering, 16:9, seen from high above at an angle. A perfectly square walled complex of pale Jerusalem stone on top of a high mountain. Inside the outer wall is a wide square courtyard paved with stone, with rows of chambers along the walls. Inside it is a smaller square inner courtyard with a square stone altar exactly in its center, and to the west of the altar stands the tall temple building. The outer courtyard has three gates, east, north and south; the inner courtyard has three gates exactly opposite them. No gate on the west. No domes, no arches, no towers, no people, no text, no letters.

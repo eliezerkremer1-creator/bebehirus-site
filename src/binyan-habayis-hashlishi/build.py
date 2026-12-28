@@ -140,15 +140,21 @@ def f_doors(s):
     for i in range(4): box(s,x+62+i*49.5,y,47,150,'',O if i in(0,3) else Y)
     tb(s,x+62,y+155,97,22,'דלת אחת',14); tb(s,x+161,y+155,97,22,'דלת אחת',14)
     tb(s,x-40,y-50,400,26,'כל דלת נקפלת לשתים',18,color='156082',bold=True)
+def poly(s,pts,text,fill,size=14):
+    fb=s.shapes.build_freeform(Pt(pts[0][0]),Pt(pts[0][1]),scale=1.0); fb.add_line_segments([(Pt(a),Pt(c)) for a,c in pts[1:]],close=True)
+    p=fb.convert_to_shape(); p.fill.solid(); p.fill.fore_color.rgb=RGBColor.from_string(fill); p.line.color.rgb=RGBColor.from_string('404040'); p.line.width=Pt(1.25); p.shadow.inherit=False
 def f_lish(s):
-    x=560;k=1.9
-    def L(y,t): box(s,x,y,100*k*1.3,50*k,t,Y,size=15)
-    L(50,'הלשכה הצפונית\n100 על 50')
-    box(s,x,50+50*k,100*k*1.3,20*k,'ריווח 20 אמה','FFFFFF',size=12)
-    box(s,x,50+70*k,100*k*1.3,70*k,'הבית והתאים\nאורך 100, רוחב 70',B,size=15)
-    box(s,x,50+140*k,100*k*1.3,20*k,'ריווח 20 אמה','FFFFFF',size=12)
-    L(50+160*k,'הלשכה הדרומית')
-    compass(s,860,235); tb(s,500,462,430,20,'שרטוט סכמטי של צד מערב',11,color='606060')
+    k=2.05;x=520;y=60;w=100*k;h=50*k
+    poly(s,[(x+25*k,y),(x+75*k,y),(x+w,y+h),(x,y+h)],'',Y); tb(s,x+25*k-4,y+18,50*k+8,60,'לשכה צפונית\nמערבית',13)
+    tb(s,x+25*k,y-20,50*k,18,'50',12); tb(s,x+25*k,y+h-20,50*k,18,'100',12)
+    box(s,x,y+h,w,20*k,'ריווח 20 אמה','FFFFFF',size=12)
+    m=y+h+20*k; box(s,x,m,w,44*k,'ההיכל, קדש הקדשים\nוהתאים',B,size=14)
+    m2=m+44*k; box(s,x,m2,w,20*k,'ריווח 20 אמה','FFFFFF',size=12)
+    z=m2+20*k; poly(s,[(x,z),(x+w,z),(x+75*k,z+h),(x+25*k,z+h)],'',Y); tb(s,x+25*k-4,z+30,50*k+8,60,'לשכה דרומית\nמערבית',13)
+    ex=x+w+12*k
+    box(s,ex,y,50*k,h,'לשכה\nצפונית מזרחית\n50 על 50',O,size=13); box(s,ex,z,50*k,h,'לשכה\nדרומית מזרחית\n50 על 50',O,size=13)
+    line(s,x+w+6*k,z+h,x+w+6*k,z,'156082',2,True); line(s,x+w+6*k,y,x+w+6*k,y+h,'156082',2,True); tb(s,x+w-14,m+4,24*k+16,34,'הדרך\n10 אמות',11,color='156082')
+    compass(s,ex+30,m+48); tb(s,500,z+h+4,430,18,'שרטוט סכמטי. צהוב: אכילת קדשי קדשים; כתום: הנחת הבגדים',11,color='606060')
 def f_har(s):
     x=560;y=80
     box(s,x,y,320,320,'',Y,lw=3); box(s,x+95,y+95,130,130,'המקדש',B,size=18)
@@ -160,6 +166,9 @@ def f_altar(s):
     yy=y
     for w,h,t,f in lv:
         yy-=h*k; box(s,c-w*11.5,yy,w*23,h*k,t,f,size=16)
+    ys=y-6*k
+    for sx in (c-14*11.5-11.5,c+14*11.5): box(s,sx,ys,11.5,8,'',O,lw=.75)
+    tb(s,c+14*11.5+2,ys-32,66,30,'הגבול\nחצי אמה',11)
     for sx in (c-12*11.5,c+12*11.5-23): box(s,sx,yy-k,23,k,'',O)
     tb(s,c-90,yy-k-2,180,26,'הקרנות – אמה אחת',14)
     line(s,c-215,y,c-215,yy-k,'404040',1.5); tb(s,c-240,yy+110,24,60,'10 אמות',14,rot=270,wrap=False)
