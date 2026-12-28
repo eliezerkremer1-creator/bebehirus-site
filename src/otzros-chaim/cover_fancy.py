@@ -91,7 +91,7 @@ html=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><s
 .t{{position:absolute;left:0;right:0;text-align:center}}
 .bsd{{top:23.5mm;right:26mm;left:auto;font-size:11pt}}
 .shem{{top:41mm;direction:rtl}} .ot{{display:inline-block;text-align:center;margin:0 -0.7mm}} .ot .l{{display:block;font-family:ST;font-size:60pt;line-height:1.05}} .nk{{display:block;width:8.2mm;height:5.9mm;margin:0 auto;fill:{N}}}
-.pasuk{{top:77mm;font-size:26pt;font-weight:bold}} .pm{{top:90.5mm;font-size:9.5pt;color:{G}}}
+.pasuk{{top:76mm;font-size:27pt;font-family:ST;line-height:1.3;word-spacing:1.5pt}} .pm{{top:90.5mm;font-size:9.5pt;color:{G}}}
 .sefer{{top:124mm;font-size:17pt;color:{G};letter-spacing:1pt}}
 .title{{top:133mm;font-size:62pt;font-weight:bold;line-height:1.15}} .sh{{color:{G2};margin:.7mm -.7mm 0 0}}
 .auth{{top:185mm;font-size:22pt;line-height:1.45}} .auth small{{font-size:15pt}}
@@ -100,7 +100,7 @@ html=f'''<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><s
 </style></head><body><div class="pg">{svg}
 <div class="t bsd">בס"ד</div>
 <div class="t shem">{shem}</div>
-<div class="t pasuk">בַּשָּׁמַיִם הֵכִין כִּסְאוֹ, וּמַלְכוּתוֹ בַּכֹּל מָשָׁלָה</div><div class="t pm">(תהלים קג, יט)</div>
+<div class="t pasuk">בשמים הכין כסאו ומלכותו בכל משלה</div><div class="t pm">(תהלים קג, יט)</div>
 <div class="t sefer">ספר</div>
 <div class="t title sh">{TITLE}</div><div class="t title">{TITLE}</div>
 <div class="t auth">לרבינו חיים ויטאל<br><small>מפי רבו רבינו יצחק לוריא<br>זכרונם לחיי העולם הבא</small></div>
