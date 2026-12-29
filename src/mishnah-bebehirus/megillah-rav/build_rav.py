@@ -55,6 +55,21 @@ DARK = {
       "כשחרבה שילה הותרו הבמות"],
 }
 
+# --- rows: which Mishnah lines (first,last; counted without the blank lines) stand beside which dibbur hamaschil of the Rav
+ROWS = {
+ 1: [((0,3),[0]), ((4,5),[1]), ((6,8),[2])],
+ 2: [((0,10),[]), ((11,13),[0]), ((14,16),[]), ((17,20),[1])],
+ 3: [((0,2),[0]), ((3,3),[1]), ((4,4),[2,3,4]), ((5,5),[5]), ((6,7),[]), ((8,11),[])],
+ 4: [((0,1),[]), ((2,3),[0])],
+ 5: [((0,1),[0]), ((2,4),[1])],
+ 6: [((0,1),[0]), ((2,2),[1]), ((3,4),[2]), ((5,5),[3])],
+ 7: [((0,0),[0]), ((1,1),[1]), ((2,2),[2,3]), ((3,3),[4]), ((4,5),[])],
+ 8: [((0,1),[0]), ((2,2),[]), ((3,4),[1])],
+ 9: [((0,0),[0]), ((1,1),[1]), ((2,2),[2]), ((3,3),[3])],
+ 10: [((0,0),[0,1]), ((1,1),[2]), ((2,6),[])],
+ 11: [((0,1),[0]), ((2,3),[]), ((4,5),[1])],
+}
+
 def perek1(path):
     s = io.open(path, encoding='utf8').read()
     i = s.find('<h2>'); j = s.find('<h2>', i + 5)
@@ -77,7 +92,7 @@ for k, t in enumerate(perek1(MISH), 1):
         line = re.sub(r' ([,.:])', r'\1', line)          # stray punctuation tokens
         if nxt == len(toks): line = line.rstrip(':').rstrip() + '.' if not line.rstrip(':').rstrip().endswith('.') else line.rstrip(':')
         out.append('<div class="ln">%s</div>' % line)
-    mish_html[k] = '\n'.join(out)
+    mish_html[k] = out
 
 # ---------- Bartenura
 rav_html = {}
@@ -103,7 +118,7 @@ for k, t in enumerate(perek1(RAV), 1):
         if not body.endswith('.'): marked += '.'
         paras.append('<p class="rv"><b class="dh">%s.</b> %s</p>' % (dh.strip(), marked))
     assert not darks, (k, darks)
-    rav_html[k] = '\n'.join(paras)
+    rav_html[k] = paras
 
 CSS = '''
 @font-face{font-family:"Keter YG";src:url("fonts/KeterYG-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
@@ -121,43 +136,67 @@ header h1{font-family:"Frank Ruhl Libre",serif;font-size:40px;margin:4px 0 0;fon
 header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .legend{font-size:15px;color:var(--lt);text-align:center;margin:8px 0 22px}
 .legend b{color:var(--fg)}
-.m{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:0 26px;border-top:3px double var(--line);padding:16px 0 6px;margin-top:14px}
-.m h2{grid-column:1/-1;font-family:"Frank Ruhl Libre",serif;font-size:22px;margin:0 0 10px;text-align:center;font-weight:700}
-.mish{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:25px;line-height:1.75}
+.m{border-top:3px double var(--line);padding:14px 0 4px;margin-top:14px}
+.m h2{font-family:"Frank Ruhl Libre",serif;font-size:21px;margin:0 0 8px;font-weight:700}
+.rw{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);align-items:stretch}
+.rw.stage>.mish,.rw.stage>.rav{padding-top:.9em}
+.rw.solo{grid-template-columns:1fr}
+.mish{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:25px;line-height:1.7;padding:.12em 0 .12em 22px}
+.mish>*{position:sticky;top:6px}
 .mish .ln{padding-right:1.1em;text-indent:-1.1em}
-.mish .gap{height:.7em}
-.rav{border-right:1px solid var(--line);padding-right:22px}
-.rav .lbl{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:15px;letter-spacing:.5px;text-align:center;margin:0 0 6px;color:var(--lt)}
-.rv{margin:0 0 9px;text-align:justify}
+.mish .gap{height:.6em}
+.rav{border-right:1px solid var(--line);padding:.35em 22px .1em 0}
+.rv{margin:0 0 8px;text-align:justify;font-size:17.5px;line-height:1.55}
 .dh{font-family:"Frank Ruhl Libre",serif;font-weight:700}
 .dk{font-weight:700}
 .lt{color:var(--lt)}
-@media screen and (max-width:720px){.m{grid-template-columns:1fr}.rav{border-right:0;padding-right:0;border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.mish{font-size:23px}}
+@media screen and (max-width:640px){
+ .rw{grid-template-columns:1fr}
+ .mish{padding-left:0;font-size:23px}.mish>*{position:static}
+ .rav{border-right:3px solid var(--line);margin:2px 8px 10px 0;padding:2px 12px 0 0}
+ .rv{font-size:16.5px}
+}
 @page{size:A4;margin:15mm}
 @media print{
- :root{--bg:#fff;--fg:#000;--lt:#666;--line:#999}
- body{font-size:11.5pt;line-height:1.5}
+ :root{--bg:#fff;--fg:#000;--lt:#4a4a4a;--line:#888}
+ body{font-size:11pt;line-height:1.5}
  main{max-width:none;padding:0}
- header h1{font-size:28pt}.legend{font-size:9.5pt;margin-bottom:5mm}
- .m{gap:0 7mm;padding:4mm 0 1mm;margin-top:3mm}
- .m h2{font-size:14pt;break-after:avoid}
- .mish{font-size:15.5pt;line-height:1.7}
- .rav{padding-right:6mm}.rav .lbl{font-size:9pt}
- .rv{margin-bottom:2mm;orphans:2;widows:2}
- .m.keep{break-inside:avoid}
+ header h1{font-size:28pt}.legend{font-size:9.5pt;margin-bottom:4mm}
+ .m{padding:3.5mm 0 1mm;margin-top:3.5mm}
+ .m h2{font-size:14pt;break-after:avoid;margin-bottom:2mm}
+ .rw{grid-template-columns:minmax(0,46fr) minmax(0,54fr);break-inside:avoid}
+ .rw.solo{grid-template-columns:1fr}
+ .mish{font-size:15.5pt;line-height:1.62;padding-left:6mm}.mish>*{position:static}
+ .rav{padding-right:6mm}
+ .rv{font-size:10.8pt;line-height:1.48;margin-bottom:1.6mm;orphans:2;widows:2}
 }
 '''
 body = ''
 for k in range(1, 12):
-    keep = ''
-    body += '<section class="m%s" id="m%d">\n<h2>משנה %s</h2>\n<div class="mish">\n%s\n</div>\n<div class="rav">\n<div class="lbl">רבי עובדיה מברטנורא</div>\n%s\n</div>\n</section>\n\n' % (keep, k, HEB[k - 1], mish_html[k], rav_html[k])
+    items = mish_html[k]                     # '<div class="ln">' lines and '<div class="gap">' markers
+    lines, gap_before = [], set()
+    for it in items:
+        if 'class="gap"' in it: gap_before.add(len(lines))
+        else: lines.append(it)
+    used_l, used_d, rows = [], [], ''
+    for (a, b), dhs in ROWS[k]:
+        cell = ''
+        for n in range(a, b + 1):
+            if n in gap_before and n != a: cell += '<div class="gap"></div>'
+            cell += lines[n]; used_l.append(n)
+        rv = ''.join(rav_html[k][d] for d in dhs); used_d += dhs
+        stage = ' stage' if (a in gap_before) else ''
+        rows += ('<div class="rw%s"><div class="mish">%s</div><div class="rav">%s</div></div>\n' % (stage, cell, rv)) if rv else ('<div class="rw solo%s"><div class="mish">%s</div></div>\n' % (stage, cell))
+    assert used_l == list(range(len(lines))), (k, used_l, len(lines))
+    assert used_d == list(range(len(rav_html[k]))), (k, used_d, len(rav_html[k]))
+    body += '<section class="m" id="m%d">\n<h2>משנה %s</h2>\n%s</section>\n\n' % (k, HEB[k - 1], rows)
 html = '''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>משנה בבהירות – מגילה פרק א (עם רע״ב)</title>
 <meta name="claude:search" content="משנה בבהירות, מסכת מגילה פרק א, במהלך החדש: המשנה לבדה באות כתר, מסודרת שורה שורה לפי העניין, ולצדה פירוש רבי עובדיה מברטנורא. החלקים בפירוש שמבארים את דברי המשנה עצמה כתובים באות כהה, והטעמים, המקורות והדינים שנוספו מן הגמרא באות בהירה.">
 <style>%s</style></head><body><main>
 <header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק א</div></header>
-<p class="legend">בפירוש הרע״ב: <b>באות כהה</b> – פירוש דברי המשנה עצמה. באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</p>
+<p class="legend">המשנה מימין, ולצד כל חלק שלה פירוש רבי עובדיה מברטנורא עליו. <b>באות כהה</b> – פירוש דברי המשנה עצמה. באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</p>
 %s
 </main>
 <script>try{var K="mishnah-rav-megillah-pos",y=+localStorage.getItem(K);if(y)scrollTo(0,y);addEventListener("scroll",function(){try{localStorage.setItem(K,scrollY)}catch(e){}},{passive:true})}catch(e){}</script>
