@@ -147,4 +147,5 @@ try{{if(window.claude&&window.claude.use)window.claude.use('db').then(function(d
 import nav
 _O={'הראשון':'א','השני':'ב','השלישי':'ג','הרביעי':'ד','החמישי':'ה','השישי':'ו','השביעי':'ז','השמיני':'ח','התשיעי':'ט','העשירי':'י'}
 page=nav.apply(page,'yichud',[('פתיחה','top')]+[('פרק '+_O.get(h.split()[-1],h)+'׳','p'+str(i+1)) for i,h in enumerate(PK)])
+page=page.replace('‡','')
 open('y1/index.html','w',encoding='utf8').write(page); print(n,len(page))
