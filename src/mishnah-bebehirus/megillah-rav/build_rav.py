@@ -136,67 +136,46 @@ header h1{font-family:"Frank Ruhl Libre",serif;font-size:40px;margin:4px 0 0;fon
 header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .legend{font-size:15px;color:var(--lt);text-align:center;margin:8px 0 22px}
 .legend b{color:var(--fg)}
-.m{border-top:3px double var(--line);padding:14px 0 4px;margin-top:14px}
-.m h2{font-family:"Frank Ruhl Libre",serif;font-size:21px;margin:0 0 8px;font-weight:700}
-.rw{display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);align-items:stretch}
-.rw.stage>.mish,.rw.stage>.rav{padding-top:.9em}
-.rw.solo{grid-template-columns:1fr}
-.mish{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:25px;line-height:1.7;padding:.12em 0 .12em 22px}
-.mish>*{position:sticky;top:6px}
+.m{display:flow-root;border-top:3px double var(--line);padding:12px 0 2px;margin-top:12px}
+.m h2{font-family:"Frank Ruhl Libre",serif;font-size:21px;margin:0 0 6px;font-weight:700}
+.mish{float:right;width:fit-content;max-width:54%;margin:0 0 8px 24px;padding:2px 0 10px 22px;border-left:1px solid var(--line);border-bottom:1px solid var(--line);font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:25px;line-height:1.66}
 .mish .ln{padding-right:1.1em;text-indent:-1.1em}
-.mish .gap{height:.6em}
-.rav{border-right:1px solid var(--line);padding:.35em 22px .1em 0}
-.rv{margin:0 0 8px;text-align:justify;font-size:17.5px;line-height:1.55}
+.mish .gap{height:.5em}
+.rv{margin:0 0 6px;text-align:justify;font-size:17.5px;line-height:1.55}
 .dh{font-family:"Frank Ruhl Libre",serif;font-weight:700}
 .dk{font-weight:700}
 .lt{color:var(--lt)}
 @media screen and (max-width:640px){
- .rw{grid-template-columns:1fr}
- .mish{padding-left:0;font-size:23px}.mish>*{position:static}
- .rav{border-right:3px solid var(--line);margin:2px 8px 10px 0;padding:2px 12px 0 0}
+ .mish{float:none;width:auto;max-width:none;margin:0 0 10px;padding:0 0 8px;border-left:0;font-size:23px}
  .rv{font-size:16.5px}
 }
 @page{size:A4;margin:15mm}
 @media print{
- :root{--bg:#fff;--fg:#000;--lt:#4a4a4a;--line:#888}
+ :root{--bg:#fff;--fg:#000;--lt:#4a4a4a;--line:#777}
  body{font-size:11pt;line-height:1.5}
  main{max-width:none;padding:0}
- header h1{font-size:28pt}.legend{font-size:9.5pt;margin-bottom:4mm}
- .m{padding:3.5mm 0 1mm;margin-top:3.5mm}
- .m h2{font-size:14pt;break-after:avoid;margin-bottom:2mm}
- .rw{grid-template-columns:minmax(0,46fr) minmax(0,54fr);break-inside:avoid}
- .rw.solo{grid-template-columns:1fr}
- .mish{font-size:15.5pt;line-height:1.62;padding-left:6mm}.mish>*{position:static}
- .rav{padding-right:6mm}
- .rv{font-size:10.8pt;line-height:1.48;margin-bottom:1.6mm;orphans:2;widows:2}
+ header{padding-bottom:2mm;margin-bottom:1mm}
+ header h1{font-size:24pt;margin:0}header .sub{font-size:13pt}
+ .legend{font-size:9pt;margin:1.5mm 0 2mm}
+ .m{padding:2.5mm 0 0;margin-top:2.5mm;border-top:1.5pt double var(--line)}
+ .m.keep{break-inside:avoid}
+ .m h2{font-size:13pt;break-after:avoid;margin-bottom:1.5mm}
+ .mish{font-size:15pt;line-height:1.58;max-width:52%;margin:0 0 2mm 6mm;padding:0 0 2.5mm 5mm}
+ .mish .gap{height:.4em}
+ .rv{font-size:10.6pt;line-height:1.45;margin-bottom:1.2mm;orphans:2;widows:2}
 }
 '''
 body = ''
 for k in range(1, 12):
-    items = mish_html[k]                     # '<div class="ln">' lines and '<div class="gap">' markers
-    lines, gap_before = [], set()
-    for it in items:
-        if 'class="gap"' in it: gap_before.add(len(lines))
-        else: lines.append(it)
-    used_l, used_d, rows = [], [], ''
-    for (a, b), dhs in ROWS[k]:
-        cell = ''
-        for n in range(a, b + 1):
-            if n in gap_before and n != a: cell += '<div class="gap"></div>'
-            cell += lines[n]; used_l.append(n)
-        rv = ''.join(rav_html[k][d] for d in dhs); used_d += dhs
-        stage = ' stage' if (a in gap_before) else ''
-        rows += ('<div class="rw%s"><div class="mish">%s</div><div class="rav">%s</div></div>\n' % (stage, cell, rv)) if rv else ('<div class="rw solo%s"><div class="mish">%s</div></div>\n' % (stage, cell))
-    assert used_l == list(range(len(lines))), (k, used_l, len(lines))
-    assert used_d == list(range(len(rav_html[k]))), (k, used_d, len(rav_html[k]))
-    body += '<section class="m" id="m%d">\n<h2>משנה %s</h2>\n%s</section>\n\n' % (k, HEB[k - 1], rows)
+    # the Mishnah stays whole, in one block at the top right; the Rav flows beside it and on beneath it
+    body += '<section class="m%s" id="m%d">\n<h2>משנה %s</h2>\n<div class="mish">\n%s\n</div>\n%s\n</section>\n\n' % ('' if k == 2 else ' keep', k, HEB[k - 1], '\n'.join(mish_html[k]), '\n'.join(rav_html[k]))
 html = '''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>משנה בבהירות – מגילה פרק א (עם רע״ב)</title>
 <meta name="claude:search" content="משנה בבהירות, מסכת מגילה פרק א, במהלך החדש: המשנה לבדה באות כתר, מסודרת שורה שורה לפי העניין, ולצדה פירוש רבי עובדיה מברטנורא. החלקים בפירוש שמבארים את דברי המשנה עצמה כתובים באות כהה, והטעמים, המקורות והדינים שנוספו מן הגמרא באות בהירה.">
 <style>%s</style></head><body><main>
 <header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק א</div></header>
-<p class="legend">המשנה מימין, ולצד כל חלק שלה פירוש רבי עובדיה מברטנורא עליו. <b>באות כהה</b> – פירוש דברי המשנה עצמה. באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</p>
+<p class="legend">המשנה בראש, ופירוש רבי עובדיה מברטנורא סביבה. <b>באות כהה</b> – פירוש דברי המשנה עצמה. באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</p>
 %s
 </main>
 <script>try{var K="mishnah-rav-megillah-pos",y=+localStorage.getItem(K);if(y)scrollTo(0,y);addEventListener("scroll",function(){try{localStorage.setItem(K,scrollY)}catch(e){}},{passive:true})}catch(e){}</script>
