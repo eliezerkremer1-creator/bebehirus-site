@@ -1,0 +1,85 @@
+# -*- coding: utf-8 -*-
+# משנה בבהירות – עימוד ההדפסה: בכל עמוד המשניות עם הביאור למעלה, והרע"ב שלהן למטה בשני טורים
+# (כמו הערות בספר). העמודים מתמלאים: רע"ב שלא נכנס ממשיך בתחתית העמוד הבא.
+# Usage: python3 make_print.py   (reads index.html, writes print.html; then Chrome prints it to PDF)
+import io, re
+s = io.open('index.html', encoding='utf8').read()
+HEB = ['א','ב','ג','ד','ה','ו','ז','ח','ט','י','יא']
+items = []
+for k in range(1, 12):
+    sec = re.search(r'<section class="m" id="m%d">(.*?)</section>' % k, s, re.S).group(1)
+    guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
+    rav = re.findall(r'<p class="rv">(.*?)</p>', sec, re.S)
+    g = '<div class="mm"><p class="guf"><span class="num">משנה %s.</span> %s</p></div>' % (HEB[k-1], guf)
+    r = ''.join('<p class="rv">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
+    items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
+fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
+html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – מגילה פרק א</title><style>
+%s
+@page{size:A4;margin:14mm 15mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
+#src{position:absolute;visibility:hidden;width:180mm}
+.page{width:180mm;height:268mm;display:flex;flex-direction:column;break-after:page;overflow:hidden}
+.page.last{height:auto;break-after:auto}
+.hd{text-align:center;border-bottom:1pt solid #000;padding-bottom:2mm;margin-bottom:2mm}
+.hd .bsd{font-size:8pt;text-align:left;color:#444}
+.hd h1{font-family:"Frank Ruhl Libre",serif;font-size:24pt;margin:0;font-weight:700}
+.hd .sub{font-family:"Frank Ruhl Libre",serif;font-size:13pt}
+.hd .lg{font-size:8.6pt;color:#444;margin-top:1.5mm}
+.rh{font-family:"Frank Ruhl Libre",serif;font-size:9pt;color:#444;display:flex;justify-content:space-between;border-bottom:.6pt solid #777;padding-bottom:1mm;margin-bottom:2mm}
+.top{flex:0 0 auto}
+.sp{flex:1 1 auto}
+.bot{flex:0 0 auto;border-top:1pt solid #000;padding-top:1.8mm;column-count:2;column-gap:7mm;column-rule:.5pt solid #999}
+.guf{margin:0 0 2.2mm;text-align:justify;line-height:1.58}
+.guf b{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:15pt}
+.guf .g{font-size:11.5pt}
+.num{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:10.5pt;color:#444}
+.rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:1.4}
+.rv.cut{text-align-last:justify;margin-bottom:0}
+.mk{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:9pt;border:.5pt solid #000;padding:0 1.2mm;margin-left:.8mm}
+.dh{font-family:"Frank Ruhl Libre",serif;font-weight:700}
+.dk{font-weight:700}
+.lt{color:#4a4a4a}
+</style></head><body>
+<div id="src">%s</div>
+<div id="out"></div>
+<script>
+(async function(){
+ await document.fonts.ready;
+ for (const f of ['700 15pt "Keter YG"','400 11pt "David Libre"','700 11pt "David Libre"','700 11pt "Frank Ruhl Libre"']) { try{ await document.fonts.load(f,'אבג'); }catch(e){} }
+ const out=document.getElementById('out'), its=[...document.querySelectorAll('#src .it')];
+ const HEAD='<div class="hd"><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק א</div><div class="lg">למעלה המשנה עם ביאור משולב מדברי רבי עובדיה מברטנורא; למטה פירושו במלואו: <b>באות כהה</b> – פירוש דברי המשנה עצמה, באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</div></div>';
+ let carry=[], i=0, n=0, pages=[];
+ function newPage(){ n++; const p=document.createElement('div'); p.className='page';
+  p.innerHTML=(n==1?HEAD:'<div class="rh"><span>משנה בבהירות</span><span>מגילה · פרק א</span></div>')+'<div class="top"></div><div class="sp"></div><div class="bot"></div>';
+  out.appendChild(p); pages.push(p); return p; }
+ function over(p){ const H=p.clientHeight; let h=0; for(const c of p.children){ if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height + (parseFloat(getComputedStyle(c).marginBottom)||0); } return h>H-1; }
+ function points(par){ const w=document.createTreeWalker(par,NodeFilter.SHOW_TEXT), pts=[]; let t; while(t=w.nextNode()){ for(let j=0;j<t.data.length;j++) if(t.data[j]==' ') pts.push([t,j]); } return pts; }
+ function splitAt(par,k){ const pts=points(par); const r=document.createRange(); r.setStart(par,0); r.setEnd(pts[k][0],pts[k][1]); const a=par.cloneNode(false); a.appendChild(r.extractContents()); a.classList.add('cut'); return a; }
+ function tryPara(p,bot,par){ // returns true if whole paragraph placed; else places the largest prefix (if any) and leaves the rest in par
+  bot.appendChild(par); if(!over(p)) return true; bot.removeChild(par);
+  const N=points(par).length; let lo=0, hi=N-1, best=-1;
+  while(lo<=hi){ const mid=(lo+hi)>>1; const c=par.cloneNode(true); const a=splitAt(c,mid); bot.appendChild(a); const ok=!over(p); bot.removeChild(a); if(ok){best=mid;lo=mid+1}else hi=mid-1; }
+  if(best>=12){ const a=splitAt(par,best); bot.appendChild(a); const mk=par.querySelector('.mk'); }
+  return false; }
+ while(i<its.length || carry.length){
+  const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot'); let full=false;
+  while(carry.length && !full){ if(tryPara(p,bot,carry[0])) carry.shift(); else full=true; }
+  while(!full && i<its.length){
+   const g=its[i].querySelector('.mm'), rr=[...its[i].querySelectorAll('.rr > .rv')];
+   top.appendChild(g);
+   const probe=document.createElement('p'); probe.className='rv'; probe.innerHTML='א<br>א<br>א'; bot.appendChild(probe);
+   const bad=over(p); bot.removeChild(probe);
+   if(bad && (top.children.length>1 || bot.children.length)){ top.removeChild(g); its[i].insertBefore(g,its[i].firstChild); full=true; break; }
+   i++; carry=rr;
+   while(carry.length && !full){ if(tryPara(p,bot,carry[0])) carry.shift(); else full=true; }
+  }
+  if(!bot.children.length) bot.style.display='none';
+ }
+ const last=pages[pages.length-1]; last.classList.add('last');
+ document.getElementById('src').remove(); document.title='ready';
+})();
+</script></body></html>''' % (fonts, '\n'.join(items))
+io.open('print.html', 'w', encoding='utf8').write(html)
+print('ok')
