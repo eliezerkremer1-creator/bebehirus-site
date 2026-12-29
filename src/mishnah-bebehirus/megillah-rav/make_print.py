@@ -11,7 +11,7 @@ for k in range(1, 12):
     guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
     rav = re.findall(r'<p class="rv">(.*?)</p>', sec, re.S)
     g = '<div class="mm"><p class="guf"><span class="num">משנה %s.</span> %s</p></div>' % (HEB[k-1], guf)
-    r = ''.join('<p class="rv">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
+    r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
     items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
 fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
 html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – מגילה פרק א</title><style>
@@ -38,6 +38,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:1.4}
 .rv.cut{text-align-last:justify;margin-bottom:0}
 .mk{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:9pt;border:.5pt solid #000;padding:0 1.2mm;margin-left:.8mm}
+.mk.ct{font-weight:400;font-size:8.2pt}
 .dh{font-family:"Frank Ruhl Libre",serif;font-weight:700}
 .dk{font-weight:700}
 .lt{color:#4a4a4a}
@@ -65,6 +66,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
   return false; }
  while(i<its.length || carry.length){
   const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot'); let full=false;
+  if(carry.length && !carry[0].querySelector('.mk')){ const m=document.createElement('span'); m.className='mk ct'; m.textContent='המשך משנה '+carry[0].dataset.m; carry[0].insertBefore(document.createTextNode(' '),carry[0].firstChild); carry[0].insertBefore(m,carry[0].firstChild); }
   while(carry.length && !full){ if(tryPara(p,bot,carry[0])) carry.shift(); else full=true; }
   while(!full && i<its.length){
    const g=its[i].querySelector('.mm'), rr=[...its[i].querySelectorAll('.rr > .rv')];
