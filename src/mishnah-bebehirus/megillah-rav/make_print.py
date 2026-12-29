@@ -14,9 +14,10 @@ for k in range(1, 12):
     g = '<div class="mm"><p class="guf"><span class="num">משנה %s.</span> %s</p><p class="rt">%s</p></div>' % (HEB[k-1], guf, rtx)
     r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
     items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
+tails = []
 for xid in ('rtp', 'chz'):
     x = re.search(r'<section class="x" id="%s">(.*?)</section>' % xid, s, re.S).group(1)
-    items.append('<div class="it"><div class="mm xx">%s</div><div class="rr"></div></div>' % x)
+    tails.append('<div class="tail xx">%s</div>' % x)
 fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
 html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – מגילה פרק א</title><style>
 %s
@@ -42,7 +43,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .rt{margin:0 0 2.6mm;font-family:"Frank Ruhl Libre",serif;font-size:10pt;letter-spacing:.05em;line-height:1.5;text-align:justify}
 .rtl{font-size:7.2pt;letter-spacing:0;color:#444;border:.5pt solid #777;padding:0 1.2mm;margin-left:1mm}
 .rtn{font-weight:700;border:.5pt solid #000;padding:0 1mm;letter-spacing:0;font-size:8.2pt}
-.xx{border-top:1.2pt double #777;padding-top:2mm;margin-top:1mm}
+.xx{border-top:1.2pt double #777;padding-top:2mm;margin-top:3mm;flex:0 0 auto}
 .xx h2{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
 .mam{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:14pt;font-weight:700;margin:1mm 0 3mm}
 .mam .src{font-weight:400;font-size:9pt;color:#444}
@@ -93,9 +94,14 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
   }
   if(!bot.children.length) bot.style.display='none';
  }
+ // after the last Rav: the rashei teivos of the whole perek, then the chazara chart; each goes under the Rav if it fits, else on a new page
+ for(const t of [...document.querySelectorAll('#tails .tail')]){
+  let pg=pages[pages.length-1]; pg.appendChild(t);
+  if(over(pg)){ pg.removeChild(t); pg=newPage(); pg.querySelector('.bot').style.display='none'; pg.insertBefore(t,pg.querySelector('.sp')); }
+ }
  const last=pages[pages.length-1]; last.classList.add('last');
  document.getElementById('src').remove(); document.title='ready';
 })();
-</script></body></html>''' % (fonts, '\n'.join(items))
+</script></body></html>''' % (fonts, '\n'.join(items) + '<div id="tails">' + ''.join(tails) + '</div>')
 io.open('print.html', 'w', encoding='utf8').write(html)
 print('ok')
