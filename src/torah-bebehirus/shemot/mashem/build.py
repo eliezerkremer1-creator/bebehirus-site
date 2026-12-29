@@ -22,6 +22,8 @@ h3{font-family:AS;font-weight:700;font-size:FHpt;color:#1f2a44;margin:2mm 0 .6mm
 p{font-size:FZpt;line-height:1.45;text-align:justify;margin:0 0 1.2mm}
 .q{margin:.8mm 6mm 1.2mm;padding:.4mm 3.5mm;border-right:1.5pt solid #9a7b2f;font-size:FZpt;line-height:1.43;color:#222;text-align:justify}
 .sep{border:0;border-top:.6pt solid #9a7b2f;margin:3mm 25mm 3mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;align-items:start}
+.flow{column-count:2;column-gap:8mm;column-fill:balance}.flow h2{break-after:avoid;margin-top:0 !important;padding-top:3mm}.flow .def{break-after:avoid;break-before:avoid}
 .ft{position:absolute;bottom:10.5mm;left:0;right:0;text-align:center;font-family:AS;font-size:9pt;color:#1f2a44}
 '''
 for k,v in {'FRH4':FD%('hebrew','400'),'FRL4':FD%('latin','400'),'FRH7':FD%('hebrew','700'),'FRL7':FD%('latin','700'),'ASH4':FA%('hebrew','400'),'ASL4':FA%('latin','400'),'ASH7':FA%('hebrew','700'),'ASL7':FA%('latin','700'),'SUEZ':FS}.items(): css=css+'.def{font-family:AS;font-size:calc(var(--f)*.85pt);color:#333;margin:.5mm 0 1mm}'
@@ -31,7 +33,8 @@ ft='<div class="ft">%s</div>'
 F='התירוצים – בדף התירוצים'
 S='<hr class="sep">'
 EM='לקבלת הגיליון בכל שבוע בדוא״ל: <span dir="ltr">bebehirus@gmail.com</span>'
-pages=[('q',top('',True)+P+S1+S2),('q',top('')+S3+S4+S5+ft%EM)]
+C=lambda r,l:'<div class="cols"><div>%s</div><div>%s</div></div>'%(r,l)
+pages=[('q',top('',True)+P+C(S1,S2)),('q',top('')+'<div class="flow">'+S3+S4+S5+'</div>'+ft%EM)]
 body=''
 FS=[float(sys.argv[1]),float(sys.argv[2])]
 for i,(k,h) in enumerate(pages):
