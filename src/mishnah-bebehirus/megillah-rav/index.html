@@ -39,16 +39,17 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
  header{padding-bottom:2mm;margin-bottom:1mm}
  header h1{font-size:24pt;margin:0}header .sub{font-size:13pt}
  .legend{font-size:9pt;margin:1.5mm 0 2mm}
- .m{padding:2.5mm 0 0;margin-top:2.5mm;border-top:1.5pt double var(--line)}
- .m.keep{break-inside:avoid}
- .m h2{font-size:13pt;break-after:avoid;margin-bottom:1.5mm}
- .mish{font-size:15pt;line-height:1.58;max-width:52%;margin:0 0 2mm 6mm;padding:0 0 2.5mm 5mm}
- .mish .gap{height:.4em}
- .rv{font-size:10.6pt;line-height:1.45;margin-bottom:1.2mm;orphans:2;widows:2}
+ .cols{column-count:2;column-gap:9mm;column-rule:.6pt solid var(--line);column-fill:balance}
+ .m{display:block;padding:0;margin:0 0 3.5mm;border-top:0}
+ .m h2{font-size:12pt;break-after:avoid;margin:0 0 .8mm;border-bottom:1.2pt double var(--line);padding-bottom:.6mm}
+ .mish{float:none;width:auto;max-width:none;margin:0 0 1.6mm;padding:0 0 1.4mm;border-left:0;border-bottom:.6pt solid var(--line);font-size:15pt;line-height:1.5;break-inside:avoid}
+ .mish .gap{height:.32em}
+ .rv{font-size:10.6pt;line-height:1.42;margin-bottom:1mm;orphans:2;widows:2}
 }
 </style></head><body><main>
 <header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק א</div></header>
-<p class="legend">המשנה בראש, ופירוש רבי עובדיה מברטנורא סביבה. <b>באות כהה</b> – פירוש דברי המשנה עצמה. באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</p>
+<p class="legend">המשנה בראש, ופירוש רבי עובדיה מברטנורא עמה. <b>באות כהה</b> – פירוש דברי המשנה עצמה. באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</p>
+<div class="cols">
 <section class="m keep" id="m1">
 <h2>משנה א</h2>
 <div class="mish">
@@ -253,7 +254,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <p class="rv"><b class="dh">יש אחריה היתר.</b> <span class="dk">כשחרבה שילה הותרו הבמות</span>.</p>
 </section>
 
-
+</div>
 </main>
 <script>try{var K="mishnah-rav-megillah-pos",y=+localStorage.getItem(K);if(y)scrollTo(0,y);addEventListener("scroll",function(){try{localStorage.setItem(K,scrollY)}catch(e){}},{passive:true})}catch(e){}</script>
 </body></html>
