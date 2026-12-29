@@ -183,6 +183,15 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .guf{margin:0 0 12px;text-align:justify;line-height:1.75}
 .guf b{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:25px}
 .guf .g{font-size:19px}
+.rt{margin:0 0 12px;font-family:"Frank Ruhl Libre",serif;font-size:17px;letter-spacing:.06em;line-height:1.7;color:var(--fg)}
+.rtl{font-size:12px;letter-spacing:0;color:var(--lt);border:1px solid var(--line);padding:0 6px;margin-left:6px}
+.rtn{font-weight:700;border:1px solid var(--fg);padding:0 5px;letter-spacing:0;font-size:13px}
+.x{border-top:3px double var(--line);padding:12px 0 2px;margin-top:14px}
+.x h2{font-family:"Frank Ruhl Libre",serif;font-size:21px;margin:0 0 6px;font-weight:700}
+.mam{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:21px;font-weight:700;margin:6px 0 12px}
+.mam .src{font-weight:400;font-size:14px;color:var(--lt)}
+.grid{display:grid;grid-template-columns:repeat(17,1fr);gap:4px;direction:rtl}
+.grid .c{border:1px solid var(--fg);aspect-ratio:1;display:flex;align-items:flex-start;justify-content:flex-start;font-size:9px;color:var(--lt);padding:1px 2px}
 .rav{border-top:1px solid var(--line);padding-top:8px}
 .rav::before{content:"רבי עובדיה מברטנורא";display:block;font-family:"Frank Ruhl Libre",serif;font-size:13px;color:var(--lt);margin-bottom:4px}
 .rv{margin:0 0 5px;text-align:justify;font-size:16.5px;line-height:1.5}
@@ -201,6 +210,8 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
  .m h2{font-size:12pt;break-after:avoid;margin:0 0 1mm}
  .guf{line-height:1.6;margin-bottom:2mm;orphans:2;widows:2}
  .guf b{font-size:15pt}.guf .g{font-size:11.5pt}
+ .rt{font-size:10.5pt;margin-bottom:2mm}.rtl{font-size:7.5pt}.rtn{font-size:8.5pt}
+ .x{padding:2mm 0 0;margin-top:3mm;border-top:1.5pt double var(--line);break-inside:avoid}.x h2{font-size:12pt}.mam{font-size:14pt}.grid .c{font-size:6pt}
  .rav{column-count:2;column-gap:7mm;padding-top:1.5mm;border-top:.6pt solid var(--line)}
  .rav::before{display:none}
  .rv{font-size:9.8pt;line-height:1.4;margin-bottom:.8mm;orphans:2;widows:2}
@@ -218,10 +229,24 @@ def guf(k):
         pos = end
     if t[pos:].strip(): out += '<b>%s</b>' % t[pos:].strip()
     return out
+def rt(k):
+    # rashei teivos of the whole Mishnah, for chazara be'al peh: the first letter of every word, the Mishnah's own punctuation kept
+    t = re.sub(u'[\u0591-\u05c7]', '', mish_run[k]).replace(u'\u05be', ' ')
+    out = []
+    for w in t.split():
+        pre = '(' if w.startswith('(') else ''
+        m = re.search(u'[\u05d0-\u05ea]', w)
+        if not m: continue
+        suf = ''.join(c for c in w[m.start():] if c in ',.)')
+        out.append(pre + m.group(0) + suf)
+    return ' '.join(out)
 body = ''
 for k in range(1, 12):
-    # top: the Mishnah in one piece with the biur woven in; beneath: the whole Rav, the explaining parts darker
-    body += '<section class="m" id="m%d">\n<h2>משנה %s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n\n' % (k, HEB[k - 1], guf(k), '\n'.join(rav_html[k]))
+    # top: the Mishnah in one piece with the biur woven in, then its rashei teivos; beneath: the whole Rav, the explaining parts darker
+    body += '<section class="m" id="m%d">\n<h2>משנה %s</h2>\n<p class="guf">%s</p>\n<p class="rt"><span class="rtl">ראשי תיבות</span> %s</p>\n<div class="rav">\n%s\n</div>\n</section>\n\n' % (k, HEB[k - 1], guf(k), rt(k), '\n'.join(rav_html[k]))
+body += '<section class="x" id="rtp">\n<h2>ראשי תיבות של כל הפרק</h2>\n<p class="rt all">%s</p>\n</section>\n\n' % ' '.join('<span class="rtn">%s</span> %s' % (HEB[k - 1], rt(k)) for k in range(1, 12))
+# the chazara chart (its place is the end of the masechta): 101 boxes, under the ma'amar Chazal (Chagiga 9b, checked in the Gemara text)
+body += '<section class="x" id="chz">\n<h2>חזרות</h2>\n<p class="mam">״אינו דומה שונה פרקו מאה פעמים לשונה פרקו מאה ואחד״ <span class="src">(חגיגה ט:)</span></p>\n<div class="grid">%s</div>\n</section>\n\n' % ''.join('<span class="c">%d</span>' % n for n in range(1, 102))
 html = '''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>משנה בבהירות – מגילה פרק א (עם רע״ב)</title>

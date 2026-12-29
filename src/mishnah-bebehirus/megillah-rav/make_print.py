@@ -10,9 +10,13 @@ for k in range(1, 12):
     sec = re.search(r'<section class="m" id="m%d">(.*?)</section>' % k, s, re.S).group(1)
     guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
     rav = re.findall(r'<p class="rv">(.*?)</p>', sec, re.S)
-    g = '<div class="mm"><p class="guf"><span class="num">משנה %s.</span> %s</p></div>' % (HEB[k-1], guf)
+    rtx = re.search(r'<p class="rt">(.*?)</p>', sec, re.S).group(1)
+    g = '<div class="mm"><p class="guf"><span class="num">משנה %s.</span> %s</p><p class="rt">%s</p></div>' % (HEB[k-1], guf, rtx)
     r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
     items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
+for xid in ('rtp', 'chz'):
+    x = re.search(r'<section class="x" id="%s">(.*?)</section>' % xid, s, re.S).group(1)
+    items.append('<div class="it"><div class="mm xx">%s</div><div class="rr"></div></div>' % x)
 fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
 html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – מגילה פרק א</title><style>
 %s
@@ -34,6 +38,16 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .guf{margin:0 0 2.2mm;text-align:justify;line-height:1.58}
 .guf b{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:15pt}
 .guf .g{font-size:11.5pt}
+.guf{margin-bottom:.6mm}
+.rt{margin:0 0 2.6mm;font-family:"Frank Ruhl Libre",serif;font-size:10pt;letter-spacing:.05em;line-height:1.5;text-align:justify}
+.rtl{font-size:7.2pt;letter-spacing:0;color:#444;border:.5pt solid #777;padding:0 1.2mm;margin-left:1mm}
+.rtn{font-weight:700;border:.5pt solid #000;padding:0 1mm;letter-spacing:0;font-size:8.2pt}
+.xx{border-top:1.2pt double #777;padding-top:2mm;margin-top:1mm}
+.xx h2{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
+.mam{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:14pt;font-weight:700;margin:1mm 0 3mm}
+.mam .src{font-weight:400;font-size:9pt;color:#444}
+.grid{display:grid;grid-template-columns:repeat(17,1fr);gap:1mm}
+.grid .c{border:.6pt solid #000;height:9.4mm;font-size:6pt;color:#555;padding:.3mm .6mm}
 .num{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:10.5pt;color:#444}
 .rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:1.4}
 .rv.cut{text-align-last:justify;margin-bottom:0}

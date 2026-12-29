@@ -23,6 +23,15 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .guf{margin:0 0 12px;text-align:justify;line-height:1.75}
 .guf b{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:25px}
 .guf .g{font-size:19px}
+.rt{margin:0 0 12px;font-family:"Frank Ruhl Libre",serif;font-size:17px;letter-spacing:.06em;line-height:1.7;color:var(--fg)}
+.rtl{font-size:12px;letter-spacing:0;color:var(--lt);border:1px solid var(--line);padding:0 6px;margin-left:6px}
+.rtn{font-weight:700;border:1px solid var(--fg);padding:0 5px;letter-spacing:0;font-size:13px}
+.x{border-top:3px double var(--line);padding:12px 0 2px;margin-top:14px}
+.x h2{font-family:"Frank Ruhl Libre",serif;font-size:21px;margin:0 0 6px;font-weight:700}
+.mam{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:21px;font-weight:700;margin:6px 0 12px}
+.mam .src{font-weight:400;font-size:14px;color:var(--lt)}
+.grid{display:grid;grid-template-columns:repeat(17,1fr);gap:4px;direction:rtl}
+.grid .c{border:1px solid var(--fg);aspect-ratio:1;display:flex;align-items:flex-start;justify-content:flex-start;font-size:9px;color:var(--lt);padding:1px 2px}
 .rav{border-top:1px solid var(--line);padding-top:8px}
 .rav::before{content:"רבי עובדיה מברטנורא";display:block;font-family:"Frank Ruhl Libre",serif;font-size:13px;color:var(--lt);margin-bottom:4px}
 .rv{margin:0 0 5px;text-align:justify;font-size:16.5px;line-height:1.5}
@@ -41,6 +50,8 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
  .m h2{font-size:12pt;break-after:avoid;margin:0 0 1mm}
  .guf{line-height:1.6;margin-bottom:2mm;orphans:2;widows:2}
  .guf b{font-size:15pt}.guf .g{font-size:11.5pt}
+ .rt{font-size:10.5pt;margin-bottom:2mm}.rtl{font-size:7.5pt}.rtn{font-size:8.5pt}
+ .x{padding:2mm 0 0;margin-top:3mm;border-top:1.5pt double var(--line);break-inside:avoid}.x h2{font-size:12pt}.mam{font-size:14pt}.grid .c{font-size:6pt}
  .rav{column-count:2;column-gap:7mm;padding-top:1.5mm;border-top:.6pt solid var(--line)}
  .rav::before{display:none}
  .rv{font-size:9.8pt;line-height:1.4;margin-bottom:.8mm;orphans:2;widows:2}
@@ -51,6 +62,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m1">
 <h2>משנה א</h2>
 <p class="guf"><b>מְגִלָּה נִקְרֵאת בְּאַחַד עָשָׂר, בִּשְׁנֵים עָשָׂר, בִּשְׁלשָׁה עָשָׂר, בְּאַרְבָּעָה עָשָׂר, בַּחֲמִשָּׁה עָשָׂר</b> <span class="g">– פעמים בזה ופעמים בזה –</span> <b> לֹא פָּחוֹת וְלֹא יוֹתֵר. כְּרַכִּין הַמֻּקָּפִין חוֹמָה מִימוֹת יְהוֹשֻׁעַ בִּן נוּן</b> <span class="g">– אף על פי שאין להם חומה עכשיו –</span> <b> קוֹרִין בַּחֲמִשָּׁה עָשָׂר. כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת, קוֹרִין בְּאַרְבָּעָה עָשָׂר</b> <span class="g">– והרי הכל בכלל, והיכן נמצא עוד אחד עשר, שנים עשר ושלושה עשר? –</span> <b> אֶלָּא שֶׁהַכְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה</b> <span class="g">– יום שני בשבת שלפני ארבעה עשר, או חמישי בשבת, שהכפרים מתכנסים בעיירות למשפט, לפי שבית דין יושבים בשני ובחמישי בתקנת עזרא; או לשמוע קריאת התורה, והכפרים אינם בקיאים כל כך לקרות, וצריכים שיקראנה להם אחד מבני העיר.</span> </p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> מ נ ב ע, ב ע, ב ע, ב ע, ב ע, ל פ ו י. כ ה ח מ י ב נ, ק ב ע. כ ו ג, ק ב ע, א ש מ ל ה.</p>
 <div class="rav">
 <p class="rv"><b class="dh">מגילה נקראת באחד עשר בשנים עשר.</b> <span class="dk">פעמים בזה ופעמים בזה כדמפרש ואזיל</span>.</p>
 <p class="rv"><b class="dh">מימות יהושע בן נון קורין בט''ו.</b> <span class="lt">דכתיב (אסתר ט') על כן היהודים הפרזים עושים את יום י''ד, ומדפרזים בי''ד ש''מ דמוקפין בט''ו. ומימות יהושע, נפקא לן ג''ש מפרזי פרזי, כתיב הכא היהודים הפרזים וכתיב התם (דברים ג') לבד מערי הפרזי, מה להלן מימות יהושע אף כאן מימות יהושע. </span><span class="dk">ותקנו שהכרכים המוקפים חומה מימות יהושע אע''פ שאין להם חומה עכשיו יקראו בט''ו כמו שושן</span><span class="lt">, כדי לחלוק כבוד לא''י שהיתה חרבה בימי מרדכי ואסתר, כדי שיהיו קורין כבני שושן ויחשבו כאילו הם כרכים המוקפים אע''פ שהם עתה חרבין, ויהיה זכרון לא''י בנס זה. ולפי שיהושע התחיל להלחם בעמלק תחלה וכתיב (שמות י''ז) כתוב זאת זכרון בספר ושים באזני יהושע, לפיכך הזכירו מימות יהושע</span>.</p>
@@ -61,6 +73,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m2">
 <h2>משנה ב</h2>
 <p class="guf"><b>כֵּיצַד, חָל לִהְיוֹת יוֹם אַרְבָּעָה עָשָׂר בַּשֵּׁנִי, כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַּיּוֹם, וּמֻקָפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת בַּשְּׁלִישִׁי אוֹ בָּרְבִיעִי, כְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה, וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַּיּוֹם, וּמֻקָּפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת בַּחֲמִישִׁי, כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַּיּוֹם, וּמֻקָּפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת עֶרֶב שַׁבָּת, כְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה, וַעֲיָרוֹת גְּדוֹלוֹת וּמֻקָּפוֹת חוֹמָה קוֹרִין בּוֹ בַּיּוֹם</b> <span class="g">– שאין קריאת מגילה בשבת.</span> <b> חָל לִהְיוֹת בַּשַּׁבָּת, כְּפָרִים וַעֲיָרוֹת גְּדוֹלוֹת מַקְדִּימִין וְקוֹרִין לְיוֹם הַכְּנִיסָה, וּמֻקָפוֹת חוֹמָה לְמָחָר. חָל לִהְיוֹת אַחַר הַשַּׁבָּת, כְּפָרִים מַקְדִּימִין לְיוֹם הַכְּנִיסָה</b> <span class="g">– שהוא אחד עשר –</span> <b>וַעֲיָרוֹת גְּדוֹלוֹת קוֹרִין בּוֹ בַּיּוֹם, וּמֻקָפוֹת חוֹמָה לְמָחָר.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> כ, ח ל י א ע ב, כ ו ג ק ב ב, ו ח ל. ח ל ב א ב, כ מ ל ה, ו ג ק ב ב, ו ח ל. ח ל ב, כ ו ג ק ב ב, ו ח ל. ח ל ע ש, כ מ ל ה, ו ג ו ח ק ב ב. ח ל ב, כ ו ג מ ו ל ה, ו ח ל. ח ל א ה, כ מ ל ה, ו ג ק ב ב, ו ח ל.</p>
 <div class="rav">
 <p class="rv"><b class="dh">חל להיות.</b> <span class="dk">י''ד. בע''ש. עיירות ומוקפין קורין בו ביום, שאין קריאת מגילה בשבת</span><span class="lt">, גזירה שמא יטלנה בידו ויעבירנה ד' אמות ברשות הרבים, ואם יאחרנה עד אחד בשבת הוה ליה י''ו, ואמר קרא ולא יעבור. ואע''פ שבני הכרכים קורין המגילה בי''ד כשחל ט''ו להיות בשבת, מ''מ אין קורין ויבא עמלק אלא בשבת שהוא יום ט''ו, ומפטירים פקדתי, ושואלין ודורשין בהלכות פורים כל אותה שבת. וסעודת פורים אית דאמרי דעבדי לה ביום י''ד שבו קורין את המגילה, ואית דאמרי דמאחרין אותה לאחר השבת. והכי משמע בירושלמי דסעודת פורים שחל להיות בשבת מאחרין ולא מקדימין. ולכ''ע אין עושים אותה בשבת</span>.</p>
 <p class="rv"><b class="dh">חל להיות.</b> <span class="dk">י''ד. באחד בשבת כפרים מקדימין ליום הכניסה. דה''ל י''א.</span><span class="lt"> וה''מ שהקילו חכמים לבני הכפרים להקדים ליום הכניסה, בזמן שישראל שרויין על אדמתן ושלוחי בית דין יוצאים להודיע מתי קידשו ב''ד החדש ומתי הפסח נקבע. אבל בזמן הזה שהעם מסתכלין בקריאת המגילה ומונים ממנה שלשים יום לפסח, אם יקדימו הכפרים קריאתן הרי יעשו הפסח לסוף ל' יום של קריאה, ונמצאו אוכלין חמץ בימים אחרונים של פסח, לפיכך אין קורין אותה אלא בזמנה</span>.</p>
@@ -70,6 +83,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m3">
 <h2>משנה ג</h2>
 <p class="guf"><b>אֵיזוֹ הִיא עִיר גְּדוֹלָה, כָּל שֶׁיֵּשׁ בָּהּ עֲשָׂרָה בַּטְלָנִים</b> <span class="g">– של בית הכנסת, שבטלים ממלאכתן ונזונים משל צבור, כדי להיות מצויין תמיד בשעת התפילה בבית הכנסת.</span> <b> פָּחוּת מִכָּאן, הֲרֵי זֶה כְּפָר. בְּאֵלּוּ אָמְרוּ</b> <span class="g">– בזמנים של מגילה –</span> <b> מַקְדִּימִין וְלֹא מְאַחֲרִין</b> <span class="g">– אם חל זמן קריאתה בשבת.</span> <b> אֲבָל זְמַן עֲצֵי כֹּהֲנִים</b> <span class="g">– והעם, שהיו משפחות לישראל שקבועים להם ימים בכל שנה להביא עצים למקדש לצורך המערכה, ומביאין עמהם עולות נדבה –</span> <b> וְתִשְׁעָה בְּאָב וַחֲגִיגָה</b> <span class="g">– שלמי חגיגה של יום טוב –</span> <b> וְהַקְהֵל</b> <span class="g">– את העם, שהיה המלך קורא בספר משנה תורה, וכל העם חייבין לבא ולהביא את טפם –</span> <b> מְאַחֲרִין וְלֹא מַקְדִּימִין</b> <span class="g">– אם חל אחד מהן להיות בשבת, דוחין אותו למחר.</span> <b>אַף עַל פִּי שֶׁאָמְרוּ מַקְדִּימִין (וְלֹא מְאַחֲרִין), מֻתָּרִין בְּהֶסְפֵּד וּבְתַעֲנִיּוֹת וּמַתָּנוֹת לָאֶבְיוֹנִים. אָמַר רַבִּי יְהוּדָה, אֵימָתַי, מְקוֹם שֶׁנִּכְנָסִין בַּשֵּׁנִי וּבַחֲמִישִׁי. אֲבָל מְקוֹם שֶׁאֵין נִכְנָסִין לֹא בַּשֵּׁנִי וְלֹא בַּחֲמִישִׁי, אֵין קוֹרִין אוֹתָהּ, אֶלָּא בִּזְמַנָּהּ.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ה ע ג, כ ש ב ע ב. פ מ, ה ז כ. ב א, מ ו מ. א ז ע כ ו ב ו ו, מ ו מ. א ע פ ש מ (ו מ), מ ב ו ו ל. א ר י, א, מ ש ב ו. א מ ש נ ל ב ו ב, א ק א, א ב.</p>
 <div class="rav">
 <p class="rv"><b class="dh">עשרה בטלנין.</b> <span class="dk">של בית הכנסת, שבטלים ממלאכתן ונזונים משל צבור כדי להיות מצויין תמיד בשעת התפילה בבהכ''נ</span>.</p>
 <p class="rv"><b class="dh">באלו אמרו.</b> <span class="dk">בזמנים של מגילה אמרו מקדימין אם חל זמן קריאתה בשבת</span>.</p>
@@ -83,6 +97,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m4">
 <h2>משנה ד</h2>
 <p class="guf"><b>קָרְאוּ אֶת הַמְּגִלָּה בַּאֲדָר הָרִאשׁוֹן וְנִתְעַבְּרָה הַשָּׁנָה, קוֹרִין אוֹתָהּ בַּאֲדָר הַשֵּׁנִי, אֵין בֵּין</b> <span class="g">– ארבעה עשר וחמשה עשר של –</span> <b>אֲדָר הָרִאשׁוֹן לַאֲדָר הַשֵּׁנִי אֶלָּא קְרִיאַת הַמְּגִלָּה וּמַתָּנוֹת לָאֶבְיוֹנִים.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> ק א ה ב ה ו ה, ק א ב ה, א ב א ה ל ה א ק ה ו ל.</p>
 <div class="rav">
 <p class="rv"><b class="dh">אין בין אדר ראשון לאדר שני וכו'.</b> <span class="dk">הכי קאמר אין בין ארבעה עשר וחמשה עשר של אדר ראשון לארבעה עשר וחמשה עשר של אדר שני, אלא מקרא מגילה ומתנות לאביונים</span><span class="lt">, הא לענין הספד ותענית זה וזה שוין</span>.</p>
 </div>
@@ -91,6 +106,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m5">
 <h2>משנה ה</h2>
 <p class="guf"><b>אֵין בֵּין יוֹם טוֹב לַשַּׁבָּת, אֶלָּא אֹכֶל נֶפֶשׁ בִּלְבָד. אֵין בֵּין שַׁבָּת לְיוֹם הַכִּפּוּרִים, אֶלָּא שֶׁזֶּה זְדוֹנוֹ בִּידֵי אָדָם</b> <span class="g">– שבת יש בה מיתת בית דין –</span> <b>וְזֶה זְדוֹנוֹ בְּכָרֵת.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ב י ט ל, א א נ ב. א ב ש ל ה, א ש ז ב א ו ז ב.</p>
 <div class="rav">
 <p class="rv"><b class="dh">אין בין יו''ט לשבת אלא אוכל נפש בלבד.</b> <span class="lt">מתניתין ב''ש היא [ביצה יב.] דאמרי אין מוציאין את הקטן ולא את הלולב ולא את הס''ת לרשות הרבים כיון שאין בהם צורך אוכל נפש. ואין כן הלכה אלא כדברי בית הלל דאמרי מתוך שהותרה הוצאה לצורך אכילה הותרה נמי שלא לצורך אכילה. ואיכא נמי מילי אחרינא שאסורים בשבת ומותרים ביו''ט אע''פ שאינם צורך אוכל נפש, כגון משילין פירות דרך ארובה ביו''ט, אבל לא בשבת</span>.</p>
 <p class="rv"><b class="dh">שזה זדונו בידי אדם.</b> <span class="dk">שבת יש בה מיתת ב''ד</span>.</p>
@@ -100,6 +116,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m6">
 <h2>משנה ו</h2>
 <p class="guf"><b>אֵין בֵּין הַמֻּדָּר הֲנָאָה מֵחֲבֵרוֹ לַמֻּדָּר מִמֶּנּוּ מַאֲכָל, אֶלָּא דְּרִיסַת הָרֶגֶל</b> <span class="g">– שמודר הנאה אסור לו ליכנס בתוך שלו, ומודר מאכל מותר –</span> <b> וְכֵלִים שֶׁאֵין עוֹשִׂין בָּהֶן אֹכֶל נֶפֶשׁ</b> <span class="g">– שמותר להשאילן למודר מאכל.</span> <b> אֵין בֵּין נְדָרִים</b> <span class="g">– האומר הרי עלי עולה –</span> <b> לִנְדָבוֹת</b> <span class="g">– האומר הרי זו עולה –</span> <b> אֶלָּא שֶׁהַנְּדָרִים חַיָּב בְּאַחֲרָיוּתָן</b> <span class="g">– אם הפרישה ונאבדה –</span> <b>וּנְדָבוֹת אֵינוֹ חַיָּב בְּאַחֲרָיוּתָן.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ב ה ה מ ל מ מ, א ד ה ו ש ע ב א נ. א ב נ ל, א ש ח ב, ו א ח ב.</p>
 <div class="rav">
 <p class="rv"><b class="dh">אין בין המודר הנאה.</b> <span class="dk">אין מודר הנאה חמור ממודר מאכל אלא דריסת הרגל, שמודר הנאה אסור לו ליכנס בתוך שלו ומודר מאכל מותר</span>.</p>
 <p class="rv"><b class="dh">וכלים שאין עושין בהן אוכל נפש.</b> <span class="dk">מותר להשאילן למודר מאכל</span><span class="lt">. ודוקא במקום שאין משכירין כיוצא בהם, אבל במקום שמשכירין כיוצא בהם, אסור, דכל הנאה המביאה לידי מאכל שאם לא ההנהו זה מחוסר בה שוה פרוטה, הנאת מאכל הוא שהרי ראויה אותה פרוטה לקנות בה מאכל</span>.</p>
@@ -111,6 +128,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m7">
 <h2>משנה ז</h2>
 <p class="guf"><b>אֵין בֵּין זָב הָרוֹאֶה שְׁתֵּי רְאִיּוֹת</b> <span class="g">– בין ביום אחד בין בשני ימים רצופים –</span> <b> לְרוֹאֶה שָׁלשׁ</b> <span class="g">– בין ביום אחד בין בשלושה ימים רצופים, או שתים ביום אחד ואחת למחר –</span> <b> אֶלָּא קָרְבָּן</b> <span class="g">– שהרואה שתים אינו טעון אותו.</span> <b> אֵין בֵּין מְצֹרָע מֻסְגָּר</b> <span class="g">– שטעון הסגר –</span> <b> לִמְצֹרָע מֻחְלָט</b> <span class="g">– שטמאו הכהן לגמרי –</span> <b>אֶלָּא פְּרִיעָה וּפְרִימָה. אֵין בֵּין טָהוֹר מִתּוֹךְ הֶסְגֵּר לְטָהוֹר מִתּוֹךְ הֶחְלֵט, אֶלָּא תִגְלַחַת וְצִפֳּרִים.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ב ז ה ש ר ל ש, א ק. א ב מ מ ל מ, א פ ו. א ב ט מ ה ל מ ה, א ת ו.</p>
 <div class="rav">
 <p class="rv"><b class="dh">שתי ראיות.</b> <span class="dk">בין ביום א' בין בשני ימים רצופים. וכן ג' ראיות בין ביום א' בין בג' ימים רצופים, או ב' ביום א' וא' למחר</span>.</p>
 <p class="rv"><b class="dh">אלא קרבן.</b> <span class="dk">שזב הרואה ב' ראיות אינו טעון קרבן</span><span class="lt">. אבל לענין לעשות משכב ומושב אב הטומאה ואפילו לא נגע בהן, וספירת ז' משיפסוק מזובו, שצריך למנות ז' נקיים קודם שיטבול, זה וזה שוים</span>.</p>
@@ -123,6 +141,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m8">
 <h2>משנה ח</h2>
 <p class="guf"><b>אֵין בֵּין סְפָרִים לִתְפִלִּין וּמְזוּזוֹת, אֶלָּא שֶׁהַסְּפָרִים נִכְתָּבִין בְּכָל לָשׁוֹן</b> <span class="g">– בכתב של כל אומה ובלשון של כל אומה –</span> <b>וּתְפִלִּין וּמְזוּזוֹת אֵינָן נִכְתָּבוֹת אֶלָּא אַשּׁוּרִית. רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל אוֹמֵר, אַף בַּסְּפָרִים לֹא הִתִּירוּ שֶׁיִּכָּתְבוּ אֶלָּא יְוָנִית.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ב ס ל ו, א ש נ ב ל, ו ו א נ א א. ר ש ב ג א, א ב ל ה ש א י.</p>
 <div class="rav">
 <p class="rv"><b class="dh">נכתבין בכל לשון.</b> <span class="dk">בכתב של כל אומה ובלשון של כל אומה</span>.</p>
 <p class="rv"><b class="dh">אין נכתבין אלא יונית.</b> <span class="lt">וטעמא דשרו ספרים ביונית יותר משאר לשונות, דאמר קרא (בראשית ט,) יפת אלהים ליפת וישכון באהלי שם, יפיפותו של יפת, כלומר הלשון היפה שבכל בני יפת, ישכון באהלי שם, ואין לך לשון יפה בכל בני יפת כלשון יוני. והלכה כרשב''ג. מיהו בזמן הזה כבר אבד אותו לשון יוני ונשתבש, לפיכך אין כותבין ספרים בזמן הזה אלא בכתב הקודש ובלשון הקודש</span>.</p>
@@ -132,6 +151,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m9">
 <h2>משנה ט</h2>
 <p class="guf"><b>אֵין בֵּין כֹּהֵן מָשׁוּחַ בְּשֶׁמֶן הַמִּשְׁחָה לִמְרֻבֶּה בְּגָדִים</b> <span class="g">– כהנים ששמשו בבית שני, ואף בבית ראשון מן יאשיהו ואילך, שנגנזה צלוחית של שמן המשחה בימיו, ולא היו כהנים גדולים אלא בלבישת הבגדים בלבד –</span> <b> אֶלָּא פַּר הַבָּא עַל כָּל הַמִּצְוֹת</b> <span class="g">– כהן משוח שהורה היתר בדבר שזדונו כרת, ועשה כהוראתו, מביא פר.</span> <b> אֵין בֵּין כֹּהֵן מְשַׁמֵּשׁ לְכֹהֵן שֶׁעָבַר</b> <span class="g">– כהן גדול שאירע בו פסול ומינו אחר תחתיו, ועבר פסולו וחזר לעבודתו, והעבירו הבא תחתיו; הראשון קרוי משמש, והשני עבר –</span> <b> אֶלָּא פַּר יוֹם הַכִּפּוּרִים וַעֲשִׂירִית הָאֵיפָה</b> <span class="g">– חביתי כהן גדול שבכל יום; שאי אפשר להביא שתים.</span> </p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ב כ מ ב ה ל ב, א פ ה ע כ ה. א ב כ מ ל ש, א פ י ה ו ה.</p>
 <div class="rav">
 <p class="rv"><b class="dh">למרובה בבגדים.</b> <span class="dk">כהנים ששמשו בבית שני, ואף בבית ראשון מן יאשיהו ואילך שנגנזה צלוחית של שמן המשחה בימיו, ולא היו כהנים גדולים אלא בלבישת הבגדים בלבד</span>.</p>
 <p class="rv"><b class="dh">פר הבא על כל המצות.</b> <span class="dk">כהן משוח שהורה היתר בדבר שזדונו כרת, ועשה כהוראתו, מביא פר</span><span class="lt"> כדכתיב (ויקרא ד') ואם הכהן המשיח</span>.</p>
@@ -143,6 +163,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m10">
 <h2>משנה י</h2>
 <p class="guf"><b>אֵין בֵּין בָּמָה גְּדוֹלָה</b> <span class="g">– במת צבור שהיתה בנוב וגבעון, בשעת היתר הבמות –</span> <b> לְבָמָה קְטַנָּה</b> <span class="g">– של כל יחיד ויחיד, שכל אחד היה עושה במה לעצמו –</span> <b>אֶלָּא פְּסָחִים. זֶה הַכְּלָל, כָּל שֶׁהוּא נִדָּר וְנִדָּב, קָרֵב בַּבָּמָה. וְכָל שֶׁאֵינוֹ לֹא נִדָּר וְלֹא נִדָּב, אֵינוֹ קָרֵב בָּבָּמָה.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ב ב ג ל ק, א פ. ז ה, כ ש נ ו, ק ב. ו ש ל נ ו נ, א ק ב.</p>
 <div class="rav">
 <p class="rv"><b class="dh">אין בין במה גדולה.</b> <span class="dk">בשעת היתר הבמות מיירי. במה גדולה היא במת צבור שהיתה בנוב וגבעון</span>.</p>
 <p class="rv"><b class="dh">לבמה קטנה.</b> <span class="dk">של כל יחיד ויחיד, שכל אחד היה עושה במה לעצמו</span>.</p>
@@ -153,10 +174,22 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 <section class="m" id="m11">
 <h2>משנה יא</h2>
 <p class="guf"><b>אֵין בֵּין שִׁילֹה לִירוּשָׁלַיִם, אֶלָּא שֶׁבְּשִׁילֹה אוֹכְלִים קָדָשִׁים קַלִּים וּמַעֲשֵׂר שֵׁנִי בְּכָל הָרוֹאֶה</b> <span class="g">– בכל מקום שיכול לראות משם את שילה –</span> <b> וּבִירוּשָׁלַיִם לִפְנִים מִן הַחוֹמָה. וְכָאן וְכָאן קָדְשֵׁי קָדָשִׁים נֶאֱכָלִים לִפְנִים מִן הַקְּלָעִים. קְדֻשַּׁת שִׁילֹה יֵשׁ אַחֲרֶיהָ הֶתֵּר</b> <span class="g">– כשחרבה שילה הותרו הבמות –</span> <b>וּקְדֻשַּׁת יְרוּשָׁלַיִם אֵין אַחֲרֶיהָ הֶתֵּר.</b></p>
+<p class="rt"><span class="rtl">ראשי תיבות</span> א ב ש ל, א ש א ק ק ו ש ב ה, ו ל מ ה. ו ו ק ק נ ל מ ה. ק ש י א ה, ו י א א ה.</p>
 <div class="rav">
 <p class="rv"><b class="dh">בכל הרואה.</b> <span class="dk">בכל מקום שיכול לראות משם את שילה</span>.</p>
 <p class="rv"><b class="dh">יש אחריה היתר.</b> <span class="dk">כשחרבה שילה הותרו הבמות</span>.</p>
 </div>
+</section>
+
+<section class="x" id="rtp">
+<h2>ראשי תיבות של כל הפרק</h2>
+<p class="rt all"><span class="rtn">א</span> מ נ ב ע, ב ע, ב ע, ב ע, ב ע, ל פ ו י. כ ה ח מ י ב נ, ק ב ע. כ ו ג, ק ב ע, א ש מ ל ה. <span class="rtn">ב</span> כ, ח ל י א ע ב, כ ו ג ק ב ב, ו ח ל. ח ל ב א ב, כ מ ל ה, ו ג ק ב ב, ו ח ל. ח ל ב, כ ו ג ק ב ב, ו ח ל. ח ל ע ש, כ מ ל ה, ו ג ו ח ק ב ב. ח ל ב, כ ו ג מ ו ל ה, ו ח ל. ח ל א ה, כ מ ל ה, ו ג ק ב ב, ו ח ל. <span class="rtn">ג</span> א ה ע ג, כ ש ב ע ב. פ מ, ה ז כ. ב א, מ ו מ. א ז ע כ ו ב ו ו, מ ו מ. א ע פ ש מ (ו מ), מ ב ו ו ל. א ר י, א, מ ש ב ו. א מ ש נ ל ב ו ב, א ק א, א ב. <span class="rtn">ד</span> ק א ה ב ה ו ה, ק א ב ה, א ב א ה ל ה א ק ה ו ל. <span class="rtn">ה</span> א ב י ט ל, א א נ ב. א ב ש ל ה, א ש ז ב א ו ז ב. <span class="rtn">ו</span> א ב ה ה מ ל מ מ, א ד ה ו ש ע ב א נ. א ב נ ל, א ש ח ב, ו א ח ב. <span class="rtn">ז</span> א ב ז ה ש ר ל ש, א ק. א ב מ מ ל מ, א פ ו. א ב ט מ ה ל מ ה, א ת ו. <span class="rtn">ח</span> א ב ס ל ו, א ש נ ב ל, ו ו א נ א א. ר ש ב ג א, א ב ל ה ש א י. <span class="rtn">ט</span> א ב כ מ ב ה ל ב, א פ ה ע כ ה. א ב כ מ ל ש, א פ י ה ו ה. <span class="rtn">י</span> א ב ב ג ל ק, א פ. ז ה, כ ש נ ו, ק ב. ו ש ל נ ו נ, א ק ב. <span class="rtn">יא</span> א ב ש ל, א ש א ק ק ו ש ב ה, ו ל מ ה. ו ו ק ק נ ל מ ה. ק ש י א ה, ו י א א ה.</p>
+</section>
+
+<section class="x" id="chz">
+<h2>חזרות</h2>
+<p class="mam">״אינו דומה שונה פרקו מאה פעמים לשונה פרקו מאה ואחד״ <span class="src">(חגיגה ט:)</span></p>
+<div class="grid"><span class="c">1</span><span class="c">2</span><span class="c">3</span><span class="c">4</span><span class="c">5</span><span class="c">6</span><span class="c">7</span><span class="c">8</span><span class="c">9</span><span class="c">10</span><span class="c">11</span><span class="c">12</span><span class="c">13</span><span class="c">14</span><span class="c">15</span><span class="c">16</span><span class="c">17</span><span class="c">18</span><span class="c">19</span><span class="c">20</span><span class="c">21</span><span class="c">22</span><span class="c">23</span><span class="c">24</span><span class="c">25</span><span class="c">26</span><span class="c">27</span><span class="c">28</span><span class="c">29</span><span class="c">30</span><span class="c">31</span><span class="c">32</span><span class="c">33</span><span class="c">34</span><span class="c">35</span><span class="c">36</span><span class="c">37</span><span class="c">38</span><span class="c">39</span><span class="c">40</span><span class="c">41</span><span class="c">42</span><span class="c">43</span><span class="c">44</span><span class="c">45</span><span class="c">46</span><span class="c">47</span><span class="c">48</span><span class="c">49</span><span class="c">50</span><span class="c">51</span><span class="c">52</span><span class="c">53</span><span class="c">54</span><span class="c">55</span><span class="c">56</span><span class="c">57</span><span class="c">58</span><span class="c">59</span><span class="c">60</span><span class="c">61</span><span class="c">62</span><span class="c">63</span><span class="c">64</span><span class="c">65</span><span class="c">66</span><span class="c">67</span><span class="c">68</span><span class="c">69</span><span class="c">70</span><span class="c">71</span><span class="c">72</span><span class="c">73</span><span class="c">74</span><span class="c">75</span><span class="c">76</span><span class="c">77</span><span class="c">78</span><span class="c">79</span><span class="c">80</span><span class="c">81</span><span class="c">82</span><span class="c">83</span><span class="c">84</span><span class="c">85</span><span class="c">86</span><span class="c">87</span><span class="c">88</span><span class="c">89</span><span class="c">90</span><span class="c">91</span><span class="c">92</span><span class="c">93</span><span class="c">94</span><span class="c">95</span><span class="c">96</span><span class="c">97</span><span class="c">98</span><span class="c">99</span><span class="c">100</span><span class="c">101</span></div>
 </section>
 
 
