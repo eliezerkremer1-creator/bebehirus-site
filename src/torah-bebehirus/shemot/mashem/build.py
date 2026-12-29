@@ -37,7 +37,7 @@ FS=[float(sys.argv[1]),float(sys.argv[2])]
 for i,(k,h) in enumerate(pages):
     f=FS[i]
     body+='<div class="pg" style="--f:%s">'%f+h.replace('FZ',str(f))+'</div>'
-css=css.replace('line-height:1.45','line-height:1.55').replace('line-height:1.43','line-height:1.65');css=css.replace('font-size:FZpt','font-size:calc(var(--f)*1pt)').replace('FHpt','10.6pt')
+css=css.replace('line-height:1.45','line-height:1.47').replace('line-height:1.43','line-height:1.55');css=css.replace('font-size:FZpt','font-size:calc(var(--f)*1pt)').replace('FHpt','10.6pt')
 html=f'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><style>{css}</style></head><body>{body}</body></html>'
 open('m.html','w',encoding='utf8').write(html)
 from playwright.sync_api import sync_playwright
