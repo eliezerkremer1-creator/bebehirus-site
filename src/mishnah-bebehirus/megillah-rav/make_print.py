@@ -20,7 +20,7 @@ html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
 *{box-sizing:border-box}
 body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 #src{position:absolute;visibility:hidden;width:180mm}
-.page{width:180mm;height:268mm;display:flex;flex-direction:column;break-after:page;overflow:hidden}
+.page{width:180mm;height:268mm;display:flex;flex-direction:column;break-after:page;overflow:visible}
 .page.last{height:auto;break-after:auto}
 .hd{text-align:center;border-bottom:1pt solid #000;padding-bottom:2mm;margin-bottom:2mm}
 .hd .bsd{font-size:8pt;text-align:left;color:#444}
@@ -28,7 +28,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .hd .sub{font-family:"Frank Ruhl Libre",serif;font-size:13pt}
 .hd .lg{font-size:8.6pt;color:#444;margin-top:1.5mm}
 .rh{font-family:"Frank Ruhl Libre",serif;font-size:9pt;color:#444;display:flex;justify-content:space-between;border-bottom:.6pt solid #777;padding-bottom:1mm;margin-bottom:2mm}
-.top{flex:0 0 auto}
+.top{flex:0 0 auto;padding-right:.5mm}
 .sp{flex:1 1 auto}
 .bot{flex:0 0 auto;border-top:1pt solid #000;padding-top:1.8mm;column-count:2;column-gap:7mm;column-rule:.5pt solid #999}
 .guf{margin:0 0 2.2mm;text-align:justify;line-height:1.58}
