@@ -6,7 +6,7 @@ import io, re, sys
 P = int(sys.argv[1]) if len(sys.argv) > 1 else 1      # which perek to lay out
 ZOOM = sys.argv[2] if len(sys.argv) > 2 else '1'   # optional: a slightly smaller size (e.g. 0.98) when the last page would hold only a few lines
 PN = ['א', 'ב', 'ג', 'ד'][P - 1]
-LAST = 2                                               # the chazara chart comes after the last perek of the masechta (for now: the last perek that is ready)
+LAST = 4                                               # the chazara chart comes after the last perek of the masechta (for now: the last perek that is ready)
 s = io.open('index.html', encoding='utf8').read()
 HEB = ['א','ב','ג','ד','ה','ו','ז','ח','ט','י','יא']
 items = []
@@ -24,7 +24,7 @@ for k in range(1, NM + 1):
     r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
     items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
 tails = []
-for xid in ['p%d-rtp' % P] + (['chz'] if P == LAST else []):
+for xid in ['p%d-rtp' % P] + (['rtm', 'chz'] if P == LAST else []):
     x = re.search(r'<section class="x" id="%s">(.*?)</section>' % xid, s, re.S).group(1)
     tails.append('<div class="tail xx">%s</div>' % x)
 fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
