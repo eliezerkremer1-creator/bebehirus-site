@@ -178,6 +178,7 @@ for P in PERAKIM:
 rav_html = {}
 def _rav(P, k, t):
     t = t.replace(u'שהלד לכרר', u'שהלך לכרך')      # a clear typing error in the source text (מגילה ב, ג)
+    t = t.replace(u'קודם ארבעה עשר, אך זכירה', u'קודם ארבעה עשר, אף זכירה')   # typing error in the Orayta text (מגילה ב, א); the second Otzaria text (Sivan22) has אף
     t = re.sub(r'\{[^}]*\}', '', t).strip()
     t = re.sub(r'\s+', ' ', t)
     t = re.sub(r' ([,.:])', r'\1', t)
