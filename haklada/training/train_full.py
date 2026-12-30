@@ -3,6 +3,7 @@
 import json,os,re,sys,random,subprocess,time
 import numpy as np,torch
 from transformers import WhisperForConditionalGeneration,WhisperProcessor
+import transformers,warnings; transformers.logging.set_verbosity_error(); warnings.filterwarnings('ignore')
 from peft import LoraConfig,get_peft_model
 data,out=sys.argv[1:3]; EP=int(sys.argv[3]) if len(sys.argv)>3 else 8; MAX=int(sys.argv[4]) if len(sys.argv)>4 else 0
 MDL=sys.argv[5] if len(sys.argv)>5 else 'ivrit-ai/whisper-large-v3-turbo'
@@ -27,8 +28,9 @@ random.shuffle(D['train']); sp=[x for x in D['train'] if x['k']=='speech'][:24];
 def test(m,name,n=None,S=None):
     m.eval(); m.config.use_cache=True; E={}
     for x in (S or D['test'])[:n]:
+        X=feat([au(f) for f in x['f']]).to(dev)
         with torch.no_grad(),torch.autocast(dev,dtype=torch.float16 if dev=='cuda' else torch.bfloat16):
-            g=m.generate(input_features=feat([au(f) for f in x['f']]).to(dev),language='he',task='transcribe',max_new_tokens=400)
+            g=m.generate(input_features=X,language='he',task='transcribe',max_new_tokens=400)
         h=' '.join(P.batch_decode(g,skip_special_tokens=True)); e,n_=errs(x['t'],h,x['k']=='shiurim'); a=E.setdefault(x['k'],[0,0]); a[0]+=e; a[1]+=n_
         if x['k']=='shiurim': print('   ',h[:160])
     r={k:round(100*a/b,1) for k,(a,b) in E.items()}; m.config.use_cache=False; print('***',name,'אחוז טעויות:',r,flush=True); return r
@@ -37,7 +39,7 @@ M.config.apply_spec_augment=True; M.config.mask_time_prob=.05; M.config.mask_fea
 M.model.encoder.conv1.register_forward_hook(lambda m,i,o:o.requires_grad_(True) if M.training else o)
 M.gradient_checkpointing_enable(gradient_checkpointing_kwargs={'use_reentrant':False}); M.config.use_cache=False
 L=get_peft_model(M,LoraConfig(r=16,lora_alpha=32,lora_dropout=.05,target_modules=['q_proj','v_proj','fc1','fc2'])); L.print_trainable_parameters()
-par=[p for p in L.parameters() if p.requires_grad]; LR=2e-4; opt=torch.optim.AdamW(par,lr=LR,weight_decay=.01)
+par=[p for p in L.parameters() if p.requires_grad]; LR=1e-4; opt=torch.optim.AdamW(par,lr=LR,weight_decay=.01)
 sc=torch.amp.GradScaler(dev,enabled=dev=='cuda'); T=[x for x in D['train'] if len(P.tokenizer(x['t']).input_ids)<440]; BS=8 if not MAX else 2
 steps=MAX or EP*(len(T)//BS); s=0; t0=time.time(); run=0; best=None; os.makedirs(out,exist_ok=True)
 while s<steps:
@@ -56,7 +58,7 @@ while s<steps:
         sc.step(opt); sc.update(); opt.zero_grad(); s+=1; run+=loss.item()
         if s%20==0: print('שלב %d מתוך %d, %.0f דקות, loss %.3f'%(s,steps,(time.time()-t0)/60,run/20),flush=True); run=0
     e=s//max(1,len(T)//BS)
-    if MAX or e%2==0 or s>=steps:
+    if True:
         r=test(L,'אחרי %d סיבובים'%e,2 if MAX else None,VAL); res['epoch%d'%e]=r; v=r['speech']
         if best is None or v<best:
             best=v; L.save_pretrained(out)
