@@ -37,7 +37,7 @@ for P in B.PERAKIM:
             elif len(r) >= 3 and r[1] in (u'א', u'ב'): bk = r[0] + ' ' + r[1]; pk = r[2]
             else: bk = r[0]; pk = r[1] if len(r) > 1 else None
             if bk not in BK: continue
-            last = bk
+            last = bk; pk = {u'יו': u'טז', u'יה': u'טו'}.get(pk, pk)
             if pk and ('%s %s;' % (bk, pk)) not in psk and ('%s %s ' % (bk, pk)) not in psk: bad['P'] += 1; print('P %d:%d (%s %s)' % (P, k, bk, pk))
         guf = B.guf(P, k)
         gs = set(stem(w) for w in W(guf))
