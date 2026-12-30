@@ -41,7 +41,7 @@ def _rav(P, k, t):
     for a, b in FIX.get((P, k), []):
         assert a in t, (P, k, a); t = t.replace(a, b)
     t = re.sub(r'\{[^}]*\}', '', t).strip()
-    t = re.sub(r'\n! \. .*', '', t, flags=re.S)      # the source text repeats the whole paragraph after '! .' (תענית א, א)
+    t = re.sub(r'\n!\s*\.\s.*', '', t, flags=re.S)      # the source text repeats the whole paragraph after '! .' (תענית א, א)
     t = t.replace(u'</b> !', u'</b>')          # a stray mark of the source text after two dibburim hamaschilim (מגילה ד, י)
     t = re.sub(r'\s+', ' ', t)
     t = re.sub(r' ([,.:])', r'\1', t)
@@ -53,6 +53,9 @@ def _rav(P, k, t):
         marked, pos = '', 0
         while darks:
             d = re.sub(r' ([,.:])', r'\1', re.sub(r'\s+', ' ', darks[0]))
+            if u'…' in d:                      # 'beginning…end': the whole stretch between them (shorthand in the data file)
+                d1, d2 = d.split(u'…'); i1 = body.find(d1, pos); i2 = body.find(d2, i1 + len(d1)) if i1 >= 0 else -1
+                d = body[i1:i2 + len(d2)] if i1 >= 0 and i2 >= 0 else d
             at = body.find(d, pos)
             if at < 0: break
             marked += '<span class="lt">%s</span>' % body[pos:at] if body[pos:at].strip() else body[pos:at]
