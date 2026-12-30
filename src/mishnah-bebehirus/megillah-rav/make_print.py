@@ -2,16 +2,20 @@
 # משנה בבהירות – עימוד ההדפסה: בכל עמוד המשניות עם הביאור למעלה, והרע"ב שלהן למטה בשני טורים
 # (כמו הערות בספר). העמודים מתמלאים: רע"ב שלא נכנס ממשיך בתחתית העמוד הבא.
 # Usage: python3 make_print.py   (reads index.html, writes print.html; then Chrome prints it to PDF)
-import io, re
+import io, re, sys
+P = int(sys.argv[1]) if len(sys.argv) > 1 else 1      # which perek to lay out
+PN = ['א', 'ב', 'ג', 'ד'][P - 1]
+LAST = 2                                               # the chazara chart comes after the last perek of the masechta (for now: the last perek that is ready)
 s = io.open('index.html', encoding='utf8').read()
 HEB = ['א','ב','ג','ד','ה','ו','ז','ח','ט','י','יא']
 items = []
-pk = re.findall(r'<p class="pk" data-m="[^"]*">(.*?)</p>', re.search(r'<section class="x" id="psk">(.*?)</section>', s, re.S).group(1), re.S)
+pk = re.findall(r'<p class="pk" data-m="[^"]*">(.*?)</p>', re.search(r'<section class="x" id="p%d-psk">(.*?)</section>' % P, s, re.S).group(1), re.S)
 for i, x in enumerate(pk):   # פסוקי הפרק: one small block per mishnah, so they can flow from page to page
     items.append('<div class="it"><div class="mm">%s<p class="pk">%s</p></div><div class="rr"></div></div>' % ('<h2 class="ph">פסוקי הפרק</h2>' if i == 0 else '', x))
 items.append('<div class="it"><div class="mm"><div class="sep"></div></div><div class="rr"></div></div>')
-for k in range(1, 12):
-    sec = re.search(r'<section class="m" id="m%d">(.*?)</section>' % k, s, re.S).group(1)
+NM = len(re.findall(r'<section class="m" id="p%d-m\d+">' % P, s))
+for k in range(1, NM + 1):
+    sec = re.search(r'<section class="m" id="p%d-m%d">(.*?)</section>' % (P, k), s, re.S).group(1)
     guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
     rav = re.findall(r'<p class="rv">(.*?)</p>', sec, re.S)
     rtx = re.search(r'<p class="rt">(.*?)</p>', sec, re.S).group(1)
@@ -19,11 +23,11 @@ for k in range(1, 12):
     r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
     items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
 tails = []
-for xid in ('rtp', 'chz'):
+for xid in ['p%d-rtp' % P] + (['chz'] if P == LAST else []):
     x = re.search(r'<section class="x" id="%s">(.*?)</section>' % xid, s, re.S).group(1)
     tails.append('<div class="tail xx">%s</div>' % x)
 fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
-html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – מגילה פרק א</title><style>
+html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – מגילה פרק PEREKNAME</title><style>
 %s
 @page{size:A4;margin:14mm 15mm}
 *{box-sizing:border-box}
@@ -47,7 +51,8 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .rt{margin:0 0 2.6mm;font-family:"Frank Ruhl Libre",serif;font-size:10pt;letter-spacing:.05em;line-height:1.5;text-align:justify}
 .rtl{font-size:7.2pt;letter-spacing:0;color:#444;border:.5pt solid #777;padding:0 1.2mm;margin-left:1mm}
 .rtn{font-weight:700;border:.5pt solid #000;padding:0 1mm;letter-spacing:0;font-size:8.2pt}
-.xx{border-top:1.2pt double #777;padding-top:2mm;margin-top:3mm;flex:0 0 auto}
+.xx{border-top:1.2pt double #777;padding-top:1.5mm;margin-top:2mm;flex:0 0 auto}
+.xx .rt{font-size:9.2pt;line-height:1.42;letter-spacing:.03em;margin-bottom:0}
 .xx h2{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
 .mam{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:14pt;font-weight:700;margin:1mm 0 3mm}
 .mam .src{font-weight:400;font-size:9pt;color:#444}
@@ -76,10 +81,10 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  await document.fonts.ready;
  for (const f of ['700 15pt "Keter YG"','400 11pt "David Libre"','700 11pt "David Libre"','700 11pt "Frank Ruhl Libre"']) { try{ await document.fonts.load(f,'אבג'); }catch(e){} }
  const out=document.getElementById('out'), its=[...document.querySelectorAll('#src .it')];
- const HEAD='<div class="hd"><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק א</div><div class="lg">למעלה המשנה עם ביאור משולב מדברי רבי עובדיה מברטנורא; למטה פירושו במלואו: <b>באות כהה</b> – פירוש דברי המשנה עצמה, באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</div></div>';
+ const HEAD='<div class="hd"><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק PEREKNAME</div><div class="lg">למעלה המשנה עם ביאור משולב מדברי רבי עובדיה מברטנורא; למטה פירושו במלואו: <b>באות כהה</b> – פירוש דברי המשנה עצמה, באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</div></div>';
  let carry=[], i=0, n=0, pages=[];
  function newPage(){ n++; const p=document.createElement('div'); p.className='page';
-  p.innerHTML=(n==1?HEAD:'<div class="rh"><span>משנה בבהירות</span><span>מגילה · פרק א</span></div>')+'<div class="top"></div><div class="sp"></div><div class="bot"></div>';
+  p.innerHTML=(n==1?HEAD:'<div class="rh"><span>משנה בבהירות</span><span>מגילה · פרק PEREKNAME</span></div>')+'<div class="top"></div><div class="sp"></div><div class="bot"></div>';
   out.appendChild(p); pages.push(p); return p; }
  function over(p){ const H=p.clientHeight; let h=0; for(const c of p.children){ if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height + (parseFloat(getComputedStyle(c).marginBottom)||0); } return h>H-1; }
  function points(par){ const w=document.createTreeWalker(par,NodeFilter.SHOW_TEXT), pts=[]; let t; while(t=w.nextNode()){ for(let j=0;j<t.data.length;j++) if(t.data[j]==' ') pts.push([t,j]); } return pts; }
@@ -114,5 +119,5 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  document.getElementById('src').remove(); document.title='ready';
 })();
 </script></body></html>''' % (fonts, '\n'.join(items) + '<div id="tails">' + ''.join(tails) + '</div>')
-io.open('print.html', 'w', encoding='utf8').write(html)
+io.open('print-p%d.html' % P, 'w', encoding='utf8').write(html.replace('PEREKNAME', PN))
 print('ok')

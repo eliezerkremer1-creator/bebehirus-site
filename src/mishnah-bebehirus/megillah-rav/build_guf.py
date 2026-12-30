@@ -110,18 +110,53 @@ ROWS = {
  11: [((0,1),[0]), ((2,3),[]), ((4,5),[1])],
 }
 
-def perek1(path):
+# ===== פרק ב =====
+DARK2 = {
+ 1: ["לא יצא", "הכי קאמר, עברי שקראה תרגום ואינו מבין בל' תרגום, או בכל שאר לשון שאינו מבין, לא יצא", "באותו לשון שהם מבינים"],
+ 2: ["שקרא מעט ושהא, וחזר וקרא מעט ושהא", "לצאת בקריאה זו", "שרש עשב שקורין לו סמא", "אבן שצובעים בה אדום", "מין שרף, ובלע''ז גומ''א",
+     "ודריאול''ו בלע''ז, ובערבי זא''ג", "עשוי מעשבים ע''י דבק וכותבים עליו", "עור שלא נשלם תקונו. דמליח וקמיח ולא עפיץ על הספר. על הקלף"],
+ 3: ["שזמנו בי''ד", "שזמנו בט''ו"],
+ 4: ["שחייב אדם לקרות את המגילה בלילה ולחזור ולקראה ביום. וקריאה של יום לא תהא אלא לאחר הנץ החמה",
+     "בי''א ימים שבין נדה לנדה. אם ראתה יום א' שומרת יום מחרתו וטובלת באותו יום עצמו משתנץ החמה"],
+ 5: ["פר כהן משיח, ופר העלם דבר של צבור, שמתודים עליהם חטאם שהביאום עליו", "ביערתי הקדש מן הבית", "וסמך את ידו על ראש העולה",
+     "מגיש את המנחה תחלה בקרן מערבית דרומית של מזבח, ואח''כ קומץ", "בהקטרת קומץ קאמר", "קבלת הדם במזרק",
+     "הזיית פרים הנשרפים וכל חטאות הפנימיות. וזריקת דם על המזבח נמי קרי הזייה"],
+ 6: ["מותרי תמיד של בין הערבים"],
+}
+GUF2 = {
+ 1: [("קְרָאָהּ תַּרְגּוּם,", "ואינו מבין בלשון תרגום"), ("בְּכָל לָשׁוֹן,", "שאינו מבין"), ("לַלּוֹעֲזוֹת בְּלַעַז.", "באותו לשון שהם מבינים")],
+ 2: [("קְרָאָהּ סֵרוּגִין,", "שקרא מעט ושהה, וחזר וקרא מעט ושהה"), ("אִם כִּוֵּן לִבּוֹ,", "לצאת בקריאה זו"),
+     ("כְּתוּבָה בַּסַּם,", "שורש עשב שקורין לו סמא"), ("וּבַסִּקְרָא,", "אבן שצובעים בה אדום"), ("וּבַקּוֹמוֹס", "מין שרף"),
+     ("וּבַקַנְקַנְתּוֹם,", "ודריאול״ו בלעז"), ("עַל הַנְּיָר", "עשוי מעשבים על ידי דבק וכותבים עליו"),
+     ("וְעַל הַדִּפְתְּרָא,", "עור שלא נשלם תיקונו"), ("עַל הַסֵּפֶר", "על הקלף")],
+ 3: [("בֶּן עִיר", "שזמנו בארבעה עשר"), ("שֶׁהָלַךְ לִכְרַךְ", "שזמנו בחמשה עשר")],
+ 4: [("אֵין קוֹרִין אֶת הַמְּגִלָּה,", "קריאה של יום"),
+     ("שׁוֹמֶרֶת יוֹם כְּנֶגֶד יוֹם", "באחד עשר ימים שבין נדה לנדה, אם ראתה יום אחד שומרת יום מחרתו וטובלת באותו יום עצמו")],
+ 5: [("וּלְוִדּוּי הַפָּרִים,", "פר כהן משיח ופר העלם דבר של צבור, שמתודים עליהם חטאם שהביאום עליו"),
+     ("וּלְוִדּוּי הַמַּעֲשֵׂר,", "ביערתי הקודש מן הבית"), ("לִסְמִיכָה,", "וסמך את ידו על ראש העולה"),
+     ("לְהַגָּשָׁה,", "מגיש את המנחה תחילה בקרן מערבית דרומית של מזבח, ואחר כך קומץ"), ("וּלְהַקְטָרָה,", "של קומץ"),
+     ("וּלְקַבָּלָה,", "של הדם במזרק"), ("וּלְהַזָּיָה,", "של פרים הנשרפים וכל חטאות הפנימיות, וגם זריקת דם על המזבח נקראת הזיה")],
+ 6: [("וּלְהֶקְטֵר חֲלָבִים וְאֵבָרִים.", "מותרי תמיד של בין הערבים")],
+}
+DARK = {1: DARK, 2: DARK2}
+GUF = {1: GUF, 2: GUF2}
+PERAKIM = [1, 2]          # the perakim that are ready
+NM = {}                   # number of mishnayos in each perek
+
+def perek(path, n):
     s = io.open(path, encoding='utf8').read()
-    i = s.find('<h2>'); j = s.find('<h2>', i + 5)
-    return re.split(r'<h3>[^<]*</h3>', s[i:j])[1:]
+    idx = [m.start() for m in re.finditer('<h2>', s)] + [len(s)]
+    return re.split(r'<h3>[^<]*</h3>', s[idx[n - 1]:idx[n]])[1:]
 
 # ---------- Mishnah
 mish_html = {}
 mish_run = {}
-for k, t in enumerate(perek1(MISH), 1):
+def _mish(P, k, t):
+    t = re.sub(u'לּ(?=[ :.,])', u'ל', t)   # a stray dagesh in a final lamed in the source text (כל הלילה, מגילה ב, ו)
     t = re.sub(r'\{[^}]*\}', '', re.sub(r'<[^>]+>', '', t)).strip()
     toks = t.split()
-    mish_run[k] = re.sub(r' ([,.:])', r'\1', ' '.join(toks)).rstrip(':').rstrip().rstrip('.') + '.'
+    mish_run[(P, k)] = re.sub(r' ([,.:])', r'\1', ' '.join(toks)).rstrip(':').rstrip().rstrip('.') + '.'
+    if P != 1: return     # the line-by-line arrangement (earlier layout) exists only for perek 1
     starts = [b for b in BREAKS[k] if b != 'B']
     assert starts[0] == 0 and starts == sorted(starts) and starts[-1] < len(toks), k
     out, bi = [], 0
@@ -134,17 +169,21 @@ for k, t in enumerate(perek1(MISH), 1):
         line = re.sub(r' ([,.:])', r'\1', line)          # stray punctuation tokens
         if nxt == len(toks): line = line.rstrip(':').rstrip() + '.' if not line.rstrip(':').rstrip().endswith('.') else line.rstrip(':')
         out.append('<div class="ln">%s</div>' % line)
-    mish_html[k] = out
+    mish_html[(P, k)] = out
+for P in PERAKIM:
+    ms = perek(MISH, P); NM[P] = len(ms)
+    for k, t in enumerate(ms, 1): _mish(P, k, t)
 
 # ---------- Bartenura
 rav_html = {}
-for k, t in enumerate(perek1(RAV), 1):
+def _rav(P, k, t):
+    t = t.replace(u'שהלד לכרר', u'שהלך לכרך')      # a clear typing error in the source text (מגילה ב, ג)
     t = re.sub(r'\{[^}]*\}', '', t).strip()
     t = re.sub(r'\s+', ' ', t)
     t = re.sub(r' ([,.:])', r'\1', t)
     segs = re.findall(r'<b>(.*?)</b>\.?\s*(.*?)(?=<b>|$)', t, flags=re.S)
     assert segs, k
-    darks = list(DARK[k]); paras = []
+    darks = list(DARK[P][k]); paras = []
     for dh, body in segs:
         body = body.strip().rstrip(':').strip()
         marked, pos = '', 0
@@ -159,8 +198,10 @@ for k, t in enumerate(perek1(RAV), 1):
         marked += ('<span class="lt">%s</span>' % rest) if rest.strip() else rest
         if not body.endswith('.'): marked += '.'
         paras.append('<p class="rv"><b class="dh">%s.</b> %s</p>' % (dh.strip(), marked))
-    assert not darks, (k, darks)
-    rav_html[k] = paras
+    assert not darks, (P, k, darks)
+    rav_html[(P, k)] = paras
+for P in PERAKIM:
+    for k, t in enumerate(perek(RAV, P), 1): _rav(P, k, t)
 
 CSS = '''
 @font-face{font-family:"Keter YG";src:url("fonts/KeterYG-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
@@ -191,6 +232,9 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .pl{font-weight:700;font-size:15px}
 .pn{font-size:11px;color:var(--lt)}
 .pk .src{font-size:12.5px;color:var(--lt)}
+.prk{font-family:"Frank Ruhl Libre",serif;font-size:30px;text-align:center;margin:34px 0 4px;border-top:4px double var(--fg);padding-top:14px}
+.pnav{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:16px;margin:6px 0}
+.pnav a{color:inherit}
 .x{border-top:3px double var(--line);padding:12px 0 2px;margin-top:14px}
 .x h2{font-family:"Frank Ruhl Libre",serif;font-size:21px;margin:0 0 6px;font-weight:700}
 .mam{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:21px;font-weight:700;margin:6px 0 12px}
@@ -222,11 +266,11 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
  .rv{font-size:9.8pt;line-height:1.4;margin-bottom:.8mm;orphans:2;widows:2}
 }
 '''
-def guf(k):
+def guf(P, k):
     import unicodedata as U
-    t, pos, out = U.normalize('NFC', mish_run[k]), 0, ''
-    for anc, g in GUF[k]:
-        anc = U.normalize('NFC', anc); at = t.find(anc, pos); assert at >= 0, (k, anc)
+    t, pos, out = U.normalize('NFC', mish_run[(P, k)]), 0, ''
+    for anc, g in GUF[P][k]:
+        anc = U.normalize('NFC', anc); at = t.find(anc, pos); assert at >= 0, (P, k, anc)
         end = at + len(anc); p = anc[-1] if anc[-1] in ',.' else ''
         out += '<b>%s</b>' % t[pos:end - len(p)]
         last = end >= len(t)
@@ -234,9 +278,9 @@ def guf(k):
         pos = end
     if t[pos:].strip(): out += '<b>%s</b>' % t[pos:].strip()
     return out
-def rt(k):
+def rt(P, k):
     # rashei teivos of the whole Mishnah, for chazara be'al peh: the first letter of every word, the Mishnah's own punctuation kept
-    t = re.sub(u'[\u0591-\u05c7]', '', mish_run[k]).replace(u'\u05be', ' ')
+    t = re.sub(u'[\u0591-\u05c7]', '', mish_run[(P, k)]).replace(u'\u05be', ' ')
     out = []
     for w in t.split():
         pre = '(' if w.startswith('(') else ''
@@ -247,26 +291,31 @@ def rt(k):
     return ' '.join(out)
 import json
 PSK = json.load(io.open('pesukim.json', encoding='utf8'))    # made by pesukim.py from the Tanach text
-def psk(k):
+def psk(P, k):
     out = ''
     for e in PSK:
-        if e['m'] != k: continue
+        if e.get('p', 1) != P or e['m'] != k: continue
         vs = ' '.join(('<span class="pn">%s</span> ' % p if len(e['pss']) > 1 else '') + v for p, v in zip(e['pss'], e['verses']))
         out += '<span class="pe">%s<span class="ps">%s</span> <span class="src">(%s)</span></span> ' % (('<span class="pl">%s:</span> ' % e['label']) if e['label'] else '', vs, e['ref'])
     return out
-body = '<section class="x" id="psk">\n<h2>פסוקי הפרק</h2>\n%s</section>\n\n' % ''.join('<p class="pk" data-m="%s"><span class="rtn">%s</span> %s</p>\n' % (HEB[k - 1], HEB[k - 1], psk(k)) for k in range(1, 12))
-for k in range(1, 12):
-    # top: the Mishnah in one piece with the biur woven in, then its rashei teivos; beneath: the whole Rav, the explaining parts darker
-    body += '<section class="m" id="m%d">\n<h2>משנה %s</h2>\n<p class="guf">%s</p>\n<p class="rt"><span class="rtl">ראשי תיבות</span> %s</p>\n<div class="rav">\n%s\n</div>\n</section>\n\n' % (k, HEB[k - 1], guf(k), rt(k), '\n'.join(rav_html[k]))
-body += '<section class="x" id="rtp">\n<h2>ראשי תיבות של כל הפרק</h2>\n<p class="rt all">%s</p>\n</section>\n\n' % ' '.join('<span class="rtn">%s</span> %s' % (HEB[k - 1], rt(k)) for k in range(1, 12))
+PN = ['א', 'ב', 'ג', 'ד']
+body = '<nav class="pnav">%s</nav>\n' % ' · '.join('<a href="#p%d">פרק %s</a>' % (P, PN[P - 1]) for P in PERAKIM)
+for P in PERAKIM:
+    R = range(1, NM[P] + 1)
+    body += '<h2 class="prk" id="p%d">פרק %s</h2>\n' % (P, PN[P - 1])
+    body += '<section class="x" id="p%d-psk">\n<h2>פסוקי הפרק</h2>\n%s</section>\n\n' % (P, ''.join('<p class="pk" data-m="%s"><span class="rtn">%s</span> %s</p>\n' % (HEB[k - 1], HEB[k - 1], psk(P, k)) for k in R if psk(P, k)))
+    for k in R:
+        # top: the Mishnah in one piece with the biur woven in, then its rashei teivos; beneath: the whole Rav, the explaining parts darker
+        body += '<section class="m" id="p%d-m%d">\n<h2>משנה %s</h2>\n<p class="guf">%s</p>\n<p class="rt"><span class="rtl">ראשי תיבות</span> %s</p>\n<div class="rav">\n%s\n</div>\n</section>\n\n' % (P, k, HEB[k - 1], guf(P, k), rt(P, k), '\n'.join(rav_html[(P, k)]))
+    body += '<section class="x" id="p%d-rtp">\n<h2>ראשי תיבות של כל הפרק</h2>\n<p class="rt all">%s</p>\n</section>\n\n' % (P, ' '.join('<span class="rtn">%s</span> %s' % (HEB[k - 1], rt(P, k)) for k in R))
 # the chazara chart (its place is the end of the masechta): 101 boxes, under the ma'amar Chazal (Chagiga 9b, checked in the Gemara text)
 body += '<section class="x" id="chz">\n<h2>חזרות</h2>\n<p class="mam">״אינו דומה שונה פרקו מאה פעמים לשונה פרקו מאה ואחד״ <span class="src">(חגיגה ט:)</span></p>\n<div class="grid">%s</div>\n</section>\n\n' % ''.join('<span class="c">%d</span>' % n for n in range(1, 102))
 html = '''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>משנה בבהירות – מגילה פרק א (עם רע״ב)</title>
+<title>משנה בבהירות – מסכת מגילה</title>
 <meta name="claude:search" content="משנה בבהירות, מסכת מגילה פרק א, במהלך החדש: המשנה לבדה באות כתר, מסודרת שורה שורה לפי העניין, ולצדה פירוש רבי עובדיה מברטנורא. החלקים בפירוש שמבארים את דברי המשנה עצמה כתובים באות כהה, והטעמים, המקורות והדינים שנוספו מן הגמרא באות בהירה.">
 <style>%s</style></head><body><main>
-<header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק א</div></header>
+<header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה</div></header>
 <p class="legend">למעלה המשנה עם ביאור משולב, מדברי רבי עובדיה מברטנורא. תחתיה פירושו במלואו: <b>באות כהה</b> – פירוש דברי המשנה עצמה, שממנו נלקח הביאור; באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</p>
 %s
 </main>

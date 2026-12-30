@@ -6,16 +6,16 @@ REPO = sys.argv[1]
 B0 = u'OraytaToOtzaria/ספרים/לא ממויין/מקרא/'
 BOOK = {u'בראשית': u'תורה/בראשית', u'שמות': u'תורה/שמות', u'ויקרא': u'תורה/ויקרא', u'במדבר': u'תורה/במדבר', u'דברים': u'תורה/דברים',
         u'יהושע': u'נביאים/יהושע', u'זכריה': u'נביאים/זכריה', u'אסתר': u'כתובים/אסתר', u'נחמיה': u'כתובים/נחמיה',
-        u'דברי הימים א': u'כתובים/דברי הימים א'}
+        u'דברי הימים א': u'כתובים/דברי הימים א', u'תהלים': u'כתובים/תהילים', u'ירמיה': u'נביאים/ירמיה'}
 _c = {}
 def book(b):
     if b not in _c:
         t = subprocess.run(['git', '-C', REPO, 'show', 'HEAD:' + B0 + BOOK[b] + '.txt'], capture_output=True).stdout.decode('utf8')
         d, pk = {}, None
         for ln in t.split('\n'):
-            m = re.match(u'<h3>.*פרק-([א-ת]+)</h3>', ln)
+            m = re.match(u'<h[23]>.*פרק-([א-ת]+)</h[23]>', ln)
             if m: pk = m.group(1); continue
-            m = re.match(u'<h4>\\{([א-ת]+)\\}</h4>', ln)
+            m = re.match(u'<h[34]>\\{([א-ת]+)\\}</h[34]>', ln)
             if m: ps = m.group(1); continue
             if pk and ln.strip() and not ln.startswith('<'): d[(pk, ps)] = ln.strip()
         _c[b] = d
@@ -23,7 +23,8 @@ def book(b):
 def clean(v):
     v = re.sub(u'[\u0591-\u05af\u05bd\u05c0]', '', v)          # te'amim, meteg, paseq
     v = v.replace(u'\u05be', ' ').replace(u'\u05c3', '')          # maqaf -> space, sof pasuk
-    v = re.sub(r'\{[^}]*\}|\([^)]*\)|\[[^\]]*\]', '', v)          # parasha marks
+    v = re.sub(r'\{[^}]*\}|\([^)]*\)', '', v)                  # parasha marks; the ketiv (in parentheses) is dropped
+    v = v.replace('[', '').replace(']', '')                       # and the kri (in brackets) is kept
     v = re.sub(u'\u05d9[\u05b0-\u05c7]*\u05d4[\u05b0-\u05c7]*\u05d5[\u05b0-\u05c7]*\u05d4[\u05b0-\u05c7]*(?![\u05d0-\u05ea])', u'ה׳', v)   # the Shem is written ה׳
     return re.sub(' +', ' ', v).strip()
 # (mishnah, words of the Mishnah the pasuk belongs to, book, perek, [pesukim])
@@ -62,17 +63,51 @@ L = [
  (11, u'בכל הרואה', u'דברים', u'יב', [u'יג']),
  (11, u'יש אחריה היתר… אין אחריה היתר', u'דברים', u'יב', [u'ט']),
 ]
+L2 = [   # פרק ב: the pesukim the Gemara (יז. – כא.) and the Bartenura bring on each mishnah
+ (1, u'למפרע', u'אסתר', u'ט', [u'כח']),
+ (1, u'קראה על פה', u'שמות', u'יז', [u'יד']),
+ (2, u'כתובה אשורית', u'אסתר', u'ט', [u'כז']),
+ (2, u'על הספר ובדיו', u'אסתר', u'ט', [u'כט']),
+ (2, u'', u'ירמיה', u'לו', [u'יח']),
+ (3, u'בן עיר שהלך לכרך ובן כרך שהלך לעיר', u'אסתר', u'ט', [u'יט']),
+ (3, u'מאיש יהודי', u'אסתר', u'ב', [u'ה']),
+ (3, u'מאחר הדברים האלה', u'אסתר', u'ג', [u'א']),
+ (4, u'אין קורין את המגילה… עד שתנץ החמה', u'אסתר', u'ט', [u'כח']),
+ (4, u'ולא מלין', u'ויקרא', u'יב', [u'ג']),
+ (4, u'ולא טובלין ולא מזין', u'במדבר', u'יט', [u'יט']),
+ (4, u'שומרת יום כנגד יום', u'ויקרא', u'טו', [u'כה', u'כו']),
+ (4, u'משעלה עמוד השחר', u'נחמיה', u'ד', [u'טו', u'טז']),
+ (5, u'ולקריאת ההלל', u'תהלים', u'קיג', [u'ג']),
+ (5, u'', u'תהלים', u'קיח', [u'כד']),
+ (5, u'ולתקיעת שופר', u'במדבר', u'כט', [u'א']),
+ (5, u'ולנטילת לולב', u'ויקרא', u'כג', [u'מ']),
+ (5, u'ולמוספין', u'ויקרא', u'כג', [u'לז']),
+ (5, u'ולוידוי הפרים', u'ויקרא', u'טז', [u'ל']),
+ (5, u'ולוידוי המעשר', u'דברים', u'כו', [u'יג', u'טז']),
+ (5, u'לסמיכה, לשחיטה', u'ויקרא', u'ג', [u'ח']),
+ (5, u'', u'ויקרא', u'יט', [u'ו']),
+ (5, u'לתנופה', u'ויקרא', u'כג', [u'יב']),
+ (5, u'להגשה', u'במדבר', u'ה', [u'כה']),
+ (5, u'לקמיצה ולהקטרה, למליקה, ולהזיה', u'ויקרא', u'ז', [u'לח']),
+ (5, u'ולהשקית סוטה', u'במדבר', u'ה', [u'ל']),
+ (5, u'', u'דברים', u'יז', [u'יא']),
+ (5, u'ולעריפת העגלה', u'דברים', u'כא', [u'ח']),
+ (5, u'ולטהרת המצורע', u'ויקרא', u'יד', [u'ב']),
+ (6, u'ולהקטר חלבים ואברים', u'ויקרא', u'ו', [u'ב']),
+]
 out = []
-for k, lab, b, pk, pss in L:
-    d = book(b)
-    for ps in pss:
-        assert (pk, ps) in d, (b, pk, ps)
-    idx = [list(d.keys()).index((pk, ps)) for ps in pss]
-    parts, i = [], 0
-    while i < len(pss):                      # consecutive pesukim become a range (יז–יט), others are listed (יג, טו)
-        j = i
-        while j + 1 < len(pss) and idx[j + 1] == idx[j] + 1: j += 1
-        parts.append(pss[i] if j == i else u'%s–%s' % (pss[i], pss[j])); i = j + 1
-    out.append({'m': k, 'label': lab, 'ref': u'%s %s, %s' % (b, pk, u', '.join(parts)), 'pss': pss, 'verses': [clean(d[(pk, ps)]) for ps in pss]})
+for P, LL in ((1, L), (2, L2)):
+  for k, lab, b, pk, pss in LL:
+      d = book(b)
+      for ps in pss:
+          assert (pk, ps) in d, (b, pk, ps)
+      idx = [list(d.keys()).index((pk, ps)) for ps in pss]
+      parts, i = [], 0
+      while i < len(pss):                      # consecutive pesukim become a range (יז–יט), others are listed (יג, טו)
+          j = i
+          while j + 1 < len(pss) and idx[j + 1] == idx[j] + 1: j += 1
+          parts.append(pss[i] if j == i else u'%s–%s' % (pss[i], pss[j])); i = j + 1
+      out.append({'p': P, 'm': k, 'label': lab, 'ref': u'%s %s, %s' % (b, pk, u', '.join(parts)), 'pss': pss, 'verses': [clean(d[(pk, ps)]) for ps in pss]})
+
 json.dump(out, io.open('pesukim.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1)
-for o in out: print(o['m'], o['ref'], '|', ' / '.join(o['verses'])[:150])
+for o in out: print(o['p'], o['m'], o['ref'], '|', ' / '.join(o['verses'])[:150])
