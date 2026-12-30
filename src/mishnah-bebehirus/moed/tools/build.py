@@ -153,7 +153,7 @@ def guf(P, k):
     # the source text puts the mareh makom before the pasuk; like all the others it comes after it
     for src, ref, words in MOVE.get((P, k), []):       # src: the ref as the source text has it (perek only); ref: the full one; words: the end of the pasuk
         tag = u'</b><small class="rf">(%s)</small><b>' % src
-        assert out.count(tag) == 1, (P, k, src, out[-900:]); out = out.replace(tag, '')
+        assert out.count(tag) == 1, (P, k, src, out[-900:]); out = re.sub(' ?' + re.escape(tag) + '(?=[,.])', '', out).replace(tag, '')
         m = re.search(u'\\s+'.join(u''.join(c + u'[\u0591-\u05c7]*' for c in wd) for wd in words.split()), out)
         assert m, (P, k, words); out = out[:m.end()] + u'</b> <small class="rf">(%s)</small><b>' % ref + out[m.end():]
     for words, ref in MREFS.get((P, k), []):          # a pasuk the Mishnah itself quotes: its mareh makom, small, right after the words
