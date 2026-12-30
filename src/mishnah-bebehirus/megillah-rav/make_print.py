@@ -30,11 +30,11 @@ for xid in ['p%d-rtp' % P] + (['rtm', 'chz'] if P == LAST else []):
 fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
 html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – מגילה פרק PEREKNAME</title><style>
 %s
-@page{size:A4;margin:14mm 15mm}
+@page{size:A4;margin:14mm 11mm}
 *{box-sizing:border-box}
 body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 #src{position:absolute;visibility:hidden;width:180mm}
-.page{width:180mm;height:268mm;display:flex;flex-direction:column;break-after:page;overflow:visible}
+.page{--s:1;width:188mm;padding:0 4mm;height:268mm;display:flex;flex-direction:column;break-after:page;overflow:visible}
 .page.last{height:auto;break-after:auto}
 .hd{text-align:center;border-bottom:1pt solid #000;padding-bottom:2mm;margin-bottom:2mm}
 .hd .bsd{font-size:8pt;text-align:left;color:#444}
@@ -42,16 +42,16 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .hd .sub{font-family:"Frank Ruhl Libre",serif;font-size:13pt}
 .hd .lg{font-size:8.6pt;color:#444;margin-top:1.5mm}
 .rh{font-family:"Frank Ruhl Libre",serif;font-size:9pt;color:#444;display:flex;justify-content:space-between;border-bottom:.6pt solid #777;padding-bottom:1mm;margin-bottom:2mm}
-.top{flex:0 0 auto;padding-right:.5mm}
+.top{flex:0 0 auto;padding:0 .5mm}
 .sp{flex:1 1 auto}
-.bot{flex:0 0 auto;border-top:1pt solid #000;padding-top:1.8mm;column-count:2;column-gap:7mm;column-rule:.5pt solid #999}
-.guf{margin:0 0 2.2mm;text-align:justify;line-height:1.58}
+.bot{flex:0 0 auto;border-top:1pt solid #000;padding:1.8mm .5mm 0;column-count:2;column-gap:7mm;column-rule:.5pt solid #999}
+.guf{margin:0 0 2.2mm;text-align:justify;line-height:calc(1.58*var(--s))}
 .guf b{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:15pt}
 .guf .g{font-size:11.5pt}
 .guf{margin-bottom:.6mm}
 .rt{margin:0 0 2.6mm;font-family:"Frank Ruhl Libre",serif;font-size:10pt;letter-spacing:.05em;line-height:1.5;text-align:justify}
-.rtl{font-size:7.2pt;letter-spacing:0;color:#444;border:.5pt solid #777;padding:0 1.2mm;margin-left:1mm}
-.rtn{font-weight:700;border:.5pt solid #000;padding:0 1mm;letter-spacing:0;font-size:8.2pt}
+.rtl{font-size:7.2pt;letter-spacing:0;color:#444;border:.6pt solid #777;padding:0 1.2mm;margin:0 .4mm 0 1mm}
+.rtn{font-weight:700;border:.6pt solid #000;padding:0 1mm;margin-right:.4mm;letter-spacing:0;font-size:8.2pt}
 .xx{border-top:1.2pt double #777;padding-top:1.5mm;margin-top:2mm;flex:0 0 auto}
 .xx .rt{font-size:9.2pt;line-height:1.42;letter-spacing:.03em;margin-bottom:0}
 .xx h2{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
@@ -60,16 +60,16 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .grid{display:grid;grid-template-columns:repeat(17,1fr);gap:1mm}
 .grid .c{border:.6pt solid #000;height:9.4mm;font-size:6pt;color:#555;padding:.3mm .6mm}
 .ph{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
-.pk{margin:0 0 1.6mm;text-align:justify;line-height:1.72;font-size:10.5pt}
+.pk{margin:0 0 1.6mm;text-align:justify;line-height:calc(1.72*var(--s));font-size:10.5pt}
 .ps{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:500;font-size:11.5pt}
 .pl{font-weight:700;font-size:9.5pt}
 .pn{font-size:7pt;color:#555}
 .pk .src{font-size:8pt;color:#444}
 .sep{border-top:1.2pt double #777;margin:1.5mm 0 2.5mm}
 .num{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:10.5pt;color:#444}
-.rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:1.4}
+.rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:calc(1.4*var(--s))}
 .rv.cut{text-align-last:justify;margin-bottom:0}
-.mk{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:9pt;border:.5pt solid #000;padding:0 1.2mm;margin-left:.8mm}
+.mk{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:9pt;border:.6pt solid #000;padding:0 1.2mm;margin:0 .4mm 0 .8mm}
 .mk.ct{font-weight:400;font-size:8.2pt}
 .dh{font-family:"Frank Ruhl Libre",serif;font-weight:700}
 .dk{font-weight:700}
@@ -89,7 +89,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  function newPage(){ n++; const p=document.createElement('div'); p.className='page';
   p.innerHTML=(n==1?HEAD:'<div class="rh"><span>משנה בבהירות</span><span>מגילה · פרק PEREKNAME</span></div>')+'<div class="top"></div><div class="sp"></div><div class="bot"></div>';
   out.appendChild(p); pages.push(p); return p; }
- function over(p){ const H=p.clientHeight; let h=0; for(const c of p.children){ if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height + (parseFloat(getComputedStyle(c).marginBottom)||0); } return h>H-1; }
+ function over(p,safe){ const H=p.clientHeight; let h=0; for(const c of p.children){ if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height + (parseFloat(getComputedStyle(c).marginBottom)||0); } return h>H-1-(safe||0); }
  function points(par){ const w=document.createTreeWalker(par,NodeFilter.SHOW_TEXT), pts=[]; let t; while(t=w.nextNode()){ for(let j=0;j<t.data.length;j++) if(t.data[j]==' ') pts.push([t,j]); } return pts; }
  function splitAt(par,k){ const pts=points(par); const r=document.createRange(); r.setStart(par,0); r.setEnd(pts[k][0],pts[k][1]); const a=par.cloneNode(false); a.appendChild(r.extractContents()); a.classList.add('cut'); return a; }
  function tryPara(p,bot,par){ // returns true if whole paragraph placed; else places the largest prefix (if any) and leaves the rest in par
@@ -98,38 +98,46 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
   while(lo<=hi){ const mid=(lo+hi)>>1; const c=par.cloneNode(true); const a=splitAt(c,mid); bot.appendChild(a); const ok=!over(p); bot.removeChild(a); if(ok){best=mid;lo=mid+1}else hi=mid-1; }
   if(best>=12){ const a=splitAt(par,best); bot.appendChild(a); const mk=par.querySelector('.mk'); }
   return false; }
- // The pages are filled like a sefer with notes: the Mishnah text flows on top from page to page (a mishnah may continue on the next page),
- // and the Rav of the mishnayos on the page fills the bottom; what does not fit continues at the bottom of the next page.
- const q=[];
- for(const it of its){ const kids=[...it.querySelector('.mm').children], rr=[...it.querySelectorAll('.rr > .rv')];
-  kids.forEach((el,j)=>q.push({el, split: el.tagName=='P' && !el.classList.contains('rt'), rav: (j==kids.length-1 && rr.length)? rr : null})); }
- let guard=0;
- while((q.length || carry.length) && guard++<200){
-  const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot'); let full=false;
-  function placeTop(u){
-   top.appendChild(u.el); if(!over(p)) return 'all'; top.removeChild(u.el);
-   if(!top.children.length && !bot.children.length && !u.split){ top.appendChild(u.el); return 'all'; }
-   if(!u.split) return 'none';
-   const N=points(u.el).length; let lo=0, hi=N-1, best=-1;
-   while(lo<=hi){ const mid=(lo+hi)>>1; const c=u.el.cloneNode(true); const a=splitAt(c,mid); top.appendChild(a); const ok=!over(p); top.removeChild(a); if(ok){best=mid;lo=mid+1}else hi=mid-1; }
-   if(best>=10 && N-best>=5){ top.appendChild(splitAt(u.el,best)); u.cont=true; return 'part'; }
-   return 'none'; }
-  function flush(){ while(carry.length){ if(tryPara(p,bot,carry[0])) carry.shift(); else return false; } return true; }
-  if(q.length && q[0].cont){ const u=q[0], r=placeTop(u); if(r=='all'){ q.shift(); if(u.rav) carry.push(...u.rav); } else full=true; }
-  if(carry.length && !carry[0].querySelector('.mk')){ const m=document.createElement('span'); m.className='mk ct'; m.textContent='המשך משנה '+carry[0].dataset.m; carry[0].insertBefore(document.createTextNode(' '),carry[0].firstChild); carry[0].insertBefore(m,carry[0].firstChild); }
-  if(!full && !flush()) full=true;
-  while(!full && q.length){
-   const u=q[0], r=placeTop(u);
-   if(r=='all'){ q.shift(); if(u.rav){ carry.push(...u.rav); if(!flush()) full=true; } }
-   else full=true;
+ // The Rav of a mishnah always stands on the same page as the mishnah (Eliezer: "it bothers me that the Bartenura is not in its place").
+ // A mishnah is put on a page (1) whole with its whole Rav; (2) whole, with at least 40 percent of its Rav, which then goes on at the bottom of the next page;
+ // (3) mishnah and Rav both divided, in the same proportion; otherwise it starts on the next page, and the lines of this page are spread to fill it.
+ const q=its.map(it=>({els:[...it.querySelector('.mm').children], rr:[...it.querySelectorAll('.rr > .rv')], k:null})).map(o=>{ if(o.rr.length) o.k=o.rr[0].dataset.m; return o; });
+ const cnt=a=>a.reduce((s,x)=>s+points(x).length+1,0), cl=a=>a.map(x=>x.cloneNode(true));
+ function cutAt(list,w){ // the first w words of a list of paragraphs, and the rest
+  const h=[], r=cl(list); while(r.length){ const n=points(r[0]).length+1; if(n<=w){ h.push(r.shift()); w-=n; } else { if(w>=8 && n-w>=5) h.push(splitAt(r[0],w-1)); break; } } return [h,r]; }
+ function put(p,t,b){ const T=p.querySelector('.top'), B=p.querySelector('.bot'); t.forEach(x=>T.appendChild(x)); b.forEach(x=>B.appendChild(x)); }
+ function fits(p,t,b){ const T=cl(t), B=cl(b); put(p,T,B); const ok=!over(p); [...T,...B].forEach(x=>x.remove()); return ok; }
+ function best(n,f){ let lo=1, hi=n, r=0; while(lo<=hi){ const m=(lo+hi)>>1; if(f(m)){r=m;lo=m+1}else hi=m-1; } return r; }
+ let guard=0; const log=[];
+ while(q.length && guard++<200){
+  const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot');
+  while(q.length){
+   const o=q[0];
+   if(o.cont && o.rr.length && !o.rr[0].querySelector('.mk')){ const m=document.createElement('span'); m.className='mk ct'; m.textContent='המשך משנה '+o.k; o.rr[0].insertBefore(document.createTextNode(' '),o.rr[0].firstChild); o.rr[0].insertBefore(m,o.rr[0].firstChild); }
+   if(fits(p,o.els,o.rr)){ put(p,o.els,o.rr); q.shift(); continue; }
+   const empty=!top.children.length && !bot.children.length;
+   if(!o.rr.length){                                   // pesukim: they flow freely from page to page
+    const w=best(cnt(o.els),m=>fits(p,cutAt(o.els,m)[0],[])); const [h,r]=cutAt(o.els,w); if(h.length){ put(p,h,[]); o.els=r; } break; }
+   const W=cnt(o.rr), free=empty || o.cont;
+   if(fits(p,o.els,[])){ const w=best(W,m=>fits(p,o.els,cutAt(o.rr,m)[0])), [h,r]=cutAt(o.rr,w);
+    if(h.length && (free || w>=.4*W)){ put(p,o.els,h); log.push(o.k+':rav '+Math.round(100*w/W)); o.els=[]; o.rr=r; o.cont=1; break; } }
+   if(o.els.length){ const g=o.els[0], G=points(g).length+1;
+    const f=best(100,m=>fits(p,cutAt([g],Math.round(G*m/100))[0],cutAt(o.rr,Math.round(W*m/100))[0]));
+    const [gh,gr]=cutAt([g],Math.round(G*f/100)), [h,r]=cutAt(o.rr,Math.round(W*f/100));
+    if(gh.length && gr.length && h.length && (free || f>=30)){ put(p,gh,h); log.push(o.k+':both '+f); o.els=[...gr,...o.els.slice(1)]; o.rr=r; o.cont=1; break; } }
+   if(empty) throw new Error('mishnah '+o.k+' does not fit');
+   break;
   }
   if(!bot.children.length) bot.style.display='none';
+  if(q.length){ const s=best(22,m=>{ p.style.setProperty('--s',1+m/100); return !over(p); }); p.style.setProperty('--s',1+s/100);
+   const H=p.clientHeight; let h=0; for(const c of p.children) if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height; log.push('p'+n+' stretch '+s+' gap '+Math.round(100*(H-h)/H)+'pc'); }
  }
+ document.body.dataset.log=log.join(' | ');
  // after the last Rav: the rashei teivos of the whole perek, then the chazara chart; each goes under the Rav if it fits, else on a new page
  pages[pages.length-1].querySelector('.sp').style.display='none';   // the last page of the perek is not stretched: the Rav comes right under the Mishnah
  for(const t of [...document.querySelectorAll('#tails .tail')]){
   let pg=pages[pages.length-1]; pg.appendChild(t);
-  if(over(pg)){ pg.removeChild(t); pg=newPage(); pg.querySelector('.bot').style.display='none'; pg.querySelector('.sp').style.display='none'; pg.appendChild(t); }
+  if(over(pg,45)){ pg.removeChild(t); pg=newPage(); pg.querySelector('.bot').style.display='none'; pg.querySelector('.sp').style.display='none'; pg.appendChild(t); }
  }
  const last=pages[pages.length-1]; last.classList.add('last');
  document.getElementById('src').remove(); document.title='ready';

@@ -159,9 +159,9 @@ DARK3 = {
      "ואיזו היא שבת שלישית, כל שסמוכה לפורים מאחריה. וכשחל ראש חודש ניסן להיות בשבת, הויא לה שבת שלישית שבת הסמוכה לראש חודש ניסן",
      "לסדר ההפטרות", "שעד הנה מפטירין מעין ארבע פרשיות", "מכאן ואילך חוזר להפטיר מעין פרשת היום",
      "שאין מפטירין מעין הפרשה אלא מעין המאורע"],
- 5: ["שור או כשב או עז. וביומא קמא מיירי", "בשני ימים טובים של חג קורין שור או כשב או עז"],
+ 5: ["שור או כשב או עז. וביומא קמא מיירי"],
  6: ["אם בחקותי", "בסדר פרשת היום", "כשיגיע יום שבת יחזרו ויקראו מה שקראו בשני ובחמישי ובשבת במנחה",
-     "אכולה מתניתין קאי ללמוד מכאן שמצוה לקרות בכל המועד מענין המועד"],
+     "אכולה מתניתין קאי"],
 }
 GUF3 = {
  1: [("רְחוֹבָהּ שֶׁל עִיר,", "שיש בה קדושה, שמתפללין בה בתעניות"),
@@ -336,8 +336,8 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .guf b{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:700;font-size:25px}
 .guf .g{font-size:19px}
 .rt{margin:0 0 12px;font-family:"Frank Ruhl Libre",serif;font-size:17px;letter-spacing:.06em;line-height:1.7;color:var(--fg)}
-.rtl{font-size:12px;letter-spacing:0;color:var(--lt);border:1px solid var(--line);padding:0 6px;margin-left:6px}
-.rtn{font-weight:700;border:1px solid var(--fg);padding:0 5px;letter-spacing:0;font-size:13px}
+.rtl{margin-right:2px;font-size:12px;letter-spacing:0;color:var(--lt);border:1px solid var(--line);padding:0 6px;margin-left:6px}
+.rtn{margin-right:2px;font-weight:700;border:1px solid var(--fg);padding:0 5px;letter-spacing:0;font-size:13px}
 .pk{margin:0 0 8px;text-align:justify;line-height:1.7;font-size:18px}
 .skip{margin:0 0 12px;font-size:15px}
 .ps{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:500;font-size:20px;line-height:1.9}
