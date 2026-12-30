@@ -185,7 +185,7 @@ GUF3 = {
  6: [("בְּרָכוֹת וּקְלָלוֹת.", "אם בחקותי" + RF % "ויקרא כו, ג"),
      ("קוֹרִין כְּסִדְרָן", "בסדר פרשת היום"),
      ("וְאֵין עוֹלִין לָהֶם מִן הַחֶשְׁבּוֹן,", "כשיגיע יום שבת יחזרו ויקראו מה שקראו בהם"),
-     ("שֶׁנֶּאֱמַר,", "על כל המשנה")],
+     ("שֶׁנֶּאֱמַר,", "אכולה מתניתין קאי")],
 }
 
 # ---------------- פרק ד (הקורא עומד) ----------------
@@ -391,6 +391,12 @@ def guf(P, k):
     if t[pos:].strip(): out += '<b>%s</b>' % t[pos:].strip()
     out = re.sub(u'\\(([א-ת "\'׳״]+)\\)', u'</b><small class="rf">(\\1)</small><b>', out)
     if P == 3: out = out.replace(u'(ויקרא כו)', u'(ויקרא כו, לא)').replace(u'(ויקרא כג)', u'(ויקרא כג, מד)')   # the source text gives only the perek
+    # the source text puts the mareh makom before the pasuk; like all the others it comes after it
+    for ref, words in {(3, 3): [(u'ויקרא כו, לא', u'והשמותי את מקדשיכם')], (3, 6): [(u'ויקרא כג, מד', u'וידבר משה את מעדי יי אל בני ישראל')]}.get((P, k), []):
+        tag = u'</b><small class="rf">(%s)</small><b>' % ref
+        assert out.count(tag) == 1, (P, k, ref); out = out.replace(tag, '')
+        m = re.search(u'\\s+'.join(u''.join(c + u'[\u0591-\u05c7]*' for c in wd) for wd in words.split()), out)
+        assert m, (P, k, words); out = out[:m.end()] + u'</b> <small class="rf">(%s)</small><b>' % ref + out[m.end():]
     for words, ref in MREFS.get((P, k), []):          # a pasuk the Mishnah itself quotes: its mareh makom, small, right after the words
         rx = u'\\s+'.join(u''.join(c + u'[\u0591-\u05c7]*' for c in wd) for wd in words.split())
         m = re.search(rx, out)
