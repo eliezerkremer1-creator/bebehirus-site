@@ -186,6 +186,11 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .rt{margin:0 0 12px;font-family:"Frank Ruhl Libre",serif;font-size:17px;letter-spacing:.06em;line-height:1.7;color:var(--fg)}
 .rtl{font-size:12px;letter-spacing:0;color:var(--lt);border:1px solid var(--line);padding:0 6px;margin-left:6px}
 .rtn{font-weight:700;border:1px solid var(--fg);padding:0 5px;letter-spacing:0;font-size:13px}
+.pk{margin:0 0 8px;text-align:justify;line-height:1.7;font-size:18px}
+.ps{font-family:"Frank Ruhl Libre",serif;font-size:19px}
+.pl{font-weight:700;font-size:15px}
+.pn{font-size:11px;color:var(--lt)}
+.pk .src{font-size:12.5px;color:var(--lt)}
 .x{border-top:3px double var(--line);padding:12px 0 2px;margin-top:14px}
 .x h2{font-family:"Frank Ruhl Libre",serif;font-size:21px;margin:0 0 6px;font-weight:700}
 .mam{text-align:center;font-family:"Frank Ruhl Libre",serif;font-size:21px;font-weight:700;margin:6px 0 12px}
@@ -240,7 +245,16 @@ def rt(k):
         suf = ''.join(c for c in w[m.start():] if c in ',.)')
         out.append(pre + m.group(0) + suf)
     return ' '.join(out)
-body = ''
+import json
+PSK = json.load(io.open('pesukim.json', encoding='utf8'))    # made by pesukim.py from the Tanach text
+def psk(k):
+    out = ''
+    for e in PSK:
+        if e['m'] != k: continue
+        vs = ' '.join(('<span class="pn">%s</span> ' % p if len(e['pss']) > 1 else '') + v for p, v in zip(e['pss'], e['verses']))
+        out += '<span class="pe">%s<span class="ps">%s</span> <span class="src">(%s)</span></span> ' % (('<span class="pl">%s:</span> ' % e['label']) if e['label'] else '', vs, e['ref'])
+    return out
+body = '<section class="x" id="psk">\n<h2>פסוקי הפרק</h2>\n%s</section>\n\n' % ''.join('<p class="pk" data-m="%s"><span class="rtn">%s</span> %s</p>\n' % (HEB[k - 1], HEB[k - 1], psk(k)) for k in range(1, 12))
 for k in range(1, 12):
     # top: the Mishnah in one piece with the biur woven in, then its rashei teivos; beneath: the whole Rav, the explaining parts darker
     body += '<section class="m" id="m%d">\n<h2>משנה %s</h2>\n<p class="guf">%s</p>\n<p class="rt"><span class="rtl">ראשי תיבות</span> %s</p>\n<div class="rav">\n%s\n</div>\n</section>\n\n' % (k, HEB[k - 1], guf(k), rt(k), '\n'.join(rav_html[k]))

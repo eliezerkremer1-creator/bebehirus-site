@@ -6,6 +6,10 @@ import io, re
 s = io.open('index.html', encoding='utf8').read()
 HEB = ['א','ב','ג','ד','ה','ו','ז','ח','ט','י','יא']
 items = []
+pk = re.findall(r'<p class="pk" data-m="[^"]*">(.*?)</p>', re.search(r'<section class="x" id="psk">(.*?)</section>', s, re.S).group(1), re.S)
+for i, x in enumerate(pk):   # פסוקי הפרק: one small block per mishnah, so they can flow from page to page
+    items.append('<div class="it"><div class="mm">%s<p class="pk">%s</p></div><div class="rr"></div></div>' % ('<h2 class="ph">פסוקי הפרק</h2>' if i == 0 else '', x))
+items.append('<div class="it"><div class="mm"><div class="sep"></div></div><div class="rr"></div></div>')
 for k in range(1, 12):
     sec = re.search(r'<section class="m" id="m%d">(.*?)</section>' % k, s, re.S).group(1)
     guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
@@ -49,6 +53,13 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .mam .src{font-weight:400;font-size:9pt;color:#444}
 .grid{display:grid;grid-template-columns:repeat(17,1fr);gap:1mm}
 .grid .c{border:.6pt solid #000;height:9.4mm;font-size:6pt;color:#555;padding:.3mm .6mm}
+.ph{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
+.pk{margin:0 0 1.4mm;text-align:justify;line-height:1.5;font-size:10.5pt}
+.ps{font-family:"Frank Ruhl Libre",serif;font-size:11pt}
+.pl{font-weight:700;font-size:9.5pt}
+.pn{font-size:7pt;color:#555}
+.pk .src{font-size:8pt;color:#444}
+.sep{border-top:1.2pt double #777;margin:1.5mm 0 2.5mm}
 .num{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:10.5pt;color:#444}
 .rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:1.4}
 .rv.cut{text-align-last:justify;margin-bottom:0}
