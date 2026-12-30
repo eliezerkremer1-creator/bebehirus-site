@@ -21,11 +21,10 @@ def book(b):
         _c[b] = d
     return _c[b]
 def clean(v):
-    v = re.sub(u'[\u0591-\u05af\u05bd\u05c0]', '', v)          # te'amim, meteg, paseq
-    v = v.replace(u'\u05be', ' ').replace(u'\u05c3', '')          # maqaf -> space, sof pasuk
+    # the pasuk as it is in the Tanach: nikud and te'amim, maqaf and sof pasuk (Eliezer asked for the te'amim)
     v = re.sub(r'\{[^}]*\}|\([^)]*\)', '', v)                  # parasha marks; the ketiv (in parentheses) is dropped
     v = v.replace('[', '').replace(']', '')                       # and the kri (in brackets) is kept
-    v = re.sub(u'\u05d9[\u05b0-\u05c7]*\u05d4[\u05b0-\u05c7]*\u05d5[\u05b0-\u05c7]*\u05d4[\u05b0-\u05c7]*(?![\u05d0-\u05ea])', u'ה׳', v)   # the Shem is written ה׳
+    v = re.sub(u'\u05d9[\u0591-\u05c7]*\u05d4[\u0591-\u05c7]*\u05d5[\u0591-\u05c7]*\u05d4[\u0591-\u05bd\u05bf-\u05c2\u05c4-\u05c7]*(?![\u05d0-\u05ea])', u'ה׳', v)   # the Shem is written ה׳
     return re.sub(' +', ' ', v).strip()
 # (mishnah, words of the Mishnah the pasuk belongs to, book, perek, [pesukim])
 L = [

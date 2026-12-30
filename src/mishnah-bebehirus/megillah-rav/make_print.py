@@ -59,8 +59,8 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .grid{display:grid;grid-template-columns:repeat(17,1fr);gap:1mm}
 .grid .c{border:.6pt solid #000;height:9.4mm;font-size:6pt;color:#555;padding:.3mm .6mm}
 .ph{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
-.pk{margin:0 0 1.4mm;text-align:justify;line-height:1.5;font-size:10.5pt}
-.ps{font-family:"Frank Ruhl Libre",serif;font-size:11pt}
+.pk{margin:0 0 1.6mm;text-align:justify;line-height:1.72;font-size:10.5pt}
+.ps{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:500;font-size:11.5pt}
 .pl{font-weight:700;font-size:9.5pt}
 .pn{font-size:7pt;color:#555}
 .pk .src{font-size:8pt;color:#444}
@@ -79,7 +79,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 <script>
 (async function(){
  await document.fonts.ready;
- for (const f of ['700 15pt "Keter YG"','400 11pt "David Libre"','700 11pt "David Libre"','700 11pt "Frank Ruhl Libre"']) { try{ await document.fonts.load(f,'אבג'); }catch(e){} }
+ for (const f of ['500 11pt "Keter YG"','700 15pt "Keter YG"','400 11pt "David Libre"','700 11pt "David Libre"','700 11pt "Frank Ruhl Libre"']) { try{ await document.fonts.load(f,'אבג'); }catch(e){} }
  const out=document.getElementById('out'), its=[...document.querySelectorAll('#src .it')];
  const HEAD='<div class="hd"><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת מגילה · פרק PEREKNAME</div><div class="lg">למעלה המשנה עם ביאור משולב מדברי רבי עובדיה מברטנורא; למטה פירושו במלואו: <b>באות כהה</b> – פירוש דברי המשנה עצמה, באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</div></div>';
  let carry=[], i=0, n=0, pages=[];

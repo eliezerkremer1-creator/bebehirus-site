@@ -205,6 +205,7 @@ for P in PERAKIM:
 
 CSS = '''
 @font-face{font-family:"Keter YG";src:url("fonts/KeterYG-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Keter YG";src:url("fonts/KeterYG-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
 @font-face{font-family:"Frank Ruhl Libre";src:url("fonts/FrankRuhlLibre[wght].ttf") format("truetype");font-weight:300 900;font-display:swap}
 @font-face{font-family:"David Libre";src:url("fonts/DavidLibre-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
 @font-face{font-family:"David Libre";src:url("fonts/DavidLibre-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
@@ -228,7 +229,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .rtl{font-size:12px;letter-spacing:0;color:var(--lt);border:1px solid var(--line);padding:0 6px;margin-left:6px}
 .rtn{font-weight:700;border:1px solid var(--fg);padding:0 5px;letter-spacing:0;font-size:13px}
 .pk{margin:0 0 8px;text-align:justify;line-height:1.7;font-size:18px}
-.ps{font-family:"Frank Ruhl Libre",serif;font-size:19px}
+.ps{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:500;font-size:20px;line-height:1.9}
 .pl{font-weight:700;font-size:15px}
 .pn{font-size:11px;color:var(--lt)}
 .pk .src{font-size:12.5px;color:var(--lt)}
