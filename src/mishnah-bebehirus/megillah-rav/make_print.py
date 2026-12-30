@@ -61,6 +61,8 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .grid .c{border:.6pt solid #000;height:9.4mm;font-size:6pt;color:#555;padding:.3mm .6mm}
 .ph{font-family:"Frank Ruhl Libre",serif;font-size:12pt;margin:0 0 1mm}
 .pk{margin:0 0 1.6mm;text-align:justify;line-height:calc(1.72*var(--s));font-size:10.5pt}
+.pks{column-count:2;column-gap:7mm;column-rule:.5pt solid #999;margin-bottom:1mm}
+.pks .pk{orphans:2;widows:2}
 .ps{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:500;font-size:11.5pt}
 .pl{font-weight:700;font-size:9.5pt}
 .pn{font-size:7pt;color:#555}
@@ -105,8 +107,8 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  const cnt=a=>a.reduce((s,x)=>s+points(x).length+1,0), cl=a=>a.map(x=>x.cloneNode(true));
  function cutAt(list,w){ // the first w words of a list of paragraphs, and the rest
   const h=[], r=cl(list); while(r.length){ const n=points(r[0]).length+1; if(n<=w){ h.push(r.shift()); w-=n; } else { if(w>=8 && n-w>=5) h.push(splitAt(r[0],w-1)); break; } } return [h,r]; }
- function put(p,t,b){ const T=p.querySelector('.top'), B=p.querySelector('.bot'); t.forEach(x=>T.appendChild(x)); b.forEach(x=>B.appendChild(x)); }
- function fits(p,t,b){ const T=cl(t), B=cl(b); put(p,T,B); const ok=!over(p); [...T,...B].forEach(x=>x.remove()); return ok; }
+ function put(p,t,b){ const T=p.querySelector('.top'), B=p.querySelector('.bot'); t.forEach(x=>{ if(!x.classList.contains('pk')){ T.appendChild(x); return; } let c=T.lastElementChild; if(!c||!c.classList.contains('pks')){ c=document.createElement('div'); c.className='pks'; T.appendChild(c); } c.appendChild(x); }); b.forEach(x=>B.appendChild(x)); }
+ function fits(p,t,b){ const T=cl(t), B=cl(b); put(p,T,B); const ok=!over(p); [...T,...B].forEach(x=>x.remove()); p.querySelectorAll('.pks:empty').forEach(x=>x.remove()); return ok; }
  function best(n,f){ let lo=1, hi=n, r=0; while(lo<=hi){ const m=(lo+hi)>>1; if(f(m)){r=m;lo=m+1}else hi=m-1; } return r; }
  let guard=0; const log=[];
  while(q.length && guard++<200){
