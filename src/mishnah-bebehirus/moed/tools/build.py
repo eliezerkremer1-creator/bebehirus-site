@@ -41,11 +41,12 @@ def _rav(P, k, t):
     for a, b in FIX.get((P, k), []):
         assert a in t, (P, k, a); t = t.replace(a, b)
     t = re.sub(r'\{[^}]*\}', '', t).strip()
+    t = re.sub(r'\n! \. .*', '', t, flags=re.S)      # the source text repeats the whole paragraph after '! .' (תענית א, א)
     t = t.replace(u'</b> !', u'</b>')          # a stray mark of the source text after two dibburim hamaschilim (מגילה ד, י)
     t = re.sub(r'\s+', ' ', t)
     t = re.sub(r' ([,.:])', r'\1', t)
     segs = re.findall(r'<b>(.*?)</b>\.?\s*(.*?)(?=<b>|$)', t, flags=re.S)
-    assert segs, k
+    assert segs or u'אין פירוש למשנה זו' in t, k      # a mishnah with no Bartenura
     darks = list(DARK[P].get(k, [])); paras = []
     for dh, body in segs:
         body = body.strip().rstrip(':').strip()
