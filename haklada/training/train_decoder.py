@@ -19,6 +19,7 @@ for f in sorted(glob.glob('fixed/*.json')):
             with torch.inference_mode(): h=M.model.encoder(x).last_hidden_state[0].numpy().astype(np.float16)
             np.save(n+'.tmp.npy',h); os.rename(n+'.tmp.npy',n)
         items.append((n,r['t'],r['e']-r['s']))
+    if i in ('177237','176328','174425','172818','169755'): random.Random(int(i)).shuffle(rows); cut=[('enc/%s_%d_%d.npy'%(i,int(r['s']*100),int(r['e']*100))) for _,r in rows[len(rows)//2:]]; items=[x for x in items if x[0] not in cut]   # only half of the sung reading, so that speech leads
     print('ready',i,len(rows),time.strftime('%H:%M'),flush=True)
 if EP==0: sys.exit()
 P.tokenizer.set_prefix_tokens(language='he',task='transcribe',predict_timestamps=False)
