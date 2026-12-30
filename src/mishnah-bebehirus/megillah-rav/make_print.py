@@ -4,6 +4,7 @@
 # Usage: python3 make_print.py   (reads index.html, writes print.html; then Chrome prints it to PDF)
 import io, re, sys
 P = int(sys.argv[1]) if len(sys.argv) > 1 else 1      # which perek to lay out
+ZOOM = sys.argv[2] if len(sys.argv) > 2 else '1'   # optional: a slightly smaller size (e.g. 0.98) when the last page would hold only a few lines
 PN = ['א', 'ב', 'ג', 'ד'][P - 1]
 LAST = 2                                               # the chazara chart comes after the last perek of the masechta (for now: the last perek that is ready)
 s = io.open('index.html', encoding='utf8').read()
@@ -73,6 +74,8 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .dh{font-family:"Frank Ruhl Libre",serif;font-weight:700}
 .dk{font-weight:700}
 .lt{color:#4a4a4a}
+
+.top,.bot,.tail{zoom:ZOOMVAL}
 </style></head><body>
 <div id="src">%s</div>
 <div id="out"></div>
@@ -95,29 +98,42 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
   while(lo<=hi){ const mid=(lo+hi)>>1; const c=par.cloneNode(true); const a=splitAt(c,mid); bot.appendChild(a); const ok=!over(p); bot.removeChild(a); if(ok){best=mid;lo=mid+1}else hi=mid-1; }
   if(best>=12){ const a=splitAt(par,best); bot.appendChild(a); const mk=par.querySelector('.mk'); }
   return false; }
- while(i<its.length || carry.length){
+ // The pages are filled like a sefer with notes: the Mishnah text flows on top from page to page (a mishnah may continue on the next page),
+ // and the Rav of the mishnayos on the page fills the bottom; what does not fit continues at the bottom of the next page.
+ const q=[];
+ for(const it of its){ const kids=[...it.querySelector('.mm').children], rr=[...it.querySelectorAll('.rr > .rv')];
+  kids.forEach((el,j)=>q.push({el, split: el.tagName=='P' && !el.classList.contains('rt'), rav: (j==kids.length-1 && rr.length)? rr : null})); }
+ let guard=0;
+ while((q.length || carry.length) && guard++<200){
   const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot'); let full=false;
+  function placeTop(u){
+   top.appendChild(u.el); if(!over(p)) return 'all'; top.removeChild(u.el);
+   if(!top.children.length && !bot.children.length && !u.split){ top.appendChild(u.el); return 'all'; }
+   if(!u.split) return 'none';
+   const N=points(u.el).length; let lo=0, hi=N-1, best=-1;
+   while(lo<=hi){ const mid=(lo+hi)>>1; const c=u.el.cloneNode(true); const a=splitAt(c,mid); top.appendChild(a); const ok=!over(p); top.removeChild(a); if(ok){best=mid;lo=mid+1}else hi=mid-1; }
+   if(best>=10 && N-best>=5){ top.appendChild(splitAt(u.el,best)); u.cont=true; return 'part'; }
+   return 'none'; }
+  function flush(){ while(carry.length){ if(tryPara(p,bot,carry[0])) carry.shift(); else return false; } return true; }
+  if(q.length && q[0].cont){ const u=q[0], r=placeTop(u); if(r=='all'){ q.shift(); if(u.rav) carry.push(...u.rav); } else full=true; }
   if(carry.length && !carry[0].querySelector('.mk')){ const m=document.createElement('span'); m.className='mk ct'; m.textContent='המשך משנה '+carry[0].dataset.m; carry[0].insertBefore(document.createTextNode(' '),carry[0].firstChild); carry[0].insertBefore(m,carry[0].firstChild); }
-  while(carry.length && !full){ if(tryPara(p,bot,carry[0])) carry.shift(); else full=true; }
-  while(!full && i<its.length){
-   const g=its[i].querySelector('.mm'), rr=[...its[i].querySelectorAll('.rr > .rv')];
-   top.appendChild(g);
-   const probe=document.createElement('p'); probe.className='rv'; probe.innerHTML='א<br>א<br>א'; bot.appendChild(probe);
-   const bad=over(p); bot.removeChild(probe);
-   if(bad && (top.children.length>1 || bot.children.length)){ top.removeChild(g); its[i].insertBefore(g,its[i].firstChild); full=true; break; }
-   i++; carry=rr;
-   while(carry.length && !full){ if(tryPara(p,bot,carry[0])) carry.shift(); else full=true; }
+  if(!full && !flush()) full=true;
+  while(!full && q.length){
+   const u=q[0], r=placeTop(u);
+   if(r=='all'){ q.shift(); if(u.rav){ carry.push(...u.rav); if(!flush()) full=true; } }
+   else full=true;
   }
   if(!bot.children.length) bot.style.display='none';
  }
  // after the last Rav: the rashei teivos of the whole perek, then the chazara chart; each goes under the Rav if it fits, else on a new page
+ pages[pages.length-1].querySelector('.sp').style.display='none';   // the last page of the perek is not stretched: the Rav comes right under the Mishnah
  for(const t of [...document.querySelectorAll('#tails .tail')]){
   let pg=pages[pages.length-1]; pg.appendChild(t);
-  if(over(pg)){ pg.removeChild(t); pg=newPage(); pg.querySelector('.bot').style.display='none'; pg.insertBefore(t,pg.querySelector('.sp')); }
+  if(over(pg)){ pg.removeChild(t); pg=newPage(); pg.querySelector('.bot').style.display='none'; pg.querySelector('.sp').style.display='none'; pg.appendChild(t); }
  }
  const last=pages[pages.length-1]; last.classList.add('last');
  document.getElementById('src').remove(); document.title='ready';
 })();
 </script></body></html>''' % (fonts, '\n'.join(items) + '<div id="tails">' + ''.join(tails) + '</div>')
-io.open('print-p%d.html' % P, 'w', encoding='utf8').write(html.replace('PEREKNAME', PN))
+io.open('print-p%d.html' % P, 'w', encoding='utf8').write(html.replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
 print('ok')
