@@ -145,8 +145,12 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  // after the last Rav: the rashei teivos of the whole perek, then the chazara chart; each goes under the Rav if it fits, else on a new page
  pages[pages.length-1].querySelector('.sp').style.display='none';   // the last page of the perek is not stretched: the Rav comes right under the Mishnah
  for(const t of [...document.querySelectorAll('#tails .tail')]){
-  let pg=pages[pages.length-1]; pg.appendChild(t);
+  let pg=pages[pages.length-1]; pg.appendChild(t); let t0=t;
   if(over(pg,45)){ pg.removeChild(t); pg=newPage(); pg.querySelector('.bot').style.display='none'; pg.querySelector('.sp').style.display='none'; pg.appendChild(t); }
+  while(over(pg,0) && t0.querySelectorAll('p.rt').length>1){   // a long masechta: its rashei teivos go on to the next page, perek by perek
+   const c=document.createElement('div'); c.className='tail xx';
+   while(over(pg,0) && t0.querySelectorAll('p.rt').length>1){ const ps=t0.querySelectorAll('p.rt'); c.insertBefore(ps[ps.length-1],c.firstChild); }
+   pg=newPage(); pg.querySelector('.bot').style.display='none'; pg.querySelector('.sp').style.display='none'; pg.appendChild(c); t0=c; }
  }
  const last=pages[pages.length-1]; last.classList.add('last');
  document.getElementById('src').remove(); document.title='ready';
