@@ -139,6 +139,16 @@ GUF2 = {
  6: [("וּלְהֶקְטֵר חֲלָבִים וְאֵבָרִים.", "מותרי תמיד של בין הערבים")],
 }
 
+# pesukim that the Mishnah itself quotes (not parsha names like פרה אדומה, נשיאים): mareh makom after the words
+MREFS = {
+ (2, 3): [(u'מאיש יהודי', u'אסתר ב, ה'), (u'מאחר הדברים האלה', u'אסתר ג, א')],
+ (3, 4): [(u'זכור', u'דברים כה, יז'), (u'החדש הזה לכם', u'שמות יב, ב')],
+ (3, 5): [(u'שבעה שבעות', u'דברים טז, ט'), (u'בחדש השביעי באחד לחדש', u'ויקרא כג, כד'), (u'אחרי מות', u'ויקרא טז, א')],
+ (3, 6): [(u'ויבא עמלק', u'שמות יז, ח'), (u'ובראשי חדשיכם', u'במדבר כח, יא')],
+ (4, 9): [(u'ומזרעך לא תתן להעביר למלך', u'ויקרא יח, כא')],
+ (4, 10): [(u'בהודע את ירושלים', u'יחזקאל טז, ב')],
+}
+
 # ---------------- פרק ג (בני העיר) ----------------
 RF = u' <small class="rf">(%s)</small>'
 DARK3 = {
@@ -378,7 +388,13 @@ def guf(P, k):
         out += ' <span class="g">– %s%s</span> ' % (g, '.' if (p == '.' or last) else ' –')
         pos = end
     if t[pos:].strip(): out += '<b>%s</b>' % t[pos:].strip()
-    out = re.sub(u'\\(([א-ת "\'׳״]+)\\)', u'</b><small class="rf">(\\1)</small><b>', out)   # a mareh makom inside the Mishnah text (no nikud): set small
+    out = re.sub(u'\\(([א-ת "\'׳״]+)\\)', u'</b><small class="rf">(\\1)</small><b>', out)
+    if P == 3: out = out.replace(u'(ויקרא כו)', u'(ויקרא כו, לא)').replace(u'(ויקרא כג)', u'(ויקרא כג, מד)')   # the source text gives only the perek
+    for words, ref in MREFS.get((P, k), []):          # a pasuk the Mishnah itself quotes: its mareh makom, small, right after the words
+        rx = u'\\s+'.join(u''.join(c + u'[\u0591-\u05c7]*' for c in wd) for wd in words.split())
+        m = re.search(rx, out)
+        assert m, (P, k, words)
+        out = out[:m.end()] + u'</b> <small class="rf">(%s)</small><b>' % ref + out[m.end():]   # a mareh makom inside the Mishnah text (no nikud): set small
     return out
 def rt(P, k):
     # rashei teivos of the whole Mishnah, for chazara be'al peh: the first letter of every word, the Mishnah's own punctuation kept
