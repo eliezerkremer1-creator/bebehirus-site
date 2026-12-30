@@ -339,6 +339,7 @@ header .sub{font-family:"Frank Ruhl Libre",serif;font-size:20px}
 .rtl{font-size:12px;letter-spacing:0;color:var(--lt);border:1px solid var(--line);padding:0 6px;margin-left:6px}
 .rtn{font-weight:700;border:1px solid var(--fg);padding:0 5px;letter-spacing:0;font-size:13px}
 .pk{margin:0 0 8px;text-align:justify;line-height:1.7;font-size:18px}
+.skip{margin:0 0 12px;font-size:15px}
 .ps{font-family:"Keter YG","Frank Ruhl Libre",serif;font-weight:500;font-size:20px;line-height:1.9}
 .pl{font-weight:700;font-size:15px}
 .pn{font-size:11px;color:var(--lt)}
@@ -411,18 +412,24 @@ def rt(P, k):
 import json
 PSK = json.load(io.open('pesukim.json', encoding='utf8'))    # made by pesukim.py from the Tanach text
 def psk(P, k):
-    out = ''
+    # a list of paragraphs: every whole kriya has its own paragraph (with its name above it), the single pesukim run together
+    paras, run = [], ''
     for e in PSK:
         if e.get('p', 1) != P or e['m'] != k: continue
         vs = ' '.join(('<span class="pn">%s</span> ' % p if len(e['pss']) > 1 else '') + v for p, v in zip(e['pss'], e['verses']))
-        out += '<span class="pe">%s<span class="ps">%s</span> <span class="src">(%s)</span></span> ' % (('<span class="pl">%s:</span> ' % e['label']) if e['label'] else '', vs, e['ref'])
-    return out
+        x = '<span class="pe">%s<span class="ps">%s</span> <span class="src">(%s)</span></span> ' % (('<span class="pl">%s:</span> ' % e['label']) if e['label'] else '', vs, e['ref'])
+        if e.get('kriya'):
+            if run: paras.append(run); run = ''
+            paras.append(x)
+        else: run += x
+    if run: paras.append(run)
+    return paras
 PN = ['א', 'ב', 'ג', 'ד']
 body = '<nav class="pnav">%s</nav>\n' % ' · '.join('<a href="#p%d">פרק %s</a>' % (P, PN[P - 1]) for P in PERAKIM)
 for P in PERAKIM:
     R = range(1, NM[P] + 1)
     body += '<h2 class="prk" id="p%d">פרק %s</h2>\n' % (P, PN[P - 1])
-    body += '<section class="x" id="p%d-psk">\n<h2>פסוקי הפרק</h2>\n%s</section>\n\n' % (P, ''.join('<p class="pk" data-m="%s"><span class="rtn">%s</span> %s</p>\n' % (HEB[k - 1], HEB[k - 1], psk(P, k)) for k in R if psk(P, k)))
+    body += '<section class="x" id="p%d-psk">\n<h2>פסוקי הפרק</h2>\n<p class="skip"><a href="#p%d-m1">אל המשניות ↓</a></p>\n%s</section>\n\n' % (P, P, ''.join('<p class="pk" data-m="%s">%s%s</p>\n' % (HEB[k - 1], '<span class="rtn">%s</span> ' % HEB[k - 1] if n == 0 else '', x) for k in R for n, x in enumerate(psk(P, k))))
     for k in R:
         # top: the Mishnah in one piece with the biur woven in, then its rashei teivos; beneath: the whole Rav, the explaining parts darker
         body += '<section class="m" id="p%d-m%d">\n<h2>משנה %s</h2>\n<p class="guf">%s</p>\n<p class="rt"><span class="rtl">ראשי תיבות</span> %s</p>\n<div class="rav">\n%s\n</div>\n</section>\n\n' % (P, k, HEB[k - 1], guf(P, k), rt(P, k), '\n'.join(rav_html[(P, k)]))

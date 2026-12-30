@@ -27,7 +27,8 @@ def clean(v):
     v = re.sub(r'\{[^}]*\}|\([^)]*\)', '', v)                  # parasha marks; the ketiv (in parentheses) is dropped
     v = v.replace('[', '').replace(']', '')                       # and the kri (in brackets) is kept
     v = re.sub(u'\u05d9[\u0591-\u05c7]*\u05d4[\u0591-\u05c7]*\u05d5[\u0591-\u05c7]*\u05d4[\u0591-\u05bd\u05bf-\u05c2\u05c4-\u05c7]*(?![\u05d0-\u05ea])', u'ה׳', v)   # the Shem is written ה׳
-    return re.sub(' +', ' ', v).strip()
+    v = v.strip().rstrip(u':׃').strip() + u'׃'                  # a few pesukim in the source text lack the sof pasuk, or have a plain colon
+    return re.sub(u'\u05be +', u'\u05be', re.sub(' +', ' ', v)).strip()   # no space after a maqaf where a ketiv was dropped
 # (mishnah, words of the Mishnah the pasuk belongs to, book, perek, [pesukim])
 L = [
  (1, u'בארבעה עשר, בחמשה עשר', u'אסתר', u'ט', [u'יז', u'יח', u'יט']),
@@ -101,26 +102,25 @@ L3 = [   # פרק ג: the parshiyos the Mishnah itself names, and the pesukim th
  (1, u'אין מוכרין את של רבים ליחיד… מעיר גדולה לעיר קטנה', u'משלי', u'יד', [u'כח']),
  (3, u'קדושתן אף כשהן שוממין', u'ויקרא', u'כו', [u'לא']),
  (3, u'ואין עושין אותו קפנדריא', u'יחזקאל', u'מו', [u'ט']),
- (4, u'פרשת שקלים', u'שמות', u'ל', [u'יב', u'יג']),
- (4, u'זכור', u'דברים', u'כה', [u'יז', u'יח', u'יט']),
- (4, u'פרה אדומה', u'במדבר', u'יט', [u'ב']),
- (4, u'החדש הזה לכם', u'שמות', u'יב', [u'ב']),
+ (4, u'פרשת שקלים', u'שמות', None, [(u'ל', u'יא', u'טז')]),
+ (4, u'זכור', u'דברים', None, [(u'כה', u'יז', u'יט')]),
+ (4, u'פרה אדומה', u'במדבר', None, [(u'יט', u'א', u'כב')]),
+ (4, u'החדש הזה לכם', u'שמות', None, [(u'יב', u'א', u'כ')]),
  (4, u'חוזרין לכסדרן (ההפטרות של ארבע פרשיות)', u'מלכים ב', u'יב', [u'א']),
  (4, u'', u'שמואל א', u'טו', [u'ב']),
  (4, u'', u'יחזקאל', u'לו', [u'כה']),
  (4, u'', u'יחזקאל', u'מה', [u'יח']),
- (5, u'פרשת מועדות של תורת כהנים', u'ויקרא', u'כב', [u'כז']),
- (5, u'', u'ויקרא', u'כג', [u'ד']),
- (5, u'שבעה שבועות', u'דברים', u'טז', [u'ט']),
- (5, u'בחדש השביעי באחד לחדש', u'ויקרא', u'כג', [u'כד']),
- (5, u'אחרי מות', u'ויקרא', u'טז', [u'א']),
- (5, u'בקרבנות החג', u'במדבר', u'כט', [u'יז']),
- (6, u'בנשיאים', u'במדבר', u'ז', [u'ב']),
- (6, u'ויבא עמלק', u'שמות', u'יז', [u'ח']),
- (6, u'ובראשי חדשיכם', u'במדבר', u'כח', [u'יא']),
- (6, u'במעשה בראשית', u'בראשית', u'א', [u'א']),
+ (5, u'פרשת מועדות של תורת כהנים', u'ויקרא', None, [(u'כב', u'כו', u'לג'), (u'כג', u'א', u'מד')]),
+ (5, u'שבעה שבועות', u'דברים', None, [(u'טז', u'ט', u'יב')]),
+ (5, u'בחדש השביעי באחד לחדש', u'ויקרא', None, [(u'כג', u'כג', u'כה')]),
+ (5, u'אחרי מות', u'ויקרא', None, [(u'טז', u'א', u'לד')]),
+ (5, u'בקרבנות החג', u'במדבר', None, [(u'כט', u'יז', u'לט')]),
+ (6, u'בנשיאים', u'במדבר', None, [(u'ז', u'א', u'פט')]),
+ (6, u'ויבא עמלק', u'שמות', None, [(u'יז', u'ח', u'טז')]),
+ (6, u'ובראשי חדשיכם', u'במדבר', None, [(u'כח', u'יא', u'טו')]),
+ (6, u'במעשה בראשית', u'בראשית', None, [(u'א', u'א', u'לא'), (u'ב', u'א', u'ג')]),
  (6, u'', u'ירמיה', u'לג', [u'כה']),
- (6, u'ברכות וקללות', u'ויקרא', u'כו', [u'ג']),
+ (6, u'ברכות וקללות', u'ויקרא', None, [(u'כו', u'ג', u'מו')]),
  (6, u'אין מפסיקין בקללות', u'משלי', u'ג', [u'יא']),
  (6, u'שנאמר', u'ויקרא', u'כג', [u'מד']),
 ]
@@ -149,6 +149,16 @@ out = []
 for P, LL in ((1, L), (2, L2), (3, L3), (4, L4)):
   for k, lab, b, pk, pss in LL:
       d = book(b)
+      if pk is None:                           # a whole kriya that the Mishnah names: from the beginning of its parsha to the end
+          ks, nums, vs = list(d.keys()), [], []
+          for pp, a, z in pss:
+              rng = ks[ks.index((pp, a)):ks.index((pp, z)) + 1]
+              assert all(x[0] == pp for x in rng), (b, pp, a, z)
+              for n, x in enumerate(rng):
+                  nums.append((pp + ', ' if n == 0 and pp != pss[0][0] else '') + x[1]); vs.append(clean(d[x]))
+          f, l = pss[0], pss[-1]
+          ref = u'%s %s, %s–%s' % (b, f[0], f[1], l[2]) if f[0] == l[0] else u'%s %s, %s – %s, %s' % (b, f[0], f[1], l[0], l[2])
+          out.append({'p': P, 'm': k, 'label': lab, 'ref': ref, 'pss': nums, 'verses': vs, 'kriya': 1}); continue
       for ps in pss:
           assert (pk, ps) in d, (b, pk, ps)
       idx = [list(d.keys()).index((pk, ps)) for ps in pss]
