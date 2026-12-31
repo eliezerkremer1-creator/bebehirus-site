@@ -37,20 +37,22 @@ for P in sorted(D.GUF):
             used.add(i); ref, qs = D.SRC[i]
             for f, q in qs: chk(f, q)
             rv.append(u'<p class="rv"><b class="dh">%d</b> %s</p>' % (i, ref % tuple(q for f, q in qs) if qs else ref))
-        nu = getattr(D, 'NUS', {}).get(P, [[]]*99)[k-1]
-        for kind in ('N', 'H'):      # קודם שינויי הנוסח, ואחריהם ההגהות – כל קטגוריה לעצמה
-            for kd, fmt, qs in nu:
-                if kd != kind: continue
-                for f, q in qs: chk(f, q)
-                rv.append(u'<p class="rv %s"><b class="dh">%s</b> %s</p>' % ('nus' if kd == 'N' else 'hag', u'נוסח דפוס וילנא:' if kd == 'N' else u'הגהה:', fmt % tuple(q for f, q in qs)))
-        body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], (u' <span class="mq">(בדפוס וילנא: %s)</span>' % D.VILNA[P][k-1]) if getattr(D,'VILNA',None) else u'', o, u'\n'.join(rv)))
+        # שני סוגי הערות (אליעזר, י״א טבת תשפ״ז): (1) מקורות הפירוש, ממוספרים; (2) שינויים מנוסח וילנא – כולל מספר ההלכה שם כשהוא שונה
+        nu = getattr(D, 'NUS', {}).get(P, [[]]*99)[k-1]; parts = []
+        vn = getattr(D, 'VILNA', {}).get(P, [None]*99)[k-1]
+        if vn and vn != HEB[k-1]: parts.append(u'שם זו הלכה %s.' % vn)
+        for kd, fmt, qs in nu:
+            for f, q in qs: chk(f, q)
+            parts.append(fmt % tuple(q for f, q in qs))
+        if parts: rv.append(u'<p class="rv nus"><b class="dh">נוסח וילנא:</b> %s</p>' % u' '.join(parts))
+        body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], u'', o, u'\n'.join(rv)))
 miss = set(D.SRC) - used
 html = u'''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>משנה בבהירות – תוספתא מסכת %s</title>
 <style>%s</style></head><body><main>
 <header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">תוספתא · מסכת %s</div></header>
-<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה המקורות, שינויי הנוסח מדפוס וילנא, והגהות במקום שההלכה משתנה. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
+<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה שני סוגי הערות: מקורות הפירוש, והשינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
 %s
 </main></body></html>''' % (D.TITLE, css, D.TITLE, u'\n'.join(body))
 io.open(OUT + 'index.html', 'w', encoding='utf8').write(html)

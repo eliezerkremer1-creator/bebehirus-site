@@ -27,7 +27,7 @@ NM = len(re.findall(r'<section class="m" id="p%d-m\d+">' % P, s))
 for k in range(1, NM + 1):
     sec = re.search(r'<section class="m" id="p%d-m%d">(.*?)</section>' % (P, k), s, re.S).group(1)
     guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
-    rav = [(u'<span class="hg">' + x + u'</span>') if c.strip() == 'hag' else x for c, x in re.findall(r'<p class="rv([^"]*)">(.*?)</p>', sec, re.S)]
+    rav = [(u'<span class="hg">' + x + u'</span>') if c.strip() == 'nus' else x for c, x in re.findall(r'<p class="rv([^"]*)">(.*?)</p>', sec, re.S)]
     _rt = re.search(r'<p class="rt">(.*?)</p>', sec, re.S); rtx = _rt.group(1) if _rt else ''
     _v = re.search(r'<h2>[^<]*(<span class="mq">.*?</span>)', sec); _v = ' ' + _v.group(1).replace(u'בדפוס וילנא: ', u'וילנא ') if _v else ''
     g = '<div class="mm"><p class="guf"><span class="num">%s %s.</span>%s %s</p>%s</div>' % (UNIT, HEB[k-1], _v, guf, '<p class="rt">%s</p>' % rtx if rtx else '')
@@ -175,6 +175,6 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 })();
 </script></body></html>''' % (fonts, '\n'.join(items) + '<div id="tails">' + ''.join(tails) + '</div>')
 if TOS:
-    html = re.sub(u'<div class="lg">.*?</div>', u'<div class="lg">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה המקורות, שינויי הנוסח מדפוס וילנא, והגהות במקום שההלכה משתנה. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי; בסוגריים מספר ההלכה בדפוס וילנא.</div>', html).replace(u'<div class="sub">מסכת', u'<div class="sub">תוספתא · מסכת').replace(u'<span>MASECHTA ·', u'<span>תוספתא MASECHTA ·').replace('</style>', '.fn{font-size:7pt;vertical-align:super;line-height:0;color:#444;margin:0 .2mm}.mq{font-family:"David Libre",serif;font-size:8pt;font-weight:400;color:#444}.guf b .mq{font-weight:400}.hg>.dh{border:.6pt solid #000;padding:0 1mm;margin-left:.6mm}</style>', 1)
+    html = re.sub(u'<div class="lg">.*?</div>', u'<div class="lg">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה שני סוגי הערות: מקורות הפירוש, והשינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</div>', html).replace(u'<div class="sub">מסכת', u'<div class="sub">תוספתא · מסכת').replace(u'<span>MASECHTA ·', u'<span>תוספתא MASECHTA ·').replace('</style>', '.fn{font-size:7pt;vertical-align:super;line-height:0;color:#444;margin:0 .2mm}.mq{font-family:"David Libre",serif;font-size:8pt;font-weight:400;color:#444}.guf b .mq{font-weight:400}.hg>.dh{border:.6pt solid #000;padding:0 1mm;margin-left:.6mm}</style>', 1)
 io.open(OUT + ('t-p%d-%s.html' % (P, sys.argv[4]) if len(sys.argv) > 4 else 'print-p%d.html' % P), 'w', encoding='utf8').write(html.replace('UNITNAME', UNIT).replace('MASECHTA', TITLE).replace('url("fonts/', 'url("../fonts/').replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
 print('ok')
