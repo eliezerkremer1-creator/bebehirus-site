@@ -15,7 +15,7 @@ def load(name):
     pn = lambda x: ORD[strip(x).strip()] if strip(x).strip() in ORD else gem(strip(x).strip())
     for m in re.finditer(u'==+[^=\n]*פֶּרֶק ([^=\n]+?) *==+[ \n]*[{][{]ספרות חז"ל מנוקדת ומעוצבת[|](.*?)\n[}][}]', w, re.S):
         body = re.sub(u'[ \n]הלכה ([א-ת]{1,2}) (?=[א-ת])', u'\nהלכה \\1\n', m.group(2)).replace(u'סליקא מסכתא', '')
-        P = pn(m.group(1)); hs = re.split(u'\n?הלכה ([א-ת֑-ׇ]+)\n', u'\n' + body); hs = [strip(x) if i % 2 else x for i, x in enumerate(hs)]; L = []
+        P = pn(m.group(1)); hs = re.split(u'\n?הלכה ([א-ת֑-ׇ]+) *\n', u'\n' + body); hs = [strip(x) if i % 2 else x for i, x in enumerate(hs)]; L = []
         for i in range(1, len(hs), 2):
             t = hs[i + 1]
             for n in re.findall(u'<([^<>]*)>', t): notes.setdefault((P, gem(hs[i])), []).append(n)
