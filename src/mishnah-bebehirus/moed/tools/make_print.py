@@ -16,7 +16,7 @@ PN = gem(P)
 s = io.open(OUT + 'index.html', encoding='utf8').read()
 TITLE = re.search(u'<title>.*?מסכת (.*?)</title>', s).group(1)
 LAST = max(int(x) for x in re.findall(r'id="p(\d+)"', s))    # the chazara chart comes after the last perek
-HEB = [gem(n) for n in range(1, 41)]
+HEB = [gem(n) for n in range(1, 50)]
 items = []
 _ps = re.search(r'<section class="x" id="p%d-psk">(.*?)</section>' % P, s, re.S)
 pk = re.findall(r'<p class="pk" data-m="[^"]*">(.*?)</p>', _ps.group(1), re.S) if _ps else []
