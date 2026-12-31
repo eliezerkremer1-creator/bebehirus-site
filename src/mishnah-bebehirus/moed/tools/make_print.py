@@ -6,6 +6,8 @@ import io, re, sys
 SLUG, P = sys.argv[1], int(sys.argv[2])      # which perek to lay out
 ZOOM = sys.argv[3] if len(sys.argv) > 3 else '0.95'   # optional: a slightly smaller size (e.g. 0.98) when the last page would hold only a few lines
 import os
+TOS = SLUG.startswith('tosefta-')      # תוספתא: 'הלכה' במקום 'משנה', מקורות במקום הרע"ב, בלי ראשי תיבות
+UNIT = u'הלכה' if TOS else u'משנה'
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), SLUG, '')
 def gem(n):
     if n in (15, 16): return u'ט' + (u'ו' if n == 15 else u'ז')
@@ -26,13 +28,15 @@ for k in range(1, NM + 1):
     sec = re.search(r'<section class="m" id="p%d-m%d">(.*?)</section>' % (P, k), s, re.S).group(1)
     guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
     rav = re.findall(r'<p class="rv">(.*?)</p>', sec, re.S)
-    rtx = re.search(r'<p class="rt">(.*?)</p>', sec, re.S).group(1)
-    g = '<div class="mm"><p class="guf"><span class="num">משנה %s.</span> %s</p><p class="rt">%s</p></div>' % (HEB[k-1], guf, rtx)
+    _rt = re.search(r'<p class="rt">(.*?)</p>', sec, re.S); rtx = _rt.group(1) if _rt else ''
+    g = '<div class="mm"><p class="guf"><span class="num">%s %s.</span> %s</p>%s</div>' % (UNIT, HEB[k-1], guf, '<p class="rt">%s</p>' % rtx if rtx else '')
     r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
     items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
 tails = []
 for xid in ['p%d-rtp' % P] + (['rtm', 'chz'] if P == LAST else []):
-    x = re.search(r'<section class="x" id="%s">(.*?)</section>' % xid, s, re.S).group(1)
+    x = re.search(r'<section class="x" id="%s">(.*?)</section>' % xid, s, re.S)
+    if not x: continue
+    x = x.group(1)
     tails.append('<div class="tail xx">%s</div>' % x)
 fonts = re.search(r'(@font-face.*?)\n:root', s, re.S).group(1)
 html = u'''<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>משנה בבהירות – MASECHTA פרק PEREKNAME</title><style>
@@ -122,7 +126,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
   const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot');
   while(q.length){
    const o=q[0];
-   if(o.cont && o.rr.length && !o.rr[0].querySelector('.mk')){ const m=document.createElement('span'); m.className='mk ct'; m.textContent='המשך משנה '+o.k; o.rr[0].insertBefore(document.createTextNode(' '),o.rr[0].firstChild); o.rr[0].insertBefore(m,o.rr[0].firstChild); }
+   if(o.cont && o.rr.length && !o.rr[0].querySelector('.mk')){ const m=document.createElement('span'); m.className='mk ct'; m.textContent='המשך UNITNAME '+o.k; o.rr[0].insertBefore(document.createTextNode(' '),o.rr[0].firstChild); o.rr[0].insertBefore(m,o.rr[0].firstChild); }
    if(fits(p,o.els,o.rr)){ put(p,o.els,o.rr); q.shift(); continue; }
    const empty=!top.children.length && !bot.children.length;
    if(!o.rr.length){                                   // pesukim: they flow freely from page to page
@@ -156,5 +160,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  document.getElementById('src').remove(); document.title='ready';
 })();
 </script></body></html>''' % (fonts, '\n'.join(items) + '<div id="tails">' + ''.join(tails) + '</div>')
-io.open(OUT + ('t-p%d-%s.html' % (P, sys.argv[4]) if len(sys.argv) > 4 else 'print-p%d.html' % P), 'w', encoding='utf8').write(html.replace('MASECHTA', TITLE).replace('url("fonts/', 'url("../fonts/').replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
+if TOS:
+    html = re.sub(u'<div class="lg">.*?</div>', u'<div class="lg">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה המקורות.</div>', html).replace(u'<div class="sub">מסכת', u'<div class="sub">תוספתא · מסכת').replace(u'<span>MASECHTA ·', u'<span>תוספתא MASECHTA ·').replace('</style>', '.fn{font-size:7pt;vertical-align:super;line-height:0;color:#444;margin:0 .2mm}.mq{font-family:"David Libre",serif;font-size:8pt;font-weight:400;color:#444}.guf b .mq{font-weight:400}</style>', 1)
+io.open(OUT + ('t-p%d-%s.html' % (P, sys.argv[4]) if len(sys.argv) > 4 else 'print-p%d.html' % P), 'w', encoding='utf8').write(html.replace('UNITNAME', UNIT).replace('MASECHTA', TITLE).replace('url("fonts/', 'url("../fonts/').replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
 print('ok')
