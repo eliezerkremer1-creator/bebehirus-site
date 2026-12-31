@@ -13,7 +13,7 @@ def chk(f, q):
     if nrm(q) not in cache[f]: bad += 1; print('NOT FOUND:', f.split('/')[-1], q)
 used = set(); body = []
 css = re.search(r'<style>(.*?)</style>', io.open('/home/claude/mishnah-rav/index.html', encoding='utf8').read(), re.S).group(1)
-css += u'\n.fn{font-family:"David Libre",serif;font-size:11px;font-weight:400;vertical-align:super;line-height:0;color:var(--lt);margin:0 1px}\n.mq{font-family:"David Libre",serif;font-size:12.5px;font-weight:400;color:var(--lt)}\n.rav::before{content:"מקורות"}\n.rv .dh{margin-left:3px}\n@media print{.fn{font-size:7pt}.mq{font-size:8pt}}\n'
+css += u'\n.fn{font-family:"David Libre",serif;font-size:11px;font-weight:400;vertical-align:super;line-height:0;color:var(--lt);margin:0 1px}\n.mq{font-family:"David Libre",serif;font-size:12.5px;font-weight:400;color:var(--lt)}\n.rav::before{content:"מקורות"}\n.rv .dh{margin-left:3px}\n.rv.hag{border-right:3px double var(--fg);padding-right:6px}\n@media print{.fn{font-size:7pt}.mq{font-size:8pt}}\n'
 for P in sorted(D.GUF):
     body.append(u'<h2 class="prk" id="p%d">תוספתא · פרק %s</h2>' % (P, HEB[P-1]))
     for k, hal in enumerate(D.GUF[P], 1):
@@ -37,10 +37,12 @@ for P in sorted(D.GUF):
             used.add(i); ref, qs = D.SRC[i]
             for f, q in qs: chk(f, q)
             rv.append(u'<p class="rv"><b class="dh">%d</b> %s</p>' % (i, ref % tuple(q for f, q in qs) if qs else ref))
-        nu = getattr(D, 'NUS', {}).get(P, [None]*99)[k-1]
-        if nu:
-            for q in nu[1]: chk(D.VF, q)
-            rv.append(u'<p class="rv"><b class="dh">בדפוס וילנא:</b> %s</p>' % (nu[0] % tuple(nu[1])))
+        nu = getattr(D, 'NUS', {}).get(P, [[]]*99)[k-1]
+        for kind in ('N', 'H'):      # קודם שינויי הנוסח, ואחריהם ההגהות – כל קטגוריה לעצמה
+            for kd, fmt, qs in nu:
+                if kd != kind: continue
+                for f, q in qs: chk(f, q)
+                rv.append(u'<p class="rv %s"><b class="dh">%s</b> %s</p>' % ('nus' if kd == 'N' else 'hag', u'נוסח דפוס וילנא:' if kd == 'N' else u'הגהה:', fmt % tuple(q for f, q in qs)))
         body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], (u' <span class="mq">(בדפוס וילנא: %s)</span>' % D.VILNA[P][k-1]) if getattr(D,'VILNA',None) else u'', o, u'\n'.join(rv)))
 miss = set(D.SRC) - used
 html = u'''<!DOCTYPE html>
@@ -48,7 +50,7 @@ html = u'''<!DOCTYPE html>
 <title>משנה בבהירות – תוספתא מסכת %s</title>
 <style>%s</style></head><body><main>
 <header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">תוספתא · מסכת %s</div></header>
-<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה המקורות. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
+<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה המקורות, שינויי הנוסח מדפוס וילנא, והגהות במקום שההלכה משתנה. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
 %s
 </main></body></html>''' % (D.TITLE, css, D.TITLE, u'\n'.join(body))
 io.open(OUT + 'index.html', 'w', encoding='utf8').write(html)
