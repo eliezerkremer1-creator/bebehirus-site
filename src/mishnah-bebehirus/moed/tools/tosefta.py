@@ -37,6 +37,10 @@ for P in sorted(D.GUF):
             used.add(i); ref, qs = D.SRC[i]
             for f, q in qs: chk(f, q)
             rv.append(u'<p class="rv"><b class="dh">%d</b> %s</p>' % (i, ref % tuple(q for f, q in qs) if qs else ref))
+        nu = getattr(D, 'NUS', {}).get(P, [None]*99)[k-1]
+        if nu:
+            for q in nu[1]: chk(D.VF, q)
+            rv.append(u'<p class="rv"><b class="dh">בדפוס וילנא:</b> %s</p>' % (nu[0] % tuple(nu[1])))
         body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], (u' <span class="mq">(בדפוס וילנא: %s)</span>' % D.VILNA[P][k-1]) if getattr(D,'VILNA',None) else u'', o, u'\n'.join(rv)))
 miss = set(D.SRC) - used
 html = u'''<!DOCTYPE html>
