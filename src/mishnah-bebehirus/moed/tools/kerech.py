@@ -8,9 +8,9 @@ M = [('shabbos', 'שבת'), ('eruvin', 'עירובין'), ('pesachim', 'פסחי
 def gem(n):
     if n in (15, 16): return 'ט' + ('ו' if n == 15 else 'ז')
     return ([''] + list('יכל'))[n // 10] + ([''] + list('אבגדהוזחט'))[n % 10]
-idx = lambda s: (R + '../index.html') if s == 'megillah' else R + s + '/index.html'
-pp = lambda s, p: (R + '../mishnah-bebehirus-megillah-perek%d-rav.pdf' % p) if s == 'megillah' else R + '%s/perek%d.pdf' % (s, p)
-prt = lambda s, p: (R + '../print-p%d.html' % p) if s == 'megillah' else R + '%s/print-p%d.html' % (s, p)
+idx = lambda s: R + s + '/index.html'
+pp = lambda s, p: R + '%s/perek%d.pdf' % (s, p)
+prt = lambda s, p: R + '%s/print-p%d.html' % (s, p)
 W = lambda t: re.findall('[א-ת]+', re.sub('[֑-ׇ]', '', html.unescape(re.sub('<[^>]+>', ' ', t))))
 fonts = re.search(r'(@font-face.*?)\n:root', io.open(idx('shabbos'), encoding='utf8').read(), re.S).group(1).replace('url("fonts/', 'url("../../fonts/')
 CSS = fonts + '''

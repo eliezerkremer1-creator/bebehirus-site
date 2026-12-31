@@ -122,6 +122,18 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  function fits(p,t,b){ const T=cl(t), B=cl(b); put(p,T,B); const ok=!over(p); [...T,...B].forEach(x=>x.remove()); p.querySelectorAll('.pks:empty').forEach(x=>x.remove()); return ok; }
  function best(n,f){ let lo=1, hi=n, r=0; while(lo<=hi){ const m=(lo+hi)>>1; if(f(m)){r=m;lo=m+1}else hi=m-1; } return r; }
  let guard=0; const log=[];
+ // פסקה שנחלקה בסוף עמוד: השורה האחרונה שלה חייבת להיות שורה מלאה (אחרת היישור מותח כמה מילים לרוחב הטור).
+ // מעבירים את מילות השורה החסרה אל ההמשך שבעמוד הבא.
+ function lines(a){ a.style.textAlignLast='start'; const r=document.createRange(); r.selectNodeContents(a);
+  const rc=[...r.getClientRects()].filter(x=>x.width>1); a.style.textAlignLast=''; const cl=[];
+  for(const x of rc){ const c=cl.find(c=>Math.min(c.b,x.bottom)-Math.max(c.t,x.top)>.5*Math.min(c.b-c.t,x.height) && x.left<c.r+14 && x.right>c.l-14); if(c){ c.l=Math.min(c.l,x.left); c.r=Math.max(c.r,x.right); c.t=Math.min(c.t,x.top); c.b=Math.max(c.b,x.bottom); } else cl.push({t:x.top,b:x.bottom,l:x.left,r:x.right}); }
+  return cl; }
+ function lastFill(a){ const W=Math.max(1,...[...a.parentNode.children].flatMap(x=>lines(x).map(c=>c.r-c.l))); const cl=lines(a); if(!cl.length) return 1; const last=cl[cl.length-1]; return (last.r-last.l)/W; }
+ function tidy(a,rest){ if(!a||!a.classList.contains('cut')||!rest) return; let g=0;
+  while(g++<20 && a.parentNode && lastFill(a)<.9){ const pts=points(a); const r=document.createRange();
+   if(pts.length<6){ r.selectNodeContents(a); rest.insertBefore(r.extractContents(),rest.firstChild); a.remove(); break; }
+   const [t,j]=pts[pts.length-1]; r.setStart(t,j); r.setEnd(a,a.childNodes.length); rest.insertBefore(r.extractContents(),rest.firstChild); }
+  if(a.parentNode && lastFill(a)<.9) log.push('SHORT'); }
  while(q.length && guard++<200){
   const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot');
   while(q.length){
@@ -141,6 +153,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
    if(empty) throw new Error('mishnah '+o.k+' does not fit');
    break;
   }
+  if(q.length && q[0].cont){ if(q[0].rr.length) tidy(bot.lastElementChild,q[0].rr[0]); const tl=top.lastElementChild; if(tl && tl.classList.contains('guf') && q[0].els.length) tidy(tl,q[0].els[0]); }
   if(!bot.children.length) bot.style.display='none';
   if(q.length){ const s=best(22,m=>{ p.style.setProperty('--s',1+m/100); return !over(p); }); p.style.setProperty('--s',1+s/100);
    const H=p.clientHeight; let h=0; for(const c of p.children) if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height; log.push('p'+n+' stretch '+s+' gap '+Math.round(100*(H-h)/H)+'pc'); }
