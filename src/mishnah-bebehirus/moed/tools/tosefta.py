@@ -12,6 +12,15 @@ def chk(f, q):
     if f not in cache: cache[f] = nrm(io.open(f, encoding='utf8').read())
     if nrm(q) not in cache[f]: bad += 1; print('NOT FOUND:', f.split('/')[-1], q)
 used = set(); body = []
+def rt(hal):
+    # ראשי תיבות לחזרה בעל פה, כמו במשנה: האות הראשונה של כל מילה, עם הפיסוק של התוספתא
+    t = u' '.join(b for b, x, n in hal); t = re.sub('<span class="mq">.*?</span>', '', t)
+    t = re.sub(u'[\u0591-\u05c7]', '', t).replace(u'\u05be', ' '); t = re.sub(u' +([.,;:?])', u'\\1', t); out = []
+    for w in t.split():
+        m = re.search(u'[\u05d0-\u05ea]', w)
+        if not m: continue
+        out.append(m.group(0) + ''.join(c for c in w[m.start():] if c in ',.;:?'))
+    return ' '.join(out)
 css = re.search(r'<style>(.*?)</style>', io.open('/home/claude/mishnah-rav/index.html', encoding='utf8').read(), re.S).group(1)
 css += u'\n.fn{font-family:"David Libre",serif;font-size:11px;font-weight:400;vertical-align:super;line-height:0;color:var(--lt);margin:0 1px}\n.mq{font-family:"David Libre",serif;font-size:12.5px;font-weight:400;color:var(--lt)}\n.rav::before{content:"מקורות"}\n.rv .dh{margin-left:3px}\n.rv.hag{border-right:3px double var(--fg);padding-right:6px}\n@media print{.fn{font-size:7pt}.mq{font-size:8pt}}\n'
 for P in sorted(D.GUF):
@@ -45,14 +54,15 @@ for P in sorted(D.GUF):
             for f, q in qs: chk(f, q)
             parts.append(fmt % tuple(q for f, q in qs))
         if parts: rv.append(u'<p class="rv nus"><b class="dh">נוסח וילנא:</b> %s</p>' % u' '.join(parts))
-        body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], u'', o, u'\n'.join(rv)))
+        body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<p class="rt"><span class="rtl">ראשי תיבות</span> %s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], u'', o, rt(hal), u'\n'.join(rv)))
+    body.append(u'<section class="x" id="p%d-rtp">\n<h2>ראשי תיבות של כל הפרק</h2>\n<p class="rt all">%s</p>\n</section>\n' % (P, u' '.join(u'<span class="rtn">%s</span> %s' % (HEB[k], rt(h)) for k, h in enumerate(D.GUF[P]))))
 miss = set(D.SRC) - used
 html = u'''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>משנה בבהירות – תוספתא מסכת %s</title>
 <style>%s</style></head><body><main>
 <header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">תוספתא · מסכת %s</div></header>
-<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה שני סוגי הערות: מקורות הפירוש, והשינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
+<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה מקורות הפירוש, ותחתיהם, בחלק לעצמו, השינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
 %s
 </main></body></html>''' % (D.TITLE, css, D.TITLE, u'\n'.join(body))
 io.open(OUT + 'index.html', 'w', encoding='utf8').write(html)

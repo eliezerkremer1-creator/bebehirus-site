@@ -27,11 +27,11 @@ NM = len(re.findall(r'<section class="m" id="p%d-m\d+">' % P, s))
 for k in range(1, NM + 1):
     sec = re.search(r'<section class="m" id="p%d-m%d">(.*?)</section>' % (P, k), s, re.S).group(1)
     guf = re.search(r'<p class="guf">(.*?)</p>', sec, re.S).group(1)
-    rav = [(u'<span class="hg">' + x + u'</span>') if c.strip() == 'nus' else x for c, x in re.findall(r'<p class="rv([^"]*)">(.*?)</p>', sec, re.S)]
+    rav = [(u'<span class="hg"><span class="mk">%s</span> ' % HEB[k-1] + re.sub(r'^<b class="dh">.*?</b>\s*', '', x) + u'</span>') if c.strip() == 'nus' else x for c, x in re.findall(r'<p class="rv([^"]*)">(.*?)</p>', sec, re.S)]
     _rt = re.search(r'<p class="rt">(.*?)</p>', sec, re.S); rtx = _rt.group(1) if _rt else ''
     _v = re.search(r'<h2>[^<]*(<span class="mq">.*?</span>)', sec); _v = ' ' + _v.group(1).replace(u'בדפוס וילנא: ', u'וילנא ') if _v else ''
     g = '<div class="mm"><p class="guf"><span class="num">%s %s.</span>%s %s</p>%s</div>' % (UNIT, HEB[k-1], _v, guf, '<p class="rt">%s</p>' % rtx if rtx else '')
-    r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 else '', p) for i, p in enumerate(rav))
+    r = ''.join('<p class="rv" data-m="'+HEB[k-1]+'">%s%s</p>' % ('<span class="mk">%s</span> ' % HEB[k-1] if i == 0 and 'class="hg"' not in p else '', p) for i, p in enumerate(rav))
     items.append('<div class="it">%s<div class="rr">%s</div></div>' % (g, r))
 tails = []
 for xid in ['p%d-rtp' % P] + (['rtm', 'chz'] if P == LAST else []):
@@ -89,7 +89,10 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .dk{font-weight:700}
 .lt{color:#4a4a4a}
 
-.top,.bot,.tail{zoom:ZOOMVAL}
+.bot2{flex:0 0 auto;border-top:1pt solid #000;margin-top:1.5mm;padding:1.2mm .5mm 0;column-count:2;column-gap:7mm;column-rule:.5pt solid #999}
+.bot2:not(:has(.rv)){display:none}
+.b2h{column-span:all;font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:9pt;margin-bottom:.8mm}
+.top,.bot,.bot2,.tail{zoom:ZOOMVAL}
 </style></head><body>
 <div id="src">%s</div>
 <div id="out"></div>
@@ -101,7 +104,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  const HEAD='<div class="hd"><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">מסכת MASECHTA · פרק PEREKNAME</div><div class="lg">למעלה המשנה עם ביאור משולב מדברי רבי עובדיה מברטנורא; למטה פירושו במלואו: <b>באות כהה</b> – פירוש דברי המשנה עצמה, באות בהירה – הטעמים, המקורות והדינים שנוספו מן הגמרא.</div></div>';
  let carry=[], i=0, n=0, pages=[];
  function newPage(){ n++; const p=document.createElement('div'); p.className='page';
-  p.innerHTML=(n==1?HEAD:'<div class="rh"><span>משנה בבהירות</span><span>MASECHTA · פרק PEREKNAME</span></div>')+'<div class="top"></div><div class="sp"></div><div class="bot"></div>';
+  p.innerHTML=(n==1?HEAD:'<div class="rh"><span>משנה בבהירות</span><span>MASECHTA · פרק PEREKNAME</span></div>')+'<div class="top"></div><div class="sp"></div><div class="bot"></div><div class="bot2"><div class="b2h">שינויים מנוסח וילנא</div></div>';
   out.appendChild(p); pages.push(p); return p; }
  function over(p,safe){ const H=p.clientHeight; let h=0; for(const c of p.children){ if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height + (parseFloat(getComputedStyle(c).marginBottom)||0); } return h>H-1-(safe||0); }
  function points(par){ const w=document.createTreeWalker(par,NodeFilter.SHOW_TEXT), pts=[]; let t; while(t=w.nextNode()){ for(let j=0;j<t.data.length;j++) if(t.data[j]==' ') pts.push([t,j]); } return pts; }
@@ -119,7 +122,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  const cnt=a=>a.reduce((s,x)=>s+points(x).length+1,0), cl=a=>a.map(x=>x.cloneNode(true));
  function cutAt(list,w){ // the first w words of a list of paragraphs, and the rest
   const h=[], r=cl(list); while(r.length){ const n=points(r[0]).length+1; if(n<=w){ h.push(r.shift()); w-=n; } else { if(w>=8 && n-w>=5) h.push(splitAt(r[0],w-1)); break; } } return [h,r]; }
- function put(p,t,b){ const T=p.querySelector('.top'), B=p.querySelector('.bot'); t.forEach(x=>{ if(!x.classList.contains('pk')){ T.appendChild(x); return; } let c=T.lastElementChild; if(!c||!c.classList.contains('pks')){ c=document.createElement('div'); c.className='pks'; T.appendChild(c); } c.appendChild(x); }); b.forEach(x=>B.appendChild(x)); }
+ function put(p,t,b){ const T=p.querySelector('.top'), B=p.querySelector('.bot'); t.forEach(x=>{ if(!x.classList.contains('pk')){ T.appendChild(x); return; } let c=T.lastElementChild; if(!c||!c.classList.contains('pks')){ c=document.createElement('div'); c.className='pks'; T.appendChild(c); } c.appendChild(x); }); const B2=p.querySelector('.bot2'); b.forEach(x=>(x.querySelector('.hg')?B2:B).appendChild(x)); }
  function fits(p,t,b){ const T=cl(t), B=cl(b); put(p,T,B); const ok=!over(p); [...T,...B].forEach(x=>x.remove()); p.querySelectorAll('.pks:empty').forEach(x=>x.remove()); return ok; }
  function best(n,f){ let lo=1, hi=n, r=0; while(lo<=hi){ const m=(lo+hi)>>1; if(f(m)){r=m;lo=m+1}else hi=m-1; } return r; }
  let guard=0; const log=[];
@@ -175,6 +178,6 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 })();
 </script></body></html>''' % (fonts, '\n'.join(items) + '<div id="tails">' + ''.join(tails) + '</div>')
 if TOS:
-    html = re.sub(u'<div class="lg">.*?</div>', u'<div class="lg">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה שני סוגי הערות: מקורות הפירוש, והשינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</div>', html).replace(u'<div class="sub">מסכת', u'<div class="sub">תוספתא · מסכת').replace(u'<span>MASECHTA ·', u'<span>תוספתא MASECHTA ·').replace('</style>', '.fn{font-size:7pt;vertical-align:super;line-height:0;color:#444;margin:0 .2mm}.mq{font-family:"David Libre",serif;font-size:8pt;font-weight:400;color:#444}.guf b .mq{font-weight:400}.hg>.dh{border:.6pt solid #000;padding:0 1mm;margin-left:.6mm}</style>', 1)
+    html = re.sub(u'<div class="lg">.*?</div>', u'<div class="lg">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה מקורות הפירוש, ותחתיהם, בחלק לעצמו, השינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</div>', html).replace(u'<div class="sub">מסכת', u'<div class="sub">תוספתא · מסכת').replace(u'<span>MASECHTA ·', u'<span>תוספתא MASECHTA ·').replace('</style>', '.fn{font-size:7pt;vertical-align:super;line-height:0;color:#444;margin:0 .2mm}.mq{font-family:"David Libre",serif;font-size:8pt;font-weight:400;color:#444}.guf b .mq{font-weight:400}</style>', 1)
 io.open(OUT + ('t-p%d-%s.html' % (P, sys.argv[4]) if len(sys.argv) > 4 else 'print-p%d.html' % P), 'w', encoding='utf8').write(html.replace('UNITNAME', UNIT).replace('MASECHTA', TITLE).replace('url("fonts/', 'url("../fonts/').replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
 print('ok')
