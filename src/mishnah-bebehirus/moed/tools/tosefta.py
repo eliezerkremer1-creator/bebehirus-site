@@ -4,13 +4,58 @@
 import io, re, sys, importlib
 slug = sys.argv[1]; D = importlib.import_module('tosefta_' + slug)
 OUT = '/home/claude/mishnah-rav/moed/tosefta-%s/' % slug
-HEB = [u'א',u'ב',u'ג',u'ד',u'ה',u'ו',u'ז',u'ח',u'ט',u'י',u'יא',u'יב',u'יג',u'יד',u'טו',u'טז',u'יז',u'יח',u'יט',u'כ']
+HEB = [u'א',u'ב',u'ג',u'ד',u'ה',u'ו',u'ז',u'ח',u'ט',u'י',u'יא',u'יב',u'יג',u'יד',u'טו',u'טז',u'יז',u'יח',u'יט',u'כ',u'כא',u'כב',u'כג',u'כד',u'כה',u'כו',u'כז',u'כח',u'כט',u'ל',u'לא',u'לב',u'לג',u'לד',u'לה']
 nrm = lambda t: re.sub(u'[^\u05d0-\u05ea]', '', re.sub(u'[\u0591-\u05c7]', '', re.sub('<[^>]+>', '', t)))
 cache = {}; bad = 0
 def chk(f, q):
     global bad
     if f not in cache: cache[f] = nrm(io.open(f, encoding='utf8').read())
     if nrm(q) not in cache[f]: bad += 1; print('NOT FOUND:', f.split('/')[-1], q)
+# ---- השוואה אוטומטית לדפוס וילנא: שינויי לשון של ממש (לא כתיב מלא/חסר, לא ראשי תיבות, לא ין/ים), ומספר ההלכה שם
+import difflib
+EXP = {u"ר'": u'רבי', u'ר"מ': u'רבי מאיר', u'ר"א': u'רבי אליעזר', u'אע"פ': u'אף על פי', u'ט"ב': u'תשעה באב', u"ל'": u'שלשים', u"ד'": u'ארבעה', u"בד'": u'בארבעה', u"א'": u'אחד', u"וגו'": u'', u'בהכ"נ': u'בית הכנסת', u'ר"ש': u'רבי שמעון', u'ר"י': u'רבי יהודה', u'רשב"ג': u'רבן שמעון בן גמליאל', u'ב"ש': u'בית שמאי', u'ב"ה': u'בית הלל', u'אפי\'': u'אפילו', u'א"ר': u'אמר רבי', u'יוה"כ': u'יום הכפורים', u'ק"ש': u'קריאת שמע', u'ר"ח': u'ראש חדש', u'י"ט': u'יום טוב', u'ע"ש': u'ערב שבת', u'א"ל': u'אמר לו', u'ס"ת': u'ספר תורה', u'ע"ג': u'על גבי', u'ע"י': u'על ידי', u'שנא\'': u'שנאמר', u'אומ\'': u'אומר', u'ר"ג': u'רבן גמליאל', u'ת"ח': u'תלמיד חכם', u'כ"ג': u'כהן גדול'}
+NAME = {u'יוסה': u'יוסי', u'ליעזר': u'אליעזר', u'לעזר': u'אלעזר', u'נחוניה': u'נחוניא', u'בי': u'בר', u'ברבי': u'בר', u'משם': u'משום', u'במי': u'במה', u'מכן': u'מכאן', u'קרית': u'קריאת', u'עקיבה': u'עקיבא', u'שיני': u'שני', u'רשי': u'רשאי'}
+def key(w):
+    w = re.sub(u'[^\u05d0-\u05ea]', '', re.sub(u'[\u0591-\u05c7]', '', w)); w = NAME.get(w, w)
+    w = w.replace(u'ו', '').replace(u'י', '')
+    return w.translate({ord(u'ם'): u'מ', ord(u'ן'): u'מ', ord(u'ך'): u'כ', ord(u'ף'): u'פ', ord(u'ץ'): u'צ'}) if w else w
+def toks(t):
+    out = []
+    for w in t.replace(u'\u05be', ' ').split():
+        for x in EXP.get(w.strip(u'[]().,:;'), w).split():
+            if key(x): out.append(x)
+    return out
+def vilna(P):
+    t = re.sub('<[^>]+>', '', io.open(D.VF, encoding='utf8').read()); ps = re.split(u'\nפרק [א-ת]+\n', t)
+    hs = re.split(u'\n?[(]([א-ת]{1,2})[)] ', ps[P]); W = []; H = []
+    for i in range(1, len(hs), 2):
+        for w in toks(re.sub(u'[(][א-ת\'" ]+[)]', '', hs[i + 1].replace(u'של ', u'של'))): W.append(w); H.append(hs[i])
+    return W, H
+def autonus(P):
+    VW, VH = vilna(P); MW = []; MH = []
+    for k, hal in enumerate(D.GUF[P]):
+        t = re.sub('<span class="mq">.*?</span>', '', u' '.join(b for b, x, n in hal)); t = re.sub(u'[\u0591-\u05c7״]', '', t)
+        for w in toks(t.replace(u'של ', u'של')): MW.append(w.strip(u'.,:;?!')); MH.append(k)
+    sm = difflib.SequenceMatcher(None, [key(w) for w in MW], [key(w) for w in VW], autojunk=False)
+    notes = {}; vnum = {}
+    for tag, a, b2, c, d in sm.get_opcodes():
+        if tag == 'equal':
+            for i in range(b2 - a): vnum.setdefault(MH[a + i], []).append(VH[c + i])
+            continue
+        k = MH[min(a, len(MH) - 1)] if a < b2 or a == 0 else MH[a - 1]
+        m, v = u' '.join(MW[a:b2]), u' '.join(VW[c:d]).replace('[', '').replace(']', '')
+        km, kv = [key(w) for w in MW[a:b2]], [key(w) for w in VW[c:d]]
+        strip = lambda x: re.sub(u'^[השבלומכד]+', '', x).replace(u'א', '')
+        if tag == 'replace' and len(km) == len(kv) and all(strip(x) == strip(y) or x in y or y in x for x, y in zip(km, kv)): continue   # ה״א הידיעה, שי״ן, בי״ת וכדומה – אינו שינוי של ממש
+        if tag != 'replace' and all(x in (u'כל', u'את', u'של', u'הוא', u'אלא') for x in (km or kv)): continue
+        if tag == 'replace': n = u'״%s״ – שם: ״%s״' % (m, v)
+        elif tag == 'delete': n = u'״%s״ – אינו שם' % m
+        else: n = u'אחרי ״%s״ נוסף שם: ״%s״' % (u' '.join(MW[max(0, a - 2):a]), v)
+        notes.setdefault(k, []).append(n)
+    num = {}
+    for k, v in vnum.items():
+        u = sorted(set(v), key=lambda x: HEB.index(x)); num[k] = u[0] if len(u) == 1 else u'%s–%s' % (u[0], u[-1])
+    return notes, num
 used = set(); body = []
 def rt(hal):
     # ראשי תיבות לחזרה בעל פה, כמו במשנה: האות הראשונה של כל מילה, עם הפיסוק של התוספתא
@@ -25,6 +70,7 @@ css = re.search(r'<style>(.*?)</style>', io.open('/home/claude/mishnah-rav/index
 css += u'\n.fn{font-family:"David Libre",serif;font-size:11px;font-weight:400;vertical-align:super;line-height:0;color:var(--lt);margin:0 1px}\n.mq{font-family:"David Libre",serif;font-size:12.5px;font-weight:400;color:var(--lt)}\n.rav::before{content:"מקורות"}\n.rv .dh{margin-left:3px}\n.rv.hag{border-right:3px double var(--fg);padding-right:6px}\n@media print{.fn{font-size:7pt}.mq{font-size:8pt}}\n'
 for P in sorted(D.GUF):
     body.append(u'<h2 class="prk" id="p%d">תוספתא · פרק %s</h2>' % (P, HEB[P-1]))
+    AN = autonus(P)
     for k, hal in enumerate(D.GUF[P], 1):
         g = []; ns = []
         for b, x, n in hal:
@@ -47,12 +93,18 @@ for P in sorted(D.GUF):
             for f, q in qs: chk(f, q)
             rv.append(u'<p class="rv"><b class="dh">%d</b> %s</p>' % (i, ref % tuple(q for f, q in qs) if qs else ref))
         # שני סוגי הערות (אליעזר, י״א טבת תשפ״ז): (1) מקורות הפירוש, ממוספרים; (2) שינויים מנוסח וילנא – כולל מספר ההלכה שם כשהוא שונה
-        nu = getattr(D, 'NUS', {}).get(P, [[]]*99)[k-1]; parts = []
-        vn = getattr(D, 'VILNA', {}).get(P, [None]*99)[k-1]
+        man = getattr(D, 'NUS', {}).get(P, []); parts = []
+        vn = AN[1].get(k - 1)
         if vn and vn != HEB[k-1]: parts.append(u'שם זו הלכה %s.' % vn)
-        for kd, fmt, qs in nu:
-            for f, q in qs: chk(f, q)
-            parts.append(fmt % tuple(q for f, q in qs))
+        ov = getattr(D, 'NUSK', {}).get((P, k))
+        if ov:
+            for f, q in ov[1]: chk(f, q)
+            parts.append(ov[0] % tuple(q for f, q in ov[1]))
+        elif k - 1 < len(man):
+            for kd, fmt, qs in man[k-1]:
+                for f, q in qs: chk(f, q)
+                parts.append(fmt % tuple(q for f, q in qs))
+        elif AN[0].get(k - 1): parts.append(u'; '.join(AN[0][k - 1]) + u'.')
         if parts: rv.append(u'<p class="rv nus"><b class="dh">נוסח וילנא:</b> %s</p>' % u' '.join(parts))
         body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<p class="rt"><span class="rtl">ראשי תיבות</span> %s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], u'', o, rt(hal), u'\n'.join(rv)))
     body.append(u'<section class="x" id="p%d-rtp">\n<h2>ראשי תיבות של כל הפרק</h2>\n<p class="rt all">%s</p>\n</section>\n' % (P, u' '.join(u'<span class="rtn">%s</span> %s' % (HEB[k], rt(h)) for k, h in enumerate(D.GUF[P]))))
