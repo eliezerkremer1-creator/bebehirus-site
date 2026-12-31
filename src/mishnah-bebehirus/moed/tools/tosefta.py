@@ -37,14 +37,14 @@ for P in sorted(D.GUF):
             used.add(i); ref, qs = D.SRC[i]
             for f, q in qs: chk(f, q)
             rv.append(u'<p class="rv"><b class="dh">%d</b> %s</p>' % (i, ref % tuple(q for f, q in qs) if qs else ref))
-        body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], o, u'\n'.join(rv)))
+        body.append(u'<section class="m" id="p%d-m%d">\n<h2>הלכה %s%s</h2>\n<p class="guf">%s</p>\n<div class="rav">\n%s\n</div>\n</section>\n' % (P, k, HEB[k-1], (u' <span class="mq">(בדפוס וילנא: %s)</span>' % D.VILNA[P][k-1]) if getattr(D,'VILNA',None) else u'', o, u'\n'.join(rv)))
 miss = set(D.SRC) - used
 html = u'''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>משנה בבהירות – תוספתא מסכת %s</title>
 <style>%s</style></head><body><main>
 <header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">תוספתא · מסכת %s</div></header>
-<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה המקורות.</p>
+<p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה המקורות. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
 %s
 </main></body></html>''' % (D.TITLE, css, D.TITLE, u'\n'.join(body))
 io.open(OUT + 'index.html', 'w', encoding='utf8').write(html)
