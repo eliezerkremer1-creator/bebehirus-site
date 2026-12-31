@@ -11,12 +11,18 @@ strip = lambda t: re.sub(u'[\u0591-\u05c7]', '', t)
 def load(name):
     w = json.load(io.open(SRC, encoding='utf8'))[u'תוספתא (בארי)/' + name]
     out = {}; notes = {}
-    for m in re.finditer(u'===[^=\n]*פֶּרֶק ([א-ת]+)===[ \n]*[{][{]ספרות חז"ל מנוקדת ומעוצבת[|](.*?)\n[}][}]', w, re.S):
+    ORD = {u'ראשון':1,u'שני':2,u'שלישי':3,u'רביעי':4,u'חמישי':5,u'ששי':6,u'שישי':6,u'שביעי':7,u'שמיני':8,u'תשיעי':9,u'עשירי':10}
+    pn = lambda x: ORD[strip(x).strip()] if strip(x).strip() in ORD else gem(strip(x).strip())
+    for m in re.finditer(u'===[^=\n]*פֶּרֶק ([^=\n]+?) *===[ \n]*[{][{]ספרות חז"ל מנוקדת ומעוצבת[|](.*?)\n[}][}]', w, re.S):
         body = re.sub(u'[ \n]הלכה ([א-ת]{1,2}) (?=[א-ת])', u'\nהלכה \\1\n', m.group(2)).replace(u'סליקא מסכתא', '')
-        P = gem(m.group(1)); hs = re.split(u'\n?הלכה ([א-ת֑-ׇ]+)\n', u'\n' + body); hs = [strip(x) if i % 2 else x for i, x in enumerate(hs)]; L = []
+        P = pn(m.group(1)); hs = re.split(u'\n?הלכה ([א-ת֑-ׇ]+)\n', u'\n' + body); hs = [strip(x) if i % 2 else x for i, x in enumerate(hs)]; L = []
         for i in range(1, len(hs), 2):
             t = hs[i + 1]
             for n in re.findall(u'<([^<>]*)>', t): notes.setdefault((P, gem(hs[i])), []).append(n)
+            for w0, n0_ in re.findall(u'[{][{]ב[|]([^{}|]*)[|]([^{}]*)[}][}]', t): notes.setdefault((P, gem(hs[i])), []).append(strip(w0) + u': ' + n0_)
+            t = re.sub(u'[{][{]ב[|]([^{}|]*)[|][^{}]*[}][}]', u'\\1', t)
+            t = re.sub(u'[(]//[^()]*[)]', '', t)
+            t = re.sub(u'[(]\\[\\[([^\\]]*)\\]\\][)]', lambda x: u'⟦%s⟧' % re.sub(u' ([א-ת]{1,3})$', u', \\1', x.group(1)), t)
             t = re.sub(u'<[^<>]*>', '', t); t = re.sub(u'[{][{][^{}]*[}][}]', '', t)
             t = re.sub(u'[ \n\t]+', ' ', t).strip()
             # מראה מקום שלפני הפסוק עובר אל אחריו, קטן ובלי ניקוד:  (אֶסְתֵּר ט,כח) "פסוק"  ->  ״פסוק״ (אסתר ט, כח)
