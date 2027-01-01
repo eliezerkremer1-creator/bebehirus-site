@@ -33,7 +33,7 @@ f = chrome('front', """<div class="pg cv"><div class="o"><div class="in"><svg cl
 <p class="d1">להבנת החידוש שבספר הזה<br>נא לקרוא את ההקדמה</p>
 <div class="tos"><b>ועמה תוספתא בבהירות</b><br>בנוסח כתב יד וינה, עם ביאור משולב</div>
 </div></div></div>"""
-           '<div class="pg"><div class="dv em"><p><b>הערות ותיקונים</b> – נשמח לשמוע.</p><p><b>להשתתפות בהוצאות ההדפסה וההפצה</b> – צרו קשר.</p><p class="ad">bebehirus@gmail.com</p></div></div>')
+           '<div class="pg"><div class="dv em"><p><b>הערות ותיקונים</b> – נשמח לשמוע.</p><p><b>לקבלת הספר</b> – כתבו לנו.</p><p class="ad">bebehirus@gmail.com</p></div></div>')
 assert len(f) == 2
 out = fitz.open(); white = set(); marks = []
 out.new_page(width=W, height=H); out.new_page(width=W, height=H)          # 1 שער, 2 הערות ותיקונים
