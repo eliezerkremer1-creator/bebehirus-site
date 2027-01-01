@@ -22,7 +22,7 @@ _ps = re.search(r'<section class="x" id="p%d-psk">(.*?)</section>' % P, s, re.S)
 pk = re.findall(r'<p class="pk" data-m="[^"]*">(.*?)</p>', _ps.group(1), re.S) if _ps else []
 for i, x in enumerate(pk):   # פסוקי הפרק: one small block per mishnah, so they can flow from page to page
     items.append('<div class="it"><div class="mm">%s<p class="pk">%s</p></div><div class="rr"></div></div>' % ('<h2 class="ph">פסוקי הפרק</h2>' if i == 0 else '', x))
-if pk: items.append('<div class="it"><div class="mm"><div class="sep"></div></div><div class="rr"></div></div>')
+if pk: items.append(u'<div class="it"><div class="mm"><div class="sep"></div><h2 class="pt">%s</h2></div><div class="rr"></div></div>' % ((u'תוספתא · פרק %s' if TOS else u'פרק %s') % PN))   # כותרת הפרק אחרי הפסוקים, רק בתחילת הפרק
 NM = len(re.findall(r'<section class="m" id="p%d-m\d+">' % P, s))
 for k in range(1, NM + 1):
     sec = re.search(r'<section class="m" id="p%d-m%d">(.*?)</section>' % (P, k), s, re.S).group(1)
@@ -80,6 +80,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .pn{font-size:7pt;color:#555}
 .pk .src{font-size:8pt;color:#444}
 .sep{border-top:1.2pt double #777;margin:1.5mm 0 2.5mm}
+.pt{font-family:"Frank Ruhl Libre",serif;font-size:14pt;font-weight:700;text-align:center;margin:0 0 2.5mm}
 .num{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:10.5pt;color:#444}
 .rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:calc(1.4*var(--s))}
 .rv.cut{text-align-last:justify;margin-bottom:0}

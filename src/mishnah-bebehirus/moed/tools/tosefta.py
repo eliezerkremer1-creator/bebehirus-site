@@ -90,6 +90,16 @@ def autonus(P):
         u = sorted(set(v), key=lambda x: HEB.index(x)); num[k] = u[0] if len(u) == 1 else u'%s–%s' % (u[0], u[-1])
     return notes, num
 used = set(); body = []
+import json, os
+PSK = json.load(io.open(OUT + 'pesukim.json', encoding='utf8')) if os.path.exists(OUT + 'pesukim.json') else []   # made by tos_pesukim.py from the Tanach text
+def psk(P, k):
+    # פסוקי הפרק, כמו במשנה: הפסוקים של כל הלכה, בשלמותם ובטעמיהם, זה אחר זה
+    run = u''
+    for e in PSK:
+        if e['p'] != P or e['m'] != k: continue
+        vs = u' '.join((u'<span class="pn">%s</span> ' % p if len(e['pss']) > 1 else u'') + v for p, v in zip(e['pss'], e['verses']))
+        run += u'<span class="pe">%s<span class="ps">%s</span> <span class="src">(%s)</span></span> ' % ((u'<span class="pl">%s:</span> ' % e['label']) if e['label'] else u'', vs, e['ref'])
+    return run
 def rt(hal):
     # ראשי תיבות לחזרה בעל פה, כמו במשנה: האות הראשונה של כל מילה, עם הפיסוק של התוספתא
     t = u' '.join(b for b, x, n in hal); t = re.sub('<span class="mq">.*?</span>', '', t)
@@ -103,6 +113,8 @@ css = re.search(r'<style>(.*?)</style>', io.open('/home/claude/mishnah-rav/index
 css += u'\n.fn{font-family:"David Libre",serif;font-size:11px;font-weight:400;vertical-align:super;line-height:0;color:var(--lt);margin:0 1px}\n.mq{font-family:"David Libre",serif;font-size:12.5px;font-weight:400;color:var(--lt)}\n.rav::before{content:"מקורות"}\n.rv .dh{margin-left:3px}\n.rv.hag{border-right:3px double var(--fg);padding-right:6px}\n@media print{.fn{font-size:7pt}.mq{font-size:8pt}}\n'
 for P in sorted(D.GUF):
     body.append(u'<h2 class="prk" id="p%d">תוספתא · פרק %s</h2>' % (P, HEB[P-1]))
+    _pk = u''.join(u'<p class="pk" data-m="%s">%s%s</p>\n' % (HEB[k-1], u'<span class="rtn">%s</span> ' % HEB[k-1], x) for k in range(1, len(D.GUF[P]) + 1) for x in [psk(P, k)] if x)
+    if _pk: body.append(u'<section class="x" id="p%d-psk">\n<h2>פסוקי הפרק</h2>\n%s</section>\n' % (P, _pk))
     AN = autonus(P)
     for k, hal in enumerate(D.GUF[P], 1):
         g = []; ns = []
