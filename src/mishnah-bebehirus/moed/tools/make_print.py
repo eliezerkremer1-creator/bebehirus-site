@@ -179,5 +179,6 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 </script></body></html>''' % (fonts, '\n'.join(items) + '<div id="tails">' + ''.join(tails) + '</div>')
 if TOS:
     html = re.sub(u'<div class="lg">.*?</div>', u'<div class="lg">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה מקורות הפירוש, ותחתיהם, בחלק לעצמו, השינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</div>', html).replace(u'<div class="sub">מסכת', u'<div class="sub">תוספתא · מסכת').replace(u'<span>MASECHTA ·', u'<span>תוספתא MASECHTA ·').replace('</style>', '.fn{font-size:7pt;vertical-align:super;line-height:0;color:#444;margin:0 .2mm}.mq{font-family:"David Libre",serif;font-size:8pt;font-weight:400;color:#444}.guf b .mq{font-weight:400}</style>', 1)
+if TOS: html = html.replace(u'משנה בבהירות', u'תוספתא בבהירות').replace(u'<div class="sub">תוספתא · מסכת', u'<div class="sub">מסכת').replace(u'מדברי הגמרא והמפרשים', u'כפשוטה של התוספתא')
 io.open(OUT + ('t-p%d-%s.html' % (P, sys.argv[4]) if len(sys.argv) > 4 else 'print-p%d.html' % P), 'w', encoding='utf8').write(html.replace('UNITNAME', UNIT).replace('MASECHTA', TITLE).replace('url("fonts/', 'url("../fonts/').replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
 print('ok')

@@ -149,9 +149,9 @@ if getattr(D, 'DONE', False):
 miss = set(D.SRC) - used
 html = u'''<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>משנה בבהירות – תוספתא מסכת %s</title>
+<title>תוספתא בבהירות – מסכת %s</title>
 <style>%s</style></head><body><main>
-<header><div class="bsd">בס״ד</div><h1>משנה בבהירות</h1><div class="sub">תוספתא · מסכת %s</div></header>
+<header><div class="bsd">בס״ד</div><h1>תוספתא בבהירות</h1><div class="sub">מסכת %s</div></header>
 <p class="legend">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה מקורות הפירוש, ותחתיהם, בחלק לעצמו, השינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</p>
 %s
 </main></body></html>''' % (D.TITLE, css, D.TITLE, u'\n'.join(body))

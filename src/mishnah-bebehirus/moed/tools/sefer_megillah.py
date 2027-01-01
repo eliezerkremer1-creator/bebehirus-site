@@ -32,9 +32,9 @@ f = chrome('front', """<div class="pg cv"><div class="o"><div class="in"><svg cl
 <svg class="orn" viewBox="0 0 240 20"><path d="M0 10H92M148 10H240" stroke="#000" stroke-width=".9"/><path d="M120 2l8 8-8 8-8-8z" fill="#000"/><path d="M100 10l5-5 5 5-5 5zM130 10l5-5 5 5-5 5z" fill="none" stroke="#000" stroke-width=".9"/><circle cx="92" cy="10" r="1.6"/><circle cx="148" cy="10" r="1.6"/></svg>
 <p class="d1">המשנה עם ביאור משולב<br>מדברי רבנו עובדיה מברטנורא<br>ופירושו במלואו</p>
 <p class="d2">פסוקי כל פרק · ראשי תיבות לחזרה בעל פה · לוח מאה ואחת חזרות</p>
-<div class="tos"><b>ועמה התוספתא</b><br>בנוסח כתב יד וינה, עם ביאור משולב</div>
+<div class="tos"><b>ועמה תוספתא בבהירות</b><br>בנוסח כתב יד וינה, עם ביאור משולב</div>
 </div></div></div>"""
-           '<div class="pg"><div class="dv"><h2>תוספתא</h2><p>מסכת מגילה</p></div></div>')
+           '<div class="pg"><div class="dv"><h2>תוספתא בבהירות</h2><p>מסכת מגילה</p></div></div>')
 assert len(f) == 2
 out = fitz.open(); white = set(); marks = []
 def blank(): out.new_page(width=W, height=H); white.add(len(out))
