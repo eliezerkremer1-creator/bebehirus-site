@@ -52,7 +52,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .hd .bsd{font-size:8pt;text-align:left;color:#444}
 .hd h1{font-family:"Frank Ruhl Libre",serif;font-size:24pt;margin:0;font-weight:700}
 .hd .sub{font-family:"Frank Ruhl Libre",serif;font-size:13pt}
-.hd .lg{font-size:8.6pt;color:#444;margin-top:1.5mm}
+.hd .lg{display:none}
 .rh{font-family:"Frank Ruhl Libre",serif;font-size:9pt;color:#444;display:flex;justify-content:space-between;border-bottom:.6pt solid #777;padding-bottom:1mm;margin-bottom:2mm}
 .top{flex:0 0 auto;padding:0 .5mm}
 .sp{flex:1 1 auto}
@@ -122,8 +122,9 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  const cnt=a=>a.reduce((s,x)=>s+points(x).length+1,0), cl=a=>a.map(x=>x.cloneNode(true));
  function cutAt(list,w){ // the first w words of a list of paragraphs, and the rest
   const h=[], r=cl(list); while(r.length){ const n=points(r[0]).length+1; if(n<=w){ h.push(r.shift()); w-=n; } else { if(w>=8 && n-w>=5) h.push(splitAt(r[0],w-1)); break; } } return [h,r]; }
- function put(p,t,b){ const T=p.querySelector('.top'), B=p.querySelector('.bot'); t.forEach(x=>{ if(!x.classList.contains('pk')){ T.appendChild(x); return; } let c=T.lastElementChild; if(!c||!c.classList.contains('pks')){ c=document.createElement('div'); c.className='pks'; T.appendChild(c); } c.appendChild(x); }); const B2=p.querySelector('.bot2'); b.forEach(x=>(x.querySelector('.hg')?B2:B).appendChild(x)); }
- function fits(p,t,b){ const T=cl(t), B=cl(b); put(p,T,B); const ok=!over(p); [...T,...B].forEach(x=>x.remove()); p.querySelectorAll('.pks:empty').forEach(x=>x.remove()); return ok; }
+ let CUR=null;
+ function put(p,t,b,dry){ if(!dry && CUR && (t.length||b.length)){ p._ks=p._ks||[]; if(!p._ks.includes(CUR)) p._ks.push(CUR); } const T=p.querySelector('.top'), B=p.querySelector('.bot'); t.forEach(x=>{ if(!x.classList.contains('pk')){ T.appendChild(x); return; } let c=T.lastElementChild; if(!c||!c.classList.contains('pks')){ c=document.createElement('div'); c.className='pks'; T.appendChild(c); } c.appendChild(x); }); const B2=p.querySelector('.bot2'); b.forEach(x=>(x.querySelector('.hg')?B2:B).appendChild(x)); }
+ function fits(p,t,b){ const T=cl(t), B=cl(b); put(p,T,B,true); const ok=!over(p); [...T,...B].forEach(x=>x.remove()); p.querySelectorAll('.pks:empty').forEach(x=>x.remove()); return ok; }
  function best(n,f){ let lo=1, hi=n, r=0; while(lo<=hi){ const m=(lo+hi)>>1; if(f(m)){r=m;lo=m+1}else hi=m-1; } return r; }
  let guard=0; const log=[];
  // פסקה שנחלקה בסוף עמוד: השורה האחרונה שלה חייבת להיות שורה מלאה (אחרת היישור מותח כמה מילים לרוחב הטור).
@@ -141,7 +142,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
  while(q.length && guard++<200){
   const p=newPage(), top=p.querySelector('.top'), bot=p.querySelector('.bot');
   while(q.length){
-   const o=q[0];
+   const o=q[0]; CUR=o.k;
    if(o.cont && o.rr.length && !o.rr[0].querySelector('.mk')){ const m=document.createElement('span'); m.className='mk ct'; m.textContent='המשך UNITNAME '+o.k; o.rr[0].insertBefore(document.createTextNode(' '),o.rr[0].firstChild); o.rr[0].insertBefore(m,o.rr[0].firstChild); }
    if(fits(p,o.els,o.rr)){ put(p,o.els,o.rr); q.shift(); continue; }
    const empty=!top.children.length && !bot.children.length;
@@ -162,6 +163,7 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
   if(q.length){ const s=best(22,m=>{ p.style.setProperty('--s',1+m/100); return !over(p); }); p.style.setProperty('--s',1+s/100);
    const H=p.clientHeight; let h=0; for(const c of p.children) if(!c.classList.contains('sp')) h+=c.getBoundingClientRect().height; log.push('p'+n+' stretch '+s+' gap '+Math.round(100*(H-h)/H)+'pc'); }
  }
+ pages.forEach(p=>{ const k=p._ks; if(!k||!k.length) return; const t=' · '+(k.length>1?'PLURALNAME '+k[0]+'–'+k[k.length-1]:'UNITNAME '+k[0]); const e=p.querySelector('.hd .sub')||p.querySelector('.rh span:last-child'); if(e) e.textContent+=t; });
  document.body.dataset.log=log.join(' | ');
  // after the last Rav: the rashei teivos of the whole perek, then the chazara chart; each goes under the Rav if it fits, else on a new page
  pages[pages.length-1].querySelector('.sp').style.display='none';   // the last page of the perek is not stretched: the Rav comes right under the Mishnah
@@ -180,5 +182,5 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 if TOS:
     html = re.sub(u'<div class="lg">.*?</div>', u'<div class="lg">למעלה התוספתא עם <b>ביאור משולב</b> מדברי הגמרא והמפרשים; למטה מקורות הפירוש, ותחתיהם, בחלק לעצמו, השינויים מנוסח וילנא. הנוסח: כתב יד וינה, מנוקד בידי הרב דן בארי.</div>', html).replace(u'<div class="sub">מסכת', u'<div class="sub">תוספתא · מסכת').replace(u'<span>MASECHTA ·', u'<span>תוספתא MASECHTA ·').replace('</style>', '.fn{font-size:7pt;vertical-align:super;line-height:0;color:#444;margin:0 .2mm}.mq{font-family:"David Libre",serif;font-size:8pt;font-weight:400;color:#444}.guf b .mq{font-weight:400}</style>', 1)
 if TOS: html = html.replace(u'משנה בבהירות', u'תוספתא בבהירות').replace(u'<div class="sub">תוספתא · מסכת', u'<div class="sub">מסכת').replace(u'מדברי הגמרא והמפרשים', u'כפשוטה של התוספתא')
-io.open(OUT + ('t-p%d-%s.html' % (P, sys.argv[4]) if len(sys.argv) > 4 else 'print-p%d.html' % P), 'w', encoding='utf8').write(html.replace('UNITNAME', UNIT).replace('MASECHTA', TITLE).replace('url("fonts/', 'url("../fonts/').replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
+io.open(OUT + ('t-p%d-%s.html' % (P, sys.argv[4]) if len(sys.argv) > 4 else 'print-p%d.html' % P), 'w', encoding='utf8').write(html.replace('PLURALNAME', u'הלכות' if TOS else u'משניות').replace('UNITNAME', UNIT).replace('MASECHTA', TITLE).replace('url("fonts/', 'url("../fonts/').replace('PEREKNAME', PN).replace('ZOOMVAL', ZOOM))
 print('ok')
