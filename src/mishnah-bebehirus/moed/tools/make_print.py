@@ -80,6 +80,8 @@ body{margin:0;font-family:"David Libre",serif;color:#000;direction:rtl}
 .pn{font-size:7pt;color:#555}
 .pk .src{font-size:8pt;color:#444}
 .sep{border-top:1.2pt double #777;margin:1.5mm 0 2.5mm}
+.sfk{background:#ffe96b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sq{font-family:"Frank Ruhl Libre",serif;font-size:8pt;font-weight:700;border:.8pt solid #000;border-radius:3mm;padding:0 1.4mm;margin:0 .8mm;background:#ffe96b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .pt{font-family:"Frank Ruhl Libre",serif;font-size:14pt;font-weight:700;text-align:center;margin:0 0 2.5mm}
 .num{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:10.5pt;color:#444}
 .rv{margin:0 0 .8mm;text-align:justify;font-size:9.8pt;line-height:calc(1.4*var(--s))}
