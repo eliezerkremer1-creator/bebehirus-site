@@ -64,6 +64,6 @@ h1{font-family:"Keter YG";font-size:38px;text-align:center;margin:10px 0 2px}
 h2{font-family:"Frank Ruhl Libre";font-weight:700;font-size:21px;margin:26px 0 6px;border-bottom:1px solid var(--lt);padding-bottom:3px;text-align:right}
 p{margin:0 0 10px}.q{font-family:"Frank Ruhl Libre";font-weight:500}
 ul{padding-right:20px;margin:6px 0}li{margin-bottom:8px}
-@page{size:A4;margin:16mm 19mm}@media print{body{font-size:13.3pt;line-height:1.66;max-width:none;padding:0}h1{font-size:30px;margin-top:0}.sub{margin-bottom:10px}h2{margin:14px 0 4px;font-size:17px}h2{break-after:avoid}}'''
+@page{size:A4;margin:16mm 19mm}@media print{body{font-size:13.3pt;line-height:1.60;max-width:none;padding:0}h1{font-size:30px;margin-top:0}.sub{margin-bottom:10px}h2{margin:14px 0 4px;font-size:17px}h2{break-after:avoid}}'''
 html = u'<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>משנה בבהירות – הקדמה</title><style>%s</style></head><body>%s</body></html>' % (CSS, H.replace(u'<h1>הקדמה</h1>', u'<h1>הקדמה</h1><div class="sub">משנה בבהירות</div>'))
 io.open('/home/claude/mishnah-rav/moed/hakdama/index.html', 'w', encoding='utf8').write(html)
