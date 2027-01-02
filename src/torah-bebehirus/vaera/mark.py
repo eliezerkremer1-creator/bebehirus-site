@@ -7,7 +7,7 @@ A = 'ALL'
 A = 'ALL'
 M = {}
 import json, os
-for _ch in (3, 4, 5, 6, 7, 8, 9):
+for _ch in (3, 4, 5, 6, 7, 8, 9, 10, 11):
     if os.path.exists(f'marks{_ch}.json'):
         for k, v in json.load(open(f'marks{_ch}.json', encoding='utf8')).items():
             pas, plain = k.split('|', 1)
